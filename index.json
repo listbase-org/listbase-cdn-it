@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-11-30T02:16:28.871Z",
-  "total_datasets": 587,
-  "total_records": 151953,
+  "generated": "2026-11-30T02:16:40.681Z",
+  "total_datasets": 588,
+  "total_records": 151978,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "finance",
@@ -1340,6 +1340,34 @@
         "xlsx": {
           "name": "it-parchi-regionali_IT.xlsx",
           "size": 11125
+        }
+      }
+    },
+    {
+      "id": "it-rifiuti-urbani-pro-capite-e-trattamento",
+      "name": "Rifiuti urbani pro capite in Italia e modalità di trattamento (2000–2024)",
+      "category": "environment",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "generated_kg_per_capita",
+        "treated_kg_per_capita",
+        "material_recycling_kg_per_capita",
+        "composting_digestion_kg_per_capita",
+        "energy_recovery_incineration_kg_per_capita",
+        "landfill_other_disposal_kg_per_capita"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 10301,
+      "files": {
+        "csv": {
+          "name": "it-rifiuti-urbani-pro-capite-e-trattamento_IT.csv",
+          "size": 1234
+        },
+        "xlsx": {
+          "name": "it-rifiuti-urbani-pro-capite-e-trattamento_IT.xlsx",
+          "size": 7768
         }
       }
     },

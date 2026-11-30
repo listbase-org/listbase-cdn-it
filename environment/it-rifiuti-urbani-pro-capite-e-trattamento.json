@@ -1,0 +1,286 @@
+{
+  "id": "it-rifiuti-urbani-pro-capite-e-trattamento",
+  "name": "Rifiuti urbani pro capite in Italia e modalità di trattamento (2000–2024)",
+  "title": "Rifiuti urbani pro capite in Italia e modalità di trattamento (2000–2024)",
+  "description": "Rifiuti urbani prodotti e trattati in Italia (kg per abitante) per anno, con ripartizione tra riciclo di materia, compostaggio e digestione, recupero energetico/incenerimento e discarica (dati Eurostat).",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table?lang=en",
+  "updated": "2026-11",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "generated_kg_per_capita",
+      "label": "Generated Kg Per Capita",
+      "type": "number"
+    },
+    {
+      "key": "treated_kg_per_capita",
+      "label": "Treated Kg Per Capita",
+      "type": "number"
+    },
+    {
+      "key": "material_recycling_kg_per_capita",
+      "label": "Material Recycling Kg Per Capita",
+      "type": "number"
+    },
+    {
+      "key": "composting_digestion_kg_per_capita",
+      "label": "Composting Digestion Kg Per Capita",
+      "type": "number"
+    },
+    {
+      "key": "energy_recovery_incineration_kg_per_capita",
+      "label": "Energy Recovery Incineration Kg Per Capita",
+      "type": "number"
+    },
+    {
+      "key": "landfill_other_disposal_kg_per_capita",
+      "label": "Landfill Other Disposal Kg Per Capita",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "generated_kg_per_capita": 509,
+      "treated_kg_per_capita": 497,
+      "material_recycling_kg_per_capita": 51,
+      "composting_digestion_kg_per_capita": 22,
+      "energy_recovery_incineration_kg_per_capita": 36,
+      "landfill_other_disposal_kg_per_capita": 385
+    },
+    {
+      "year": 2001,
+      "generated_kg_per_capita": 516,
+      "treated_kg_per_capita": 486,
+      "material_recycling_kg_per_capita": 62,
+      "composting_digestion_kg_per_capita": 30,
+      "energy_recovery_incineration_kg_per_capita": 43,
+      "landfill_other_disposal_kg_per_capita": 349
+    },
+    {
+      "year": 2002,
+      "generated_kg_per_capita": 523,
+      "treated_kg_per_capita": 453,
+      "material_recycling_kg_per_capita": 48,
+      "composting_digestion_kg_per_capita": 30,
+      "energy_recovery_incineration_kg_per_capita": 44,
+      "landfill_other_disposal_kg_per_capita": 328
+    },
+    {
+      "year": 2003,
+      "generated_kg_per_capita": 523,
+      "treated_kg_per_capita": 452,
+      "material_recycling_kg_per_capita": 54,
+      "composting_digestion_kg_per_capita": 31,
+      "energy_recovery_incineration_kg_per_capita": 54,
+      "landfill_other_disposal_kg_per_capita": 312
+    },
+    {
+      "year": 2004,
+      "generated_kg_per_capita": 539,
+      "treated_kg_per_capita": 460,
+      "material_recycling_kg_per_capita": 61,
+      "composting_digestion_kg_per_capita": 34,
+      "energy_recovery_incineration_kg_per_capita": 60,
+      "landfill_other_disposal_kg_per_capita": 305
+    },
+    {
+      "year": 2005,
+      "generated_kg_per_capita": 544,
+      "treated_kg_per_capita": 461,
+      "material_recycling_kg_per_capita": 63,
+      "composting_digestion_kg_per_capita": 38,
+      "energy_recovery_incineration_kg_per_capita": 65,
+      "landfill_other_disposal_kg_per_capita": 294
+    },
+    {
+      "year": 2006,
+      "generated_kg_per_capita": 557,
+      "treated_kg_per_capita": 477,
+      "material_recycling_kg_per_capita": 65,
+      "composting_digestion_kg_per_capita": 42,
+      "energy_recovery_incineration_kg_per_capita": 70,
+      "landfill_other_disposal_kg_per_capita": 299
+    },
+    {
+      "year": 2007,
+      "generated_kg_per_capita": 554,
+      "treated_kg_per_capita": 495,
+      "material_recycling_kg_per_capita": 94,
+      "composting_digestion_kg_per_capita": 44,
+      "energy_recovery_incineration_kg_per_capita": 68,
+      "landfill_other_disposal_kg_per_capita": 288
+    },
+    {
+      "year": 2008,
+      "generated_kg_per_capita": 548,
+      "treated_kg_per_capita": 476,
+      "material_recycling_kg_per_capita": 78,
+      "composting_digestion_kg_per_capita": 52,
+      "energy_recovery_incineration_kg_per_capita": 73,
+      "landfill_other_disposal_kg_per_capita": 271
+    },
+    {
+      "year": 2009,
+      "generated_kg_per_capita": 539,
+      "treated_kg_per_capita": 501,
+      "material_recycling_kg_per_capita": 101,
+      "composting_digestion_kg_per_capita": 59,
+      "energy_recovery_incineration_kg_per_capita": 80,
+      "landfill_other_disposal_kg_per_capita": 261
+    },
+    {
+      "year": 2010,
+      "generated_kg_per_capita": 542,
+      "treated_kg_per_capita": 510,
+      "material_recycling_kg_per_capita": 102,
+      "composting_digestion_kg_per_capita": 66,
+      "energy_recovery_incineration_kg_per_capita": 90,
+      "landfill_other_disposal_kg_per_capita": 251
+    },
+    {
+      "year": 2011,
+      "generated_kg_per_capita": 523,
+      "treated_kg_per_capita": 499,
+      "material_recycling_kg_per_capita": 119,
+      "composting_digestion_kg_per_capita": 66,
+      "energy_recovery_incineration_kg_per_capita": 92,
+      "landfill_other_disposal_kg_per_capita": 220
+    },
+    {
+      "year": 2012,
+      "generated_kg_per_capita": 498,
+      "treated_kg_per_capita": 478,
+      "material_recycling_kg_per_capita": 119,
+      "composting_digestion_kg_per_capita": 72,
+      "energy_recovery_incineration_kg_per_capita": 92,
+      "landfill_other_disposal_kg_per_capita": 195
+    },
+    {
+      "year": 2013,
+      "generated_kg_per_capita": 490,
+      "treated_kg_per_capita": 473,
+      "material_recycling_kg_per_capita": 122,
+      "composting_digestion_kg_per_capita": 72,
+      "energy_recovery_incineration_kg_per_capita": 99,
+      "landfill_other_disposal_kg_per_capita": 181
+    },
+    {
+      "year": 2014,
+      "generated_kg_per_capita": 492,
+      "treated_kg_per_capita": 457,
+      "material_recycling_kg_per_capita": 124,
+      "composting_digestion_kg_per_capita": 81,
+      "energy_recovery_incineration_kg_per_capita": 97,
+      "landfill_other_disposal_kg_per_capita": 155
+    },
+    {
+      "year": 2015,
+      "generated_kg_per_capita": 490,
+      "treated_kg_per_capita": 447,
+      "material_recycling_kg_per_capita": 131,
+      "composting_digestion_kg_per_capita": 86,
+      "energy_recovery_incineration_kg_per_capita": 49,
+      "landfill_other_disposal_kg_per_capita": 130
+    },
+    {
+      "year": 2016,
+      "generated_kg_per_capita": 501,
+      "treated_kg_per_capita": 455,
+      "material_recycling_kg_per_capita": 135,
+      "composting_digestion_kg_per_capita": 95,
+      "energy_recovery_incineration_kg_per_capita": 64,
+      "landfill_other_disposal_kg_per_capita": 124
+    },
+    {
+      "year": 2017,
+      "generated_kg_per_capita": 493,
+      "treated_kg_per_capita": 449,
+      "material_recycling_kg_per_capita": 137,
+      "composting_digestion_kg_per_capita": 98,
+      "energy_recovery_incineration_kg_per_capita": 90,
+      "landfill_other_disposal_kg_per_capita": 115
+    },
+    {
+      "year": 2018,
+      "generated_kg_per_capita": 504,
+      "treated_kg_per_capita": 459,
+      "material_recycling_kg_per_capita": 145,
+      "composting_digestion_kg_per_capita": 106,
+      "energy_recovery_incineration_kg_per_capita": 93,
+      "landfill_other_disposal_kg_per_capita": 108
+    },
+    {
+      "year": 2019,
+      "generated_kg_per_capita": 503,
+      "treated_kg_per_capita": 462,
+      "material_recycling_kg_per_capita": 151,
+      "composting_digestion_kg_per_capita": 107,
+      "energy_recovery_incineration_kg_per_capita": 96,
+      "landfill_other_disposal_kg_per_capita": 105
+    },
+    {
+      "year": 2020,
+      "generated_kg_per_capita": 487,
+      "treated_kg_per_capita": 443,
+      "material_recycling_kg_per_capita": 135,
+      "composting_digestion_kg_per_capita": 116,
+      "energy_recovery_incineration_kg_per_capita": 92,
+      "landfill_other_disposal_kg_per_capita": 98
+    },
+    {
+      "year": 2021,
+      "generated_kg_per_capita": 495,
+      "treated_kg_per_capita": 452,
+      "material_recycling_kg_per_capita": 137,
+      "composting_digestion_kg_per_capita": 119,
+      "energy_recovery_incineration_kg_per_capita": 91,
+      "landfill_other_disposal_kg_per_capita": 95
+    },
+    {
+      "year": 2022,
+      "generated_kg_per_capita": 486,
+      "treated_kg_per_capita": 439,
+      "material_recycling_kg_per_capita": 141,
+      "composting_digestion_kg_per_capita": 118,
+      "energy_recovery_incineration_kg_per_capita": 87,
+      "landfill_other_disposal_kg_per_capita": 88
+    },
+    {
+      "year": 2023,
+      "generated_kg_per_capita": 489,
+      "treated_kg_per_capita": 423,
+      "material_recycling_kg_per_capita": 146,
+      "composting_digestion_kg_per_capita": 102,
+      "energy_recovery_incineration_kg_per_capita": 90,
+      "landfill_other_disposal_kg_per_capita": 78
+    },
+    {
+      "year": 2024,
+      "generated_kg_per_capita": 500,
+      "treated_kg_per_capita": 433,
+      "material_recycling_kg_per_capita": 155,
+      "composting_digestion_kg_per_capita": 107,
+      "energy_recovery_incineration_kg_per_capita": 90,
+      "landfill_other_disposal_kg_per_capita": 75
+    }
+  ],
+  "meta": {
+    "title": "Rifiuti urbani pro capite in Italia e modalità di trattamento (2000–2024) - Free Download",
+    "description": "Rifiuti urbani prodotti e trattati in Italia (kg per abitante) per anno, con ripartizione tra riciclo di materia, compostaggio e digestione, recupero energetico/incenerimento e discarica (dati Eurostat). Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Rifiuti urbani pro capite in Italia e modalità di trattamento (2000–2024) | ListBase",
+    "seo_description": "Download Rifiuti urbani pro capite in Italia e modalità di trattamento (2000–2024) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/env_wasmun/default/table?lang=en"
+    ]
+  }
+}
