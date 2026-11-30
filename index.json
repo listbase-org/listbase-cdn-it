@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-11-27T02:16:02.719Z",
-  "total_datasets": 585,
-  "total_records": 151901,
+  "generated": "2026-11-30T02:16:17.495Z",
+  "total_datasets": 586,
+  "total_records": 151927,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "education",
@@ -577,6 +577,41 @@
         "xlsx": {
           "name": "it-distretti-industriali_IT.xlsx",
           "size": 11833
+        }
+      }
+    },
+    {
+      "id": "it-inflazione-ipca-per-gruppi-di-spesa",
+      "name": "Inflazione annua (IPCA) in Italia per gruppi di spesa (2000–2025)",
+      "category": "economy",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "all_items",
+        "food_non_alcoholic_beverages",
+        "alcohol_tobacco",
+        "clothing_footwear",
+        "housing_water_energy",
+        "electricity_gas_fuels",
+        "health",
+        "transport",
+        "fuels_lubricants",
+        "communications",
+        "recreation_culture",
+        "education",
+        "restaurants_hotels"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 14259,
+      "files": {
+        "csv": {
+          "name": "it-inflazione-ipca-per-gruppi-di-spesa_IT.csv",
+          "size": 2477
+        },
+        "xlsx": {
+          "name": "it-inflazione-ipca-per-gruppi-di-spesa_IT.xlsx",
+          "size": 8753
         }
       }
     },
