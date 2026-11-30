@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-11-30T02:16:17.495Z",
-  "total_datasets": 586,
-  "total_records": 151927,
+  "generated": "2026-11-30T02:16:28.871Z",
+  "total_datasets": 587,
+  "total_records": 151953,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "entertainment",
@@ -795,6 +795,33 @@
         "xlsx": {
           "name": "it-istruzione-terziaria-per-regione_IT.xlsx",
           "size": 8905
+        }
+      }
+    },
+    {
+      "id": "it-livello-di-istruzione-e-abbandono-scolastico",
+      "name": "Livello di istruzione della popolazione e abbandono scolastico in Italia (2000–2025)",
+      "category": "education",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "pop_25_64_lower_secondary_or_less_pct",
+        "pop_25_64_upper_secondary_pct",
+        "pop_25_64_tertiary_pct",
+        "pop_25_34_tertiary_pct",
+        "early_leavers_18_24_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 8844,
+      "files": {
+        "csv": {
+          "name": "it-livello-di-istruzione-e-abbandono-scolastico_IT.csv",
+          "size": 1219
+        },
+        "xlsx": {
+          "name": "it-livello-di-istruzione-e-abbandono-scolastico_IT.xlsx",
+          "size": 7678
         }
       }
     },

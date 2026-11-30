@@ -1,0 +1,264 @@
+{
+  "id": "it-livello-di-istruzione-e-abbandono-scolastico",
+  "name": "Livello di istruzione della popolazione e abbandono scolastico in Italia (2000–2025)",
+  "title": "Livello di istruzione della popolazione e abbandono scolastico in Italia (2000–2025)",
+  "description": "Quota (%) della popolazione 25–64 anni per titolo di studio (fino alla licenza media, diploma, laurea), laureati 25–34 anni e giovani 18–24 anni che abbandonano precocemente gli studi in Italia, per anno (dati Eurostat).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=en",
+  "updated": "2026-11",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_64_lower_secondary_or_less_pct",
+      "label": "Pop 25 64 Lower Secondary Or Less Pct",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_64_upper_secondary_pct",
+      "label": "Pop 25 64 Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_64_tertiary_pct",
+      "label": "Pop 25 64 Tertiary Pct",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_34_tertiary_pct",
+      "label": "Pop 25 34 Tertiary Pct",
+      "type": "number"
+    },
+    {
+      "key": "early_leavers_18_24_pct",
+      "label": "Early Leavers 18 24 Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "pop_25_64_lower_secondary_or_less_pct": 54.8,
+      "pop_25_64_upper_secondary_pct": 35.5,
+      "pop_25_64_tertiary_pct": 9.7,
+      "pop_25_34_tertiary_pct": 10.6,
+      "early_leavers_18_24_pct": 25.1
+    },
+    {
+      "year": 2001,
+      "pop_25_64_lower_secondary_or_less_pct": 57,
+      "pop_25_64_upper_secondary_pct": 33.2,
+      "pop_25_64_tertiary_pct": 9.8,
+      "pop_25_34_tertiary_pct": 11.3,
+      "early_leavers_18_24_pct": 25.9
+    },
+    {
+      "year": 2002,
+      "pop_25_64_lower_secondary_or_less_pct": 55.9,
+      "pop_25_64_upper_secondary_pct": 33.9,
+      "pop_25_64_tertiary_pct": 10.2,
+      "pop_25_34_tertiary_pct": 12.2,
+      "early_leavers_18_24_pct": 24.2
+    },
+    {
+      "year": 2003,
+      "pop_25_64_lower_secondary_or_less_pct": 53.6,
+      "pop_25_64_upper_secondary_pct": 35.7,
+      "pop_25_64_tertiary_pct": 10.7,
+      "pop_25_34_tertiary_pct": 13,
+      "early_leavers_18_24_pct": 23
+    },
+    {
+      "year": 2004,
+      "pop_25_64_lower_secondary_or_less_pct": 51.3,
+      "pop_25_64_upper_secondary_pct": 37,
+      "pop_25_64_tertiary_pct": 11.6,
+      "pop_25_34_tertiary_pct": 14.7,
+      "early_leavers_18_24_pct": 23.1
+    },
+    {
+      "year": 2005,
+      "pop_25_64_lower_secondary_or_less_pct": 49.9,
+      "pop_25_64_upper_secondary_pct": 37.8,
+      "pop_25_64_tertiary_pct": 12.3,
+      "pop_25_34_tertiary_pct": 16.2,
+      "early_leavers_18_24_pct": 22.1
+    },
+    {
+      "year": 2006,
+      "pop_25_64_lower_secondary_or_less_pct": 48.7,
+      "pop_25_64_upper_secondary_pct": 38.4,
+      "pop_25_64_tertiary_pct": 12.9,
+      "pop_25_34_tertiary_pct": 17.3,
+      "early_leavers_18_24_pct": 20.4
+    },
+    {
+      "year": 2007,
+      "pop_25_64_lower_secondary_or_less_pct": 47.8,
+      "pop_25_64_upper_secondary_pct": 38.7,
+      "pop_25_64_tertiary_pct": 13.5,
+      "pop_25_34_tertiary_pct": 18.8,
+      "early_leavers_18_24_pct": 19.5
+    },
+    {
+      "year": 2008,
+      "pop_25_64_lower_secondary_or_less_pct": 46.7,
+      "pop_25_64_upper_secondary_pct": 38.9,
+      "pop_25_64_tertiary_pct": 14.3,
+      "pop_25_34_tertiary_pct": 19.9,
+      "early_leavers_18_24_pct": 19.6
+    },
+    {
+      "year": 2009,
+      "pop_25_64_lower_secondary_or_less_pct": 45.8,
+      "pop_25_64_upper_secondary_pct": 39.7,
+      "pop_25_64_tertiary_pct": 14.5,
+      "pop_25_34_tertiary_pct": 20.2,
+      "early_leavers_18_24_pct": 19.1
+    },
+    {
+      "year": 2010,
+      "pop_25_64_lower_secondary_or_less_pct": 44.9,
+      "pop_25_64_upper_secondary_pct": 40.3,
+      "pop_25_64_tertiary_pct": 14.8,
+      "pop_25_34_tertiary_pct": 20.8,
+      "early_leavers_18_24_pct": 18.6
+    },
+    {
+      "year": 2011,
+      "pop_25_64_lower_secondary_or_less_pct": 44,
+      "pop_25_64_upper_secondary_pct": 41,
+      "pop_25_64_tertiary_pct": 15,
+      "pop_25_34_tertiary_pct": 21.1,
+      "early_leavers_18_24_pct": 17.8
+    },
+    {
+      "year": 2012,
+      "pop_25_64_lower_secondary_or_less_pct": 42.8,
+      "pop_25_64_upper_secondary_pct": 41.4,
+      "pop_25_64_tertiary_pct": 15.8,
+      "pop_25_34_tertiary_pct": 22.5,
+      "early_leavers_18_24_pct": 17.3
+    },
+    {
+      "year": 2013,
+      "pop_25_64_lower_secondary_or_less_pct": 41.8,
+      "pop_25_64_upper_secondary_pct": 41.8,
+      "pop_25_64_tertiary_pct": 16.4,
+      "pop_25_34_tertiary_pct": 22.9,
+      "early_leavers_18_24_pct": 16.8
+    },
+    {
+      "year": 2014,
+      "pop_25_64_lower_secondary_or_less_pct": 40.7,
+      "pop_25_64_upper_secondary_pct": 42.4,
+      "pop_25_64_tertiary_pct": 16.9,
+      "pop_25_34_tertiary_pct": 24.2,
+      "early_leavers_18_24_pct": 15
+    },
+    {
+      "year": 2015,
+      "pop_25_64_lower_secondary_or_less_pct": 40.1,
+      "pop_25_64_upper_secondary_pct": 42.3,
+      "pop_25_64_tertiary_pct": 17.6,
+      "pop_25_34_tertiary_pct": 25.2,
+      "early_leavers_18_24_pct": 14.7
+    },
+    {
+      "year": 2016,
+      "pop_25_64_lower_secondary_or_less_pct": 39.9,
+      "pop_25_64_upper_secondary_pct": 42.4,
+      "pop_25_64_tertiary_pct": 17.7,
+      "pop_25_34_tertiary_pct": 25.6,
+      "early_leavers_18_24_pct": 13.8
+    },
+    {
+      "year": 2017,
+      "pop_25_64_lower_secondary_or_less_pct": 39.1,
+      "pop_25_64_upper_secondary_pct": 42.2,
+      "pop_25_64_tertiary_pct": 18.7,
+      "pop_25_34_tertiary_pct": 26.9,
+      "early_leavers_18_24_pct": 14
+    },
+    {
+      "year": 2018,
+      "pop_25_64_lower_secondary_or_less_pct": 38.2,
+      "pop_25_64_upper_secondary_pct": 42.5,
+      "pop_25_64_tertiary_pct": 19.4,
+      "pop_25_34_tertiary_pct": 27.9,
+      "early_leavers_18_24_pct": 14.3
+    },
+    {
+      "year": 2019,
+      "pop_25_64_lower_secondary_or_less_pct": 37.7,
+      "pop_25_64_upper_secondary_pct": 42.6,
+      "pop_25_64_tertiary_pct": 19.7,
+      "pop_25_34_tertiary_pct": 27.9,
+      "early_leavers_18_24_pct": 13.3
+    },
+    {
+      "year": 2020,
+      "pop_25_64_lower_secondary_or_less_pct": 37.4,
+      "pop_25_64_upper_secondary_pct": 42.6,
+      "pop_25_64_tertiary_pct": 20,
+      "pop_25_34_tertiary_pct": 28.6,
+      "early_leavers_18_24_pct": 14.2
+    },
+    {
+      "year": 2021,
+      "pop_25_64_lower_secondary_or_less_pct": 37.3,
+      "pop_25_64_upper_secondary_pct": 42.7,
+      "pop_25_64_tertiary_pct": 20,
+      "pop_25_34_tertiary_pct": 28.3,
+      "early_leavers_18_24_pct": 12.7
+    },
+    {
+      "year": 2022,
+      "pop_25_64_lower_secondary_or_less_pct": 37,
+      "pop_25_64_upper_secondary_pct": 42.7,
+      "pop_25_64_tertiary_pct": 20.3,
+      "pop_25_34_tertiary_pct": 29.2,
+      "early_leavers_18_24_pct": 11.5
+    },
+    {
+      "year": 2023,
+      "pop_25_64_lower_secondary_or_less_pct": 34.5,
+      "pop_25_64_upper_secondary_pct": 43.9,
+      "pop_25_64_tertiary_pct": 21.6,
+      "pop_25_34_tertiary_pct": 30.6,
+      "early_leavers_18_24_pct": 10.5
+    },
+    {
+      "year": 2024,
+      "pop_25_64_lower_secondary_or_less_pct": 33.3,
+      "pop_25_64_upper_secondary_pct": 44.4,
+      "pop_25_64_tertiary_pct": 22.3,
+      "pop_25_34_tertiary_pct": 31.6,
+      "early_leavers_18_24_pct": 9.8
+    },
+    {
+      "year": 2025,
+      "pop_25_64_lower_secondary_or_less_pct": 33,
+      "pop_25_64_upper_secondary_pct": 44.7,
+      "pop_25_64_tertiary_pct": 22.3,
+      "pop_25_34_tertiary_pct": 31.1,
+      "early_leavers_18_24_pct": 8.2
+    }
+  ],
+  "meta": {
+    "title": "Livello di istruzione della popolazione e abbandono scolastico in Italia (2000–2025) - Free Download",
+    "description": "Quota (%) della popolazione 25–64 anni per titolo di studio (fino alla licenza media, diploma, laurea), laureati 25–34 anni e giovani 18–24 anni che abbandonano precocemente gli studi in Italia, per anno (dati Eurostat). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Livello di istruzione della popolazione e abbandono scolastico in Italia (2000–2025) | ListBase",
+    "seo_description": "Download Livello di istruzione della popolazione e abbandono scolastico in Italia (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table?lang=en"
+    ]
+  }
+}
