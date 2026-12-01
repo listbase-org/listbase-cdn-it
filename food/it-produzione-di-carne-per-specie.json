@@ -1,0 +1,224 @@
+{
+  "id": "it-produzione-di-carne-per-specie",
+  "name": "Produzione di carne in Italia per specie (2005–2025)",
+  "title": "Produzione di carne in Italia per specie (2005–2025)",
+  "description": "Carne prodotta nei macelli italiani (migliaia di tonnellate, peso morto) per specie: bovini, suini, ovini, caprini e pollame, per anno. Dati Eurostat (apro_mt_pann).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "beef_veal_thousand_t",
+      "label": "Beef Veal Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "pigmeat_thousand_t",
+      "label": "Pigmeat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "sheepmeat_thousand_t",
+      "label": "Sheepmeat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "goatmeat_thousand_t",
+      "label": "Goatmeat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "poultry_thousand_t",
+      "label": "Poultry Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "beef_veal_thousand_t": 1114.15,
+      "pigmeat_thousand_t": 1514.74,
+      "sheepmeat_thousand_t": 58.59,
+      "goatmeat_thousand_t": 2.96,
+      "poultry_thousand_t": 1013.05
+    },
+    {
+      "year": 2006,
+      "beef_veal_thousand_t": 1110.63,
+      "pigmeat_thousand_t": 1556.06,
+      "sheepmeat_thousand_t": 58.88,
+      "goatmeat_thousand_t": 2.62,
+      "poultry_thousand_t": 918.59
+    },
+    {
+      "year": 2007,
+      "beef_veal_thousand_t": 1126.65,
+      "pigmeat_thousand_t": 1603.28,
+      "sheepmeat_thousand_t": 59.09,
+      "goatmeat_thousand_t": 2.23,
+      "poultry_thousand_t": 1029.03
+    },
+    {
+      "year": 2008,
+      "beef_veal_thousand_t": 1059.24,
+      "pigmeat_thousand_t": 1606.01,
+      "sheepmeat_thousand_t": 57.33,
+      "goatmeat_thousand_t": 2.29,
+      "poultry_thousand_t": 1115.88
+    },
+    {
+      "year": 2009,
+      "beef_veal_thousand_t": 1055.01,
+      "pigmeat_thousand_t": 1588.44,
+      "sheepmeat_thousand_t": 39.59,
+      "goatmeat_thousand_t": 1.46,
+      "poultry_thousand_t": 1143.14
+    },
+    {
+      "year": 2010,
+      "beef_veal_thousand_t": 1075.41,
+      "pigmeat_thousand_t": 1632.72,
+      "sheepmeat_thousand_t": 38,
+      "goatmeat_thousand_t": 1.2,
+      "poultry_thousand_t": 1179.87
+    },
+    {
+      "year": 2011,
+      "beef_veal_thousand_t": 1009.21,
+      "pigmeat_thousand_t": 1570.23,
+      "sheepmeat_thousand_t": 32.53,
+      "goatmeat_thousand_t": 1.2,
+      "poultry_thousand_t": 1219.88
+    },
+    {
+      "year": 2012,
+      "beef_veal_thousand_t": 981.12,
+      "pigmeat_thousand_t": 1620.72,
+      "sheepmeat_thousand_t": 30.95,
+      "goatmeat_thousand_t": 1.22,
+      "poultry_thousand_t": 1258.58
+    },
+    {
+      "year": 2013,
+      "beef_veal_thousand_t": 855.32,
+      "pigmeat_thousand_t": 1625.48,
+      "sheepmeat_thousand_t": 35.26,
+      "goatmeat_thousand_t": 1.29,
+      "poultry_thousand_t": 1223.45
+    },
+    {
+      "year": 2014,
+      "beef_veal_thousand_t": 709.43,
+      "pigmeat_thousand_t": 1327.82,
+      "sheepmeat_thousand_t": 25.32,
+      "goatmeat_thousand_t": 1.32,
+      "poultry_thousand_t": 1242.79
+    },
+    {
+      "year": 2015,
+      "beef_veal_thousand_t": 788.28,
+      "pigmeat_thousand_t": 1485.83,
+      "sheepmeat_thousand_t": 33.63,
+      "goatmeat_thousand_t": 1.81,
+      "poultry_thousand_t": 1294.96
+    },
+    {
+      "year": 2016,
+      "beef_veal_thousand_t": 809.66,
+      "pigmeat_thousand_t": 1544.13,
+      "sheepmeat_thousand_t": 31.31,
+      "goatmeat_thousand_t": 1.62,
+      "poultry_thousand_t": 1366.27
+    },
+    {
+      "year": 2017,
+      "beef_veal_thousand_t": 756.42,
+      "pigmeat_thousand_t": 1466.95,
+      "sheepmeat_thousand_t": 33.25,
+      "goatmeat_thousand_t": 1.78,
+      "poultry_thousand_t": 1327.1
+    },
+    {
+      "year": 2018,
+      "beef_veal_thousand_t": 809.22,
+      "pigmeat_thousand_t": 1470.67,
+      "sheepmeat_thousand_t": 33.91,
+      "goatmeat_thousand_t": 1.67,
+      "poultry_thousand_t": 1284.95
+    },
+    {
+      "year": 2019,
+      "beef_veal_thousand_t": 779.82,
+      "pigmeat_thousand_t": 1447.63,
+      "sheepmeat_thousand_t": 30.96,
+      "goatmeat_thousand_t": 1.68,
+      "poultry_thousand_t": 1365.86
+    },
+    {
+      "year": 2020,
+      "beef_veal_thousand_t": 732.28,
+      "pigmeat_thousand_t": 1270.87,
+      "sheepmeat_thousand_t": 28.29,
+      "goatmeat_thousand_t": 1.5,
+      "poultry_thousand_t": 1389.48
+    },
+    {
+      "year": 2021,
+      "beef_veal_thousand_t": 747.89,
+      "pigmeat_thousand_t": 1335.44,
+      "sheepmeat_thousand_t": 28.51,
+      "goatmeat_thousand_t": 1.69,
+      "poultry_thousand_t": 1376.24
+    },
+    {
+      "year": 2022,
+      "beef_veal_thousand_t": 747.21,
+      "pigmeat_thousand_t": 1238.73,
+      "sheepmeat_thousand_t": 28.63,
+      "goatmeat_thousand_t": 1.63,
+      "poultry_thousand_t": 1213.16
+    },
+    {
+      "year": 2023,
+      "beef_veal_thousand_t": 619.85,
+      "pigmeat_thousand_t": 1205.87,
+      "sheepmeat_thousand_t": 26,
+      "goatmeat_thousand_t": 1.56,
+      "poultry_thousand_t": 1334.14
+    },
+    {
+      "year": 2024,
+      "beef_veal_thousand_t": 659.12,
+      "pigmeat_thousand_t": 1244.6,
+      "sheepmeat_thousand_t": 22.88,
+      "goatmeat_thousand_t": 1.15,
+      "poultry_thousand_t": 1388.27
+    },
+    {
+      "year": 2025,
+      "beef_veal_thousand_t": 655.96,
+      "pigmeat_thousand_t": 1296.09,
+      "sheepmeat_thousand_t": 25.41,
+      "goatmeat_thousand_t": 1.48,
+      "poultry_thousand_t": 1435.96
+    }
+  ],
+  "meta": {
+    "title": "Produzione di carne in Italia per specie (2005–2025) - Free Download",
+    "description": "Carne prodotta nei macelli italiani (migliaia di tonnellate, peso morto) per specie: bovini, suini, ovini, caprini e pollame, per anno. Dati Eurostat (apro_mt_pann). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produzione di carne in Italia per specie (2005–2025) | ListBase",
+    "seo_description": "Download Produzione di carne in Italia per specie (2005–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en"
+    ]
+  }
+}
