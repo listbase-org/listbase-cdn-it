@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-01T02:13:46.855Z",
-  "total_datasets": 589,
-  "total_records": 151999,
+  "generated": "2026-12-01T02:13:59.064Z",
+  "total_datasets": 590,
+  "total_records": 152030,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "language",
@@ -2563,6 +2563,34 @@
         "xlsx": {
           "name": "it-papi_IT.xlsx",
           "size": 25264
+        }
+      }
+    },
+    {
+      "id": "it-sovrani-di-milano",
+      "name": "Sovrani di Milano (1277–1796)",
+      "category": "history",
+      "record_count": 31,
+      "columns": [
+        "house",
+        "name",
+        "titles",
+        "reign_start",
+        "reign_end",
+        "end_reason",
+        "succession_right"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Sovrani_di_Milano",
+      "updated": "2026-12",
+      "size": 12213,
+      "files": {
+        "csv": {
+          "name": "it-sovrani-di-milano_IT.csv",
+          "size": 5777
+        },
+        "xlsx": {
+          "name": "it-sovrani-di-milano_IT.xlsx",
+          "size": 9129
         }
       }
     },

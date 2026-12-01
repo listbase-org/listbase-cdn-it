@@ -1,0 +1,340 @@
+{
+  "id": "it-sovrani-di-milano",
+  "name": "Sovrani di Milano (1277–1796)",
+  "title": "Sovrani di Milano (1277–1796)",
+  "description": "Signori e duchi di Milano dalle casate Visconti e Sforza fino agli Asburgo-Lorena, con titoli, date di inizio e fine del regno e diritto di successione.",
+  "category": "history",
+  "source": "https://it.wikipedia.org/wiki/Sovrani_di_Milano",
+  "source_url": "https://it.wikipedia.org/wiki/Sovrani_di_Milano",
+  "updated": "2026-12",
+  "record_count": 31,
+  "columns": [
+    {
+      "key": "house",
+      "label": "House",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "titles",
+      "label": "Titles",
+      "type": "string"
+    },
+    {
+      "key": "reign_start",
+      "label": "Reign Start",
+      "type": "string"
+    },
+    {
+      "key": "reign_end",
+      "label": "Reign End",
+      "type": "string"
+    },
+    {
+      "key": "end_reason",
+      "label": "End Reason",
+      "type": "string"
+    },
+    {
+      "key": "succession_right",
+      "label": "Succession Right",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "house": "Visconti",
+      "name": "Ottone",
+      "titles": "Arcivescovo di Milano Signore di Milano",
+      "reign_start": "21 gennaio 1277",
+      "reign_end": "5 agosto 1278",
+      "end_reason": "Deposto",
+      "succession_right": "Eletto dal Consiglio degli Ottocento (Principio elettivo) Vincitore sui Torriani (Insediatosi dopo la Battaglia di Desio)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Ottone",
+      "titles": "Arcivescovo di Milano Signore di Milano",
+      "reign_start": "27 dicembre 1281",
+      "reign_end": "27 dicembre 1287",
+      "end_reason": "Abdicazione",
+      "succession_right": "Cacciata di Guglielmo VII del Monferrato (Capitano del Popolo per Ottone, Restaurato dopo la Battaglia di Vaprio)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Matteo I",
+      "titles": "Signore di Milano (1295–1302) Vicario di Milano (1311–1322)",
+      "reign_start": "27 dicembre 1287",
+      "reign_end": "Giugno 1302",
+      "end_reason": "Deposto",
+      "succession_right": "Erede presuntivo di Ottone (Capitano del popolo per Ottone)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Matteo I",
+      "titles": "Signore di Milano (1295–1302) Vicario di Milano (1311–1322)",
+      "reign_start": "6 gennaio 1311",
+      "reign_end": "24 giugno 1322",
+      "end_reason": "",
+      "succession_right": "Restaurato per regio decreto (Bolla dell'Imperatore Enrico IV)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Galeazzo I",
+      "titles": "Vicario e Signore di Milano",
+      "reign_start": "24 giugno 1322",
+      "reign_end": "6 agosto 1328",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Primogenito di Matteo I)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Azzone",
+      "titles": "Vicario e Signore di Milano",
+      "reign_start": "6 agosto 1328",
+      "reign_end": "16 agosto 1339",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Unigenito di Galeazzo I)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Luchino",
+      "titles": "Vicario e Signore di Milano",
+      "reign_start": "16 agosto 1339",
+      "reign_end": "24 gennaio 1349",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Quintogenito di Matteo I)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Giovanni",
+      "titles": "Arcivescovo e Signore di Milano",
+      "reign_start": "24 gennaio 1349",
+      "reign_end": "5 ottobre 1354",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Quartogenito di Matteo I)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Matteo II",
+      "titles": "Vicario e Signore di Milano",
+      "reign_start": "5 ottobre 1354",
+      "reign_end": "29 settembre 1355",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Bisnipote di Matteo I)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Galeazzo II",
+      "titles": "Vicario e Signore di Milano",
+      "reign_start": "29 settembre 1355",
+      "reign_end": "4 agosto 1378",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Bisnipote di Matteo I)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Bernabò",
+      "titles": "Vicario e Signore di Milano",
+      "reign_start": "4 agosto 1378",
+      "reign_end": "6 maggio 1385",
+      "end_reason": "Deposto",
+      "succession_right": "Successione agnatica (Bisnipote di Matteo I) Usurpazione della Signoria (Colpo di Stato di fatto)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Gian Galeazzo",
+      "titles": "Vicario di Milano (1385–1395) Duca di Milano (1395–1402)",
+      "reign_start": "6 maggio 1385",
+      "reign_end": "5 settembre 1395",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Unigenito di Galeazzo II) Restaurato da un putsch (Deposizione di Bernabò)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Gian Galeazzo",
+      "titles": "Vicario di Milano (1385–1395) Duca di Milano (1395–1402)",
+      "reign_start": "5 settembre 1395",
+      "reign_end": "3 settembre 1402",
+      "end_reason": "",
+      "succession_right": "Elevato per regio decreto (Bolla dell'Imperatore Venceslao)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Giovanni Maria",
+      "titles": "Duca di Milano",
+      "reign_start": "3 settembre 1402",
+      "reign_end": "16 maggio 1412",
+      "end_reason": "Assassinato",
+      "succession_right": "Successione salica (Promogenito vivo di Gian Galeazzo)"
+    },
+    {
+      "house": "Visconti",
+      "name": "Filippo Maria",
+      "titles": "Duca di Milano",
+      "reign_start": "16 maggio 1412",
+      "reign_end": "13 agosto 1447",
+      "end_reason": "",
+      "succession_right": "Successione salica (Secondogenito vivo di Gian Galeazzo)"
+    },
+    {
+      "house": "Sforza",
+      "name": "Francesco I",
+      "titles": "Duca di Milano",
+      "reign_start": "25 marzo 1450",
+      "reign_end": "8 marzo 1466",
+      "end_reason": "",
+      "succession_right": "Eletto dal Consiglio dei Novecento (Principio elettivo) Pretese jure uxoris (Genero di Filippo Maria) Riconosciuto dagli Stati italiani (Pace di Lodi del 1454)"
+    },
+    {
+      "house": "Sforza",
+      "name": "Galeazzo Maria",
+      "titles": "Duca di Milano",
+      "reign_start": "8 marzo 1466",
+      "reign_end": "26 dicembre 1476",
+      "end_reason": "Assassinato",
+      "succession_right": "Successione agnatica (Primogenito di Francesco I)"
+    },
+    {
+      "house": "Sforza",
+      "name": "Gian Galeazzo Maria",
+      "titles": "Duca di Milano",
+      "reign_start": "26 dicembre 1476",
+      "reign_end": "21 ottobre 1494",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Primogenito di Galeazzo Maria)"
+    },
+    {
+      "house": "Sforza",
+      "name": "Ludovico Maria",
+      "titles": "Duca di Milano",
+      "reign_start": "21 ottobre 1494",
+      "reign_end": "10 aprile 1500",
+      "end_reason": "Deposto",
+      "succession_right": "Acclamazione popolare (Quartogenito di Francesco I) Usurpazione (Stato di fatto) Elevato per regio decreto (Bolla dell'Imperatore Massimiliano I)"
+    },
+    {
+      "house": "Sforza",
+      "name": "Massimiliano",
+      "titles": "Duca di Milano",
+      "reign_start": "16 giugno 1512",
+      "reign_end": "8 ottobre 1515",
+      "end_reason": "Deposto",
+      "succession_right": "Successione agnatica (Primogenito di Ludovico Maria) Restaurato dalla Lega Santa (Battaglia di Novara)"
+    },
+    {
+      "house": "Sforza",
+      "name": "Francesco II",
+      "titles": "Duca di Milano",
+      "reign_start": "19 novembre 1521",
+      "reign_end": "2 novembre 1535",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Secondogenito di Ludovico Maria) Restaurato dall' Esercito imperiale (Convalidato dal Trattato di Madrid)"
+    },
+    {
+      "house": "Asburgo di Spagna",
+      "name": "Filippo II",
+      "titles": "Duca di Milano Filippo II di Spagna Filippo I di Napoli",
+      "reign_start": "11 ottobre 1540",
+      "reign_end": "13 settembre 1598",
+      "end_reason": "",
+      "succession_right": "Elevato per regio decreto (Bolla dell'Imperatore Carlo V)"
+    },
+    {
+      "house": "Asburgo di Spagna",
+      "name": "Filippo III",
+      "titles": "Duca di Milano Filippo III di Spagna Filippo II di Napoli",
+      "reign_start": "13 settembre 1598",
+      "reign_end": "31 marzo 1621",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Quintogenito di Filippo II)"
+    },
+    {
+      "house": "Asburgo di Spagna",
+      "name": "Filippo IV",
+      "titles": "Duca di Milano Filippo IV di Spagna Filippo III di Napoli",
+      "reign_start": "31 marzo 1621",
+      "reign_end": "17 settembre 1665",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Primogenito di Filippo III)"
+    },
+    {
+      "house": "Asburgo di Spagna",
+      "name": "Carlo I",
+      "titles": "Duca di Milano Carlo II di Spagna Carlo V di Napoli",
+      "reign_start": "17 settembre 1665",
+      "reign_end": "1º novembre 1700",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Quartogenito di Filippo IV)"
+    },
+    {
+      "house": "Borbone di Spagna",
+      "name": "Filippo V",
+      "titles": "Duca di Milano Filippo V di Spagna Filippo IV di Napoli",
+      "reign_start": "16 novembre 1700",
+      "reign_end": "7 marzo 1714",
+      "end_reason": "Pace di Rastatt",
+      "succession_right": "Successione agnatica (Bisnipote di Filippo IV) Successione testamentaria (Erede dichiarato di Carlo I)"
+    },
+    {
+      "house": "Asburgo d'Austria",
+      "name": "Carlo II",
+      "titles": "Duca di Milano Imperatore Carlo VI Arciduca Carlo III",
+      "reign_start": "7 marzo 1714",
+      "reign_end": "20 ottobre 1740",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Bisnipote di Filippo III) Successione legale (Trattato di Rastatt)"
+    },
+    {
+      "house": "Asburgo d'Austria",
+      "name": "Maria Teresa",
+      "titles": "Duchessa di Milano Imperatrice Maria Teresa Arciduchessa Maria Teresa",
+      "reign_start": "20 ottobre 1740",
+      "reign_end": "29 novembre 1780",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Primogenita di Carlo II)"
+    },
+    {
+      "house": "Asburgo-Lorena",
+      "name": "Giuseppe",
+      "titles": "Duca di Milano Imperatore Giuseppe II Arciduca Giuseppe II",
+      "reign_start": "29 novembre 1780",
+      "reign_end": "20 febbraio 1790",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Primogenito di Maria Teresa)"
+    },
+    {
+      "house": "Asburgo-Lorena",
+      "name": "Leopoldo",
+      "titles": "Duca di Milano Imperatore Leopoldo II Arciduca Leopoldo VII",
+      "reign_start": "20 febbraio 1790",
+      "reign_end": "1º marzo 1792",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Terzogenito di Maria Teresa)"
+    },
+    {
+      "house": "Asburgo-Lorena",
+      "name": "Francesco III",
+      "titles": "Duca di Milano Imperatore Francesco II Arciduca Francesco II",
+      "reign_start": "1º marzo 1792",
+      "reign_end": "15 novembre 1796",
+      "end_reason": "",
+      "succession_right": "Successione agnatica (Primogenito di Leopoldo)"
+    }
+  ],
+  "meta": {
+    "title": "Sovrani di Milano (1277–1796) - Free Download",
+    "description": "Signori e duchi di Milano dalle casate Visconti e Sforza fino agli Asburgo-Lorena, con titoli, date di inizio e fine del regno e diritto di successione. Contains 31 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sovrani di Milano (1277–1796) | ListBase",
+    "seo_description": "Download Sovrani di Milano (1277–1796) — 31 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 31 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Sovrani_di_Milano"
+    ]
+  }
+}
