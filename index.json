@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-01T02:13:59.064Z",
-  "total_datasets": 590,
-  "total_records": 152030,
+  "generated": "2026-12-01T02:14:10.826Z",
+  "total_datasets": 591,
+  "total_records": 152042,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -2831,6 +2831,36 @@
         "xlsx": {
           "name": "it-prestiti-lessico-italiano-per-lingua_IT.xlsx",
           "size": 7036
+        }
+      }
+    },
+    {
+      "id": "it-studio-lingue-straniere-a-scuola",
+      "name": "Studio delle lingue straniere nelle scuole italiane (2013–2024)",
+      "category": "language",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "english_lower_secondary_pct",
+        "english_upper_secondary_pct",
+        "german_lower_secondary_pct",
+        "german_upper_secondary_pct",
+        "french_lower_secondary_pct",
+        "french_upper_secondary_pct",
+        "spanish_lower_secondary_pct",
+        "spanish_upper_secondary_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 7150,
+      "files": {
+        "csv": {
+          "name": "it-studio-lingue-straniere-a-scuola_IT.csv",
+          "size": 952
+        },
+        "xlsx": {
+          "name": "it-studio-lingue-straniere-a-scuola_IT.xlsx",
+          "size": 7375
         }
       }
     },

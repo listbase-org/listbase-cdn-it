@@ -1,0 +1,203 @@
+{
+  "id": "it-studio-lingue-straniere-a-scuola",
+  "name": "Studio delle lingue straniere nelle scuole italiane (2013–2024)",
+  "title": "Studio delle lingue straniere nelle scuole italiane (2013–2024)",
+  "description": "Percentuale degli studenti della scuola secondaria di primo grado (ISCED 2) e di secondo grado (ISCED 3) in Italia che studiano inglese, tedesco, francese e spagnolo, per anno. Dati Eurostat (educ_uoe_lang01).",
+  "category": "language",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "english_lower_secondary_pct",
+      "label": "English Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "english_upper_secondary_pct",
+      "label": "English Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "german_lower_secondary_pct",
+      "label": "German Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "german_upper_secondary_pct",
+      "label": "German Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "french_lower_secondary_pct",
+      "label": "French Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "french_upper_secondary_pct",
+      "label": "French Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "spanish_lower_secondary_pct",
+      "label": "Spanish Lower Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "spanish_upper_secondary_pct",
+      "label": "Spanish Upper Secondary Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2013,
+      "english_lower_secondary_pct": 100,
+      "english_upper_secondary_pct": 95.5,
+      "german_lower_secondary_pct": 8.6,
+      "german_upper_secondary_pct": 7.2,
+      "french_lower_secondary_pct": 68.7,
+      "french_upper_secondary_pct": 25.9,
+      "spanish_lower_secondary_pct": 21.3,
+      "spanish_upper_secondary_pct": 9.6
+    },
+    {
+      "year": 2014,
+      "english_lower_secondary_pct": 100,
+      "english_upper_secondary_pct": 98,
+      "german_lower_secondary_pct": 8.8,
+      "german_upper_secondary_pct": 8.3,
+      "french_lower_secondary_pct": 67.7,
+      "french_upper_secondary_pct": 26.2,
+      "spanish_lower_secondary_pct": 22,
+      "spanish_upper_secondary_pct": 10.9
+    },
+    {
+      "year": 2015,
+      "english_lower_secondary_pct": 98.1,
+      "english_upper_secondary_pct": 93.8,
+      "german_lower_secondary_pct": 8.8,
+      "german_upper_secondary_pct": 8.1,
+      "french_lower_secondary_pct": 65.4,
+      "french_upper_secondary_pct": 24.9,
+      "spanish_lower_secondary_pct": 22,
+      "spanish_upper_secondary_pct": 11.2
+    },
+    {
+      "year": 2016,
+      "english_lower_secondary_pct": 97.2,
+      "english_upper_secondary_pct": 93.7,
+      "german_lower_secondary_pct": 9,
+      "german_upper_secondary_pct": 8.6,
+      "french_lower_secondary_pct": 64.2,
+      "french_upper_secondary_pct": 24.7,
+      "spanish_lower_secondary_pct": 22.5,
+      "spanish_upper_secondary_pct": 12.1
+    },
+    {
+      "year": 2017,
+      "english_lower_secondary_pct": 99.6,
+      "english_upper_secondary_pct": 94.4,
+      "german_lower_secondary_pct": 9.3,
+      "german_upper_secondary_pct": 8.9,
+      "french_lower_secondary_pct": 64.2,
+      "french_upper_secondary_pct": 24.7,
+      "spanish_lower_secondary_pct": 23.1,
+      "spanish_upper_secondary_pct": 12.8
+    },
+    {
+      "year": 2018,
+      "english_lower_secondary_pct": 97.4,
+      "english_upper_secondary_pct": 93.9,
+      "german_lower_secondary_pct": 9.3,
+      "german_upper_secondary_pct": 9,
+      "french_lower_secondary_pct": 62.5,
+      "french_upper_secondary_pct": 23.9,
+      "spanish_lower_secondary_pct": 23.7,
+      "spanish_upper_secondary_pct": 13.3
+    },
+    {
+      "year": 2019,
+      "english_lower_secondary_pct": 100,
+      "english_upper_secondary_pct": 98.9,
+      "german_lower_secondary_pct": 9.4,
+      "german_upper_secondary_pct": 9.4,
+      "french_lower_secondary_pct": 61.1,
+      "french_upper_secondary_pct": 24.2,
+      "spanish_lower_secondary_pct": 24.3,
+      "spanish_upper_secondary_pct": 14.2
+    },
+    {
+      "year": 2020,
+      "english_lower_secondary_pct": 100,
+      "english_upper_secondary_pct": 93.6,
+      "german_lower_secondary_pct": 9.4,
+      "german_upper_secondary_pct": 8.6,
+      "french_lower_secondary_pct": 60.4,
+      "french_upper_secondary_pct": 22,
+      "spanish_lower_secondary_pct": 25,
+      "spanish_upper_secondary_pct": 13.7
+    },
+    {
+      "year": 2021,
+      "english_lower_secondary_pct": 100,
+      "english_upper_secondary_pct": 99.7,
+      "german_lower_secondary_pct": 9.5,
+      "german_upper_secondary_pct": 8.8,
+      "french_lower_secondary_pct": 59.9,
+      "french_upper_secondary_pct": 22.5,
+      "spanish_lower_secondary_pct": 25.6,
+      "spanish_upper_secondary_pct": 14.8
+    },
+    {
+      "year": 2022,
+      "english_lower_secondary_pct": 99.9,
+      "english_upper_secondary_pct": 89.9,
+      "german_lower_secondary_pct": 9.5,
+      "german_upper_secondary_pct": 7.5,
+      "french_lower_secondary_pct": 59.1,
+      "french_upper_secondary_pct": 20,
+      "spanish_lower_secondary_pct": 26.1,
+      "spanish_upper_secondary_pct": 13.6
+    },
+    {
+      "year": 2023,
+      "english_lower_secondary_pct": 100,
+      "english_upper_secondary_pct": 95.3,
+      "german_lower_secondary_pct": 9.4,
+      "german_upper_secondary_pct": 7.3,
+      "french_lower_secondary_pct": 58.1,
+      "french_upper_secondary_pct": 20.4,
+      "spanish_lower_secondary_pct": 26.8,
+      "spanish_upper_secondary_pct": 14.5
+    },
+    {
+      "year": 2024,
+      "english_lower_secondary_pct": 99.5,
+      "english_upper_secondary_pct": 99,
+      "german_lower_secondary_pct": 9.4,
+      "german_upper_secondary_pct": 7.5,
+      "french_lower_secondary_pct": 57.6,
+      "french_upper_secondary_pct": 20.7,
+      "spanish_lower_secondary_pct": 27.2,
+      "spanish_upper_secondary_pct": 15.2
+    }
+  ],
+  "meta": {
+    "title": "Studio delle lingue straniere nelle scuole italiane (2013–2024) - Free Download",
+    "description": "Percentuale degli studenti della scuola secondaria di primo grado (ISCED 2) e di secondo grado (ISCED 3) in Italia che studiano inglese, tedesco, francese e spagnolo, per anno. Dati Eurostat (educ_uoe_lang01). Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Studio delle lingue straniere nelle scuole italiane (2013–2024) | ListBase",
+    "seo_description": "Download Studio delle lingue straniere nelle scuole italiane (2013–2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en"
+    ]
+  }
+}
