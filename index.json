@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-02T02:20:17.684Z",
-  "total_datasets": 593,
-  "total_records": 152163,
+  "generated": "2026-12-02T02:20:28.626Z",
+  "total_datasets": 594,
+  "total_records": 152188,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "society",
@@ -17030,6 +17030,34 @@
         "xlsx": {
           "name": "it-premi-nobel-italiani_IT.xlsx",
           "size": 7466
+        }
+      }
+    },
+    {
+      "id": "it-spesa-ricerca-sviluppo-ricercatori",
+      "name": "Spesa in ricerca e sviluppo e ricercatori in Italia (2000–2024)",
+      "category": "science",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "gerd_pct_gdp",
+        "gerd_mln_eur",
+        "business_sector_mln_eur",
+        "government_sector_mln_eur",
+        "higher_education_sector_mln_eur",
+        "researchers_fte"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 8896,
+      "files": {
+        "csv": {
+          "name": "it-spesa-ricerca-sviluppo-ricercatori_IT.csv",
+          "size": 1723
+        },
+        "xlsx": {
+          "name": "it-spesa-ricerca-sviluppo-ricercatori_IT.xlsx",
+          "size": 8082
         }
       }
     },

@@ -1,0 +1,286 @@
+{
+  "id": "it-spesa-ricerca-sviluppo-ricercatori",
+  "name": "Spesa in ricerca e sviluppo e ricercatori in Italia (2000–2024)",
+  "title": "Spesa in ricerca e sviluppo e ricercatori in Italia (2000–2024)",
+  "description": "Spesa interna lorda in R&S in Italia (in % del PIL e in milioni di euro, per settore: imprese, pubblica amministrazione, università) e numero di ricercatori in equivalenti a tempo pieno, per anno (Eurostat).",
+  "category": "science",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "gerd_pct_gdp",
+      "label": "Gerd Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "gerd_mln_eur",
+      "label": "Gerd Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "business_sector_mln_eur",
+      "label": "Business Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "government_sector_mln_eur",
+      "label": "Government Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "higher_education_sector_mln_eur",
+      "label": "Higher Education Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "researchers_fte",
+      "label": "Researchers Fte",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "gerd_pct_gdp": 1,
+      "gerd_mln_eur": 12460.3,
+      "business_sector_mln_eur": 6239,
+      "government_sector_mln_eur": 2356.2,
+      "higher_education_sector_mln_eur": 3865.1,
+      "researchers_fte": 66110
+    },
+    {
+      "year": 2001,
+      "gerd_pct_gdp": 1.04,
+      "gerd_mln_eur": 13572.2,
+      "business_sector_mln_eur": 6660.9,
+      "government_sector_mln_eur": 2493.3,
+      "higher_education_sector_mln_eur": 4418,
+      "researchers_fte": 66702
+    },
+    {
+      "year": 2002,
+      "gerd_pct_gdp": 1.08,
+      "gerd_mln_eur": 14599.5,
+      "business_sector_mln_eur": 7056.5,
+      "government_sector_mln_eur": 2565,
+      "higher_education_sector_mln_eur": 4792,
+      "researchers_fte": 71242
+    },
+    {
+      "year": 2003,
+      "gerd_pct_gdp": 1.06,
+      "gerd_mln_eur": 14769,
+      "business_sector_mln_eur": 6979,
+      "government_sector_mln_eur": 2582,
+      "higher_education_sector_mln_eur": 5000,
+      "researchers_fte": 70332.3
+    },
+    {
+      "year": 2004,
+      "gerd_pct_gdp": 1.05,
+      "gerd_mln_eur": 15253,
+      "business_sector_mln_eur": 7293,
+      "government_sector_mln_eur": 2722,
+      "higher_education_sector_mln_eur": 5005,
+      "researchers_fte": 72012.1
+    },
+    {
+      "year": 2005,
+      "gerd_pct_gdp": 1.04,
+      "gerd_mln_eur": 15598.8,
+      "business_sector_mln_eur": 7855.8,
+      "government_sector_mln_eur": 2701.2,
+      "higher_education_sector_mln_eur": 4711.7,
+      "researchers_fte": 82488.9
+    },
+    {
+      "year": 2006,
+      "gerd_pct_gdp": 1.08,
+      "gerd_mln_eur": 16831.3,
+      "business_sector_mln_eur": 8210.3,
+      "government_sector_mln_eur": 2897.1,
+      "higher_education_sector_mln_eur": 5093.7,
+      "researchers_fte": 88429.6
+    },
+    {
+      "year": 2007,
+      "gerd_pct_gdp": 1.12,
+      "gerd_mln_eur": 18231.4,
+      "business_sector_mln_eur": 9454.7,
+      "government_sector_mln_eur": 2644.3,
+      "higher_education_sector_mln_eur": 5495.2,
+      "researchers_fte": 93000.1
+    },
+    {
+      "year": 2008,
+      "gerd_pct_gdp": 1.16,
+      "gerd_mln_eur": 18992.8,
+      "business_sector_mln_eur": 10173.3,
+      "government_sector_mln_eur": 2417.1,
+      "higher_education_sector_mln_eur": 5786.3,
+      "researchers_fte": 95766.3
+    },
+    {
+      "year": 2009,
+      "gerd_pct_gdp": 1.21,
+      "gerd_mln_eur": 19209,
+      "business_sector_mln_eur": 10238.1,
+      "government_sector_mln_eur": 2524.6,
+      "higher_education_sector_mln_eur": 5812,
+      "researchers_fte": 101840.2
+    },
+    {
+      "year": 2010,
+      "gerd_pct_gdp": 1.21,
+      "gerd_mln_eur": 19624.9,
+      "business_sector_mln_eur": 10579.2,
+      "government_sector_mln_eur": 2687.6,
+      "higher_education_sector_mln_eur": 5647.5,
+      "researchers_fte": 103424.3
+    },
+    {
+      "year": 2011,
+      "gerd_pct_gdp": 1.2,
+      "gerd_mln_eur": 19810.6,
+      "business_sector_mln_eur": 10825.3,
+      "government_sector_mln_eur": 2653.6,
+      "higher_education_sector_mln_eur": 5669.2,
+      "researchers_fte": 106151.3
+    },
+    {
+      "year": 2012,
+      "gerd_pct_gdp": 1.26,
+      "gerd_mln_eur": 20502.5,
+      "business_sector_mln_eur": 11107.2,
+      "government_sector_mln_eur": 3040.4,
+      "higher_education_sector_mln_eur": 5747.8,
+      "researchers_fte": 110694.8
+    },
+    {
+      "year": 2013,
+      "gerd_pct_gdp": 1.29,
+      "gerd_mln_eur": 20983.1,
+      "business_sector_mln_eur": 11480.4,
+      "government_sector_mln_eur": 2937.4,
+      "higher_education_sector_mln_eur": 5938.2,
+      "researchers_fte": 116163.3
+    },
+    {
+      "year": 2014,
+      "gerd_pct_gdp": 1.33,
+      "gerd_mln_eur": 21781.275,
+      "business_sector_mln_eur": 12343.773,
+      "government_sector_mln_eur": 2959.783,
+      "higher_education_sector_mln_eur": 5815.921,
+      "researchers_fte": 118183.1
+    },
+    {
+      "year": 2015,
+      "gerd_pct_gdp": 1.33,
+      "gerd_mln_eur": 22157,
+      "business_sector_mln_eur": 12886.4,
+      "government_sector_mln_eur": 2910.6,
+      "higher_education_sector_mln_eur": 5653,
+      "researchers_fte": 125875
+    },
+    {
+      "year": 2016,
+      "gerd_pct_gdp": 1.36,
+      "gerd_mln_eur": 23171.612,
+      "business_sector_mln_eur": 14088.196,
+      "government_sector_mln_eur": 2911.327,
+      "higher_education_sector_mln_eur": 5596.912,
+      "researchers_fte": 133705.7
+    },
+    {
+      "year": 2017,
+      "gerd_pct_gdp": 1.36,
+      "gerd_mln_eur": 23793.65,
+      "business_sector_mln_eur": 14840.071,
+      "government_sector_mln_eur": 2938.583,
+      "higher_education_sector_mln_eur": 5608.595,
+      "researchers_fte": 140378.2
+    },
+    {
+      "year": 2018,
+      "gerd_pct_gdp": 1.42,
+      "gerd_mln_eur": 25232.243,
+      "business_sector_mln_eur": 15934.029,
+      "government_sector_mln_eur": 3146.904,
+      "higher_education_sector_mln_eur": 5753.441,
+      "researchers_fte": 152307
+    },
+    {
+      "year": 2019,
+      "gerd_pct_gdp": 1.46,
+      "gerd_mln_eur": 26259.661,
+      "business_sector_mln_eur": 16589.218,
+      "government_sector_mln_eur": 3306.719,
+      "higher_education_sector_mln_eur": 5897.53,
+      "researchers_fte": 160823.6
+    },
+    {
+      "year": 2020,
+      "gerd_pct_gdp": 1.5,
+      "gerd_mln_eur": 25028.257,
+      "business_sector_mln_eur": 15467.164,
+      "government_sector_mln_eur": 3306.741,
+      "higher_education_sector_mln_eur": 5777.89,
+      "researchers_fte": 156988.9
+    },
+    {
+      "year": 2021,
+      "gerd_pct_gdp": 1.41,
+      "gerd_mln_eur": 25991.328,
+      "business_sector_mln_eur": 15644.906,
+      "government_sector_mln_eur": 3629.135,
+      "higher_education_sector_mln_eur": 6231.694,
+      "researchers_fte": 158960
+    },
+    {
+      "year": 2022,
+      "gerd_pct_gdp": 1.37,
+      "gerd_mln_eur": 27286.216,
+      "business_sector_mln_eur": 16270.234,
+      "government_sector_mln_eur": 3816.383,
+      "higher_education_sector_mln_eur": 6700.772,
+      "researchers_fte": 166822
+    },
+    {
+      "year": 2023,
+      "gerd_pct_gdp": 1.37,
+      "gerd_mln_eur": 29399.402,
+      "business_sector_mln_eur": 17155.883,
+      "government_sector_mln_eur": 4370.87,
+      "higher_education_sector_mln_eur": 7362.53,
+      "researchers_fte": 170062
+    },
+    {
+      "year": 2024,
+      "gerd_pct_gdp": 1.41,
+      "gerd_mln_eur": 31043.211,
+      "business_sector_mln_eur": 17565.795,
+      "government_sector_mln_eur": 4575.193,
+      "higher_education_sector_mln_eur": 8351.861,
+      "researchers_fte": 179268
+    }
+  ],
+  "meta": {
+    "title": "Spesa in ricerca e sviluppo e ricercatori in Italia (2000–2024) - Free Download",
+    "description": "Spesa interna lorda in R&S in Italia (in % del PIL e in milioni di euro, per settore: imprese, pubblica amministrazione, università) e numero di ricercatori in equivalenti a tempo pieno, per anno (Eurostat). Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Spesa in ricerca e sviluppo e ricercatori in Italia (2000–2024) | ListBase",
+    "seo_description": "Download Spesa in ricerca e sviluppo e ricercatori in Italia (2000–2024) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en"
+    ]
+  }
+}
