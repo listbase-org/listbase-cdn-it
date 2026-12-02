@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-02T02:20:06.374Z",
-  "total_datasets": 592,
-  "total_records": 152099,
+  "generated": "2026-12-02T02:20:17.684Z",
+  "total_datasets": 593,
+  "total_records": 152163,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "economy",
@@ -442,6 +442,31 @@
         "xlsx": {
           "name": "it-patrimonio-mondiale-unesco_IT.xlsx",
           "size": 24377
+        }
+      }
+    },
+    {
+      "id": "it-premio-campiello-vincitori",
+      "name": "Premio Campiello — vincitori",
+      "category": "culture",
+      "record_count": 64,
+      "columns": [
+        "year",
+        "author",
+        "title",
+        "publisher"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Premio_Campiello",
+      "updated": "2026-12",
+      "size": 10326,
+      "files": {
+        "csv": {
+          "name": "it-premio-campiello-vincitori_IT.csv",
+          "size": 3839
+        },
+        "xlsx": {
+          "name": "it-premio-campiello-vincitori_IT.xlsx",
+          "size": 9662
         }
       }
     },

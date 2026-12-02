@@ -1,0 +1,430 @@
+{
+  "id": "it-premio-campiello-vincitori",
+  "name": "Premio Campiello — vincitori",
+  "title": "Premio Campiello — vincitori",
+  "description": "Albo d'oro del Premio Campiello, premio letterario veneziano: anno, autore vincitore, titolo del libro e casa editrice dal 1963.",
+  "category": "culture",
+  "source": "https://it.wikipedia.org/wiki/Premio_Campiello",
+  "source_url": "https://it.wikipedia.org/wiki/Premio_Campiello",
+  "updated": "2026-12",
+  "record_count": 64,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "author",
+      "label": "Author",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "publisher",
+      "label": "Publisher",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1963,
+      "author": "Primo Levi",
+      "title": "La tregua",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 1964,
+      "author": "Giuseppe Berto",
+      "title": "Il male oscuro",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1965,
+      "author": "Mario Pomilio",
+      "title": "La compromissione",
+      "publisher": "Vallecchi"
+    },
+    {
+      "year": 1966,
+      "author": "Alberto Bevilacqua",
+      "title": "Questa specie d'amore",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1967,
+      "author": "Luigi Santucci",
+      "title": "Orfeo in paradiso",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1968,
+      "author": "Ignazio Silone",
+      "title": "L'avventura d'un povero cristiano",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1969,
+      "author": "Giorgio Bassani",
+      "title": "L'airone",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1970,
+      "author": "Mario Soldati",
+      "title": "L'attore",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1971,
+      "author": "Gianna Manzini",
+      "title": "Ritratto in piedi",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1972,
+      "author": "Mario Tobino",
+      "title": "Per le antiche scale",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1973,
+      "author": "Carlo Sgorlon",
+      "title": "Il trono di legno",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1974,
+      "author": "Stefano Terra",
+      "title": "Alessandra",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 1975,
+      "author": "Stanislao Nievo",
+      "title": "Il prato in fondo al mare",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1976,
+      "author": "Gaetano Tumiati",
+      "title": "Il busto di gesso",
+      "publisher": "Mursia"
+    },
+    {
+      "year": 1977,
+      "author": "Saverio Strati",
+      "title": "Il selvaggio di Santa Venere",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1978,
+      "author": "Gianni Granzotto",
+      "title": "Carlo Magno",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1979,
+      "author": "Mario Rigoni Stern",
+      "title": "Storia di Tönle",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 1980,
+      "author": "Giovanni Arpino",
+      "title": "Il fratello italiano",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1981,
+      "author": "Gesualdo Bufalino",
+      "title": "Diceria dell'untore",
+      "publisher": "Sellerio"
+    },
+    {
+      "year": 1982,
+      "author": "Primo Levi",
+      "title": "Se non ora, quando?",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 1983,
+      "author": "Carlo Sgorlon",
+      "title": "La conchiglia di Anataj",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1984,
+      "author": "Pasquale Festa Campanile",
+      "title": "Per amore, solo per amore",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 1985,
+      "author": "Mario Biondi",
+      "title": "Gli occhi di una donna",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 1986,
+      "author": "Alberto Ongaro",
+      "title": "La partita",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 1987,
+      "author": "Raffaele Nigro",
+      "title": "I fuochi del Basento",
+      "publisher": "Camunia"
+    },
+    {
+      "year": 1988,
+      "author": "Rosetta Loy",
+      "title": "Le strade di polvere",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 1989,
+      "author": "Francesca Duranti",
+      "title": "Effetti personali",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1990,
+      "author": "Dacia Maraini",
+      "title": "La lunga vita di Marianna Ucrìa",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1991,
+      "author": "Isabella Bossi Fedrigotti",
+      "title": "Di buona famiglia",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 1992,
+      "author": "Sergio Maldini",
+      "title": "La casa a Nord-Est",
+      "publisher": "Marsilio"
+    },
+    {
+      "year": 1993,
+      "author": "Raffaele Crovi",
+      "title": "La valle dei cavalieri",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1994,
+      "author": "Antonio Tabucchi",
+      "title": "Sostiene Pereira",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 1995,
+      "author": "Maurizio Maggiani",
+      "title": "Il coraggio del pettirosso",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 1996,
+      "author": "Enzo Bettiza",
+      "title": "Esilio",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1997,
+      "author": "Marta Morazzoni",
+      "title": "Il caso Courrier",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 1998,
+      "author": "Cesare De Marchi",
+      "title": "Il talento",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 1999,
+      "author": "Ermanno Rea",
+      "title": "Fuochi fiammanti a un'hora di notte",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 2000,
+      "author": "Sandro Veronesi",
+      "title": "La forza del passato",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 2001,
+      "author": "Giuseppe Pontiggia",
+      "title": "Nati due volte",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2002,
+      "author": "Franco Scaglia",
+      "title": "Il custode dell'acqua",
+      "publisher": "Piemme"
+    },
+    {
+      "year": 2003,
+      "author": "Marco Santagata",
+      "title": "Il maestro dei santi pallidi",
+      "publisher": "Guanda"
+    },
+    {
+      "year": 2004,
+      "author": "Paola Mastrocola",
+      "title": "Una barca nel bosco",
+      "publisher": "Guanda"
+    },
+    {
+      "year": 2005,
+      "author": "ex aequo Pino Roveredo Antonio Scurati",
+      "title": "Mandami a dire Il sopravvissuto",
+      "publisher": "Bompiani Bompiani"
+    },
+    {
+      "year": 2006,
+      "author": "Salvatore Niffoi",
+      "title": "La vedova scalza",
+      "publisher": "Adelphi"
+    },
+    {
+      "year": 2007,
+      "author": "Mariolina Venezia",
+      "title": "Mille anni che sto qui",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 2008,
+      "author": "Benedetta Cibrario",
+      "title": "Rossovermiglio",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 2009,
+      "author": "Margaret Mazzantini",
+      "title": "Venuto al mondo",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2010,
+      "author": "Michela Murgia",
+      "title": "Accabadora",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 2011,
+      "author": "Andrea Molesini",
+      "title": "Non tutti i bastardi sono di Vienna",
+      "publisher": "Sellerio"
+    },
+    {
+      "year": 2012,
+      "author": "Carmine Abate",
+      "title": "La collina del vento",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2013,
+      "author": "Ugo Riccarelli",
+      "title": "L'amore graffia il mondo",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2014,
+      "author": "Giorgio Fontana",
+      "title": "Morte di un uomo felice",
+      "publisher": "Sellerio"
+    },
+    {
+      "year": 2015,
+      "author": "Marco Balzano",
+      "title": "L'ultimo arrivato",
+      "publisher": "Sellerio"
+    },
+    {
+      "year": 2016,
+      "author": "Simona Vinci",
+      "title": "La prima verità",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 2017,
+      "author": "Donatella Di Pietrantonio",
+      "title": "L'Arminuta",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 2018,
+      "author": "Rosella Postorino",
+      "title": "Le assaggiatrici",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 2019,
+      "author": "Andrea Tarabbia",
+      "title": "Madrigale senza suono",
+      "publisher": "Bollati Boringhieri"
+    },
+    {
+      "year": 2020,
+      "author": "Remo Rapino",
+      "title": "Vita, morte e miracoli di Bonfiglio Liborio",
+      "publisher": "minimum fax"
+    },
+    {
+      "year": 2021,
+      "author": "Giulia Caminito",
+      "title": "L'acqua del lago non è mai dolce",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 2022,
+      "author": "Bernardo Zannoni",
+      "title": "I miei stupidi intenti",
+      "publisher": "Sellerio"
+    },
+    {
+      "year": 2023,
+      "author": "Benedetta Tobagi",
+      "title": "La Resistenza delle donne",
+      "publisher": "Einaudi"
+    },
+    {
+      "year": 2024,
+      "author": "Federica Manzon",
+      "title": "Alma",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 2025,
+      "author": "Wanda Marasco",
+      "title": "Di spalle a questo mondo",
+      "publisher": "Neri Pozza"
+    },
+    {
+      "year": 2026,
+      "author": "Marcello Fois",
+      "title": "L’immensa distrazione",
+      "publisher": "Einaudi"
+    }
+  ],
+  "meta": {
+    "title": "Premio Campiello — vincitori - Free Download",
+    "description": "Albo d'oro del Premio Campiello, premio letterario veneziano: anno, autore vincitore, titolo del libro e casa editrice dal 1963. Contains 64 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premio Campiello — vincitori | ListBase",
+    "seo_description": "Download Premio Campiello — vincitori — 64 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 64 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Premio_Campiello"
+    ]
+  }
+}
