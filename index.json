@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-01T02:14:10.826Z",
-  "total_datasets": 591,
-  "total_records": 152042,
+  "generated": "2026-12-02T02:20:06.374Z",
+  "total_datasets": 592,
+  "total_records": 152099,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "environment",
@@ -1031,6 +1031,30 @@
         "xlsx": {
           "name": "it-film-piu-visti-spettatori_IT.xlsx",
           "size": 8608
+        }
+      }
+    },
+    {
+      "id": "it-globo-d-oro-miglior-film",
+      "name": "Globo d'oro al miglior film — vincitori",
+      "category": "entertainment",
+      "record_count": 57,
+      "columns": [
+        "year",
+        "film",
+        "director"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Globo_d'oro_al_miglior_film",
+      "updated": "2026-12",
+      "size": 7462,
+      "files": {
+        "csv": {
+          "name": "it-globo-d-oro-miglior-film_IT.csv",
+          "size": 2611
+        },
+        "xlsx": {
+          "name": "it-globo-d-oro-miglior-film_IT.xlsx",
+          "size": 8803
         }
       }
     },

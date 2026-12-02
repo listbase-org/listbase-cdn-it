@@ -1,0 +1,326 @@
+{
+  "id": "it-globo-d-oro-miglior-film",
+  "name": "Globo d'oro al miglior film — vincitori",
+  "title": "Globo d'oro al miglior film — vincitori",
+  "description": "Film vincitori del Globo d'oro al miglior film, assegnato dalla Stampa Estera in Italia, con anno e regista dal 1960.",
+  "category": "entertainment",
+  "source": "https://it.wikipedia.org/wiki/Globo_d'oro_al_miglior_film",
+  "source_url": "https://it.wikipedia.org/wiki/Globo_d'oro_al_miglior_film",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1960,
+      "film": "Un maledetto imbroglio",
+      "director": "Pietro Germi"
+    },
+    {
+      "year": 1961,
+      "film": "Rocco e i suoi fratelli",
+      "director": "Luchino Visconti"
+    },
+    {
+      "year": 1962,
+      "film": "Divorzio all'italiana",
+      "director": "Pietro Germi"
+    },
+    {
+      "year": 1963,
+      "film": "Salvatore Giuliano",
+      "director": "Francesco Rosi"
+    },
+    {
+      "year": 1967,
+      "film": "Signore & signori",
+      "director": "Pietro Germi"
+    },
+    {
+      "year": 1968,
+      "film": "Banditi a Milano",
+      "director": "Carlo Lizzani"
+    },
+    {
+      "year": 1969,
+      "film": "Diario di una schizofrenica",
+      "director": "Nelo Risi"
+    },
+    {
+      "year": 1970,
+      "film": "Indagine su un cittadino al di sopra di ogni sospetto",
+      "director": "Elio Petri"
+    },
+    {
+      "year": 1971,
+      "film": "Morte a Venezia",
+      "director": "Luchino Visconti"
+    },
+    {
+      "year": 1972,
+      "film": "Il caso Mattei",
+      "director": "Francesco Rosi"
+    },
+    {
+      "year": 1972,
+      "film": "Questa specie d'amore",
+      "director": "Alberto Bevilacqua"
+    },
+    {
+      "year": 1973,
+      "film": "Il delitto Matteotti",
+      "director": "Florestano Vancini"
+    },
+    {
+      "year": 1974,
+      "film": "Amarcord",
+      "director": "Federico Fellini"
+    },
+    {
+      "year": 1977,
+      "film": "Una giornata particolare",
+      "director": "Ettore Scola"
+    },
+    {
+      "year": 1981,
+      "film": "Tre fratelli",
+      "director": "Francesco Rosi"
+    },
+    {
+      "year": 1982,
+      "film": "Cercasi Gesù",
+      "director": "Luigi Comencini"
+    },
+    {
+      "year": 1983,
+      "film": "La notte di San Lorenzo",
+      "director": "Paolo e Vittorio Taviani"
+    },
+    {
+      "year": 1984,
+      "film": "E la nave va",
+      "director": "Federico Fellini"
+    },
+    {
+      "year": 1985,
+      "film": "Kaos",
+      "director": "Paolo e Vittorio Taviani"
+    },
+    {
+      "year": 1986,
+      "film": "Ginger e Fred",
+      "director": "Federico Fellini"
+    },
+    {
+      "year": 1987,
+      "film": "La famiglia",
+      "director": "Ettore Scola"
+    },
+    {
+      "year": 1988,
+      "film": "Intervista",
+      "director": "Federico Fellini"
+    },
+    {
+      "year": 1989,
+      "film": "Ladri di saponette",
+      "director": "Maurizio Nichetti"
+    },
+    {
+      "year": 1990,
+      "film": "Porte aperte",
+      "director": "Gianni Amelio"
+    },
+    {
+      "year": 1991,
+      "film": "La condanna",
+      "director": "Marco Bellocchio"
+    },
+    {
+      "year": 1992,
+      "film": "Una storia semplice",
+      "director": "Emidio Greco"
+    },
+    {
+      "year": 1993,
+      "film": "La fine è nota",
+      "director": "Cristina Comencini"
+    },
+    {
+      "year": 1994,
+      "film": "Caro diario",
+      "director": "Nanni Moretti"
+    },
+    {
+      "year": 1995,
+      "film": "L'amore molesto",
+      "director": "Mario Martone"
+    },
+    {
+      "year": 1996,
+      "film": "Compagna di viaggio",
+      "director": "Peter Del Monte"
+    },
+    {
+      "year": 1997,
+      "film": "Il principe di Homburg",
+      "director": "Marco Bellocchio"
+    },
+    {
+      "year": 1998,
+      "film": ": La vita è bella",
+      "director": "Roberto Benigni"
+    },
+    {
+      "year": 1999,
+      "film": "L'assedio",
+      "director": "Bernardo Bertolucci"
+    },
+    {
+      "year": 2000,
+      "film": "Garage Olimpo",
+      "director": "Marco Bechis"
+    },
+    {
+      "year": 2001,
+      "film": "Il mestiere delle armi",
+      "director": "Ermanno Olmi"
+    },
+    {
+      "year": 2002,
+      "film": "L'ora di religione",
+      "director": "Marco Bellocchio"
+    },
+    {
+      "year": 2003,
+      "film": "La finestra di fronte",
+      "director": "Ferzan Özpetek"
+    },
+    {
+      "year": 2004,
+      "film": "Non ti muovere",
+      "director": "Sergio Castellitto"
+    },
+    {
+      "year": 2005,
+      "film": "Quando sei nato non puoi più nasconderti",
+      "director": "Marco Tullio Giordana"
+    },
+    {
+      "year": 2006,
+      "film": "Il regista di matrimoni",
+      "director": "Marco Bellocchio"
+    },
+    {
+      "year": 2007,
+      "film": "Mio fratello è figlio unico",
+      "director": "Daniele Luchetti"
+    },
+    {
+      "year": 2008,
+      "film": "Tutta la vita davanti",
+      "director": "Paolo Virzì"
+    },
+    {
+      "year": 2009,
+      "film": "Gomorra",
+      "director": "Matteo Garrone"
+    },
+    {
+      "year": 2010,
+      "film": "Mine vaganti",
+      "director": "Ferzan Özpetek"
+    },
+    {
+      "year": 2011,
+      "film": "Habemus Papam",
+      "director": "Nanni Moretti"
+    },
+    {
+      "year": 2012,
+      "film": "L'industriale",
+      "director": "Giuliano Montaldo"
+    },
+    {
+      "year": 2014,
+      "film": "Il capitale umano",
+      "director": "Paolo Virzì"
+    },
+    {
+      "year": 2015,
+      "film": "Il giovane favoloso",
+      "director": "Mario Martone"
+    },
+    {
+      "year": 2016,
+      "film": "Lo chiamavano Jeeg Robot",
+      "director": "| Gabriele Mainetti"
+    },
+    {
+      "year": 2017,
+      "film": "La stoffa dei sogni",
+      "director": "Gianfranco Cabiddu"
+    },
+    {
+      "year": 2018,
+      "film": "L'intrusa",
+      "director": "Leonardo Di Costanzo"
+    },
+    {
+      "year": 2020,
+      "film": "Volevo nascondermi",
+      "director": "Giorgio Diritti"
+    },
+    {
+      "year": 2021,
+      "film": "Cosa sarà",
+      "director": "Francesco Bruni"
+    },
+    {
+      "year": 2022,
+      "film": "Ariaferma",
+      "director": "Leonardo Di Costanzo"
+    },
+    {
+      "year": 2023,
+      "film": "Rapito",
+      "director": "Marco Bellocchio"
+    },
+    {
+      "year": 2024,
+      "film": "C'è ancora domani",
+      "director": "Paola Cortellesi"
+    },
+    {
+      "year": 2025,
+      "film": "Il nibbio",
+      "director": "Alessandro Tonda"
+    }
+  ],
+  "meta": {
+    "title": "Globo d'oro al miglior film — vincitori - Free Download",
+    "description": "Film vincitori del Globo d'oro al miglior film, assegnato dalla Stampa Estera in Italia, con anno e regista dal 1960. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Globo d'oro al miglior film — vincitori | ListBase",
+    "seo_description": "Download Globo d'oro al miglior film — vincitori — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Globo_d'oro_al_miglior_film"
+    ]
+  }
+}
