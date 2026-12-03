@@ -1,0 +1,142 @@
+{
+  "id": "it-agricoltura-biologica-superficie-per-anno",
+  "name": "Agricoltura biologica in Italia: superficie per anno",
+  "title": "Agricoltura biologica in Italia: superficie per anno",
+  "description": "Superficie agricola coltivata con metodo biologico in Italia (2012–2024): totale, interamente convertita, in conversione (ettari) e quota sulla superficie agricola utilizzata. Dati Eurostat.",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "organic_area_total_ha",
+      "label": "Organic Area Total Ha",
+      "type": "number"
+    },
+    {
+      "key": "fully_converted_ha",
+      "label": "Fully Converted Ha",
+      "type": "number"
+    },
+    {
+      "key": "under_conversion_ha",
+      "label": "Under Conversion Ha",
+      "type": "number"
+    },
+    {
+      "key": "share_of_utilised_agricultural_area_pct",
+      "label": "Share Of Utilised Agricultural Area Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "organic_area_total_ha": 1167362,
+      "fully_converted_ha": 923786,
+      "under_conversion_ha": 243575,
+      "share_of_utilised_agricultural_area_pct": 9.3
+    },
+    {
+      "year": 2013,
+      "organic_area_total_ha": 1317177,
+      "fully_converted_ha": 977707,
+      "under_conversion_ha": 339470,
+      "share_of_utilised_agricultural_area_pct": 10.6
+    },
+    {
+      "year": 2014,
+      "organic_area_total_ha": 1387913,
+      "fully_converted_ha": 987264,
+      "under_conversion_ha": 400649,
+      "share_of_utilised_agricultural_area_pct": 10.91
+    },
+    {
+      "year": 2015,
+      "organic_area_total_ha": 1492571,
+      "fully_converted_ha": 1093640,
+      "under_conversion_ha": 398931,
+      "share_of_utilised_agricultural_area_pct": 11.79
+    },
+    {
+      "year": 2016,
+      "organic_area_total_ha": 1796333,
+      "fully_converted_ha": 1201456,
+      "under_conversion_ha": 594877,
+      "share_of_utilised_agricultural_area_pct": 13.99
+    },
+    {
+      "year": 2017,
+      "organic_area_total_ha": 1908570,
+      "fully_converted_ha": 1372286,
+      "under_conversion_ha": 536284,
+      "share_of_utilised_agricultural_area_pct": 14.67
+    },
+    {
+      "year": 2018,
+      "organic_area_total_ha": 1957937,
+      "fully_converted_ha": 1490775,
+      "under_conversion_ha": 467162,
+      "share_of_utilised_agricultural_area_pct": 15.17
+    },
+    {
+      "year": 2019,
+      "organic_area_total_ha": 1993225,
+      "fully_converted_ha": 1610099,
+      "under_conversion_ha": 383127,
+      "share_of_utilised_agricultural_area_pct": 15.16
+    },
+    {
+      "year": 2020,
+      "organic_area_total_ha": 2094592,
+      "fully_converted_ha": 1747506,
+      "under_conversion_ha": 347086,
+      "share_of_utilised_agricultural_area_pct": 15.96
+    },
+    {
+      "year": 2021,
+      "organic_area_total_ha": 2186159,
+      "fully_converted_ha": 1784480,
+      "under_conversion_ha": 401679,
+      "share_of_utilised_agricultural_area_pct": 16.83
+    },
+    {
+      "year": 2022,
+      "organic_area_total_ha": 2349475,
+      "fully_converted_ha": 1843098,
+      "under_conversion_ha": 506377,
+      "share_of_utilised_agricultural_area_pct": 18.14
+    },
+    {
+      "year": 2023,
+      "organic_area_total_ha": 2455586,
+      "fully_converted_ha": 1927224,
+      "under_conversion_ha": 528362,
+      "share_of_utilised_agricultural_area_pct": 18.78
+    },
+    {
+      "year": 2024,
+      "organic_area_total_ha": 2514551,
+      "fully_converted_ha": 1993137,
+      "under_conversion_ha": 521414,
+      "share_of_utilised_agricultural_area_pct": 19.49
+    }
+  ],
+  "meta": {
+    "title": "Agricoltura biologica in Italia: superficie per anno - Free Download",
+    "description": "Superficie agricola coltivata con metodo biologico in Italia (2012–2024): totale, interamente convertita, in conversione (ettari) e quota sulla superficie agricola utilizzata. Dati Eurostat. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Agricoltura biologica in Italia: superficie per anno | ListBase",
+    "seo_description": "Download Agricoltura biologica in Italia: superficie per anno — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table"
+    ]
+  }
+}

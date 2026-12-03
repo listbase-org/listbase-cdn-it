@@ -1,12 +1,12 @@
 {
   "lang": "it",
-  "generated": "2026-12-02T02:20:28.626Z",
-  "total_datasets": 594,
-  "total_records": 152188,
+  "generated": "2026-12-03T02:19:21.005Z",
+  "total_datasets": 595,
+  "total_records": 152201,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -102,6 +102,32 @@
     }
   ],
   "datasets": [
+    {
+      "id": "it-agricoltura-biologica-superficie-per-anno",
+      "name": "Agricoltura biologica in Italia: superficie per anno",
+      "category": "agriculture",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "organic_area_total_ha",
+        "fully_converted_ha",
+        "under_conversion_ha",
+        "share_of_utilised_agricultural_area_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table",
+      "updated": "2026-12",
+      "size": 4711,
+      "files": {
+        "csv": {
+          "name": "it-agricoltura-biologica-superficie-per-anno_IT.csv",
+          "size": 684
+        },
+        "xlsx": {
+          "name": "it-agricoltura-biologica-superficie-per-anno_IT.xlsx",
+          "size": 7276
+        }
+      }
+    },
     {
       "id": "it-grano-duro-mais-produzione-per-regione",
       "name": "Grano duro e mais: superficie e produzione per regione (2022–2024)",
