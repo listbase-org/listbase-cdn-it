@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-03T02:19:31.519Z",
-  "total_datasets": 596,
-  "total_records": 152213,
+  "generated": "2026-12-03T02:19:42.845Z",
+  "total_datasets": 597,
+  "total_records": 152229,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -18124,6 +18124,37 @@
         "xlsx": {
           "name": "it-uso-di-internet-per-anno_IT.xlsx",
           "size": 7452
+        }
+      }
+    },
+    {
+      "id": "it-uso-intelligenza-artificiale-nelle-imprese",
+      "name": "Uso dell'intelligenza artificiale nelle imprese italiane",
+      "category": "tech",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "enterprise_size",
+        "any_ai_pct",
+        "text_mining_pct",
+        "speech_recognition_pct",
+        "text_generation_pct",
+        "image_recognition_pct",
+        "machine_learning_pct",
+        "process_automation_pct",
+        "autonomous_robots_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+      "updated": "2026-12",
+      "size": 8398,
+      "files": {
+        "csv": {
+          "name": "it-uso-intelligenza-artificiale-nelle-imprese_IT.csv",
+          "size": 1661
+        },
+        "xlsx": {
+          "name": "it-uso-intelligenza-artificiale-nelle-imprese_IT.xlsx",
+          "size": 7830
         }
       }
     },

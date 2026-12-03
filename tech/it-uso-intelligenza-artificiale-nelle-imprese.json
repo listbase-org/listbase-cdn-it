@@ -1,0 +1,268 @@
+{
+  "id": "it-uso-intelligenza-artificiale-nelle-imprese",
+  "name": "Uso dell'intelligenza artificiale nelle imprese italiane",
+  "title": "Uso dell'intelligenza artificiale nelle imprese italiane",
+  "description": "Percentuale di imprese italiane che utilizzano tecnologie di intelligenza artificiale (in totale e per tipo di tecnologia), per anno e classe di addetti. Dati Eurostat (Istat).",
+  "category": "tech",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "enterprise_size",
+      "label": "Enterprise Size",
+      "type": "string"
+    },
+    {
+      "key": "any_ai_pct",
+      "label": "Any Ai Pct",
+      "type": "number"
+    },
+    {
+      "key": "text_mining_pct",
+      "label": "Text Mining Pct",
+      "type": "number"
+    },
+    {
+      "key": "speech_recognition_pct",
+      "label": "Speech Recognition Pct",
+      "type": "number"
+    },
+    {
+      "key": "text_generation_pct",
+      "label": "Text Generation Pct",
+      "type": "number"
+    },
+    {
+      "key": "image_recognition_pct",
+      "label": "Image Recognition Pct",
+      "type": "number"
+    },
+    {
+      "key": "machine_learning_pct",
+      "label": "Machine Learning Pct",
+      "type": "number"
+    },
+    {
+      "key": "process_automation_pct",
+      "label": "Process Automation Pct",
+      "type": "number"
+    },
+    {
+      "key": "autonomous_robots_pct",
+      "label": "Autonomous Robots Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2021,
+      "enterprise_size": "Totale imprese (10+ addetti)",
+      "any_ai_pct": 6.17,
+      "text_mining_pct": 2.34,
+      "speech_recognition_pct": 1.89,
+      "text_generation_pct": 1.35,
+      "image_recognition_pct": 1.77,
+      "machine_learning_pct": 1.45,
+      "process_automation_pct": 1.89,
+      "autonomous_robots_pct": 0.72
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Piccole (10–49 addetti)",
+      "any_ai_pct": 5.35,
+      "text_mining_pct": 2.07,
+      "speech_recognition_pct": 1.71,
+      "text_generation_pct": 1.27,
+      "image_recognition_pct": 1.52,
+      "machine_learning_pct": 0.99,
+      "process_automation_pct": 1.5,
+      "autonomous_robots_pct": 0.55
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Medie (50–249 addetti)",
+      "any_ai_pct": 10.02,
+      "text_mining_pct": 3.3,
+      "speech_recognition_pct": 2.73,
+      "text_generation_pct": 1.51,
+      "image_recognition_pct": 2.65,
+      "machine_learning_pct": 3.42,
+      "process_automation_pct": 3.43,
+      "autonomous_robots_pct": 1.34
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Grandi (250+ addetti)",
+      "any_ai_pct": 24.33,
+      "text_mining_pct": 10.24,
+      "speech_recognition_pct": 5.89,
+      "text_generation_pct": 4.54,
+      "image_recognition_pct": 8.96,
+      "machine_learning_pct": 12.41,
+      "process_automation_pct": 11.93,
+      "autonomous_robots_pct": 5.73
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Totale imprese (10+ addetti)",
+      "any_ai_pct": 5.05,
+      "text_mining_pct": 1.99,
+      "speech_recognition_pct": 1.56,
+      "text_generation_pct": 1.48,
+      "image_recognition_pct": 1.54,
+      "machine_learning_pct": 1.51,
+      "process_automation_pct": 2.02,
+      "autonomous_robots_pct": 0.86
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Piccole (10–49 addetti)",
+      "any_ai_pct": 4.36,
+      "text_mining_pct": 1.78,
+      "speech_recognition_pct": 1.43,
+      "text_generation_pct": 1.34,
+      "image_recognition_pct": 1.37,
+      "machine_learning_pct": 1.19,
+      "process_automation_pct": 1.68,
+      "autonomous_robots_pct": 0.73
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Medie (50–249 addetti)",
+      "any_ai_pct": 7.3,
+      "text_mining_pct": 2.33,
+      "speech_recognition_pct": 1.66,
+      "text_generation_pct": 1.82,
+      "image_recognition_pct": 1.86,
+      "machine_learning_pct": 2.26,
+      "process_automation_pct": 3.28,
+      "autonomous_robots_pct": 1.38
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Grandi (250+ addetti)",
+      "any_ai_pct": 24.08,
+      "text_mining_pct": 9.59,
+      "speech_recognition_pct": 6.94,
+      "text_generation_pct": 6.13,
+      "image_recognition_pct": 7.56,
+      "machine_learning_pct": 12.48,
+      "process_automation_pct": 11,
+      "autonomous_robots_pct": 4.32
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Totale imprese (10+ addetti)",
+      "any_ai_pct": 8.2,
+      "text_mining_pct": 4.47,
+      "speech_recognition_pct": 3.28,
+      "text_generation_pct": 3.72,
+      "image_recognition_pct": 2.09,
+      "machine_learning_pct": 2.57,
+      "process_automation_pct": 2.3,
+      "autonomous_robots_pct": 0.85
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Piccole (10–49 addetti)",
+      "any_ai_pct": 6.89,
+      "text_mining_pct": 3.7,
+      "speech_recognition_pct": 2.75,
+      "text_generation_pct": 3.23,
+      "image_recognition_pct": 1.66,
+      "machine_learning_pct": 1.97,
+      "process_automation_pct": 1.77,
+      "autonomous_robots_pct": 0.67
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Medie (50–249 addetti)",
+      "any_ai_pct": 14.71,
+      "text_mining_pct": 8.18,
+      "speech_recognition_pct": 5.66,
+      "text_generation_pct": 5.88,
+      "image_recognition_pct": 4.48,
+      "machine_learning_pct": 4.99,
+      "process_automation_pct": 4.6,
+      "autonomous_robots_pct": 1.7
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Grandi (250+ addetti)",
+      "any_ai_pct": 32.5,
+      "text_mining_pct": 19.76,
+      "speech_recognition_pct": 14.44,
+      "text_generation_pct": 14.32,
+      "image_recognition_pct": 8.56,
+      "machine_learning_pct": 16.78,
+      "process_automation_pct": 14.52,
+      "autonomous_robots_pct": 4.25
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Totale imprese (10+ addetti)",
+      "any_ai_pct": 16.4,
+      "text_mining_pct": 11.61,
+      "speech_recognition_pct": 6.77,
+      "text_generation_pct": 6.2,
+      "image_recognition_pct": 2.92,
+      "machine_learning_pct": 3.27,
+      "process_automation_pct": 2.86,
+      "autonomous_robots_pct": 0.97
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Piccole (10–49 addetti)",
+      "any_ai_pct": 14.23,
+      "text_mining_pct": 9.88,
+      "speech_recognition_pct": 5.83,
+      "text_generation_pct": 4.99,
+      "image_recognition_pct": 2.48,
+      "machine_learning_pct": 2.44,
+      "process_automation_pct": 2.17,
+      "autonomous_robots_pct": 0.77
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Medie (50–249 addetti)",
+      "any_ai_pct": 27.62,
+      "text_mining_pct": 20.27,
+      "speech_recognition_pct": 10.59,
+      "text_generation_pct": 11.85,
+      "image_recognition_pct": 4.48,
+      "machine_learning_pct": 6.75,
+      "process_automation_pct": 5.7,
+      "autonomous_robots_pct": 1.72
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Grandi (250+ addetti)",
+      "any_ai_pct": 53.09,
+      "text_mining_pct": 42.3,
+      "speech_recognition_pct": 28.29,
+      "text_generation_pct": 30.02,
+      "image_recognition_pct": 14.51,
+      "machine_learning_pct": 22.14,
+      "process_automation_pct": 18.89,
+      "autonomous_robots_pct": 5.9
+    }
+  ],
+  "meta": {
+    "title": "Uso dell'intelligenza artificiale nelle imprese italiane - Free Download",
+    "description": "Percentuale di imprese italiane che utilizzano tecnologie di intelligenza artificiale (in totale e per tipo di tecnologia), per anno e classe di addetti. Dati Eurostat (Istat). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Uso dell'intelligenza artificiale nelle imprese italiane | ListBase",
+    "seo_description": "Download Uso dell'intelligenza artificiale nelle imprese italiane — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table"
+    ]
+  }
+}
