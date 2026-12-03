@@ -1,0 +1,101 @@
+{
+  "id": "it-mesi-del-calendario-romano",
+  "name": "Mesi del calendario romano e origine dei nomi",
+  "title": "Mesi del calendario romano e origine dei nomi",
+  "description": "I dodici mesi del calendario romano con il nome latino, l'origine del nome (divinità o numero d'ordine) e il corrispondente mese italiano.",
+  "category": "time",
+  "source": "https://it.wikipedia.org/wiki/Calendario_romano",
+  "source_url": "https://it.wikipedia.org/wiki/Calendario_romano",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "latin_name",
+      "label": "Latin Name",
+      "type": "string"
+    },
+    {
+      "key": "name_origin",
+      "label": "Name Origin",
+      "type": "string"
+    },
+    {
+      "key": "italian_name",
+      "label": "Italian Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "latin_name": "Ianuarius",
+      "name_origin": "Dedicato al dio Ianus (Giano)",
+      "italian_name": "gennaio"
+    },
+    {
+      "latin_name": "Februarius",
+      "name_origin": "Mese della Februa (purificazione)",
+      "italian_name": "febbraio"
+    },
+    {
+      "latin_name": "Martius",
+      "name_origin": "Dedicato al dio Mars (Marte)",
+      "italian_name": "marzo"
+    },
+    {
+      "latin_name": "Aprilis",
+      "name_origin": "Dedicato alla dea Venus (Venere)",
+      "italian_name": "aprile"
+    },
+    {
+      "latin_name": "Maius",
+      "name_origin": "Dedicato alla dea Maia (Maia)",
+      "italian_name": "maggio"
+    },
+    {
+      "latin_name": "Iunius",
+      "name_origin": "Dedicato alla dea Iuno (Giunone)",
+      "italian_name": "giugno"
+    },
+    {
+      "latin_name": "Quintilis, poi Iulius",
+      "name_origin": "Quinto mese, dedicato poi a Gaio Giulio Cesare",
+      "italian_name": "luglio"
+    },
+    {
+      "latin_name": "Sextilis, poi Augustus",
+      "name_origin": "Sesto mese, dedicato poi all' Imperatore Augusto",
+      "italian_name": "agosto"
+    },
+    {
+      "latin_name": "September",
+      "name_origin": "Settimo mese",
+      "italian_name": "settembre"
+    },
+    {
+      "latin_name": "October",
+      "name_origin": "Ottavo mese",
+      "italian_name": "ottobre"
+    },
+    {
+      "latin_name": "November",
+      "name_origin": "Nono mese",
+      "italian_name": "novembre"
+    },
+    {
+      "latin_name": "December",
+      "name_origin": "Decimo mese",
+      "italian_name": "dicembre"
+    }
+  ],
+  "meta": {
+    "title": "Mesi del calendario romano e origine dei nomi - Free Download",
+    "description": "I dodici mesi del calendario romano con il nome latino, l'origine del nome (divinità o numero d'ordine) e il corrispondente mese italiano. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Mesi del calendario romano e origine dei nomi | ListBase",
+    "seo_description": "Download Mesi del calendario romano e origine dei nomi — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Calendario_romano"
+    ]
+  }
+}

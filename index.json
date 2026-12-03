@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-03T02:19:21.005Z",
-  "total_datasets": 595,
-  "total_records": 152201,
+  "generated": "2026-12-03T02:19:31.519Z",
+  "total_datasets": 596,
+  "total_records": 152213,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "tourism",
@@ -18173,6 +18173,30 @@
         "xlsx": {
           "name": "it-giornate-nazionali-celebrative_IT.xlsx",
           "size": 8597
+        }
+      }
+    },
+    {
+      "id": "it-mesi-del-calendario-romano",
+      "name": "Mesi del calendario romano e origine dei nomi",
+      "category": "time",
+      "record_count": 12,
+      "columns": [
+        "latin_name",
+        "name_origin",
+        "italian_name"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Calendario_romano",
+      "updated": "2026-12",
+      "size": 3141,
+      "files": {
+        "csv": {
+          "name": "it-mesi-del-calendario-romano_IT.csv",
+          "size": 673
+        },
+        "xlsx": {
+          "name": "it-mesi-del-calendario-romano_IT.xlsx",
+          "size": 7205
         }
       }
     },
