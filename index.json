@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-03T02:19:42.845Z",
-  "total_datasets": 597,
-  "total_records": 152229,
+  "generated": "2026-12-04T02:16:50.688Z",
+  "total_datasets": 598,
+  "total_records": 152264,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "finance",
@@ -1340,6 +1340,37 @@
         "xlsx": {
           "name": "it-consumo-di-suolo-regioni_IT.xlsx",
           "size": 7620
+        }
+      }
+    },
+    {
+      "id": "it-emissioni-gas-serra-per-settore",
+      "name": "Emissioni di gas serra in Italia per settore (1990–2024)",
+      "category": "environment",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "total_excl_lulucf_mt_co2e",
+        "energy_industries_mt_co2e",
+        "manufacturing_construction_mt_co2e",
+        "transport_mt_co2e",
+        "residential_commercial_other_mt_co2e",
+        "industrial_processes_mt_co2e",
+        "agriculture_mt_co2e",
+        "waste_mt_co2e",
+        "lulucf_net_mt_co2e"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+      "updated": "2026-12",
+      "size": 17031,
+      "files": {
+        "csv": {
+          "name": "it-emissioni-gas-serra-per-settore_IT.csv",
+          "size": 3108
+        },
+        "xlsx": {
+          "name": "it-emissioni-gas-serra-per-settore_IT.xlsx",
+          "size": 9191
         }
       }
     },

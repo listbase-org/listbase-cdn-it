@@ -1,0 +1,496 @@
+{
+  "id": "it-emissioni-gas-serra-per-settore",
+  "name": "Emissioni di gas serra in Italia per settore (1990–2024)",
+  "title": "Emissioni di gas serra in Italia per settore (1990–2024)",
+  "description": "Emissioni annue di gas a effetto serra in Italia in milioni di tonnellate di CO2 equivalente: totale (escluso LULUCF) e per settore — industrie energetiche, manifattura, trasporti, residenziale e commerciale, processi industriali, agricoltura, rifiuti e assorbimenti netti LULUCF (Eurostat, env_air_gge).",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_excl_lulucf_mt_co2e",
+      "label": "Total Excl Lulucf Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "energy_industries_mt_co2e",
+      "label": "Energy Industries Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "manufacturing_construction_mt_co2e",
+      "label": "Manufacturing Construction Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "transport_mt_co2e",
+      "label": "Transport Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "residential_commercial_other_mt_co2e",
+      "label": "Residential Commercial Other Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "industrial_processes_mt_co2e",
+      "label": "Industrial Processes Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "agriculture_mt_co2e",
+      "label": "Agriculture Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "waste_mt_co2e",
+      "label": "Waste Mt Co2e",
+      "type": "number"
+    },
+    {
+      "key": "lulucf_net_mt_co2e",
+      "label": "Lulucf Net Mt Co2e",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "total_excl_lulucf_mt_co2e": 520.63,
+      "energy_industries_mt_co2e": 137.67,
+      "manufacturing_construction_mt_co2e": 92.15,
+      "transport_mt_co2e": 102.19,
+      "residential_commercial_other_mt_co2e": 78.87,
+      "industrial_processes_mt_co2e": 37.95,
+      "agriculture_mt_co2e": 36.05,
+      "waste_mt_co2e": 19,
+      "lulucf_net_mt_co2e": -12.95
+    },
+    {
+      "year": 1991,
+      "total_excl_lulucf_mt_co2e": 521.78,
+      "energy_industries_mt_co2e": 132.04,
+      "manufacturing_construction_mt_co2e": 89.47,
+      "transport_mt_co2e": 104.82,
+      "residential_commercial_other_mt_co2e": 84.65,
+      "industrial_processes_mt_co2e": 37.51,
+      "agriculture_mt_co2e": 36.8,
+      "waste_mt_co2e": 19.74,
+      "lulucf_net_mt_co2e": -30.05
+    },
+    {
+      "year": 1992,
+      "total_excl_lulucf_mt_co2e": 520.97,
+      "energy_industries_mt_co2e": 131.25,
+      "manufacturing_construction_mt_co2e": 89.48,
+      "transport_mt_co2e": 109.99,
+      "residential_commercial_other_mt_co2e": 79.8,
+      "industrial_processes_mt_co2e": 37.09,
+      "agriculture_mt_co2e": 36.23,
+      "waste_mt_co2e": 20.17,
+      "lulucf_net_mt_co2e": -27.95
+    },
+    {
+      "year": 1993,
+      "total_excl_lulucf_mt_co2e": 514.09,
+      "energy_industries_mt_co2e": 125.41,
+      "manufacturing_construction_mt_co2e": 88.04,
+      "transport_mt_co2e": 111.65,
+      "residential_commercial_other_mt_co2e": 80.29,
+      "industrial_processes_mt_co2e": 34.25,
+      "agriculture_mt_co2e": 36.59,
+      "waste_mt_co2e": 20.7,
+      "lulucf_net_mt_co2e": -15.19
+    },
+    {
+      "year": 1994,
+      "total_excl_lulucf_mt_co2e": 508.13,
+      "energy_industries_mt_co2e": 127.87,
+      "manufacturing_construction_mt_co2e": 89.82,
+      "transport_mt_co2e": 111.52,
+      "residential_commercial_other_mt_co2e": 71.6,
+      "industrial_processes_mt_co2e": 32.98,
+      "agriculture_mt_co2e": 36.14,
+      "waste_mt_co2e": 21.41,
+      "lulucf_net_mt_co2e": -28.26
+    },
+    {
+      "year": 1995,
+      "total_excl_lulucf_mt_co2e": 534.5,
+      "energy_industries_mt_co2e": 140.68,
+      "manufacturing_construction_mt_co2e": 90.2,
+      "transport_mt_co2e": 114.22,
+      "residential_commercial_other_mt_co2e": 78.71,
+      "industrial_processes_mt_co2e": 36.3,
+      "agriculture_mt_co2e": 36.1,
+      "waste_mt_co2e": 22.01,
+      "lulucf_net_mt_co2e": -35.02
+    },
+    {
+      "year": 1996,
+      "total_excl_lulucf_mt_co2e": 529.25,
+      "energy_industries_mt_co2e": 135.33,
+      "manufacturing_construction_mt_co2e": 89.33,
+      "transport_mt_co2e": 115.95,
+      "residential_commercial_other_mt_co2e": 80.62,
+      "industrial_processes_mt_co2e": 33.49,
+      "agriculture_mt_co2e": 36.14,
+      "waste_mt_co2e": 22.75,
+      "lulucf_net_mt_co2e": -34.35
+    },
+    {
+      "year": 1997,
+      "total_excl_lulucf_mt_co2e": 536.89,
+      "energy_industries_mt_co2e": 137.72,
+      "manufacturing_construction_mt_co2e": 93.41,
+      "transport_mt_co2e": 117.89,
+      "residential_commercial_other_mt_co2e": 77.89,
+      "industrial_processes_mt_co2e": 34.12,
+      "agriculture_mt_co2e": 36.61,
+      "waste_mt_co2e": 23.45,
+      "lulucf_net_mt_co2e": -25.95
+    },
+    {
+      "year": 1998,
+      "total_excl_lulucf_mt_co2e": 549.67,
+      "energy_industries_mt_co2e": 138.96,
+      "manufacturing_construction_mt_co2e": 96.85,
+      "transport_mt_co2e": 122.31,
+      "residential_commercial_other_mt_co2e": 81.7,
+      "industrial_processes_mt_co2e": 35.21,
+      "agriculture_mt_co2e": 35.96,
+      "waste_mt_co2e": 23.16,
+      "lulucf_net_mt_co2e": -23.45
+    },
+    {
+      "year": 1999,
+      "total_excl_lulucf_mt_co2e": 555.44,
+      "energy_industries_mt_co2e": 133.55,
+      "manufacturing_construction_mt_co2e": 101.83,
+      "transport_mt_co2e": 123.87,
+      "residential_commercial_other_mt_co2e": 86.08,
+      "industrial_processes_mt_co2e": 36,
+      "agriculture_mt_co2e": 36.41,
+      "waste_mt_co2e": 23.15,
+      "lulucf_net_mt_co2e": -32.81
+    },
+    {
+      "year": 2000,
+      "total_excl_lulucf_mt_co2e": 559.39,
+      "energy_industries_mt_co2e": 144.96,
+      "manufacturing_construction_mt_co2e": 96.25,
+      "transport_mt_co2e": 123.95,
+      "residential_commercial_other_mt_co2e": 82.44,
+      "industrial_processes_mt_co2e": 38.24,
+      "agriculture_mt_co2e": 35.28,
+      "waste_mt_co2e": 24.09,
+      "lulucf_net_mt_co2e": -29.98
+    },
+    {
+      "year": 2001,
+      "total_excl_lulucf_mt_co2e": 561.39,
+      "energy_industries_mt_co2e": 143.47,
+      "manufacturing_construction_mt_co2e": 91.62,
+      "transport_mt_co2e": 125.72,
+      "residential_commercial_other_mt_co2e": 86.65,
+      "industrial_processes_mt_co2e": 40.59,
+      "agriculture_mt_co2e": 34.8,
+      "waste_mt_co2e": 25.53,
+      "lulucf_net_mt_co2e": -39.99
+    },
+    {
+      "year": 2002,
+      "total_excl_lulucf_mt_co2e": 567.8,
+      "energy_industries_mt_co2e": 154.48,
+      "manufacturing_construction_mt_co2e": 89.48,
+      "transport_mt_co2e": 128.11,
+      "residential_commercial_other_mt_co2e": 82.47,
+      "industrial_processes_mt_co2e": 41.41,
+      "agriculture_mt_co2e": 34.38,
+      "waste_mt_co2e": 24.7,
+      "lulucf_net_mt_co2e": -44.35
+    },
+    {
+      "year": 2003,
+      "total_excl_lulucf_mt_co2e": 587.43,
+      "energy_industries_mt_co2e": 159.57,
+      "manufacturing_construction_mt_co2e": 95.66,
+      "transport_mt_co2e": 128.25,
+      "residential_commercial_other_mt_co2e": 87.99,
+      "industrial_processes_mt_co2e": 43.46,
+      "agriculture_mt_co2e": 34.36,
+      "waste_mt_co2e": 24.56,
+      "lulucf_net_mt_co2e": -36.58
+    },
+    {
+      "year": 2004,
+      "total_excl_lulucf_mt_co2e": 592.83,
+      "energy_industries_mt_co2e": 161.41,
+      "manufacturing_construction_mt_co2e": 94.53,
+      "transport_mt_co2e": 129.94,
+      "residential_commercial_other_mt_co2e": 89.9,
+      "industrial_processes_mt_co2e": 46.51,
+      "agriculture_mt_co2e": 33.59,
+      "waste_mt_co2e": 23.91,
+      "lulucf_net_mt_co2e": -42.9
+    },
+    {
+      "year": 2005,
+      "total_excl_lulucf_mt_co2e": 593.77,
+      "energy_industries_mt_co2e": 159.92,
+      "manufacturing_construction_mt_co2e": 92.3,
+      "transport_mt_co2e": 128.36,
+      "residential_commercial_other_mt_co2e": 95.87,
+      "industrial_processes_mt_co2e": 47.13,
+      "agriculture_mt_co2e": 33.04,
+      "waste_mt_co2e": 24.07,
+      "lulucf_net_mt_co2e": -44.06
+    },
+    {
+      "year": 2006,
+      "total_excl_lulucf_mt_co2e": 583.19,
+      "energy_industries_mt_co2e": 162.17,
+      "manufacturing_construction_mt_co2e": 89.15,
+      "transport_mt_co2e": 129.59,
+      "residential_commercial_other_mt_co2e": 90.73,
+      "industrial_processes_mt_co2e": 43.61,
+      "agriculture_mt_co2e": 32.31,
+      "waste_mt_co2e": 23.46,
+      "lulucf_net_mt_co2e": -48
+    },
+    {
+      "year": 2007,
+      "total_excl_lulucf_mt_co2e": 577.57,
+      "energy_industries_mt_co2e": 159.14,
+      "manufacturing_construction_mt_co2e": 91.28,
+      "transport_mt_co2e": 129.63,
+      "residential_commercial_other_mt_co2e": 85.94,
+      "industrial_processes_mt_co2e": 43.66,
+      "agriculture_mt_co2e": 32.99,
+      "waste_mt_co2e": 23.05,
+      "lulucf_net_mt_co2e": -27.63
+    },
+    {
+      "year": 2008,
+      "total_excl_lulucf_mt_co2e": 564.61,
+      "energy_industries_mt_co2e": 156.06,
+      "manufacturing_construction_mt_co2e": 86.8,
+      "transport_mt_co2e": 122.8,
+      "residential_commercial_other_mt_co2e": 91.58,
+      "industrial_processes_mt_co2e": 41.09,
+      "agriculture_mt_co2e": 32.19,
+      "waste_mt_co2e": 22.44,
+      "lulucf_net_mt_co2e": -42.05
+    },
+    {
+      "year": 2009,
+      "total_excl_lulucf_mt_co2e": 509.32,
+      "energy_industries_mt_co2e": 134.07,
+      "manufacturing_construction_mt_co2e": 64.57,
+      "transport_mt_co2e": 117.26,
+      "residential_commercial_other_mt_co2e": 92.4,
+      "industrial_processes_mt_co2e": 35.73,
+      "agriculture_mt_co2e": 31.53,
+      "waste_mt_co2e": 22.59,
+      "lulucf_net_mt_co2e": -43.58
+    },
+    {
+      "year": 2010,
+      "total_excl_lulucf_mt_co2e": 519.58,
+      "energy_industries_mt_co2e": 137.48,
+      "manufacturing_construction_mt_co2e": 70.05,
+      "transport_mt_co2e": 115.9,
+      "residential_commercial_other_mt_co2e": 95.01,
+      "industrial_processes_mt_co2e": 36.58,
+      "agriculture_mt_co2e": 30.75,
+      "waste_mt_co2e": 22.49,
+      "lulucf_net_mt_co2e": -47
+    },
+    {
+      "year": 2011,
+      "total_excl_lulucf_mt_co2e": 506.58,
+      "energy_industries_mt_co2e": 133.37,
+      "manufacturing_construction_mt_co2e": 70.9,
+      "transport_mt_co2e": 114.89,
+      "residential_commercial_other_mt_co2e": 86.92,
+      "industrial_processes_mt_co2e": 36.32,
+      "agriculture_mt_co2e": 31.05,
+      "waste_mt_co2e": 21.75,
+      "lulucf_net_mt_co2e": -40.11
+    },
+    {
+      "year": 2012,
+      "total_excl_lulucf_mt_co2e": 486.92,
+      "energy_industries_mt_co2e": 128.32,
+      "manufacturing_construction_mt_co2e": 66.49,
+      "transport_mt_co2e": 107.51,
+      "residential_commercial_other_mt_co2e": 87.14,
+      "industrial_processes_mt_co2e": 33.19,
+      "agriculture_mt_co2e": 31.47,
+      "waste_mt_co2e": 21.86,
+      "lulucf_net_mt_co2e": -31.96
+    },
+    {
+      "year": 2013,
+      "total_excl_lulucf_mt_co2e": 450.51,
+      "energy_industries_mt_co2e": 109.14,
+      "manufacturing_construction_mt_co2e": 56.76,
+      "transport_mt_co2e": 104.41,
+      "residential_commercial_other_mt_co2e": 86.26,
+      "industrial_processes_mt_co2e": 31.67,
+      "agriculture_mt_co2e": 30.72,
+      "waste_mt_co2e": 20.44,
+      "lulucf_net_mt_co2e": -45.36
+    },
+    {
+      "year": 2014,
+      "total_excl_lulucf_mt_co2e": 428.77,
+      "energy_industries_mt_co2e": 100.5,
+      "manufacturing_construction_mt_co2e": 52.58,
+      "transport_mt_co2e": 109.26,
+      "residential_commercial_other_mt_co2e": 74.24,
+      "industrial_processes_mt_co2e": 31.28,
+      "agriculture_mt_co2e": 30.15,
+      "waste_mt_co2e": 20.23,
+      "lulucf_net_mt_co2e": -45.8
+    },
+    {
+      "year": 2015,
+      "total_excl_lulucf_mt_co2e": 438.52,
+      "energy_industries_mt_co2e": 106.06,
+      "manufacturing_construction_mt_co2e": 55.57,
+      "transport_mt_co2e": 106.68,
+      "residential_commercial_other_mt_co2e": 80.92,
+      "industrial_processes_mt_co2e": 28.8,
+      "agriculture_mt_co2e": 30.17,
+      "waste_mt_co2e": 20.37,
+      "lulucf_net_mt_co2e": -47.45
+    },
+    {
+      "year": 2016,
+      "total_excl_lulucf_mt_co2e": 434.67,
+      "energy_industries_mt_co2e": 104.69,
+      "manufacturing_construction_mt_co2e": 54.35,
+      "transport_mt_co2e": 105.59,
+      "residential_commercial_other_mt_co2e": 81.48,
+      "industrial_processes_mt_co2e": 28.2,
+      "agriculture_mt_co2e": 31.15,
+      "waste_mt_co2e": 20.05,
+      "lulucf_net_mt_co2e": -47.85
+    },
+    {
+      "year": 2017,
+      "total_excl_lulucf_mt_co2e": 427.96,
+      "energy_industries_mt_co2e": 104.82,
+      "manufacturing_construction_mt_co2e": 53.11,
+      "transport_mt_co2e": 101.5,
+      "residential_commercial_other_mt_co2e": 81.5,
+      "industrial_processes_mt_co2e": 27.68,
+      "agriculture_mt_co2e": 30.36,
+      "waste_mt_co2e": 19.95,
+      "lulucf_net_mt_co2e": -33.57
+    },
+    {
+      "year": 2018,
+      "total_excl_lulucf_mt_co2e": 423.72,
+      "energy_industries_mt_co2e": 95.84,
+      "manufacturing_construction_mt_co2e": 54.21,
+      "transport_mt_co2e": 105.1,
+      "residential_commercial_other_mt_co2e": 81.63,
+      "industrial_processes_mt_co2e": 28.24,
+      "agriculture_mt_co2e": 30.11,
+      "waste_mt_co2e": 19.94,
+      "lulucf_net_mt_co2e": -52.49
+    },
+    {
+      "year": 2019,
+      "total_excl_lulucf_mt_co2e": 411.75,
+      "energy_industries_mt_co2e": 91.7,
+      "manufacturing_construction_mt_co2e": 49.96,
+      "transport_mt_co2e": 106.29,
+      "residential_commercial_other_mt_co2e": 79.01,
+      "industrial_processes_mt_co2e": 26.89,
+      "agriculture_mt_co2e": 29.87,
+      "waste_mt_co2e": 19.73,
+      "lulucf_net_mt_co2e": -51.08
+    },
+    {
+      "year": 2020,
+      "total_excl_lulucf_mt_co2e": 374.13,
+      "energy_industries_mt_co2e": 81.65,
+      "manufacturing_construction_mt_co2e": 45.84,
+      "transport_mt_co2e": 86.52,
+      "residential_commercial_other_mt_co2e": 77.32,
+      "industrial_processes_mt_co2e": 23.74,
+      "agriculture_mt_co2e": 30.88,
+      "waste_mt_co2e": 20.52,
+      "lulucf_net_mt_co2e": -43.78
+    },
+    {
+      "year": 2021,
+      "total_excl_lulucf_mt_co2e": 406.27,
+      "energy_industries_mt_co2e": 85.87,
+      "manufacturing_construction_mt_co2e": 55.14,
+      "transport_mt_co2e": 102.86,
+      "residential_commercial_other_mt_co2e": 80.38,
+      "industrial_processes_mt_co2e": 24.71,
+      "agriculture_mt_co2e": 30.23,
+      "waste_mt_co2e": 20.29,
+      "lulucf_net_mt_co2e": -44.29
+    },
+    {
+      "year": 2022,
+      "total_excl_lulucf_mt_co2e": 405.45,
+      "energy_industries_mt_co2e": 94.53,
+      "manufacturing_construction_mt_co2e": 53.47,
+      "transport_mt_co2e": 108.93,
+      "residential_commercial_other_mt_co2e": 70.9,
+      "industrial_processes_mt_co2e": 22.83,
+      "agriculture_mt_co2e": 28.35,
+      "waste_mt_co2e": 20.11,
+      "lulucf_net_mt_co2e": -44.78
+    },
+    {
+      "year": 2023,
+      "total_excl_lulucf_mt_co2e": 377.14,
+      "energy_industries_mt_co2e": 75.21,
+      "manufacturing_construction_mt_co2e": 49.64,
+      "transport_mt_co2e": 108.91,
+      "residential_commercial_other_mt_co2e": 66.51,
+      "industrial_processes_mt_co2e": 21.69,
+      "agriculture_mt_co2e": 29.28,
+      "waste_mt_co2e": 20.18,
+      "lulucf_net_mt_co2e": -57.56
+    },
+    {
+      "year": 2024,
+      "total_excl_lulucf_mt_co2e": 363.49,
+      "energy_industries_mt_co2e": 63.86,
+      "manufacturing_construction_mt_co2e": 46.16,
+      "transport_mt_co2e": 113.28,
+      "residential_commercial_other_mt_co2e": 66.16,
+      "industrial_processes_mt_co2e": 20.11,
+      "agriculture_mt_co2e": 28.01,
+      "waste_mt_co2e": 19.98,
+      "lulucf_net_mt_co2e": -64.07
+    }
+  ],
+  "meta": {
+    "title": "Emissioni di gas serra in Italia per settore (1990–2024) - Free Download",
+    "description": "Emissioni annue di gas a effetto serra in Italia in milioni di tonnellate di CO2 equivalente: totale (escluso LULUCF) e per settore — industrie energetiche, manifattura, trasporti, residenziale e commerciale, processi industriali, agricoltura, rifiuti e assorbimenti netti LULUCF (Eurostat, env_air_gge). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Emissioni di gas serra in Italia per settore (1990–2024) | ListBase",
+    "seo_description": "Download Emissioni di gas serra in Italia per settore (1990–2024) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/env_air_gge/default/table"
+    ]
+  }
+}
