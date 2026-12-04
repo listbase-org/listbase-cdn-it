@@ -1,0 +1,5976 @@
+{
+  "id": "it-cantanti-lirici-italiani",
+  "name": "Cantanti lirici italiani",
+  "title": "Cantanti lirici italiani",
+  "description": "Cantanti d'opera italiani — anno di nascita e di morte, registro vocale e luogo di nascita (dati Wikidata).",
+  "category": "music",
+  "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+  "source_url": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+  "updated": "2026-12",
+  "record_count": 740,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth_year",
+      "label": "Birth Year",
+      "type": "number"
+    },
+    {
+      "key": "death_year",
+      "label": "Death Year",
+      "type": "number"
+    },
+    {
+      "key": "voice_type",
+      "label": "Voice Type",
+      "type": "string"
+    },
+    {
+      "key": "birthplace",
+      "label": "Birthplace",
+      "type": "string"
+    },
+    {
+      "key": "wikidata_id",
+      "label": "Wikidata Id",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Antonio Farina",
+      "birth_year": 1675,
+      "death_year": 1750,
+      "voice_type": "tenore",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q16853479"
+    },
+    {
+      "name": "Luigia Gerbini",
+      "birth_year": 1770,
+      "death_year": 1818,
+      "voice_type": "soprano",
+      "birthplace": "Torino",
+      "wikidata_id": "Q125157670"
+    },
+    {
+      "name": "Emilie Tagliana",
+      "birth_year": 1854,
+      "death_year": 2000,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q17425440"
+    },
+    {
+      "name": "Alice Barbi",
+      "birth_year": 1858,
+      "death_year": 1948,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Modena",
+      "wikidata_id": "Q3611669"
+    },
+    {
+      "name": "Elvira Colonnese",
+      "birth_year": 1859,
+      "death_year": 1949,
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q57672425"
+    },
+    {
+      "name": "Zoraide Amedea Mei Figner",
+      "birth_year": 1859,
+      "death_year": 1952,
+      "voice_type": "mezzosoprano, soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q454227"
+    },
+    {
+      "name": "Gemma Bellincioni",
+      "birth_year": 1864,
+      "death_year": 1950,
+      "voice_type": "soprano",
+      "birthplace": "Monza",
+      "wikidata_id": "Q289629"
+    },
+    {
+      "name": "Evan Gorga",
+      "birth_year": 1865,
+      "death_year": 1957,
+      "voice_type": "tenore",
+      "birthplace": "Brocco",
+      "wikidata_id": "Q1158993"
+    },
+    {
+      "name": "Giovanna Lucaszewska",
+      "birth_year": 1865,
+      "death_year": 2000,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Varsavia",
+      "wikidata_id": "Q28542188"
+    },
+    {
+      "name": "Alberti Paolina",
+      "birth_year": 1868,
+      "death_year": 1958,
+      "voice_type": "mezzosoprano",
+      "birthplace": "",
+      "wikidata_id": "Q16272155"
+    },
+    {
+      "name": "Armida Parsi-Pettinella",
+      "birth_year": 1868,
+      "death_year": 1949,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Gallese",
+      "wikidata_id": "Q11906579"
+    },
+    {
+      "name": "Ferruccio Giannini",
+      "birth_year": 1868,
+      "death_year": 1948,
+      "voice_type": "tenore",
+      "birthplace": "Barga",
+      "wikidata_id": "Q16555810"
+    },
+    {
+      "name": "Alice Cucini",
+      "birth_year": 1870,
+      "death_year": 1949,
+      "voice_type": "contralto",
+      "birthplace": "",
+      "wikidata_id": "Q4725801"
+    },
+    {
+      "name": "Oreste Luppi",
+      "birth_year": 1870,
+      "death_year": 1962,
+      "voice_type": "basso",
+      "birthplace": "Roma",
+      "wikidata_id": "Q27862994"
+    },
+    {
+      "name": "Angelica Pandolfini",
+      "birth_year": 1871,
+      "death_year": 1959,
+      "voice_type": "soprano",
+      "birthplace": "Spoleto",
+      "wikidata_id": "Q3616824"
+    },
+    {
+      "name": "Giuseppe Borgatti",
+      "birth_year": 1871,
+      "death_year": 1950,
+      "voice_type": "tenore",
+      "birthplace": "Cento",
+      "wikidata_id": "Q3107995"
+    },
+    {
+      "name": "Virginia Guerrini",
+      "birth_year": 1871,
+      "death_year": 1948,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Brescia",
+      "wikidata_id": "Q15818099"
+    },
+    {
+      "name": "Amedeo Bassi",
+      "birth_year": 1872,
+      "death_year": 1949,
+      "voice_type": "tenore",
+      "birthplace": "Montespertoli",
+      "wikidata_id": "Q3613879"
+    },
+    {
+      "name": "Giannina Russ",
+      "birth_year": 1873,
+      "death_year": 1951,
+      "voice_type": "soprano",
+      "birthplace": "Lodi",
+      "wikidata_id": "Q3078660"
+    },
+    {
+      "name": "Giovanni Polese",
+      "birth_year": 1873,
+      "death_year": 1952,
+      "voice_type": "baritono",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q5563952"
+    },
+    {
+      "name": "Giuseppe Agostini",
+      "birth_year": 1874,
+      "death_year": 1951,
+      "voice_type": "tenore",
+      "birthplace": "Verona",
+      "wikidata_id": "Q19862970"
+    },
+    {
+      "name": "Vincenzo Reschiglian",
+      "birth_year": 1874,
+      "death_year": 1955,
+      "voice_type": "baritono",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q7932259"
+    },
+    {
+      "name": "Piero Schiavazzi",
+      "birth_year": 1875,
+      "death_year": 1949,
+      "voice_type": "tenore",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q3903360"
+    },
+    {
+      "name": "Riccardo Stracciari",
+      "birth_year": 1875,
+      "death_year": 1955,
+      "voice_type": "baritono",
+      "birthplace": "Casalecchio di Reno",
+      "wikidata_id": "Q2261719"
+    },
+    {
+      "name": "Amelia Pinto",
+      "birth_year": 1876,
+      "death_year": 1946,
+      "voice_type": "soprano",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q3613952"
+    },
+    {
+      "name": "Fernando Carpi",
+      "birth_year": 1876,
+      "death_year": 1959,
+      "voice_type": "tenore",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q3742889"
+    },
+    {
+      "name": "Giovanni Zenatello",
+      "birth_year": 1876,
+      "death_year": 1949,
+      "voice_type": "tenore",
+      "birthplace": "Verona",
+      "wikidata_id": "Q2259175"
+    },
+    {
+      "name": "Giuseppe De Luca",
+      "birth_year": 1876,
+      "death_year": 1950,
+      "voice_type": "baritono, tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q952991"
+    },
+    {
+      "name": "Nicola Fusati",
+      "birth_year": 1876,
+      "death_year": 1956,
+      "voice_type": "tenore",
+      "birthplace": "Rieti",
+      "wikidata_id": "Q1124999"
+    },
+    {
+      "name": "Viktorija Dolenc Gollmayer",
+      "birth_year": 1876,
+      "death_year": 1949,
+      "voice_type": "soprano",
+      "birthplace": "Gorizia",
+      "wikidata_id": "Q18643131"
+    },
+    {
+      "name": "Carlo Broccardi",
+      "birth_year": 1877,
+      "death_year": 1953,
+      "voice_type": "tenore",
+      "birthplace": "Alessandria",
+      "wikidata_id": "Q3012045"
+    },
+    {
+      "name": "Celestina Boninsegna",
+      "birth_year": 1877,
+      "death_year": 1947,
+      "voice_type": "soprano",
+      "birthplace": "Reggio Emilia",
+      "wikidata_id": "Q3664237"
+    },
+    {
+      "name": "Domenico Viglione Borghese",
+      "birth_year": 1877,
+      "death_year": 1957,
+      "voice_type": "baritono",
+      "birthplace": "Mondovì",
+      "wikidata_id": "Q15948661"
+    },
+    {
+      "name": "Maria Farneti",
+      "birth_year": 1877,
+      "death_year": 1955,
+      "voice_type": "soprano",
+      "birthplace": "Forlì",
+      "wikidata_id": "Q19547000"
+    },
+    {
+      "name": "Titta Ruffo",
+      "birth_year": 1877,
+      "death_year": 1953,
+      "voice_type": "baritono",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q714574"
+    },
+    {
+      "name": "Elisabetta Oddone",
+      "birth_year": 1878,
+      "death_year": 1972,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q61654084"
+    },
+    {
+      "name": "Emilio Venturini",
+      "birth_year": 1878,
+      "death_year": 1952,
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q5371965"
+    },
+    {
+      "name": "Francesco Cigada",
+      "birth_year": 1878,
+      "death_year": 1966,
+      "voice_type": "baritono",
+      "birthplace": "Trezzo sull'Adda",
+      "wikidata_id": "Q109839217"
+    },
+    {
+      "name": "Umberto Macnez",
+      "birth_year": 1878,
+      "death_year": 1947,
+      "voice_type": "tenore",
+      "birthplace": "Pesaro",
+      "wikidata_id": "Q11953935"
+    },
+    {
+      "name": "Arturo Melocchi",
+      "birth_year": 1879,
+      "death_year": 1960,
+      "voice_type": "",
+      "birthplace": "Milano",
+      "wikidata_id": "Q21998642"
+    },
+    {
+      "name": "Taurino Parvis",
+      "birth_year": 1879,
+      "death_year": 1957,
+      "voice_type": "baritono",
+      "birthplace": "Torino",
+      "wikidata_id": "Q3981566"
+    },
+    {
+      "name": "Tina Poli-Randaccio",
+      "birth_year": 1879,
+      "death_year": 1956,
+      "voice_type": "soprano",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q11951912"
+    },
+    {
+      "name": "Giuseppe Gaudenzi",
+      "birth_year": 1880,
+      "death_year": 1955,
+      "voice_type": "tenore",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q102279738"
+    },
+    {
+      "name": "Maria Labia",
+      "birth_year": 1880,
+      "death_year": 1953,
+      "voice_type": "soprano",
+      "birthplace": "Verona",
+      "wikidata_id": "Q3204339"
+    },
+    {
+      "name": "Bernardo De Muro",
+      "birth_year": 1881,
+      "death_year": 1955,
+      "voice_type": "tenore",
+      "birthplace": "Tempio Pausania",
+      "wikidata_id": "Q3638775"
+    },
+    {
+      "name": "Giuseppina Baldassare-Tedeschi",
+      "birth_year": 1881,
+      "death_year": 1961,
+      "voice_type": "soprano",
+      "birthplace": "Trani",
+      "wikidata_id": "Q11924311"
+    },
+    {
+      "name": "Margarete Matzenauer",
+      "birth_year": 1881,
+      "death_year": 1963,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "Timișoara",
+      "wikidata_id": "Q2916502"
+    },
+    {
+      "name": "Nazzareno De Angelis",
+      "birth_year": 1881,
+      "death_year": 1962,
+      "voice_type": "basso",
+      "birthplace": "L'Aquila",
+      "wikidata_id": "Q2536286"
+    },
+    {
+      "name": "Vincenzo Bettoni",
+      "birth_year": 1881,
+      "death_year": 1954,
+      "voice_type": "basso",
+      "birthplace": "Melegnano",
+      "wikidata_id": "Q4013114"
+    },
+    {
+      "name": "Adelina Agostinelli",
+      "birth_year": 1882,
+      "death_year": 1954,
+      "voice_type": "mezzosoprano, soprano",
+      "birthplace": "Verdello",
+      "wikidata_id": "Q5657530"
+    },
+    {
+      "name": "Amelita Galli-Curci",
+      "birth_year": 1882,
+      "death_year": 1963,
+      "voice_type": "soprano di coloratura, soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q240989"
+    },
+    {
+      "name": "Carlo Galeffi",
+      "birth_year": 1882,
+      "death_year": 1961,
+      "voice_type": "baritono",
+      "birthplace": "Malamocco",
+      "wikidata_id": "Q1154378"
+    },
+    {
+      "name": "Ebe Boccolini-Zacconi",
+      "birth_year": 1882,
+      "death_year": 2000,
+      "voice_type": "soprano",
+      "birthplace": "Ancona",
+      "wikidata_id": "Q47545821"
+    },
+    {
+      "name": "Enrico Molinari",
+      "birth_year": 1882,
+      "death_year": 1956,
+      "voice_type": "baritono",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q3725923"
+    },
+    {
+      "name": "Giuseppe Danise",
+      "birth_year": 1882,
+      "death_year": 1963,
+      "voice_type": "baritono",
+      "birthplace": "Salerno",
+      "wikidata_id": "Q3770400"
+    },
+    {
+      "name": "Ines Maria Ferraris",
+      "birth_year": 1882,
+      "death_year": 1971,
+      "voice_type": "soprano",
+      "birthplace": "Torino",
+      "wikidata_id": "Q15452339"
+    },
+    {
+      "name": "Manfredi Polverosi",
+      "birth_year": 1882,
+      "death_year": 1965,
+      "voice_type": "tenore",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q3814162"
+    },
+    {
+      "name": "Tarquinia Tarquini",
+      "birth_year": 1882,
+      "death_year": 1976,
+      "voice_type": "soprano",
+      "birthplace": "Colle di Val d'Elsa",
+      "wikidata_id": "Q7686623"
+    },
+    {
+      "name": "Cesare Formichi",
+      "birth_year": 1883,
+      "death_year": 1949,
+      "voice_type": "baritono",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3665421"
+    },
+    {
+      "name": "Ersilde Cervi",
+      "birth_year": 1883,
+      "death_year": 1964,
+      "voice_type": "soprano",
+      "birthplace": "Casumaro",
+      "wikidata_id": "Q88170857"
+    },
+    {
+      "name": "Ester Mazzoleni",
+      "birth_year": 1883,
+      "death_year": 1982,
+      "voice_type": "soprano",
+      "birthplace": "Sebenico",
+      "wikidata_id": "Q3733421"
+    },
+    {
+      "name": "Eugenia Lopez Nunes",
+      "birth_year": 1883,
+      "death_year": 1946,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Livorno",
+      "wikidata_id": "Q3734268"
+    },
+    {
+      "name": "Ettore Cesa Bianchi",
+      "birth_year": 1884,
+      "death_year": 1952,
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q87255428"
+    },
+    {
+      "name": "Eugenio Cibelli",
+      "birth_year": 1884,
+      "death_year": 1961,
+      "voice_type": "tenore",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q24846540"
+    },
+    {
+      "name": "Luigi Piazza",
+      "birth_year": 1884,
+      "death_year": 1967,
+      "voice_type": "baritono",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q6700109"
+    },
+    {
+      "name": "Salvatore Pollicino",
+      "birth_year": 1884,
+      "death_year": 1961,
+      "voice_type": "tenore",
+      "birthplace": "Porto Empedocle",
+      "wikidata_id": "Q16599787"
+    },
+    {
+      "name": "Adalgisa Giana",
+      "birth_year": 1885,
+      "death_year": 1970,
+      "voice_type": "soprano",
+      "birthplace": "Lasnigo",
+      "wikidata_id": "Q19946181"
+    },
+    {
+      "name": "Alice Zeppilli",
+      "birth_year": 1885,
+      "death_year": 1969,
+      "voice_type": "soprano",
+      "birthplace": "Mentone",
+      "wikidata_id": "Q4726161"
+    },
+    {
+      "name": "Aristide Baracchi",
+      "birth_year": 1885,
+      "death_year": 1964,
+      "voice_type": "baritono",
+      "birthplace": "Reggio Emilia",
+      "wikidata_id": "Q17992149"
+    },
+    {
+      "name": "Aureliano Pertile",
+      "birth_year": 1885,
+      "death_year": 1952,
+      "voice_type": "tenore",
+      "birthplace": "Montagnana",
+      "wikidata_id": "Q775431"
+    },
+    {
+      "name": "Carmen Melis",
+      "birth_year": 1885,
+      "death_year": 1967,
+      "voice_type": "soprano",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q2750627"
+    },
+    {
+      "name": "Emilio Ghirardini",
+      "birth_year": 1885,
+      "death_year": 1965,
+      "voice_type": "baritono",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q50368894"
+    },
+    {
+      "name": "Francesco Dominici",
+      "birth_year": 1885,
+      "death_year": 1968,
+      "voice_type": "tenore",
+      "birthplace": "L'Avana",
+      "wikidata_id": "Q5479350"
+    },
+    {
+      "name": "Giovanni Martinelli",
+      "birth_year": 1885,
+      "death_year": 1969,
+      "voice_type": "tenore",
+      "birthplace": "Montagnana",
+      "wikidata_id": "Q944986"
+    },
+    {
+      "name": "Lamberto Bergamini",
+      "birth_year": 1885,
+      "death_year": 1957,
+      "voice_type": "tenore",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3826320"
+    },
+    {
+      "name": "Umberto Urbano",
+      "birth_year": 1885,
+      "death_year": 1969,
+      "voice_type": "baritono",
+      "birthplace": "Livorno",
+      "wikidata_id": "Q7881302"
+    },
+    {
+      "name": "Apollo Granforte",
+      "birth_year": 1886,
+      "death_year": 1975,
+      "voice_type": "baritono",
+      "birthplace": "Legnago",
+      "wikidata_id": "Q4780311"
+    },
+    {
+      "name": "Mafalda Salvatini",
+      "birth_year": 1886,
+      "death_year": 1971,
+      "voice_type": "soprano",
+      "birthplace": "Baia",
+      "wikidata_id": "Q1883660"
+    },
+    {
+      "name": "Armando Bini",
+      "birth_year": 1887,
+      "death_year": 1954,
+      "voice_type": "tenore",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3622891"
+    },
+    {
+      "name": "Augusto Beuf",
+      "birth_year": 1887,
+      "death_year": 1969,
+      "voice_type": "baritono",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q133650617"
+    },
+    {
+      "name": "Elvira Casazza",
+      "birth_year": 1887,
+      "death_year": 1965,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q3723753"
+    },
+    {
+      "name": "Flora Perini",
+      "birth_year": 1887,
+      "death_year": 1975,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3746661"
+    },
+    {
+      "name": "Francesco Merli",
+      "birth_year": 1887,
+      "death_year": 1976,
+      "voice_type": "tenore",
+      "birthplace": "Corsico",
+      "wikidata_id": "Q1154391"
+    },
+    {
+      "name": "Giulio Fregosi",
+      "birth_year": 1887,
+      "death_year": 1951,
+      "voice_type": "baritono",
+      "birthplace": "Voghera",
+      "wikidata_id": "Q27862970"
+    },
+    {
+      "name": "Giuseppe Nessi",
+      "birth_year": 1887,
+      "death_year": 1961,
+      "voice_type": "tenore",
+      "birthplace": "Bergamo",
+      "wikidata_id": "Q5565478"
+    },
+    {
+      "name": "Leone Paci",
+      "birth_year": 1887,
+      "death_year": 1981,
+      "voice_type": "baritono",
+      "birthplace": "Panicale",
+      "wikidata_id": "Q50249419"
+    },
+    {
+      "name": "Luigi Montesanto",
+      "birth_year": 1887,
+      "death_year": 1954,
+      "voice_type": "baritono",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q3839911"
+    },
+    {
+      "name": "Renata Pezzatti",
+      "birth_year": 1887,
+      "death_year": 2000,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q47991676"
+    },
+    {
+      "name": "Virgilio Lazzari",
+      "birth_year": 1887,
+      "death_year": 1953,
+      "voice_type": "basso",
+      "birthplace": "Assisi",
+      "wikidata_id": "Q22680340"
+    },
+    {
+      "name": "Carlo del Corso",
+      "birth_year": 1888,
+      "death_year": 1977,
+      "voice_type": "baritono",
+      "birthplace": "San Giuliano Terme",
+      "wikidata_id": "Q48795901"
+    },
+    {
+      "name": "Gabriella Besanzoni",
+      "birth_year": 1888,
+      "death_year": 1962,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "Roma",
+      "wikidata_id": "Q2917592"
+    },
+    {
+      "name": "Giacomo Rimini",
+      "birth_year": 1888,
+      "death_year": 1952,
+      "voice_type": "baritono",
+      "birthplace": "Verona",
+      "wikidata_id": "Q5557917"
+    },
+    {
+      "name": "Louis D'Angelo",
+      "birth_year": 1888,
+      "death_year": 1958,
+      "voice_type": "basso-baritono",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q21998445"
+    },
+    {
+      "name": "Mariano Stabile",
+      "birth_year": 1888,
+      "death_year": 1968,
+      "voice_type": "basso-baritono",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q1055011"
+    },
+    {
+      "name": "Albertina Baldi",
+      "birth_year": 1889,
+      "death_year": 1964,
+      "voice_type": "soprano",
+      "birthplace": "Rovigo",
+      "wikidata_id": "Q23818767"
+    },
+    {
+      "name": "Angelo Minghetti",
+      "birth_year": 1889,
+      "death_year": 1957,
+      "voice_type": "tenore",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q49105787"
+    },
+    {
+      "name": "Carmelo Maugeri",
+      "birth_year": 1889,
+      "death_year": 1986,
+      "voice_type": "baritono",
+      "birthplace": "Catania",
+      "wikidata_id": "Q111271004"
+    },
+    {
+      "name": "Crivel",
+      "birth_year": 1889,
+      "death_year": 1960,
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3697813"
+    },
+    {
+      "name": "Eduardo Ciannelli",
+      "birth_year": 1889,
+      "death_year": 1969,
+      "voice_type": "baritono",
+      "birthplace": "Ischia",
+      "wikidata_id": "Q945605"
+    },
+    {
+      "name": "Giulia Tess",
+      "birth_year": 1889,
+      "death_year": 1976,
+      "voice_type": "mezzosoprano, soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q63479708"
+    },
+    {
+      "name": "Giuseppina Zinetti",
+      "birth_year": 1889,
+      "death_year": 1973,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q11924314"
+    },
+    {
+      "name": "Tito Schipa",
+      "birth_year": 1889,
+      "death_year": 1965,
+      "voice_type": "tenore",
+      "birthplace": "Lecce",
+      "wikidata_id": "Q456827"
+    },
+    {
+      "name": "Vincenzo Guicciardi",
+      "birth_year": 1889,
+      "death_year": 1965,
+      "voice_type": "",
+      "birthplace": "Modena",
+      "wikidata_id": "Q55228597"
+    },
+    {
+      "name": "Alessandro Dolci",
+      "birth_year": 1890,
+      "death_year": 1954,
+      "voice_type": "tenore",
+      "birthplace": "Bergamo",
+      "wikidata_id": "Q39401353"
+    },
+    {
+      "name": "Beniamino Gigli",
+      "birth_year": 1890,
+      "death_year": 1957,
+      "voice_type": "tenore",
+      "birthplace": "Recanati",
+      "wikidata_id": "Q159473"
+    },
+    {
+      "name": "Elda Vettori",
+      "birth_year": 1890,
+      "death_year": 1965,
+      "voice_type": "soprano",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q97958863"
+    },
+    {
+      "name": "Gemma Bosini",
+      "birth_year": 1890,
+      "death_year": 1982,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q16009919"
+    },
+    {
+      "name": "Nino Piccaluga",
+      "birth_year": 1890,
+      "death_year": 1973,
+      "voice_type": "tenore",
+      "birthplace": "Casorate Primo",
+      "wikidata_id": "Q20006109"
+    },
+    {
+      "name": "Salvatore Papaccio",
+      "birth_year": 1890,
+      "death_year": 1977,
+      "voice_type": "tenore",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3946177"
+    },
+    {
+      "name": "Antonio Melandri",
+      "birth_year": 1891,
+      "death_year": 1970,
+      "voice_type": "tenore",
+      "birthplace": "Faenza",
+      "wikidata_id": "Q3619880"
+    },
+    {
+      "name": "Benvenuto Franci",
+      "birth_year": 1891,
+      "death_year": 1985,
+      "voice_type": "baritono",
+      "birthplace": "Pienza",
+      "wikidata_id": "Q3638355"
+    },
+    {
+      "name": "Dino Borgioli",
+      "birth_year": 1891,
+      "death_year": 1960,
+      "voice_type": "tenore",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q5278487"
+    },
+    {
+      "name": "Giannina Arangi-Lombardi",
+      "birth_year": 1891,
+      "death_year": 1951,
+      "voice_type": "soprano",
+      "birthplace": "Marigliano",
+      "wikidata_id": "Q442774"
+    },
+    {
+      "name": "Giovanni Breviario",
+      "birth_year": 1891,
+      "death_year": 1982,
+      "voice_type": "tenore",
+      "birthplace": "Bergamo",
+      "wikidata_id": "Q3107119"
+    },
+    {
+      "name": "Maria Capuana",
+      "birth_year": 1891,
+      "death_year": 1955,
+      "voice_type": "mezzosoprano, soprano",
+      "birthplace": "Fano",
+      "wikidata_id": "Q15438281"
+    },
+    {
+      "name": "Spartaco Marchi",
+      "birth_year": 1891,
+      "death_year": 1976,
+      "voice_type": "baritono",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3966043"
+    },
+    {
+      "name": "Elda Di Veroli",
+      "birth_year": 1892,
+      "death_year": 1981,
+      "voice_type": "soprano",
+      "birthplace": "Frosinone",
+      "wikidata_id": "Q106618721"
+    },
+    {
+      "name": "Ezio Pinza",
+      "birth_year": 1892,
+      "death_year": 1957,
+      "voice_type": "basso",
+      "birthplace": "Roma",
+      "wikidata_id": "Q543293"
+    },
+    {
+      "name": "Gilda Dalla Rizza",
+      "birth_year": 1892,
+      "death_year": 1975,
+      "voice_type": "soprano",
+      "birthplace": "Verona",
+      "wikidata_id": "Q3824293"
+    },
+    {
+      "name": "Mario Basiola",
+      "birth_year": 1892,
+      "death_year": 1965,
+      "voice_type": "baritono",
+      "birthplace": "Annicco",
+      "wikidata_id": "Q3848321"
+    },
+    {
+      "name": "Alessio De Paolis",
+      "birth_year": 1893,
+      "death_year": 1964,
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q727323"
+    },
+    {
+      "name": "Ernesto Dominici",
+      "birth_year": 1893,
+      "death_year": 1954,
+      "voice_type": "basso",
+      "birthplace": "Bricherasio",
+      "wikidata_id": "Q60830576"
+    },
+    {
+      "name": "Franco Lo Giudice",
+      "birth_year": 1893,
+      "death_year": 1990,
+      "voice_type": "tenore",
+      "birthplace": "Paternò",
+      "wikidata_id": "Q3751385"
+    },
+    {
+      "name": "Tancredi Pasero",
+      "birth_year": 1893,
+      "death_year": 1983,
+      "voice_type": "basso",
+      "birthplace": "Torino",
+      "wikidata_id": "Q1363221"
+    },
+    {
+      "name": "Toti Dal Monte",
+      "birth_year": 1893,
+      "death_year": 1975,
+      "voice_type": "soprano di coloratura, soprano",
+      "birthplace": "Mogliano Veneto",
+      "wikidata_id": "Q180288"
+    },
+    {
+      "name": "Zita Fumagalli Riva",
+      "birth_year": 1893,
+      "death_year": 1994,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q4493363"
+    },
+    {
+      "name": "Bianca Scacciati",
+      "birth_year": 1894,
+      "death_year": 1948,
+      "voice_type": "soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q3639395"
+    },
+    {
+      "name": "Bruno Carmassi",
+      "birth_year": 1894,
+      "death_year": 1971,
+      "voice_type": "basso",
+      "birthplace": "",
+      "wikidata_id": "Q59530818"
+    },
+    {
+      "name": "Elsa Respighi",
+      "birth_year": 1894,
+      "death_year": 1996,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q447545"
+    },
+    {
+      "name": "Enrico di Mazzei",
+      "birth_year": 1894,
+      "death_year": 1958,
+      "voice_type": "tenore",
+      "birthplace": "Sofia",
+      "wikidata_id": "Q25480221"
+    },
+    {
+      "name": "Giovanni Inghilleri",
+      "birth_year": 1894,
+      "death_year": 1959,
+      "voice_type": "baritono",
+      "birthplace": "Porto Empedocle",
+      "wikidata_id": "Q3767521"
+    },
+    {
+      "name": "Margherita Grandi",
+      "birth_year": 1894,
+      "death_year": 1972,
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q6760337"
+    },
+    {
+      "name": "Angelo Pilotto",
+      "birth_year": 1895,
+      "death_year": 2000,
+      "voice_type": "baritono",
+      "birthplace": "Treviso",
+      "wikidata_id": "Q50142159"
+    },
+    {
+      "name": "Giovanni Manurita",
+      "birth_year": 1895,
+      "death_year": 1984,
+      "voice_type": "tenore",
+      "birthplace": "Tempio Pausania",
+      "wikidata_id": "Q3767626"
+    },
+    {
+      "name": "Maria Zamboni",
+      "birth_year": 1895,
+      "death_year": 1976,
+      "voice_type": "soprano",
+      "birthplace": "Ponti sul Mincio",
+      "wikidata_id": "Q3847591"
+    },
+    {
+      "name": "Primo Montanari",
+      "birth_year": 1895,
+      "death_year": 1972,
+      "voice_type": "",
+      "birthplace": "Gatteo",
+      "wikidata_id": "Q112130364"
+    },
+    {
+      "name": "Anna-Maria Guglielmetti",
+      "birth_year": 1896,
+      "death_year": 1982,
+      "voice_type": "soprano",
+      "birthplace": "Torino",
+      "wikidata_id": "Q47870298"
+    },
+    {
+      "name": "Bruna Castagna",
+      "birth_year": 1896,
+      "death_year": 1983,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Bari",
+      "wikidata_id": "Q3645555"
+    },
+    {
+      "name": "Galliano Masini",
+      "birth_year": 1896,
+      "death_year": 1986,
+      "voice_type": "tenore",
+      "birthplace": "Livorno",
+      "wikidata_id": "Q3757796"
+    },
+    {
+      "name": "Gino Vanelli",
+      "birth_year": 1896,
+      "death_year": 1969,
+      "voice_type": "baritono",
+      "birthplace": "Bergamo",
+      "wikidata_id": "Q16749759"
+    },
+    {
+      "name": "Ines Alfani Tellini",
+      "birth_year": 1896,
+      "death_year": 1985,
+      "voice_type": "soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q3798436"
+    },
+    {
+      "name": "Luba Mirella",
+      "birth_year": 1896,
+      "death_year": 1962,
+      "voice_type": "soprano",
+      "birthplace": "Rostov Velikij",
+      "wikidata_id": "Q18640684"
+    },
+    {
+      "name": "Luigi Castellazzi",
+      "birth_year": 1896,
+      "death_year": 1964,
+      "voice_type": "",
+      "birthplace": "Leno",
+      "wikidata_id": "Q21127496"
+    },
+    {
+      "name": "Olga de Franco",
+      "birth_year": 1896,
+      "death_year": 1976,
+      "voice_type": "",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q125209437"
+    },
+    {
+      "name": "Rosetta Pampanini",
+      "birth_year": 1896,
+      "death_year": 1973,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3941507"
+    },
+    {
+      "name": "Ubaldo Toffanetti",
+      "birth_year": 1896,
+      "death_year": 1965,
+      "voice_type": "tenore",
+      "birthplace": "Finale Emilia",
+      "wikidata_id": "Q1119398"
+    },
+    {
+      "name": "Antenore Reali",
+      "birth_year": 1897,
+      "death_year": 1960,
+      "voice_type": "baritono",
+      "birthplace": "Verona",
+      "wikidata_id": "Q3618434"
+    },
+    {
+      "name": "Antonio Gelli",
+      "birth_year": 1897,
+      "death_year": 1960,
+      "voice_type": "basso-baritono",
+      "birthplace": "Ravenna",
+      "wikidata_id": "Q23062864"
+    },
+    {
+      "name": "Corrado Zambelli",
+      "birth_year": 1897,
+      "death_year": 1974,
+      "voice_type": "basso",
+      "birthplace": "Bondone",
+      "wikidata_id": "Q3694346"
+    },
+    {
+      "name": "Rina Massardi",
+      "birth_year": 1897,
+      "death_year": 1979,
+      "voice_type": "soprano",
+      "birthplace": "Italia",
+      "wikidata_id": "Q20016380"
+    },
+    {
+      "name": "Angelica Cravcenko",
+      "birth_year": 1898,
+      "death_year": 1992,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Rostov sul Don",
+      "wikidata_id": "Q137834862"
+    },
+    {
+      "name": "Carlo Tagliabue",
+      "birth_year": 1898,
+      "death_year": 1978,
+      "voice_type": "baritono",
+      "birthplace": "Mariano Comense",
+      "wikidata_id": "Q647660"
+    },
+    {
+      "name": "Clara Jacobo",
+      "birth_year": 1898,
+      "death_year": 1966,
+      "voice_type": "soprano",
+      "birthplace": "Roccamonfina",
+      "wikidata_id": "Q5126002"
+    },
+    {
+      "name": "Giuseppina Cobelli",
+      "birth_year": 1898,
+      "death_year": 1948,
+      "voice_type": "soprano",
+      "birthplace": "Toscolano Maderno",
+      "wikidata_id": "Q429400"
+    },
+    {
+      "name": "Iva Pacetti",
+      "birth_year": 1898,
+      "death_year": 1981,
+      "voice_type": "soprano",
+      "birthplace": "Prato",
+      "wikidata_id": "Q3804631"
+    },
+    {
+      "name": "Melchiorre Luise",
+      "birth_year": 1898,
+      "death_year": 1967,
+      "voice_type": "basso",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3854175"
+    },
+    {
+      "name": "Mino Cavallo",
+      "birth_year": 1898,
+      "death_year": 1986,
+      "voice_type": "",
+      "birthplace": "Francavilla Fontana",
+      "wikidata_id": "Q140391300"
+    },
+    {
+      "name": "Albina Bini",
+      "birth_year": 1899,
+      "death_year": 1998,
+      "voice_type": "",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q31739344"
+    },
+    {
+      "name": "Camilla Rota",
+      "birth_year": 1899,
+      "death_year": 1977,
+      "voice_type": "contralto",
+      "birthplace": "Milano",
+      "wikidata_id": "Q50272658"
+    },
+    {
+      "name": "Enzo Fusco",
+      "birth_year": 1899,
+      "death_year": 1951,
+      "voice_type": "tenore",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3726531"
+    },
+    {
+      "name": "Giuseppe Lugo",
+      "birth_year": 1899,
+      "death_year": 1980,
+      "voice_type": "tenore",
+      "birthplace": "Sona",
+      "wikidata_id": "Q3770839"
+    },
+    {
+      "name": "Giuseppina Albina Damonte",
+      "birth_year": 1899,
+      "death_year": 1959,
+      "voice_type": "soprano",
+      "birthplace": "Casale Monferrato",
+      "wikidata_id": "Q55226868"
+    },
+    {
+      "name": "Luigi Borgonovo",
+      "birth_year": 1899,
+      "death_year": 1975,
+      "voice_type": "baritono",
+      "birthplace": "Milano",
+      "wikidata_id": "Q50061712"
+    },
+    {
+      "name": "Piero Biasini",
+      "birth_year": 1899,
+      "death_year": 1973,
+      "voice_type": "baritono",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q110136765"
+    },
+    {
+      "name": "Arturo Ferrara",
+      "birth_year": 1900,
+      "death_year": 1983,
+      "voice_type": "tenore",
+      "birthplace": "Francavilla di Sicilia",
+      "wikidata_id": "Q3624541"
+    },
+    {
+      "name": "Bruno Landi",
+      "birth_year": 1900,
+      "death_year": 1968,
+      "voice_type": "tenore",
+      "birthplace": "Volterra",
+      "wikidata_id": "Q1121145"
+    },
+    {
+      "name": "Ettore Nava",
+      "birth_year": 1900,
+      "death_year": 1976,
+      "voice_type": "baritono",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q50083995"
+    },
+    {
+      "name": "Gianna Pederzini",
+      "birth_year": 1900,
+      "death_year": 1988,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Avio",
+      "wikidata_id": "Q3763400"
+    },
+    {
+      "name": "Gina Cigna",
+      "birth_year": 1900,
+      "death_year": 2001,
+      "voice_type": "soprano",
+      "birthplace": "Angers",
+      "wikidata_id": "Q447882"
+    },
+    {
+      "name": "Salvatore Baccaloni",
+      "birth_year": 1900,
+      "death_year": 1969,
+      "voice_type": "basso",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3822804"
+    },
+    {
+      "name": "Umberto Davide",
+      "birth_year": 1900,
+      "death_year": 2003,
+      "voice_type": "tenore",
+      "birthplace": "Sorrento",
+      "wikidata_id": "Q4003371"
+    },
+    {
+      "name": "Andrea Mongelli",
+      "birth_year": 1901,
+      "death_year": 1970,
+      "voice_type": "basso",
+      "birthplace": "Bari",
+      "wikidata_id": "Q2846375"
+    },
+    {
+      "name": "Anna D'Auria",
+      "birth_year": 1901,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q61475230"
+    },
+    {
+      "name": "Giacomo Vaghi",
+      "birth_year": 1901,
+      "death_year": 1978,
+      "voice_type": "basso",
+      "birthplace": "Como",
+      "wikidata_id": "Q3762305"
+    },
+    {
+      "name": "Marilena Laurenza",
+      "birth_year": 1901,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q61476971"
+    },
+    {
+      "name": "Veronica Simeoni",
+      "birth_year": 1901,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q61482155"
+    },
+    {
+      "name": "Afro Poli",
+      "birth_year": 1902,
+      "death_year": 1988,
+      "voice_type": "baritono",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q661600"
+    },
+    {
+      "name": "Antonio Salvarezza",
+      "birth_year": 1902,
+      "death_year": 1985,
+      "voice_type": "tenore",
+      "birthplace": "Bosco Marengo",
+      "wikidata_id": "Q3620144"
+    },
+    {
+      "name": "Enzo De Muro Lomanto",
+      "birth_year": 1902,
+      "death_year": 1952,
+      "voice_type": "tenore",
+      "birthplace": "Canosa di Puglia",
+      "wikidata_id": "Q3726502"
+    },
+    {
+      "name": "Giuseppe Manacchini",
+      "birth_year": 1902,
+      "death_year": 1990,
+      "voice_type": "baritono",
+      "birthplace": "Crevalcore",
+      "wikidata_id": "Q29846477"
+    },
+    {
+      "name": "Luisa Lucini",
+      "birth_year": 1902,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Modena",
+      "wikidata_id": "Q121906803"
+    },
+    {
+      "name": "Maria Gentile",
+      "birth_year": 1902,
+      "death_year": 1993,
+      "voice_type": "soprano",
+      "birthplace": "Catania",
+      "wikidata_id": "Q27825884"
+    },
+    {
+      "name": "Nino Martini",
+      "birth_year": 1902,
+      "death_year": 1976,
+      "voice_type": "tenore",
+      "birthplace": "Verona",
+      "wikidata_id": "Q1141294"
+    },
+    {
+      "name": "Aurora Rettore",
+      "birth_year": 1903,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q27827437"
+    },
+    {
+      "name": "Ebe Stignani",
+      "birth_year": 1903,
+      "death_year": 1974,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q456908"
+    },
+    {
+      "name": "Eraldo Coda",
+      "birth_year": 1903,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Biella",
+      "wikidata_id": "Q112453705"
+    },
+    {
+      "name": "Ettore Campogalliani",
+      "birth_year": 1903,
+      "death_year": 1992,
+      "voice_type": "",
+      "birthplace": "Monselice",
+      "wikidata_id": "Q960760"
+    },
+    {
+      "name": "Gilda Alfano",
+      "birth_year": 1903,
+      "death_year": 1980,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q28549149"
+    },
+    {
+      "name": "Pia Tassinari",
+      "birth_year": 1903,
+      "death_year": 1995,
+      "voice_type": "soprano",
+      "birthplace": "Modigliana",
+      "wikidata_id": "Q3901800"
+    },
+    {
+      "name": "Vittoria Palombini",
+      "birth_year": 1903,
+      "death_year": 1971,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "",
+      "wikidata_id": "Q28542506"
+    },
+    {
+      "name": "Enrico Caruso",
+      "birth_year": 1904,
+      "death_year": 1987,
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q79478536"
+    },
+    {
+      "name": "Gustavo Gallo",
+      "birth_year": 1904,
+      "death_year": 1992,
+      "voice_type": "tenore",
+      "birthplace": "Salento",
+      "wikidata_id": "Q130760830"
+    },
+    {
+      "name": "Iris Adami Corradetti",
+      "birth_year": 1904,
+      "death_year": 1998,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3801987"
+    },
+    {
+      "name": "Maria Laurenti",
+      "birth_year": 1904,
+      "death_year": 2004,
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q48818096"
+    },
+    {
+      "name": "Nini Giani",
+      "birth_year": 1904,
+      "death_year": 1972,
+      "voice_type": "mezzosoprano, soprano",
+      "birthplace": "",
+      "wikidata_id": "Q111651550"
+    },
+    {
+      "name": "Adelio Zagonara",
+      "birth_year": 1905,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q123257131"
+    },
+    {
+      "name": "Elena Nicolai",
+      "birth_year": 1905,
+      "death_year": 1993,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Tserovo",
+      "wikidata_id": "Q3721467"
+    },
+    {
+      "name": "Mafalda Favero",
+      "birth_year": 1905,
+      "death_year": 1981,
+      "voice_type": "soprano",
+      "birthplace": "Portomaggiore",
+      "wikidata_id": "Q1762760"
+    },
+    {
+      "name": "Maria Caniglia",
+      "birth_year": 1905,
+      "death_year": 1979,
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q290269"
+    },
+    {
+      "name": "Alessandro Ziliani",
+      "birth_year": 1906,
+      "death_year": 1977,
+      "voice_type": "tenore",
+      "birthplace": "Busseto",
+      "wikidata_id": "Q98066795"
+    },
+    {
+      "name": "Gino Del Signore",
+      "birth_year": 1906,
+      "death_year": 1978,
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3764610"
+    },
+    {
+      "name": "Gino Fratesi",
+      "birth_year": 1906,
+      "death_year": 1993,
+      "voice_type": "tenore",
+      "birthplace": "Campi Bisenzio",
+      "wikidata_id": "Q3764619"
+    },
+    {
+      "name": "Giovanni Malipiero",
+      "birth_year": 1906,
+      "death_year": 1970,
+      "voice_type": "tenore",
+      "birthplace": "Padova",
+      "wikidata_id": "Q5563902"
+    },
+    {
+      "name": "Sara Scuderi",
+      "birth_year": 1906,
+      "death_year": 1987,
+      "voice_type": "soprano",
+      "birthplace": "Catania",
+      "wikidata_id": "Q650936"
+    },
+    {
+      "name": "Saturno Meletti",
+      "birth_year": 1906,
+      "death_year": 1985,
+      "voice_type": "basso-baritono",
+      "birthplace": "Fano",
+      "wikidata_id": "Q15304849"
+    },
+    {
+      "name": "Adriana Guerrini",
+      "birth_year": 1907,
+      "death_year": 1970,
+      "voice_type": "soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q3605666"
+    },
+    {
+      "name": "Lina Bruna Rasa",
+      "birth_year": 1907,
+      "death_year": 1984,
+      "voice_type": "soprano",
+      "birthplace": "Padova",
+      "wikidata_id": "Q9022671"
+    },
+    {
+      "name": "Lina Pagliughi",
+      "birth_year": 1907,
+      "death_year": 1980,
+      "voice_type": "soprano di coloratura",
+      "birthplace": "Stati Uniti d'America",
+      "wikidata_id": "Q453807"
+    },
+    {
+      "name": "Mario Filippeschi",
+      "birth_year": 1907,
+      "death_year": 1979,
+      "voice_type": "tenore",
+      "birthplace": "Montefoscoli",
+      "wikidata_id": "Q264653"
+    },
+    {
+      "name": "Emilio Renzi",
+      "birth_year": 1908,
+      "death_year": 1990,
+      "voice_type": "tenore",
+      "birthplace": "Faenza",
+      "wikidata_id": "Q3724503"
+    },
+    {
+      "name": "Gabriella Gatti",
+      "birth_year": 1908,
+      "death_year": 2003,
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3756740"
+    },
+    {
+      "name": "Gianna Perea-Labia",
+      "birth_year": 1908,
+      "death_year": 1994,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q20752248"
+    },
+    {
+      "name": "Margherita Carosio",
+      "birth_year": 1908,
+      "death_year": 2005,
+      "voice_type": "soprano",
+      "birthplace": "Genova",
+      "wikidata_id": "Q389148"
+    },
+    {
+      "name": "Maria Carbone",
+      "birth_year": 1908,
+      "death_year": 2002,
+      "voice_type": "soprano",
+      "birthplace": "Castellammare di Stabia",
+      "wikidata_id": "Q3847178"
+    },
+    {
+      "name": "Michele Malaspina",
+      "birth_year": 1908,
+      "death_year": 1970,
+      "voice_type": "baritono",
+      "birthplace": "Morbegno",
+      "wikidata_id": "Q3856680"
+    },
+    {
+      "name": "Mina D'Albore",
+      "birth_year": 1908,
+      "death_year": 1996,
+      "voice_type": "soprano",
+      "birthplace": "Casapulla",
+      "wikidata_id": "Q42018485"
+    },
+    {
+      "name": "Rina Corsi",
+      "birth_year": 1908,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q131775629"
+    },
+    {
+      "name": "Achille Braschi",
+      "birth_year": 1909,
+      "death_year": 1983,
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q137834839"
+    },
+    {
+      "name": "Angelo Mercuriali",
+      "birth_year": 1909,
+      "death_year": 1999,
+      "voice_type": "tenore",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q3617097"
+    },
+    {
+      "name": "Giulio Neri",
+      "birth_year": 1909,
+      "death_year": 1958,
+      "voice_type": "basso",
+      "birthplace": "Torrita di Siena",
+      "wikidata_id": "Q3107946"
+    },
+    {
+      "name": "Herva Nelli",
+      "birth_year": 1909,
+      "death_year": 1994,
+      "voice_type": "soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q774883"
+    },
+    {
+      "name": "Licia Albanese",
+      "birth_year": 1909,
+      "death_year": 2014,
+      "voice_type": "soprano",
+      "birthplace": "Torre a Mare",
+      "wikidata_id": "Q239886"
+    },
+    {
+      "name": "Luciano Neroni",
+      "birth_year": 1909,
+      "death_year": 1951,
+      "voice_type": "basso profondo, basso",
+      "birthplace": "Ripatransone",
+      "wikidata_id": "Q568804"
+    },
+    {
+      "name": "Tatiana Menotti",
+      "birth_year": 1909,
+      "death_year": 2001,
+      "voice_type": "soprano",
+      "birthplace": "Boston",
+      "wikidata_id": "Q7688097"
+    },
+    {
+      "name": "Amerigo Gentilini",
+      "birth_year": 1910,
+      "death_year": 1988,
+      "voice_type": "tenore",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3614131"
+    },
+    {
+      "name": "Cesare Bardelli",
+      "birth_year": 1910,
+      "death_year": 2000,
+      "voice_type": "baritono",
+      "birthplace": "Sampierdarena",
+      "wikidata_id": "Q3665335"
+    },
+    {
+      "name": "Cloe Elmo",
+      "birth_year": 1910,
+      "death_year": 1962,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "Lecce",
+      "wikidata_id": "Q3680891"
+    },
+    {
+      "name": "Enzo Mascherini",
+      "birth_year": 1910,
+      "death_year": 1981,
+      "voice_type": "baritono",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q2079630"
+    },
+    {
+      "name": "Germana Di Giulio",
+      "birth_year": 1910,
+      "death_year": 1981,
+      "voice_type": "soprano drammatico",
+      "birthplace": "Busseto",
+      "wikidata_id": "Q115728266"
+    },
+    {
+      "name": "Giulietta Simionato",
+      "birth_year": 1910,
+      "death_year": 2010,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Forlì",
+      "wikidata_id": "Q233322"
+    },
+    {
+      "name": "Liana Grani",
+      "birth_year": 1910,
+      "death_year": 2000,
+      "voice_type": "soprano",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q50187801"
+    },
+    {
+      "name": "Liuba Scerbanenko",
+      "birth_year": 1910,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q110849215"
+    },
+    {
+      "name": "Magda Olivero",
+      "birth_year": 1910,
+      "death_year": 2014,
+      "voice_type": "soprano",
+      "birthplace": "Saluzzo",
+      "wikidata_id": "Q265740"
+    },
+    {
+      "name": "Maria Pedrini",
+      "birth_year": 1910,
+      "death_year": 1981,
+      "voice_type": "soprano",
+      "birthplace": "Brisighella",
+      "wikidata_id": "Q769483"
+    },
+    {
+      "name": "Scipio Colombo",
+      "birth_year": 1910,
+      "death_year": 2002,
+      "voice_type": "baritono",
+      "birthplace": "Vicenza",
+      "wikidata_id": "Q324570"
+    },
+    {
+      "name": "Vasco Campagnano",
+      "birth_year": 1910,
+      "death_year": 1976,
+      "voice_type": "tenore",
+      "birthplace": "Alessandria d'Egitto",
+      "wikidata_id": "Q7916408"
+    },
+    {
+      "name": "Mario Pierotti",
+      "birth_year": 1911,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3848966"
+    },
+    {
+      "name": "Agnese Dubbini",
+      "birth_year": 1912,
+      "death_year": 1982,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "Roma",
+      "wikidata_id": "Q15061898"
+    },
+    {
+      "name": "Antonio Cassinelli",
+      "birth_year": 1912,
+      "death_year": 1993,
+      "voice_type": "basso",
+      "birthplace": "Noceto",
+      "wikidata_id": "Q59532407"
+    },
+    {
+      "name": "Fernando Pavarotti",
+      "birth_year": 1912,
+      "death_year": 2002,
+      "voice_type": "tenore",
+      "birthplace": "Modena",
+      "wikidata_id": "Q104836495"
+    },
+    {
+      "name": "Francesco Albanese",
+      "birth_year": 1912,
+      "death_year": 2005,
+      "voice_type": "tenore",
+      "birthplace": "Torre del Greco",
+      "wikidata_id": "Q2290268"
+    },
+    {
+      "name": "Magda László",
+      "birth_year": 1912,
+      "death_year": 2002,
+      "voice_type": "soprano",
+      "birthplace": "Târgu Mureș",
+      "wikidata_id": "Q3888708"
+    },
+    {
+      "name": "Ugo Novelli",
+      "birth_year": 1912,
+      "death_year": 1968,
+      "voice_type": "basso",
+      "birthplace": "Campi Bisenzio",
+      "wikidata_id": "Q4002857"
+    },
+    {
+      "name": "Ugo Savarese",
+      "birth_year": 1912,
+      "death_year": 1997,
+      "voice_type": "baritono",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q4002896"
+    },
+    {
+      "name": "Carla Gavazzi",
+      "birth_year": 1913,
+      "death_year": 2008,
+      "voice_type": "soprano",
+      "birthplace": "Bergamo",
+      "wikidata_id": "Q5041060"
+    },
+    {
+      "name": "Ferruccio Tagliavini",
+      "birth_year": 1913,
+      "death_year": 1995,
+      "voice_type": "tenore",
+      "birthplace": "Reggio Emilia",
+      "wikidata_id": "Q332335"
+    },
+    {
+      "name": "Gino Bechi",
+      "birth_year": 1913,
+      "death_year": 1993,
+      "voice_type": "baritono",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q1386459"
+    },
+    {
+      "name": "Gino Sinimberghi",
+      "birth_year": 1913,
+      "death_year": 1996,
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3764735"
+    },
+    {
+      "name": "Paolo Silveri",
+      "birth_year": 1913,
+      "death_year": 2001,
+      "voice_type": "baritono",
+      "birthplace": "Ofena",
+      "wikidata_id": "Q282607"
+    },
+    {
+      "name": "Piero Sardelli",
+      "birth_year": 1913,
+      "death_year": 1996,
+      "voice_type": "tenore",
+      "birthplace": "San Gimignano",
+      "wikidata_id": "Q3903356"
+    },
+    {
+      "name": "Tito Gobbi",
+      "birth_year": 1913,
+      "death_year": 1984,
+      "voice_type": "baritono",
+      "birthplace": "Bassano del Grappa",
+      "wikidata_id": "Q363254"
+    },
+    {
+      "name": "Vito De Taranto",
+      "birth_year": 1913,
+      "death_year": 1991,
+      "voice_type": "basso",
+      "birthplace": "Brindisi",
+      "wikidata_id": "Q4015061"
+    },
+    {
+      "name": "Alfredo Colella",
+      "birth_year": 1914,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "",
+      "wikidata_id": "Q133704338"
+    },
+    {
+      "name": "Clara Petrella",
+      "birth_year": 1914,
+      "death_year": 1987,
+      "voice_type": "soprano",
+      "birthplace": "Greco",
+      "wikidata_id": "Q1154397"
+    },
+    {
+      "name": "Giacinto Prandelli",
+      "birth_year": 1914,
+      "death_year": 2010,
+      "voice_type": "tenore",
+      "birthplace": "Lumezzane",
+      "wikidata_id": "Q3761927"
+    },
+    {
+      "name": "Giuseppe Modesti",
+      "birth_year": 1914,
+      "death_year": 1998,
+      "voice_type": "basso-baritono",
+      "birthplace": "Cremona",
+      "wikidata_id": "Q5565465"
+    },
+    {
+      "name": "Giuseppe Valdengo",
+      "birth_year": 1914,
+      "death_year": 2007,
+      "voice_type": "baritono",
+      "birthplace": "Torino",
+      "wikidata_id": "Q453779"
+    },
+    {
+      "name": "Mario Binci",
+      "birth_year": 1914,
+      "death_year": 2008,
+      "voice_type": "tenore",
+      "birthplace": "Castelfidardo",
+      "wikidata_id": "Q112462114"
+    },
+    {
+      "name": "Mario Borriello",
+      "birth_year": 1914,
+      "death_year": 2000,
+      "voice_type": "baritono",
+      "birthplace": "Vienna",
+      "wikidata_id": "Q28497958"
+    },
+    {
+      "name": "Nelly Corradi",
+      "birth_year": 1914,
+      "death_year": 1968,
+      "voice_type": "soprano",
+      "birthplace": "Parma",
+      "wikidata_id": "Q3874507"
+    },
+    {
+      "name": "Nino D'Aurelio",
+      "birth_year": 1914,
+      "death_year": 1958,
+      "voice_type": "tenore",
+      "birthplace": "Meda",
+      "wikidata_id": "Q3767081"
+    },
+    {
+      "name": "Piero Campolonghi",
+      "birth_year": 1914,
+      "death_year": 2002,
+      "voice_type": "baritono",
+      "birthplace": "Piacenza",
+      "wikidata_id": "Q3903191"
+    },
+    {
+      "name": "Piero Guelfi",
+      "birth_year": 1914,
+      "death_year": 1989,
+      "voice_type": "baritono",
+      "birthplace": "Genova",
+      "wikidata_id": "Q3903270"
+    },
+    {
+      "name": "Rina Cavallari",
+      "birth_year": 1914,
+      "death_year": 2014,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q18642069"
+    },
+    {
+      "name": "Aldo Bertocci",
+      "birth_year": 1915,
+      "death_year": 2004,
+      "voice_type": "tenore",
+      "birthplace": "Torino",
+      "wikidata_id": "Q4713864"
+    },
+    {
+      "name": "Alvinio Misciano",
+      "birth_year": 1915,
+      "death_year": 1997,
+      "voice_type": "tenore",
+      "birthplace": "Narni",
+      "wikidata_id": "Q3613457"
+    },
+    {
+      "name": "Amedeo Berdini",
+      "birth_year": 1915,
+      "death_year": 1964,
+      "voice_type": "tenore",
+      "birthplace": "Sant'Elpidio a Mare",
+      "wikidata_id": "Q3613877"
+    },
+    {
+      "name": "Italo Tajo",
+      "birth_year": 1915,
+      "death_year": 1993,
+      "voice_type": "basso",
+      "birthplace": "Pinerolo",
+      "wikidata_id": "Q3155890"
+    },
+    {
+      "name": "Mario Carlin",
+      "birth_year": 1915,
+      "death_year": 1984,
+      "voice_type": "tenore",
+      "birthplace": "Báta",
+      "wikidata_id": "Q3848413"
+    },
+    {
+      "name": "Mario Del Monaco",
+      "birth_year": 1915,
+      "death_year": 1982,
+      "voice_type": "tenore",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q312984"
+    },
+    {
+      "name": "Mirto Picchi",
+      "birth_year": 1915,
+      "death_year": 1980,
+      "voice_type": "tenore",
+      "birthplace": "San Mauro a Signa",
+      "wikidata_id": "Q3858955"
+    },
+    {
+      "name": "Alda Noni",
+      "birth_year": 1916,
+      "death_year": 2011,
+      "voice_type": "soprano di coloratura",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q460397"
+    },
+    {
+      "name": "Amalia Pini",
+      "birth_year": 1916,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "",
+      "wikidata_id": "Q112540615"
+    },
+    {
+      "name": "Angelica Tuccari",
+      "birth_year": 1916,
+      "death_year": 2002,
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q131427686"
+    },
+    {
+      "name": "Giampiero Malaspina",
+      "birth_year": 1916,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "",
+      "wikidata_id": "Q133703940"
+    },
+    {
+      "name": "Giuseppe Taddei",
+      "birth_year": 1916,
+      "death_year": 2010,
+      "voice_type": "baritono",
+      "birthplace": "Genova",
+      "wikidata_id": "Q471393"
+    },
+    {
+      "name": "Marco Stefanoni",
+      "birth_year": 1916,
+      "death_year": 1985,
+      "voice_type": "basso",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q11935281"
+    },
+    {
+      "name": "Rina Gigli",
+      "birth_year": 1916,
+      "death_year": 2000,
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3935903"
+    },
+    {
+      "name": "Gino Bonelli",
+      "birth_year": 1917,
+      "death_year": 1997,
+      "voice_type": "tenore",
+      "birthplace": "Piacenza",
+      "wikidata_id": "Q117795019"
+    },
+    {
+      "name": "Melina Pignatelli",
+      "birth_year": 1917,
+      "death_year": 2001,
+      "voice_type": "",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q110443734"
+    },
+    {
+      "name": "Alfredo Vernetti",
+      "birth_year": 1918,
+      "death_year": 1993,
+      "voice_type": "tenore",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q136633377"
+    },
+    {
+      "name": "Anna Maria Canali",
+      "birth_year": 1918,
+      "death_year": 2016,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Lucca",
+      "wikidata_id": "Q28549389"
+    },
+    {
+      "name": "Anselmo Colzani",
+      "birth_year": 1918,
+      "death_year": 2006,
+      "voice_type": "baritono",
+      "birthplace": "Budrio",
+      "wikidata_id": "Q326121"
+    },
+    {
+      "name": "Miriam Pirazzini",
+      "birth_year": 1918,
+      "death_year": 2016,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Castelfranco Veneto",
+      "wikidata_id": "Q3858841"
+    },
+    {
+      "name": "Wanda Madonna",
+      "birth_year": 1918,
+      "death_year": 1998,
+      "voice_type": "mezzosoprano",
+      "birthplace": "",
+      "wikidata_id": "Q133736434"
+    },
+    {
+      "name": "Agostino Lazzari",
+      "birth_year": 1919,
+      "death_year": 1981,
+      "voice_type": "tenore",
+      "birthplace": "Sestri Ponente",
+      "wikidata_id": "Q3606781"
+    },
+    {
+      "name": "Anita Corridori",
+      "birth_year": 1919,
+      "death_year": 1974,
+      "voice_type": "soprano",
+      "birthplace": "Lecco",
+      "wikidata_id": "Q63486249"
+    },
+    {
+      "name": "Arrigo Pola",
+      "birth_year": 1919,
+      "death_year": 1999,
+      "voice_type": "tenore",
+      "birthplace": "Finale Emilia",
+      "wikidata_id": "Q699892"
+    },
+    {
+      "name": "Enrico Campi",
+      "birth_year": 1919,
+      "death_year": 1976,
+      "voice_type": "basso-baritono, baritono",
+      "birthplace": "Genova",
+      "wikidata_id": "Q3725656"
+    },
+    {
+      "name": "Jolanda Gardino",
+      "birth_year": 1919,
+      "death_year": 2003,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Sampierdarena",
+      "wikidata_id": "Q3809782"
+    },
+    {
+      "name": "Lia Origoni",
+      "birth_year": 1919,
+      "death_year": 2022,
+      "voice_type": "soprano",
+      "birthplace": "isola di La Maddalena",
+      "wikidata_id": "Q1748804"
+    },
+    {
+      "name": "Luigi Pontiggia",
+      "birth_year": 1919,
+      "death_year": 1987,
+      "voice_type": "tenore",
+      "birthplace": "Seregno",
+      "wikidata_id": "Q110225908"
+    },
+    {
+      "name": "Plinio Clabassi",
+      "birth_year": 1919,
+      "death_year": 1984,
+      "voice_type": "basso",
+      "birthplace": "Gradisca",
+      "wikidata_id": "Q1156211"
+    },
+    {
+      "name": "Sesto Bruscantini",
+      "birth_year": 1919,
+      "death_year": 2003,
+      "voice_type": "basso-baritono, baritono",
+      "birthplace": "Civitanova Marche",
+      "wikidata_id": "Q1101985"
+    },
+    {
+      "name": "Aldo Protti",
+      "birth_year": 1920,
+      "death_year": 1995,
+      "voice_type": "baritono",
+      "birthplace": "Cremona",
+      "wikidata_id": "Q377212"
+    },
+    {
+      "name": "Angelo Lo Forese",
+      "birth_year": 1920,
+      "death_year": 2020,
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3617045"
+    },
+    {
+      "name": "Antonio Annaloro",
+      "birth_year": 1920,
+      "death_year": 1996,
+      "voice_type": "tenore",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q18222604"
+    },
+    {
+      "name": "Antonio Sacchetti",
+      "birth_year": 1920,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "",
+      "wikidata_id": "Q121361508"
+    },
+    {
+      "name": "Carmelo Mollica",
+      "birth_year": 1920,
+      "death_year": 2005,
+      "voice_type": "basso buffo, baritono, basso",
+      "birthplace": "Siracusa",
+      "wikidata_id": "Q63965206"
+    },
+    {
+      "name": "Elda Ribetti",
+      "birth_year": 1920,
+      "death_year": 2003,
+      "voice_type": "soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q131299181"
+    },
+    {
+      "name": "Fedora Barbieri",
+      "birth_year": 1920,
+      "death_year": 2003,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q266097"
+    },
+    {
+      "name": "Franca Sacchi",
+      "birth_year": 1920,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q112461178"
+    },
+    {
+      "name": "Gino Penno",
+      "birth_year": 1920,
+      "death_year": 1998,
+      "voice_type": "tenore",
+      "birthplace": "Felizzano",
+      "wikidata_id": "Q3764693"
+    },
+    {
+      "name": "Luisa Malagrida",
+      "birth_year": 1920,
+      "death_year": 2009,
+      "voice_type": "soprano",
+      "birthplace": "Adria",
+      "wikidata_id": "Q136497663"
+    },
+    {
+      "name": "Michelangelo Verso",
+      "birth_year": 1920,
+      "death_year": 2006,
+      "voice_type": "tenore",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q3856465"
+    },
+    {
+      "name": "Nicola Filacuridi",
+      "birth_year": 1920,
+      "death_year": 2009,
+      "voice_type": "tenore",
+      "birthplace": "Alessandria d'Egitto",
+      "wikidata_id": "Q3339889"
+    },
+    {
+      "name": "Nicola Monti",
+      "birth_year": 1920,
+      "death_year": 1993,
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3339895"
+    },
+    {
+      "name": "Nicola Rossi-Lemeni",
+      "birth_year": 1920,
+      "death_year": 1991,
+      "voice_type": "basso",
+      "birthplace": "Costantinopoli",
+      "wikidata_id": "Q2268300"
+    },
+    {
+      "name": "Onelia Fineschi",
+      "birth_year": 1920,
+      "death_year": 2004,
+      "voice_type": "soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q118610670"
+    },
+    {
+      "name": "Renato Ercolani",
+      "birth_year": 1920,
+      "death_year": 2002,
+      "voice_type": "baritono, tenore",
+      "birthplace": "Perugia",
+      "wikidata_id": "Q59531950"
+    },
+    {
+      "name": "Salvatore Puma",
+      "birth_year": 1920,
+      "death_year": 2007,
+      "voice_type": "tenore",
+      "birthplace": "Racalmuto",
+      "wikidata_id": "Q95342120"
+    },
+    {
+      "name": "Dino Mantovani",
+      "birth_year": 1921,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "",
+      "wikidata_id": "Q133705223"
+    },
+    {
+      "name": "Elisabetta Barbato",
+      "birth_year": 1921,
+      "death_year": 2014,
+      "voice_type": "soprano",
+      "birthplace": "Barletta",
+      "wikidata_id": "Q3723205"
+    },
+    {
+      "name": "Fannì Cestèr",
+      "birth_year": 1921,
+      "death_year": 1988,
+      "voice_type": "",
+      "birthplace": "Pasiano di Pordenone",
+      "wikidata_id": "Q47007848"
+    },
+    {
+      "name": "Franco Corelli",
+      "birth_year": 1921,
+      "death_year": 2003,
+      "voice_type": "tenore",
+      "birthplace": "Ancona",
+      "wikidata_id": "Q313831"
+    },
+    {
+      "name": "Franco Riccardi",
+      "birth_year": 1921,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q26759576"
+    },
+    {
+      "name": "Gianni Poggi",
+      "birth_year": 1921,
+      "death_year": 1989,
+      "voice_type": "tenore",
+      "birthplace": "Piacenza",
+      "wikidata_id": "Q577373"
+    },
+    {
+      "name": "Giuseppe Di Stefano",
+      "birth_year": 1921,
+      "death_year": 2008,
+      "voice_type": "tenore",
+      "birthplace": "Motta Sant'Anastasia",
+      "wikidata_id": "Q312324"
+    },
+    {
+      "name": "Luigi Infantino",
+      "birth_year": 1921,
+      "death_year": 1991,
+      "voice_type": "tenore",
+      "birthplace": "Racalmuto",
+      "wikidata_id": "Q3839758"
+    },
+    {
+      "name": "Marcella Pobbe",
+      "birth_year": 1921,
+      "death_year": 2003,
+      "voice_type": "soprano",
+      "birthplace": "Vicenza",
+      "wikidata_id": "Q3289538"
+    },
+    {
+      "name": "Salvatore Catania",
+      "birth_year": 1921,
+      "death_year": 1972,
+      "voice_type": "",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q131048960"
+    },
+    {
+      "name": "Attilio Planinšek",
+      "birth_year": 1922,
+      "death_year": 1985,
+      "voice_type": "",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q124368351"
+    },
+    {
+      "name": "Cesare Valletti",
+      "birth_year": 1922,
+      "death_year": 2000,
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q338027"
+    },
+    {
+      "name": "Clara Betner",
+      "birth_year": 1922,
+      "death_year": 2012,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q3679072"
+    },
+    {
+      "name": "Elena Rizzieri",
+      "birth_year": 1922,
+      "death_year": 2016,
+      "voice_type": "soprano",
+      "birthplace": "Grignano Polesine",
+      "wikidata_id": "Q25768249"
+    },
+    {
+      "name": "Ettore Bastianini",
+      "birth_year": 1922,
+      "death_year": 1967,
+      "voice_type": "baritono",
+      "birthplace": "Siena",
+      "wikidata_id": "Q1368394"
+    },
+    {
+      "name": "Eugenio Fernandi",
+      "birth_year": 1922,
+      "death_year": 1991,
+      "voice_type": "tenore",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3734351"
+    },
+    {
+      "name": "Mafalda Micheluzzi",
+      "birth_year": 1922,
+      "death_year": 2013,
+      "voice_type": "soprano",
+      "birthplace": "Pordenone",
+      "wikidata_id": "Q113681115"
+    },
+    {
+      "name": "Mario Petri",
+      "birth_year": 1922,
+      "death_year": 1985,
+      "voice_type": "basso-baritono",
+      "birthplace": "Perugia",
+      "wikidata_id": "Q3848949"
+    },
+    {
+      "name": "Pietro Carapellucci",
+      "birth_year": 1922,
+      "death_year": 1993,
+      "voice_type": "tenore",
+      "birthplace": "Pratola Peligna",
+      "wikidata_id": "Q16590399"
+    },
+    {
+      "name": "Renata Tebaldi",
+      "birth_year": 1922,
+      "death_year": 2004,
+      "voice_type": "soprano",
+      "birthplace": "Pesaro",
+      "wikidata_id": "Q229179"
+    },
+    {
+      "name": "Walter Monachesi",
+      "birth_year": 1922,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Macerata",
+      "wikidata_id": "Q133704089"
+    },
+    {
+      "name": "Antonio Manca Serra",
+      "birth_year": 1923,
+      "death_year": 1956,
+      "voice_type": "baritono",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q54859488"
+    },
+    {
+      "name": "Cesare Siepi",
+      "birth_year": 1923,
+      "death_year": 2010,
+      "voice_type": "basso",
+      "birthplace": "Milano",
+      "wikidata_id": "Q362132"
+    },
+    {
+      "name": "Franco Calabrese",
+      "birth_year": 1923,
+      "death_year": 1992,
+      "voice_type": "basso",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q3751188"
+    },
+    {
+      "name": "Gianni Raimondi",
+      "birth_year": 1923,
+      "death_year": 2008,
+      "voice_type": "tenore",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q1334181"
+    },
+    {
+      "name": "Giovanni Consiglio",
+      "birth_year": 1923,
+      "death_year": 2012,
+      "voice_type": "tenore",
+      "birthplace": "San Marco la Catola",
+      "wikidata_id": "Q3767043"
+    },
+    {
+      "name": "Giulio Fioravanti",
+      "birth_year": 1923,
+      "death_year": 1999,
+      "voice_type": "baritono",
+      "birthplace": "Ascoli Piceno",
+      "wikidata_id": "Q5565264"
+    },
+    {
+      "name": "Giuseppe Campora",
+      "birth_year": 1923,
+      "death_year": 2004,
+      "voice_type": "tenore",
+      "birthplace": "Tortona",
+      "wikidata_id": "Q762822"
+    },
+    {
+      "name": "Lilijana Husu",
+      "birth_year": 1923,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Roiano",
+      "wikidata_id": "Q61613715"
+    },
+    {
+      "name": "Marisa Maresca",
+      "birth_year": 1923,
+      "death_year": 1988,
+      "voice_type": "soprano soubrette",
+      "birthplace": "San Giovanni Rotondo",
+      "wikidata_id": "Q3849321"
+    },
+    {
+      "name": "Renato Capecchi",
+      "birth_year": 1923,
+      "death_year": 1998,
+      "voice_type": "basso-baritono",
+      "birthplace": "Il Cairo",
+      "wikidata_id": "Q1154331"
+    },
+    {
+      "name": "Saturnino",
+      "birth_year": 1923,
+      "death_year": 2003,
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q28318947"
+    },
+    {
+      "name": "Umberto Borsò",
+      "birth_year": 1923,
+      "death_year": 2018,
+      "voice_type": "tenore",
+      "birthplace": "La Spezia",
+      "wikidata_id": "Q16619190"
+    },
+    {
+      "name": "Antonio Zerbini",
+      "birth_year": 1924,
+      "death_year": 1987,
+      "voice_type": "basso",
+      "birthplace": "Reggiolo",
+      "wikidata_id": "Q3620342"
+    },
+    {
+      "name": "Carlo Bergonzi",
+      "birth_year": 1924,
+      "death_year": 2014,
+      "voice_type": "tenore",
+      "birthplace": "Polesine Parmense",
+      "wikidata_id": "Q446670"
+    },
+    {
+      "name": "Caterina Mancini",
+      "birth_year": 1924,
+      "death_year": 2011,
+      "voice_type": "soprano",
+      "birthplace": "Genzano di Roma",
+      "wikidata_id": "Q2003961"
+    },
+    {
+      "name": "Giangiacomo Guelfi",
+      "birth_year": 1924,
+      "death_year": 2012,
+      "voice_type": "baritono",
+      "birthplace": "Roma",
+      "wikidata_id": "Q1522470"
+    },
+    {
+      "name": "Maria Vitale",
+      "birth_year": 1924,
+      "death_year": 1984,
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3291084"
+    },
+    {
+      "name": "Pier Miranda Ferraro",
+      "birth_year": 1924,
+      "death_year": 2008,
+      "voice_type": "tenore",
+      "birthplace": "Altivole",
+      "wikidata_id": "Q2092727"
+    },
+    {
+      "name": "Rolando Panerai",
+      "birth_year": 1924,
+      "death_year": 2019,
+      "voice_type": "baritono",
+      "birthplace": "Campi Bisenzio",
+      "wikidata_id": "Q1332423"
+    },
+    {
+      "name": "Antonio Galiè",
+      "birth_year": 1925,
+      "death_year": 1998,
+      "voice_type": "tenore",
+      "birthplace": "Ascoli Piceno",
+      "wikidata_id": "Q3619615"
+    },
+    {
+      "name": "Bruna Rizzoli",
+      "birth_year": 1925,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q98636745"
+    },
+    {
+      "name": "Dino Dondi",
+      "birth_year": 1925,
+      "death_year": 2007,
+      "voice_type": "baritono",
+      "birthplace": "Casalecchio di Reno",
+      "wikidata_id": "Q3707908"
+    },
+    {
+      "name": "Florindo Andreolli",
+      "birth_year": 1925,
+      "death_year": 1995,
+      "voice_type": "tenore",
+      "birthplace": "Bellombra",
+      "wikidata_id": "Q3746772"
+    },
+    {
+      "name": "Gino Calò",
+      "birth_year": 1925,
+      "death_year": "",
+      "voice_type": "basso-baritono, basso",
+      "birthplace": "Italia",
+      "wikidata_id": "Q61718121"
+    },
+    {
+      "name": "Giuse Gerbino",
+      "birth_year": 1925,
+      "death_year": 2004,
+      "voice_type": "mezzosoprano",
+      "birthplace": "",
+      "wikidata_id": "Q61476237"
+    },
+    {
+      "name": "Luigi Ottolini",
+      "birth_year": 1925,
+      "death_year": 2002,
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q61671116"
+    },
+    {
+      "name": "Maria Dalla Spezia",
+      "birth_year": 1925,
+      "death_year": 1992,
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q136497643"
+    },
+    {
+      "name": "Paolo Montarsolo",
+      "birth_year": 1925,
+      "death_year": 2006,
+      "voice_type": "basso",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q2420379"
+    },
+    {
+      "name": "Piero De Palma",
+      "birth_year": 1925,
+      "death_year": 2013,
+      "voice_type": "tenore",
+      "birthplace": "Molfetta",
+      "wikidata_id": "Q660654"
+    },
+    {
+      "name": "Margherita Benetti",
+      "birth_year": 1926,
+      "death_year": 2002,
+      "voice_type": "soprano",
+      "birthplace": "Governolo",
+      "wikidata_id": "Q123513967"
+    },
+    {
+      "name": "Piero Cappuccilli",
+      "birth_year": 1926,
+      "death_year": 2005,
+      "voice_type": "baritono",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q543158"
+    },
+    {
+      "name": "Sergio Franchi",
+      "birth_year": 1926,
+      "death_year": 1990,
+      "voice_type": "tenore",
+      "birthplace": "Codogno",
+      "wikidata_id": "Q782020"
+    },
+    {
+      "name": "Carlo Zampighi",
+      "birth_year": 1927,
+      "death_year": 1997,
+      "voice_type": "tenore",
+      "birthplace": "Forlì",
+      "wikidata_id": "Q126736989"
+    },
+    {
+      "name": "Enzo Sordello",
+      "birth_year": 1927,
+      "death_year": 2008,
+      "voice_type": "baritono",
+      "birthplace": "Pievebovigliana",
+      "wikidata_id": "Q5381526"
+    },
+    {
+      "name": "Flaviano Labò",
+      "birth_year": 1927,
+      "death_year": 1991,
+      "voice_type": "tenore",
+      "birthplace": "Borgonovo Val Tidone",
+      "wikidata_id": "Q3746446"
+    },
+    {
+      "name": "Gastone Limarilli",
+      "birth_year": 1927,
+      "death_year": 1998,
+      "voice_type": "tenore",
+      "birthplace": "Montebelluna",
+      "wikidata_id": "Q3758763"
+    },
+    {
+      "name": "Gigliola Frazzoni",
+      "birth_year": 1927,
+      "death_year": 2016,
+      "voice_type": "soprano",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q1110170"
+    },
+    {
+      "name": "Graziella Sciutti",
+      "birth_year": 1927,
+      "death_year": 2001,
+      "voice_type": "soprano soubrette",
+      "birthplace": "Torino",
+      "wikidata_id": "Q456826"
+    },
+    {
+      "name": "Ivo Vinco",
+      "birth_year": 1927,
+      "death_year": 2014,
+      "voice_type": "basso",
+      "birthplace": "Bosco Chiesanuova",
+      "wikidata_id": "Q3804925"
+    },
+    {
+      "name": "Lucia Danieli",
+      "birth_year": 1927,
+      "death_year": 2005,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Arzignano",
+      "wikidata_id": "Q16572972"
+    },
+    {
+      "name": "Mario Zanasi",
+      "birth_year": 1927,
+      "death_year": 2000,
+      "voice_type": "baritono",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q16268886"
+    },
+    {
+      "name": "Rino Loddo",
+      "birth_year": 1927,
+      "death_year": 1988,
+      "voice_type": "tenore",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q3936098"
+    },
+    {
+      "name": "Agostino Ferrin",
+      "birth_year": 1928,
+      "death_year": 1989,
+      "voice_type": "basso",
+      "birthplace": "Piove di Sacco",
+      "wikidata_id": "Q3606753"
+    },
+    {
+      "name": "Bianca Berini",
+      "birth_year": 1928,
+      "death_year": 2004,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q16166959"
+    },
+    {
+      "name": "Boris Carmeli",
+      "birth_year": 1928,
+      "death_year": 2009,
+      "voice_type": "basso profondo",
+      "birthplace": "Obertyn",
+      "wikidata_id": "Q22343713"
+    },
+    {
+      "name": "Bruno Prevedi",
+      "birth_year": 1928,
+      "death_year": 1988,
+      "voice_type": "tenore",
+      "birthplace": "Revere",
+      "wikidata_id": "Q651839"
+    },
+    {
+      "name": "Carlo Cava",
+      "birth_year": 1928,
+      "death_year": 2018,
+      "voice_type": "basso",
+      "birthplace": "Ascoli Piceno",
+      "wikidata_id": "Q61474489"
+    },
+    {
+      "name": "Fabio Giongo",
+      "birth_year": 1928,
+      "death_year": 2019,
+      "voice_type": "",
+      "birthplace": "Milano",
+      "wikidata_id": "Q88656917"
+    },
+    {
+      "name": "Gino Lo Russo Toma",
+      "birth_year": 1928,
+      "death_year": 2000,
+      "voice_type": "tenore",
+      "birthplace": "Bisceglie",
+      "wikidata_id": "Q3764650"
+    },
+    {
+      "name": "Liliana Poli",
+      "birth_year": 1928,
+      "death_year": 2015,
+      "voice_type": "soprano",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q64358824"
+    },
+    {
+      "name": "Maria Luisa Zeri",
+      "birth_year": 1928,
+      "death_year": 2015,
+      "voice_type": "soprano",
+      "birthplace": "Ivrea",
+      "wikidata_id": "Q3847393"
+    },
+    {
+      "name": "Maria Teresa Mandalari",
+      "birth_year": 1928,
+      "death_year": 1996,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Messina",
+      "wikidata_id": "Q19357780"
+    },
+    {
+      "name": "Mario Sereni",
+      "birth_year": 1928,
+      "death_year": 2015,
+      "voice_type": "baritono",
+      "birthplace": "Perugia",
+      "wikidata_id": "Q376258"
+    },
+    {
+      "name": "Michele Molese",
+      "birth_year": 1928,
+      "death_year": 1989,
+      "voice_type": "tenore",
+      "birthplace": "New York",
+      "wikidata_id": "Q432363"
+    },
+    {
+      "name": "Sergio Tedesco",
+      "birth_year": 1928,
+      "death_year": 2012,
+      "voice_type": "tenore",
+      "birthplace": "La Spezia",
+      "wikidata_id": "Q940629"
+    },
+    {
+      "name": "Anna Maria Rota",
+      "birth_year": 1929,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "",
+      "wikidata_id": "Q107042778"
+    },
+    {
+      "name": "Anna Maria Rovere",
+      "birth_year": 1929,
+      "death_year": 1998,
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q42529814"
+    },
+    {
+      "name": "Antonietta Pastori",
+      "birth_year": 1929,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q4776282"
+    },
+    {
+      "name": "Antonietta Stella",
+      "birth_year": 1929,
+      "death_year": 2022,
+      "voice_type": "soprano",
+      "birthplace": "Perugia",
+      "wikidata_id": "Q2714513"
+    },
+    {
+      "name": "Attilio D'Orazi",
+      "birth_year": 1929,
+      "death_year": 1990,
+      "voice_type": "baritono",
+      "birthplace": "Roma",
+      "wikidata_id": "Q98958972"
+    },
+    {
+      "name": "Carlo Meliciani",
+      "birth_year": 1929,
+      "death_year": 2022,
+      "voice_type": "baritono",
+      "birthplace": "Arezzo",
+      "wikidata_id": "Q3659617"
+    },
+    {
+      "name": "Gabriella Tucci",
+      "birth_year": 1929,
+      "death_year": 2020,
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3094102"
+    },
+    {
+      "name": "Gaetano Bardini",
+      "birth_year": 1929,
+      "death_year": 2017,
+      "voice_type": "tenore",
+      "birthplace": "Riparbella",
+      "wikidata_id": "Q3756903"
+    },
+    {
+      "name": "Giorgio Tadeo",
+      "birth_year": 1929,
+      "death_year": 2008,
+      "voice_type": "basso",
+      "birthplace": "Verona",
+      "wikidata_id": "Q603737"
+    },
+    {
+      "name": "Jolanda Meneguzzer",
+      "birth_year": 1929,
+      "death_year": 2020,
+      "voice_type": "",
+      "birthplace": "Cantù",
+      "wikidata_id": "Q102288358"
+    },
+    {
+      "name": "Lello Di Domenico",
+      "birth_year": 1929,
+      "death_year": 2002,
+      "voice_type": "tenore",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q16571886"
+    },
+    {
+      "name": "Mario Ferrara",
+      "birth_year": 1929,
+      "death_year": 2010,
+      "voice_type": "",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q106871172"
+    },
+    {
+      "name": "Renato Cioni",
+      "birth_year": 1929,
+      "death_year": 2014,
+      "voice_type": "tenore",
+      "birthplace": "Portoferraio",
+      "wikidata_id": "Q645008"
+    },
+    {
+      "name": "Umberto Borghi",
+      "birth_year": 1929,
+      "death_year": 2009,
+      "voice_type": "baritono",
+      "birthplace": "Mantova",
+      "wikidata_id": "Q48809740"
+    },
+    {
+      "name": "Daniele Barioni",
+      "birth_year": 1930,
+      "death_year": 2022,
+      "voice_type": "tenore",
+      "birthplace": "Copparo",
+      "wikidata_id": "Q467304"
+    },
+    {
+      "name": "Lino Puglisi",
+      "birth_year": 1930,
+      "death_year": 2012,
+      "voice_type": "baritono",
+      "birthplace": "Siracusa",
+      "wikidata_id": "Q16572763"
+    },
+    {
+      "name": "Rosanna Carteri",
+      "birth_year": 1930,
+      "death_year": 2020,
+      "voice_type": "soprano",
+      "birthplace": "Verona",
+      "wikidata_id": "Q3442273"
+    },
+    {
+      "name": "Tullio Pane",
+      "birth_year": 1930,
+      "death_year": 2001,
+      "voice_type": "tenore",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q4000338"
+    },
+    {
+      "name": "Adriana Lazzarini",
+      "birth_year": 1931,
+      "death_year": 2026,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Mantova",
+      "wikidata_id": "Q14527138"
+    },
+    {
+      "name": "Adriana Martino",
+      "birth_year": 1931,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Caserta",
+      "wikidata_id": "Q71832779"
+    },
+    {
+      "name": "Anita Cerquetti",
+      "birth_year": 1931,
+      "death_year": 2014,
+      "voice_type": "soprano",
+      "birthplace": "Montecosaro",
+      "wikidata_id": "Q442572"
+    },
+    {
+      "name": "Antonio Casagrande",
+      "birth_year": 1931,
+      "death_year": 2022,
+      "voice_type": "",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3619381"
+    },
+    {
+      "name": "Ferruccio Mazzoli",
+      "birth_year": 1931,
+      "death_year": 2006,
+      "voice_type": "basso",
+      "birthplace": "Budrio",
+      "wikidata_id": "Q112966983"
+    },
+    {
+      "name": "Luisa Maragliano",
+      "birth_year": 1931,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Genova",
+      "wikidata_id": "Q3840456"
+    },
+    {
+      "name": "Antonio Boyer",
+      "birth_year": 1932,
+      "death_year": 2020,
+      "voice_type": "baritono",
+      "birthplace": "Sulmona",
+      "wikidata_id": "Q3619296"
+    },
+    {
+      "name": "Bianca Maria Casoni",
+      "birth_year": 1932,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q106342589"
+    },
+    {
+      "name": "Bonaldo Giaiotti",
+      "birth_year": 1932,
+      "death_year": 2018,
+      "voice_type": "basso",
+      "birthplace": "Ziracco",
+      "wikidata_id": "Q1087536"
+    },
+    {
+      "name": "Carlo Cossutta",
+      "birth_year": 1932,
+      "death_year": 2000,
+      "voice_type": "tenore",
+      "birthplace": "Santa Croce",
+      "wikidata_id": "Q2404888"
+    },
+    {
+      "name": "Franco Bordoni",
+      "birth_year": 1932,
+      "death_year": 2020,
+      "voice_type": "baritono",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q24335431"
+    },
+    {
+      "name": "Gabriella Carturan",
+      "birth_year": 1932,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Padova",
+      "wikidata_id": "Q61474321"
+    },
+    {
+      "name": "Giampiero Mastromei",
+      "birth_year": 1932,
+      "death_year": 2016,
+      "voice_type": "baritono",
+      "birthplace": "",
+      "wikidata_id": "Q121605115"
+    },
+    {
+      "name": "Ilva Ligabue",
+      "birth_year": 1932,
+      "death_year": 1998,
+      "voice_type": "soprano",
+      "birthplace": "Bagnolo in Piano",
+      "wikidata_id": "Q509327"
+    },
+    {
+      "name": "Stefania Malagù",
+      "birth_year": 1932,
+      "death_year": 1989,
+      "voice_type": "alto, mezzosoprano, contralto",
+      "birthplace": "Milano",
+      "wikidata_id": "Q60332688"
+    },
+    {
+      "name": "Tito Del Bianco",
+      "birth_year": 1932,
+      "death_year": 2020,
+      "voice_type": "tenore",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q3991864"
+    },
+    {
+      "name": "Wladimiro Ganzarolli",
+      "birth_year": 1932,
+      "death_year": 2010,
+      "voice_type": "basso-baritono",
+      "birthplace": "Piacenza d'Adige",
+      "wikidata_id": "Q8028908"
+    },
+    {
+      "name": "Anna Di Stasio",
+      "birth_year": 1933,
+      "death_year": 2011,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q28542226"
+    },
+    {
+      "name": "Cecilia Fusco",
+      "birth_year": 1933,
+      "death_year": 2020,
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3664107"
+    },
+    {
+      "name": "Eugenia Ratti",
+      "birth_year": 1933,
+      "death_year": 2020,
+      "voice_type": "soprano",
+      "birthplace": "Genova",
+      "wikidata_id": "Q3734269"
+    },
+    {
+      "name": "Gino Taddei",
+      "birth_year": 1933,
+      "death_year": 2017,
+      "voice_type": "tenore",
+      "birthplace": "Cogoleto",
+      "wikidata_id": "Q3764740"
+    },
+    {
+      "name": "Luisella Ciaffi",
+      "birth_year": 1933,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Torino",
+      "wikidata_id": "Q16574446"
+    },
+    {
+      "name": "Mario Mattiotti",
+      "birth_year": 1933,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Genova",
+      "wikidata_id": "Q61477657"
+    },
+    {
+      "name": "Nicoletta Panni",
+      "birth_year": 1933,
+      "death_year": 2017,
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q11938744"
+    },
+    {
+      "name": "Anita Caminada",
+      "birth_year": 1934,
+      "death_year": 2014,
+      "voice_type": "mezzosoprano",
+      "birthplace": "",
+      "wikidata_id": "Q61474094"
+    },
+    {
+      "name": "Franco Tagliavini",
+      "birth_year": 1934,
+      "death_year": 2010,
+      "voice_type": "tenore",
+      "birthplace": "Novellara",
+      "wikidata_id": "Q28497928"
+    },
+    {
+      "name": "Luciano Saldari",
+      "birth_year": 1934,
+      "death_year": 1996,
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q133747687"
+    },
+    {
+      "name": "Marcella de Osma",
+      "birth_year": 1934,
+      "death_year": 2026,
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q133888138"
+    },
+    {
+      "name": "Mariella Adani",
+      "birth_year": 1934,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Palanzano",
+      "wikidata_id": "Q3847902"
+    },
+    {
+      "name": "Orianna Santunione",
+      "birth_year": 1934,
+      "death_year": 2023,
+      "voice_type": "soprano",
+      "birthplace": "Sassuolo",
+      "wikidata_id": "Q16584372"
+    },
+    {
+      "name": "Ottavio Garaventa",
+      "birth_year": 1934,
+      "death_year": 2014,
+      "voice_type": "tenore",
+      "birthplace": "Genova",
+      "wikidata_id": "Q3887220"
+    },
+    {
+      "name": "Raffaele Cardone",
+      "birth_year": 1934,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Bari",
+      "wikidata_id": "Q21598091"
+    },
+    {
+      "name": "Rajna Kabaivanska",
+      "birth_year": 1934,
+      "death_year": "",
+      "voice_type": "soprano lirico-drammatico, soprano",
+      "birthplace": "Burgas",
+      "wikidata_id": "Q265139"
+    },
+    {
+      "name": "Renata Scotto",
+      "birth_year": 1934,
+      "death_year": 2023,
+      "voice_type": "soprano",
+      "birthplace": "Savona",
+      "wikidata_id": "Q240890"
+    },
+    {
+      "name": "Renato Francesconi",
+      "birth_year": 1934,
+      "death_year": 2023,
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q118583495"
+    },
+    {
+      "name": "Salvatore Gioia",
+      "birth_year": 1934,
+      "death_year": 1999,
+      "voice_type": "tenore",
+      "birthplace": "Villarosa",
+      "wikidata_id": "Q17284980"
+    },
+    {
+      "name": "Carlo Torriani",
+      "birth_year": 1935,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Milano",
+      "wikidata_id": "Q28869753"
+    },
+    {
+      "name": "Fiorenza Cossotto",
+      "birth_year": 1935,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Crescentino",
+      "wikidata_id": "Q238727"
+    },
+    {
+      "name": "Franca Fabbri",
+      "birth_year": 1935,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q102288683"
+    },
+    {
+      "name": "Gianna Galli",
+      "birth_year": 1935,
+      "death_year": 2010,
+      "voice_type": "soprano",
+      "birthplace": "Modena",
+      "wikidata_id": "Q5558177"
+    },
+    {
+      "name": "Irma Capece Minutolo",
+      "birth_year": 1935,
+      "death_year": 2023,
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q771092"
+    },
+    {
+      "name": "Margherita Rinaldi",
+      "birth_year": 1935,
+      "death_year": 2023,
+      "voice_type": "soprano",
+      "birthplace": "Torino",
+      "wikidata_id": "Q3290601"
+    },
+    {
+      "name": "Milena Di Giuseppantonio",
+      "birth_year": 1935,
+      "death_year": 2007,
+      "voice_type": "",
+      "birthplace": "Teramo",
+      "wikidata_id": "Q18811931"
+    },
+    {
+      "name": "Mirella Freni",
+      "birth_year": 1935,
+      "death_year": 2020,
+      "voice_type": "soprano",
+      "birthplace": "Modena",
+      "wikidata_id": "Q231600"
+    },
+    {
+      "name": "Ugo Benelli",
+      "birth_year": 1935,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Genova",
+      "wikidata_id": "Q4002749"
+    },
+    {
+      "name": "Anna Maria Alberghetti",
+      "birth_year": 1936,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Pesaro",
+      "wikidata_id": "Q4767285"
+    },
+    {
+      "name": "Mirella Parutto",
+      "birth_year": 1936,
+      "death_year": 2025,
+      "voice_type": "soprano",
+      "birthplace": "Pordenone",
+      "wikidata_id": "Q3858823"
+    },
+    {
+      "name": "Renato Bruson",
+      "birth_year": 1936,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Granze",
+      "wikidata_id": "Q942833"
+    },
+    {
+      "name": "Ada Zapperi Zucker",
+      "birth_year": 1937,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Catania",
+      "wikidata_id": "Q61351467"
+    },
+    {
+      "name": "Carlo Bini",
+      "birth_year": 1937,
+      "death_year": 2021,
+      "voice_type": "tenore",
+      "birthplace": "Santa Maria Capua Vetere",
+      "wikidata_id": "Q95339689"
+    },
+    {
+      "name": "Carlo Zardo",
+      "birth_year": 1937,
+      "death_year": 2017,
+      "voice_type": "basso",
+      "birthplace": "Mussolente",
+      "wikidata_id": "Q3659972"
+    },
+    {
+      "name": "Franco Bonisolli",
+      "birth_year": 1937,
+      "death_year": 2003,
+      "voice_type": "tenore",
+      "birthplace": "Rovereto",
+      "wikidata_id": "Q1386260"
+    },
+    {
+      "name": "Lando Bartolini",
+      "birth_year": 1937,
+      "death_year": 2024,
+      "voice_type": "tenore",
+      "birthplace": "Casale",
+      "wikidata_id": "Q3826767"
+    },
+    {
+      "name": "Oslavio Di Credico",
+      "birth_year": 1937,
+      "death_year": 2006,
+      "voice_type": "tenore",
+      "birthplace": "Pescara",
+      "wikidata_id": "Q3886559"
+    },
+    {
+      "name": "Rita Orlandi Malaspina",
+      "birth_year": 1937,
+      "death_year": 2017,
+      "voice_type": "soprano",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q938627"
+    },
+    {
+      "name": "Adriana Maliponte",
+      "birth_year": 1938,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Brescia",
+      "wikidata_id": "Q2579580"
+    },
+    {
+      "name": "Bruno Bulgarelli",
+      "birth_year": 1938,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Modena",
+      "wikidata_id": "Q26234627"
+    },
+    {
+      "name": "Celestina Casapietra",
+      "birth_year": 1938,
+      "death_year": 2024,
+      "voice_type": "soprano",
+      "birthplace": "Genova",
+      "wikidata_id": "Q928139"
+    },
+    {
+      "name": "Enzo Dara",
+      "birth_year": 1938,
+      "death_year": 2017,
+      "voice_type": "basso",
+      "birthplace": "Mantova",
+      "wikidata_id": "Q593981"
+    },
+    {
+      "name": "Ernesto Veronelli",
+      "birth_year": 1938,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Lainate",
+      "wikidata_id": "Q16735581"
+    },
+    {
+      "name": "Franca Mattiucci",
+      "birth_year": 1938,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3749308"
+    },
+    {
+      "name": "Gianfranco Cecchele",
+      "birth_year": 1938,
+      "death_year": 2018,
+      "voice_type": "tenore",
+      "birthplace": "Galliera Veneta",
+      "wikidata_id": "Q3763046"
+    },
+    {
+      "name": "Giorgio Lamberti",
+      "birth_year": 1938,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Adria",
+      "wikidata_id": "Q1525476"
+    },
+    {
+      "name": "Ivan Sancin",
+      "birth_year": 1938,
+      "death_year": 2021,
+      "voice_type": "basso",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q12791643"
+    },
+    {
+      "name": "Lorenzo Saccomani",
+      "birth_year": 1938,
+      "death_year": 2023,
+      "voice_type": "baritono",
+      "birthplace": "Milano",
+      "wikidata_id": "Q28872539"
+    },
+    {
+      "name": "Alba Gonzales",
+      "birth_year": 1939,
+      "death_year": 2024,
+      "voice_type": "",
+      "birthplace": "Roma",
+      "wikidata_id": "Q99620333"
+    },
+    {
+      "name": "Bruna Baglioni",
+      "birth_year": 1939,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Frascati",
+      "wikidata_id": "Q3645551"
+    },
+    {
+      "name": "Giorgio Merighi",
+      "birth_year": 1939,
+      "death_year": 2020,
+      "voice_type": "tenore",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q1525504"
+    },
+    {
+      "name": "Giorgio Zancanaro",
+      "birth_year": 1939,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Verona",
+      "wikidata_id": "Q1628983"
+    },
+    {
+      "name": "Giuliano Bernardi",
+      "birth_year": 1939,
+      "death_year": 1977,
+      "voice_type": "tenore, baritono",
+      "birthplace": "Ravenna",
+      "wikidata_id": "Q935253"
+    },
+    {
+      "name": "Maria Casula",
+      "birth_year": 1939,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q3847181"
+    },
+    {
+      "name": "Maria Chiara",
+      "birth_year": 1939,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Piavon",
+      "wikidata_id": "Q448178"
+    },
+    {
+      "name": "Maria Pellegrini",
+      "birth_year": 1939,
+      "death_year": 2025,
+      "voice_type": "soprano",
+      "birthplace": "Pretoro",
+      "wikidata_id": "Q20006875"
+    },
+    {
+      "name": "Milva",
+      "birth_year": 1939,
+      "death_year": 2021,
+      "voice_type": "contralto",
+      "birthplace": "Goro",
+      "wikidata_id": "Q241835"
+    },
+    {
+      "name": "Silvano Carroli",
+      "birth_year": 1939,
+      "death_year": 2020,
+      "voice_type": "baritono",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q3960627"
+    },
+    {
+      "name": "Veriano Luchetti",
+      "birth_year": 1939,
+      "death_year": 2012,
+      "voice_type": "tenore",
+      "birthplace": "Tuscania",
+      "wikidata_id": "Q239347"
+    },
+    {
+      "name": "Benito Di Bella",
+      "birth_year": 1940,
+      "death_year": 2008,
+      "voice_type": "baritono",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q20035926"
+    },
+    {
+      "name": "Giuseppe Giacomini",
+      "birth_year": 1940,
+      "death_year": 2021,
+      "voice_type": "",
+      "birthplace": "Italia",
+      "wikidata_id": "Q5565423"
+    },
+    {
+      "name": "José Todaro",
+      "birth_year": 1940,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Tripoli",
+      "wikidata_id": "Q3186573"
+    },
+    {
+      "name": "Alide Maria Salvetta",
+      "birth_year": 1941,
+      "death_year": 1991,
+      "voice_type": "soprano",
+      "birthplace": "Sarche",
+      "wikidata_id": "Q3611740"
+    },
+    {
+      "name": "Eleonora Jankovič",
+      "birth_year": 1941,
+      "death_year": 2019,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q12788310"
+    },
+    {
+      "name": "Ernesto Gavazzi",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Seregno",
+      "wikidata_id": "Q11858479"
+    },
+    {
+      "name": "Mara Zampieri",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Padova",
+      "wikidata_id": "Q274807"
+    },
+    {
+      "name": "Maurizio Frusoni",
+      "birth_year": 1941,
+      "death_year": 2000,
+      "voice_type": "tenore",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q3852600"
+    },
+    {
+      "name": "Nicola Martinucci",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Taranto",
+      "wikidata_id": "Q3818652"
+    },
+    {
+      "name": "Ruggero Raimondi",
+      "birth_year": 1941,
+      "death_year": "",
+      "voice_type": "basso-baritono",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q950894"
+    },
+    {
+      "name": "Alfredo Zanazzo",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Imperia",
+      "wikidata_id": "Q114498107"
+    },
+    {
+      "name": "Carmen Lavani",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Privas",
+      "wikidata_id": "Q16658022"
+    },
+    {
+      "name": "Giuseppe Vendittelli",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "San Vittore del Lazio",
+      "wikidata_id": "Q3771603"
+    },
+    {
+      "name": "Leo Nucci",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Castiglione dei Pepoli",
+      "wikidata_id": "Q533103"
+    },
+    {
+      "name": "Luigi Roni",
+      "birth_year": 1942,
+      "death_year": 2020,
+      "voice_type": "basso",
+      "birthplace": "Vergemoli",
+      "wikidata_id": "Q61481724"
+    },
+    {
+      "name": "Nella Anfuso",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Alia",
+      "wikidata_id": "Q3337909"
+    },
+    {
+      "name": "Nunzio Todisco",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Torre del Greco",
+      "wikidata_id": "Q16583194"
+    },
+    {
+      "name": "Silvia Baleani",
+      "birth_year": 1942,
+      "death_year": 2022,
+      "voice_type": "soprano",
+      "birthplace": "Montevideo",
+      "wikidata_id": "Q122976350"
+    },
+    {
+      "name": "Vittorio Terranova",
+      "birth_year": 1942,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Licata",
+      "wikidata_id": "Q2528913"
+    },
+    {
+      "name": "Angelo Gobbato",
+      "birth_year": 1943,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Milano",
+      "wikidata_id": "Q113815354"
+    },
+    {
+      "name": "Claudio Desderi",
+      "birth_year": 1943,
+      "death_year": 2018,
+      "voice_type": "baritono",
+      "birthplace": "Alessandria",
+      "wikidata_id": "Q9193178"
+    },
+    {
+      "name": "Giuliano Ciannella",
+      "birth_year": 1943,
+      "death_year": 2008,
+      "voice_type": "tenore",
+      "birthplace": "Campi Salentina",
+      "wikidata_id": "Q3769365"
+    },
+    {
+      "name": "Lynne Strow Piccolo",
+      "birth_year": 1943,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Waterbury",
+      "wikidata_id": "Q107987234"
+    },
+    {
+      "name": "Salvatore Fisichella",
+      "birth_year": 1943,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Catania",
+      "wikidata_id": "Q6519941"
+    },
+    {
+      "name": "Cecilia Valdenassi",
+      "birth_year": 1945,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Padova",
+      "wikidata_id": "Q16538703"
+    },
+    {
+      "name": "Giovanna Casolla",
+      "birth_year": 1945,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q1661942"
+    },
+    {
+      "name": "Alida Ferrarini",
+      "birth_year": 1946,
+      "death_year": 2013,
+      "voice_type": "soprano",
+      "birthplace": "Villafranca di Verona",
+      "wikidata_id": "Q16525523"
+    },
+    {
+      "name": "Elena Mauti Nunziata",
+      "birth_year": 1946,
+      "death_year": 2024,
+      "voice_type": "soprano",
+      "birthplace": "Palma Campania",
+      "wikidata_id": "Q5359071"
+    },
+    {
+      "name": "Katia Ricciarelli",
+      "birth_year": 1946,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Rovigo",
+      "wikidata_id": "Q242538"
+    },
+    {
+      "name": "Lucia Valentini Terrani",
+      "birth_year": 1946,
+      "death_year": 1998,
+      "voice_type": "mezzosoprano, contralto",
+      "birthplace": "Padova",
+      "wikidata_id": "Q458891"
+    },
+    {
+      "name": "Luciana Serra",
+      "birth_year": 1946,
+      "death_year": "",
+      "voice_type": "soprano di coloratura",
+      "birthplace": "Genova",
+      "wikidata_id": "Q469473"
+    },
+    {
+      "name": "Antonio Carangelo",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q4776498"
+    },
+    {
+      "name": "Antonio Savastano",
+      "birth_year": 1948,
+      "death_year": 1991,
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3620162"
+    },
+    {
+      "name": "Dano Raffanti",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Lucca",
+      "wikidata_id": "Q5220978"
+    },
+    {
+      "name": "Francesco Ellero d'Artegna",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Ravascletto",
+      "wikidata_id": "Q52822114"
+    },
+    {
+      "name": "Giorgio Gatti",
+      "birth_year": 1948,
+      "death_year": 2021,
+      "voice_type": "baritono",
+      "birthplace": "Poggio a Caiano",
+      "wikidata_id": "Q16559534"
+    },
+    {
+      "name": "Joe Fallisi",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q16567357"
+    },
+    {
+      "name": "Josella Ligi",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Imperia",
+      "wikidata_id": "Q95205455"
+    },
+    {
+      "name": "Mariella Devia",
+      "birth_year": 1948,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Chiusavecchia",
+      "wikidata_id": "Q957000"
+    },
+    {
+      "name": "Aldo Bertolo",
+      "birth_year": 1949,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q112418352"
+    },
+    {
+      "name": "Dino Di Domenico",
+      "birth_year": 1949,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Magliano de' Marsi",
+      "wikidata_id": "Q3707907"
+    },
+    {
+      "name": "Ferruccio Furlanetto",
+      "birth_year": 1949,
+      "death_year": "",
+      "voice_type": "basso-baritono",
+      "birthplace": "Sacile",
+      "wikidata_id": "Q695741"
+    },
+    {
+      "name": "Filiberto Ricciardi",
+      "birth_year": 1949,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Messina",
+      "wikidata_id": "Q3744987"
+    },
+    {
+      "name": "Maria Trabucco",
+      "birth_year": 1949,
+      "death_year": 2025,
+      "voice_type": "mezzosoprano",
+      "birthplace": "Leivi",
+      "wikidata_id": "Q16469118"
+    },
+    {
+      "name": "Nazzareno Antinori",
+      "birth_year": 1950,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Anzio",
+      "wikidata_id": "Q28497875"
+    },
+    {
+      "name": "Simone Alaimo",
+      "birth_year": 1950,
+      "death_year": "",
+      "voice_type": "basso-baritono, basso",
+      "birthplace": "Villabate",
+      "wikidata_id": "Q930308"
+    },
+    {
+      "name": "Alessandro Corbelli",
+      "birth_year": 1952,
+      "death_year": "",
+      "voice_type": "basso-baritono",
+      "birthplace": "Torino",
+      "wikidata_id": "Q3609943"
+    },
+    {
+      "name": "Pietro Ballo",
+      "birth_year": 1952,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q3903675"
+    },
+    {
+      "name": "Adelina Scarabelli",
+      "birth_year": 1953,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Milano",
+      "wikidata_id": "Q111506597"
+    },
+    {
+      "name": "Chu Tai-li",
+      "birth_year": 1953,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Taipei",
+      "wikidata_id": "Q118369166"
+    },
+    {
+      "name": "Denia Mazzola Gavazzeni",
+      "birth_year": 1953,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Bottanuco",
+      "wikidata_id": "Q32252"
+    },
+    {
+      "name": "Bernadette Manca di Nissa",
+      "birth_year": 1954,
+      "death_year": "",
+      "voice_type": "contralto",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q3638656"
+    },
+    {
+      "name": "Giorgio Surian",
+      "birth_year": 1954,
+      "death_year": "",
+      "voice_type": "basso-baritono",
+      "birthplace": "Fiume",
+      "wikidata_id": "Q3765771"
+    },
+    {
+      "name": "Giuseppe De Matteis",
+      "birth_year": 1954,
+      "death_year": 2015,
+      "voice_type": "",
+      "birthplace": "Palmi",
+      "wikidata_id": "Q60829397"
+    },
+    {
+      "name": "Gloria Banditelli",
+      "birth_year": 1954,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Assisi",
+      "wikidata_id": "Q1767646"
+    },
+    {
+      "name": "Pino De Vittorio",
+      "birth_year": 1954,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Leporano",
+      "wikidata_id": "Q15041901"
+    },
+    {
+      "name": "Cristina Miatello",
+      "birth_year": 1955,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Padova",
+      "wikidata_id": "Q128792530"
+    },
+    {
+      "name": "Maurizia Barazzoni",
+      "birth_year": 1955,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Bibbiano",
+      "wikidata_id": "Q15429557"
+    },
+    {
+      "name": "Michele Petrusi",
+      "birth_year": 1955,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Parma",
+      "wikidata_id": "Q102279634"
+    },
+    {
+      "name": "Roberto Coviello",
+      "birth_year": 1955,
+      "death_year": 2024,
+      "voice_type": "baritono",
+      "birthplace": "Potenza",
+      "wikidata_id": "Q3938723"
+    },
+    {
+      "name": "Fabio Armiliato",
+      "birth_year": 1956,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Genova",
+      "wikidata_id": "Q1160837"
+    },
+    {
+      "name": "Bruno Beccaria",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q125929726"
+    },
+    {
+      "name": "Bruno Lazzaretti",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Sassuolo",
+      "wikidata_id": "Q16268470"
+    },
+    {
+      "name": "Daniela Dessì",
+      "birth_year": 1957,
+      "death_year": 2016,
+      "voice_type": "soprano",
+      "birthplace": "Genova",
+      "wikidata_id": "Q2713542"
+    },
+    {
+      "name": "Elisabetta Fiorillo",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Caserta",
+      "wikidata_id": "Q3723223"
+    },
+    {
+      "name": "Giuseppe Sabbatini",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q5565522"
+    },
+    {
+      "name": "Lucia Aliberti",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Messina",
+      "wikidata_id": "Q529693"
+    },
+    {
+      "name": "Marcello Lippi",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Genova",
+      "wikidata_id": "Q1310241"
+    },
+    {
+      "name": "Marco Beasley",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q1260173"
+    },
+    {
+      "name": "Natale de Carolis",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "basso-baritono, basso",
+      "birthplace": "Anagni",
+      "wikidata_id": "Q2914162"
+    },
+    {
+      "name": "Paolo Coni",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Perugia",
+      "wikidata_id": "Q3893912"
+    },
+    {
+      "name": "William Matteuzzi",
+      "birth_year": 1957,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q4020099"
+    },
+    {
+      "name": "Alessandra Ruffini",
+      "birth_year": 1958,
+      "death_year": "",
+      "voice_type": "soprano di coloratura",
+      "birthplace": "Milano",
+      "wikidata_id": "Q84171220"
+    },
+    {
+      "name": "Andrea Bocelli",
+      "birth_year": 1958,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "La Sterza",
+      "wikidata_id": "Q42402"
+    },
+    {
+      "name": "Bruno Praticò",
+      "birth_year": 1958,
+      "death_year": "",
+      "voice_type": "basso-baritono, basso",
+      "birthplace": "Aosta",
+      "wikidata_id": "Q3645897"
+    },
+    {
+      "name": "Maria Dragoni",
+      "birth_year": 1958,
+      "death_year": "",
+      "voice_type": "soprano drammatico d'agilità",
+      "birthplace": "Procida",
+      "wikidata_id": "Q607450"
+    },
+    {
+      "name": "Mario Malagnini",
+      "birth_year": 1958,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Salò",
+      "wikidata_id": "Q3848753"
+    },
+    {
+      "name": "Roberto Scandiuzzi",
+      "birth_year": 1958,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Treviso",
+      "wikidata_id": "Q6110009"
+    },
+    {
+      "name": "Susanna Rigacci",
+      "birth_year": 1958,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Stoccolma",
+      "wikidata_id": "Q3978267"
+    },
+    {
+      "name": "Vincenzo La Scola",
+      "birth_year": 1958,
+      "death_year": 2011,
+      "voice_type": "tenore",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q2526921"
+    },
+    {
+      "name": "Carlo Bosi",
+      "birth_year": 1959,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Livorno",
+      "wikidata_id": "Q16536854"
+    },
+    {
+      "name": "Lucio Gallo",
+      "birth_year": 1959,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Taranto",
+      "wikidata_id": "Q3838868"
+    },
+    {
+      "name": "Paolo Gavanelli",
+      "birth_year": 1959,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Monselice",
+      "wikidata_id": "Q27735452"
+    },
+    {
+      "name": "Tiziana Fabbricini",
+      "birth_year": 1959,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Asti",
+      "wikidata_id": "Q3991977"
+    },
+    {
+      "name": "Caterina Novak",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3663521"
+    },
+    {
+      "name": "Cecilia Gasdia",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Verona",
+      "wikidata_id": "Q462393"
+    },
+    {
+      "name": "Chiara Taigi",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q118370443"
+    },
+    {
+      "name": "Giacomo Prestia",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q2333036"
+    },
+    {
+      "name": "Giusy Devinu",
+      "birth_year": 1960,
+      "death_year": 2007,
+      "voice_type": "soprano",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q3771775"
+    },
+    {
+      "name": "Luca Canonici",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Montevarchi",
+      "wikidata_id": "Q3264964"
+    },
+    {
+      "name": "Rachele Stanisci",
+      "birth_year": 1960,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Brindisi",
+      "wikidata_id": "Q52619704"
+    },
+    {
+      "name": "Alessandro Carmignani",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "contralto",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3609901"
+    },
+    {
+      "name": "Amelia Felle",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Bari",
+      "wikidata_id": "Q29576993"
+    },
+    {
+      "name": "Anna Caterina Antonacci",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "Soprano Falcon",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q961443"
+    },
+    {
+      "name": "Nuccia Focile",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Militello in Val di Catania",
+      "wikidata_id": "Q1995494"
+    },
+    {
+      "name": "Roberto Saccà",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Germania",
+      "wikidata_id": "Q1710554"
+    },
+    {
+      "name": "Rustam Duloev",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Külob",
+      "wikidata_id": "Q3942932"
+    },
+    {
+      "name": "Sara Mingardo",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "contralto",
+      "birthplace": "Mestre",
+      "wikidata_id": "Q441445"
+    },
+    {
+      "name": "Valeria Esposito",
+      "birth_year": 1961,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q16194049"
+    },
+    {
+      "name": "Francesco Anile",
+      "birth_year": 1962,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Polistena",
+      "wikidata_id": "Q3080897"
+    },
+    {
+      "name": "Marco Berti",
+      "birth_year": 1962,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Como",
+      "wikidata_id": "Q3845945"
+    },
+    {
+      "name": "Marco Lazzara",
+      "birth_year": 1962,
+      "death_year": "",
+      "voice_type": "contraltista",
+      "birthplace": "Livorno",
+      "wikidata_id": "Q3290108"
+    },
+    {
+      "name": "Nicoletta Zanini",
+      "birth_year": 1962,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Cervia",
+      "wikidata_id": "Q3876495"
+    },
+    {
+      "name": "Alberto Mastromarino",
+      "birth_year": 1963,
+      "death_year": 2025,
+      "voice_type": "baritono",
+      "birthplace": "Rosignano Marittimo",
+      "wikidata_id": "Q134350937"
+    },
+    {
+      "name": "Alessandro Safina",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Siena",
+      "wikidata_id": "Q621389"
+    },
+    {
+      "name": "Angelo Veccia",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Roma",
+      "wikidata_id": "Q27963598"
+    },
+    {
+      "name": "Francesca Pedaci",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Salve",
+      "wikidata_id": "Q52613396"
+    },
+    {
+      "name": "Marcello Giordani",
+      "birth_year": 1963,
+      "death_year": 2019,
+      "voice_type": "tenore",
+      "birthplace": "Augusta",
+      "wikidata_id": "Q1439672"
+    },
+    {
+      "name": "Monica Bacelli",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Chieti",
+      "wikidata_id": "Q14530172"
+    },
+    {
+      "name": "Roberto Alagna",
+      "birth_year": 1963,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Clichy-sous-Bois",
+      "wikidata_id": "Q267617"
+    },
+    {
+      "name": "Alfonso Antoniozzi",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Viterbo",
+      "wikidata_id": "Q61472264"
+    },
+    {
+      "name": "Carlo Colombara",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q3659205"
+    },
+    {
+      "name": "Carlo Lepore",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3659521"
+    },
+    {
+      "name": "Daniela Lojarro",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Rivoli",
+      "wikidata_id": "Q105441722"
+    },
+    {
+      "name": "Fabio Casadei Turroni",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Forlì",
+      "wikidata_id": "Q2366241"
+    },
+    {
+      "name": "Fiamma Izzo",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3744337"
+    },
+    {
+      "name": "Gianluca Floris",
+      "birth_year": 1964,
+      "death_year": 2022,
+      "voice_type": "tenore",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q535122"
+    },
+    {
+      "name": "Giovanni Meoni",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Genzano di Roma",
+      "wikidata_id": "Q3767731"
+    },
+    {
+      "name": "Pietro Spagnoli",
+      "birth_year": 1964,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3904276"
+    },
+    {
+      "name": "Antonio Abete",
+      "birth_year": 1965,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Torino",
+      "wikidata_id": "Q43776537"
+    },
+    {
+      "name": "Hans Peter Kammerer",
+      "birth_year": 1965,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Brunico",
+      "wikidata_id": "Q21866991"
+    },
+    {
+      "name": "Michele Pertusi",
+      "birth_year": 1965,
+      "death_year": "",
+      "voice_type": "basso-baritono, basso",
+      "birthplace": "Parma",
+      "wikidata_id": "Q3311309"
+    },
+    {
+      "name": "Cecilia Bartoli",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q18828"
+    },
+    {
+      "name": "Davide Livermore",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Torino",
+      "wikidata_id": "Q59549886"
+    },
+    {
+      "name": "Elisabetta Scano",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Cagliari",
+      "wikidata_id": "Q41733464"
+    },
+    {
+      "name": "Fiorenza Cedolins",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Vito d'Asio",
+      "wikidata_id": "Q2052246"
+    },
+    {
+      "name": "Roberta Invernizzi",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q1163510"
+    },
+    {
+      "name": "Sonia Ganassi",
+      "birth_year": 1966,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Reggio Emilia",
+      "wikidata_id": "Q3964768"
+    },
+    {
+      "name": "Alessandro Fantini",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3610001"
+    },
+    {
+      "name": "Barbara Frittoli",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q448972"
+    },
+    {
+      "name": "Eleonora Contucci",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q116453977"
+    },
+    {
+      "name": "Eva Mei",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Fabriano",
+      "wikidata_id": "Q531887"
+    },
+    {
+      "name": "Francesca Provvisionato",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Modena",
+      "wikidata_id": "Q19828886"
+    },
+    {
+      "name": "Laura Brioli",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Rimini",
+      "wikidata_id": "Q1437324"
+    },
+    {
+      "name": "Laura Polverelli",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Siena",
+      "wikidata_id": "Q24852227"
+    },
+    {
+      "name": "Paola Cigna",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q118384780"
+    },
+    {
+      "name": "Patrizia Cigna",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Volterra",
+      "wikidata_id": "Q118383261"
+    },
+    {
+      "name": "Patrizia Ciofi",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "soprano di coloratura",
+      "birthplace": "Casole d'Elsa",
+      "wikidata_id": "Q2633541"
+    },
+    {
+      "name": "Stefania Bonfadelli",
+      "birth_year": 1967,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Valeggio sul Mincio",
+      "wikidata_id": "Q1824278"
+    },
+    {
+      "name": "Anja Kampe",
+      "birth_year": 1968,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Zella-Mehlis",
+      "wikidata_id": "Q551151"
+    },
+    {
+      "name": "Antonello Palombi",
+      "birth_year": 1968,
+      "death_year": 2026,
+      "voice_type": "tenore",
+      "birthplace": "Spoleto",
+      "wikidata_id": "Q3618973"
+    },
+    {
+      "name": "Lorenzo Regazzo",
+      "birth_year": 1968,
+      "death_year": "",
+      "voice_type": "basso-baritono, basso",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q4391899"
+    },
+    {
+      "name": "Sabina Walther",
+      "birth_year": 1968,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Roma",
+      "wikidata_id": "Q2209553"
+    },
+    {
+      "name": "Salvatore Licitra",
+      "birth_year": 1968,
+      "death_year": 2011,
+      "voice_type": "tenore",
+      "birthplace": "Berna",
+      "wikidata_id": "Q559588"
+    },
+    {
+      "name": "Sergio Foresti",
+      "birth_year": 1968,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Modena",
+      "wikidata_id": "Q52888952"
+    },
+    {
+      "name": "Daniela Barcellona",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "mezzosoprano lirico, contralto",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q5798802"
+    },
+    {
+      "name": "Donata D'Annunzio Lombardi",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Avezzano",
+      "wikidata_id": "Q23010337"
+    },
+    {
+      "name": "Franco Vassallo",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3751655"
+    },
+    {
+      "name": "Ildebrando D'Arcangelo",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "basso-baritono, baritono, basso",
+      "birthplace": "Pescara",
+      "wikidata_id": "Q143236"
+    },
+    {
+      "name": "Mario Bassani",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "contraltista",
+      "birthplace": "Marcellina",
+      "wikidata_id": "Q60439571"
+    },
+    {
+      "name": "Paola Sanguinetti",
+      "birth_year": 1969,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Parma",
+      "wikidata_id": "Q106964372"
+    },
+    {
+      "name": "Alisa Zinovjeva",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Aizkraukle",
+      "wikidata_id": "Q61483009"
+    },
+    {
+      "name": "Ambrogio Maestri",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Pavia",
+      "wikidata_id": "Q980635"
+    },
+    {
+      "name": "Fabio Sartori",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Treviso",
+      "wikidata_id": "Q59553520"
+    },
+    {
+      "name": "Gianluca Terranova",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q3763304"
+    },
+    {
+      "name": "Maria Grazia Schiavo",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3847324"
+    },
+    {
+      "name": "Marina Comparato",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Perugia",
+      "wikidata_id": "Q3848017"
+    },
+    {
+      "name": "Silvia Dalla Benetta",
+      "birth_year": 1970,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Vicenza",
+      "wikidata_id": "Q3960761"
+    },
+    {
+      "name": "Alessandro Codeluppi",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q112597298"
+    },
+    {
+      "name": "Amarilli Nizza",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3613654"
+    },
+    {
+      "name": "Angelo Manzotti",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "contraltista",
+      "birthplace": "Marmirolo",
+      "wikidata_id": "Q4762911"
+    },
+    {
+      "name": "Daniela Pini",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Lugo",
+      "wikidata_id": "Q52636522"
+    },
+    {
+      "name": "Massimo Giordano",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Pompei",
+      "wikidata_id": "Q8441859"
+    },
+    {
+      "name": "Monika Gonzalez",
+      "birth_year": 1971,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Milano",
+      "wikidata_id": "Q6900183"
+    },
+    {
+      "name": "Edith Haller",
+      "birth_year": 1972,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Merano",
+      "wikidata_id": "Q1285004"
+    },
+    {
+      "name": "Gabriella Sborgi",
+      "birth_year": 1972,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Segrate",
+      "wikidata_id": "Q118385416"
+    },
+    {
+      "name": "Momo",
+      "birth_year": 1972,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "L'Aquila",
+      "wikidata_id": "Q3860350"
+    },
+    {
+      "name": "Paolo Bordogna",
+      "birth_year": 1972,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Melzo",
+      "wikidata_id": "Q27835106"
+    },
+    {
+      "name": "Serena Daolio",
+      "birth_year": 1972,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q275923"
+    },
+    {
+      "name": "Carmela Remigio",
+      "birth_year": 1973,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Pescara",
+      "wikidata_id": "Q744977"
+    },
+    {
+      "name": "Gabriella Colecchia",
+      "birth_year": 1973,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q118396226"
+    },
+    {
+      "name": "Luigi Pagliarini",
+      "birth_year": 1973,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "",
+      "wikidata_id": "Q117398894"
+    },
+    {
+      "name": "Maria Luigia Borsi",
+      "birth_year": 1973,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Sora",
+      "wikidata_id": "Q16727593"
+    },
+    {
+      "name": "Serena Farnocchia",
+      "birth_year": 1973,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Pietrasanta",
+      "wikidata_id": "Q52556301"
+    },
+    {
+      "name": "Simone Alberghini",
+      "birth_year": 1973,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q39196450"
+    },
+    {
+      "name": "Stefano Secco",
+      "birth_year": 1973,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Milano",
+      "wikidata_id": "Q3497991"
+    },
+    {
+      "name": "Claudio Sgura",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Brindisi",
+      "wikidata_id": "Q29273968"
+    },
+    {
+      "name": "Corrado Margutti",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Torino",
+      "wikidata_id": "Q3694266"
+    },
+    {
+      "name": "Cristiano Cremonini",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Bologna",
+      "wikidata_id": "Q50359698"
+    },
+    {
+      "name": "Filippa Giordano",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q446139"
+    },
+    {
+      "name": "Giuseppe Filianoti",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Reggio Calabria",
+      "wikidata_id": "Q4892048"
+    },
+    {
+      "name": "Marina de Liso",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Rovigo",
+      "wikidata_id": "Q11769966"
+    },
+    {
+      "name": "Rudy Giovannini",
+      "birth_year": 1974,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Bolzano",
+      "wikidata_id": "Q2174546"
+    },
+    {
+      "name": "Adriana Damato",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Conversano",
+      "wikidata_id": "Q14527109"
+    },
+    {
+      "name": "Alfredo Nigro",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Manduria",
+      "wikidata_id": "Q3569637"
+    },
+    {
+      "name": "Anna Pirozzi",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q118370153"
+    },
+    {
+      "name": "Carmen Giannattasio",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Avellino",
+      "wikidata_id": "Q434277"
+    },
+    {
+      "name": "Luca Pisaroni",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "basso-baritono",
+      "birthplace": "Ciudad Bolívar",
+      "wikidata_id": "Q3264997"
+    },
+    {
+      "name": "Luca Salsi",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "San Secondo Parmense",
+      "wikidata_id": "Q24033593"
+    },
+    {
+      "name": "Luigi De Donato",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Cosenza",
+      "wikidata_id": "Q15916155"
+    },
+    {
+      "name": "Sonia Prina",
+      "birth_year": 1975,
+      "death_year": "",
+      "voice_type": "contralto",
+      "birthplace": "Magenta",
+      "wikidata_id": "Q1749547"
+    },
+    {
+      "name": "Giovanni Battista Parodi",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Genova",
+      "wikidata_id": "Q3107085"
+    },
+    {
+      "name": "Paola Gardina",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Rovigo",
+      "wikidata_id": "Q52556443"
+    },
+    {
+      "name": "Roberto Tagliavini",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Parma",
+      "wikidata_id": "Q15842764"
+    },
+    {
+      "name": "Samuele Simoncini",
+      "birth_year": 1976,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Siena",
+      "wikidata_id": "Q32859725"
+    },
+    {
+      "name": "Cinzia Forte",
+      "birth_year": 1977,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q3677341"
+    },
+    {
+      "name": "Desirée Rancatore",
+      "birth_year": 1977,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q45549"
+    },
+    {
+      "name": "Gabriele Viviani",
+      "birth_year": 1977,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Lucca",
+      "wikidata_id": "Q53094537"
+    },
+    {
+      "name": "Giorgio Berrugi",
+      "birth_year": 1977,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Pisa",
+      "wikidata_id": "Q3765285"
+    },
+    {
+      "name": "Vittorio Grigolo",
+      "birth_year": 1977,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Arezzo",
+      "wikidata_id": "Q715316"
+    },
+    {
+      "name": "Francesco Demuro",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Porto Torres",
+      "wikidata_id": "Q5479338"
+    },
+    {
+      "name": "Luciano Lamonarca",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Milano",
+      "wikidata_id": "Q17198275"
+    },
+    {
+      "name": "Maria Agresta",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Vallo della Lucania",
+      "wikidata_id": "Q16977426"
+    },
+    {
+      "name": "Massimo Cavalletti",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Lucca",
+      "wikidata_id": "Q16576941"
+    },
+    {
+      "name": "Nicola Alaimo",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "basso-baritono",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q53094817"
+    },
+    {
+      "name": "Patrizio Buanne",
+      "birth_year": 1978,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Napoli",
+      "wikidata_id": "Q94134"
+    },
+    {
+      "name": "Enea Scala",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Ragusa",
+      "wikidata_id": "Q52835622"
+    },
+    {
+      "name": "Gabriele Nani",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Bergamo",
+      "wikidata_id": "Q3094078"
+    },
+    {
+      "name": "Giulio Alvise Caselli",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Ferrara",
+      "wikidata_id": "Q18412023"
+    },
+    {
+      "name": "Giulio Mastrototaro",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Riva del Garda",
+      "wikidata_id": "Q24263776"
+    },
+    {
+      "name": "Laura Giordano",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q16298314"
+    },
+    {
+      "name": "Marcello Nardis",
+      "birth_year": 1979,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Roma",
+      "wikidata_id": "Q17262175"
+    },
+    {
+      "name": "Anna Azerli",
+      "birth_year": 1980,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Wellington",
+      "wikidata_id": "Q17195451"
+    },
+    {
+      "name": "Annalisa Stroppa",
+      "birth_year": 1980,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Brescia",
+      "wikidata_id": "Q79335635"
+    },
+    {
+      "name": "Costantino Finucci",
+      "birth_year": 1980,
+      "death_year": "",
+      "voice_type": "basso-baritono",
+      "birthplace": "",
+      "wikidata_id": "Q141714916"
+    },
+    {
+      "name": "Francesco Meli",
+      "birth_year": 1980,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Genova",
+      "wikidata_id": "Q3750279"
+    },
+    {
+      "name": "Gioconda Vessichelli",
+      "birth_year": 1980,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q16221235"
+    },
+    {
+      "name": "Andrea Carè",
+      "birth_year": 1981,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Torino",
+      "wikidata_id": "Q52497931"
+    },
+    {
+      "name": "Filippo Mineccia",
+      "birth_year": 1981,
+      "death_year": "",
+      "voice_type": "contraltista",
+      "birthplace": "Firenze",
+      "wikidata_id": "Q21208777"
+    },
+    {
+      "name": "Eleonora Buratto",
+      "birth_year": 1982,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Mantova",
+      "wikidata_id": "Q16300367"
+    },
+    {
+      "name": "Romina Boscolo",
+      "birth_year": 1982,
+      "death_year": "",
+      "voice_type": "contralto",
+      "birthplace": "Pavia",
+      "wikidata_id": "Q3940846"
+    },
+    {
+      "name": "Flavio Ferri-Benedetti",
+      "birth_year": 1983,
+      "death_year": "",
+      "voice_type": "alto, contraltista, mezzosoprano",
+      "birthplace": "Scandiano",
+      "wikidata_id": "Q8563793"
+    },
+    {
+      "name": "Andrè Schuen",
+      "birth_year": 1984,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "La Valle",
+      "wikidata_id": "Q15428515"
+    },
+    {
+      "name": "Diletta Rizzo Marin",
+      "birth_year": 1984,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Vicenza",
+      "wikidata_id": "Q5276762"
+    },
+    {
+      "name": "Mattia Olivieri",
+      "birth_year": 1984,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Sassuolo",
+      "wikidata_id": "Q127514650"
+    },
+    {
+      "name": "Serena Malfi",
+      "birth_year": 1985,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Aversa",
+      "wikidata_id": "Q9076115"
+    },
+    {
+      "name": "Simone Piazzola",
+      "birth_year": 1985,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Verona",
+      "wikidata_id": "Q50687946"
+    },
+    {
+      "name": "Alessandra Marianelli",
+      "birth_year": 1986,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Pontedera",
+      "wikidata_id": "Q16231427"
+    },
+    {
+      "name": "Antonio Poli",
+      "birth_year": 1986,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Viterbo",
+      "wikidata_id": "Q16734604"
+    },
+    {
+      "name": "Paolo Andrea Di Pietro",
+      "birth_year": 1986,
+      "death_year": "",
+      "voice_type": "basso-baritono, basso",
+      "birthplace": "Milano",
+      "wikidata_id": "Q64784107"
+    },
+    {
+      "name": "Rosa Feola",
+      "birth_year": 1986,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "San Nicola la Strada",
+      "wikidata_id": "Q50376572"
+    },
+    {
+      "name": "Alessio Arduini",
+      "birth_year": 1987,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Desenzano del Garda",
+      "wikidata_id": "Q19885462"
+    },
+    {
+      "name": "Carlo Vistoli",
+      "birth_year": 1987,
+      "death_year": "",
+      "voice_type": "contraltista",
+      "birthplace": "Lugo",
+      "wikidata_id": "Q112557556"
+    },
+    {
+      "name": "Francesca Dotto",
+      "birth_year": 1987,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Treviso",
+      "wikidata_id": "Q47068667"
+    },
+    {
+      "name": "Anna Maria Sarra",
+      "birth_year": 1988,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Bari",
+      "wikidata_id": "Q18410287"
+    },
+    {
+      "name": "Mariam Battistelli",
+      "birth_year": 1988,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Addis Abeba",
+      "wikidata_id": "Q109228670"
+    },
+    {
+      "name": "Riccardo Angelo Strano",
+      "birth_year": 1988,
+      "death_year": "",
+      "voice_type": "contraltista",
+      "birthplace": "Catania",
+      "wikidata_id": "Q118499660"
+    },
+    {
+      "name": "Roberta Mantegna",
+      "birth_year": 1988,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q123342129"
+    },
+    {
+      "name": "Agata Bienkowska",
+      "birth_year": 1989,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Gdynia",
+      "wikidata_id": "Q116916378"
+    },
+    {
+      "name": "Federica Lombardi",
+      "birth_year": 1989,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Cesena",
+      "wikidata_id": "Q42607388"
+    },
+    {
+      "name": "Selene Zanetti",
+      "birth_year": 1989,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Vicenza",
+      "wikidata_id": "Q50817266"
+    },
+    {
+      "name": "Teresa Iervolino",
+      "birth_year": 1989,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Bracciano",
+      "wikidata_id": "Q118385294"
+    },
+    {
+      "name": "Graziano D'Urso",
+      "birth_year": 1990,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Catania",
+      "wikidata_id": "Q137989050"
+    },
+    {
+      "name": "Laura Macrì",
+      "birth_year": 1990,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "Serradifalco",
+      "wikidata_id": "Q17306218"
+    },
+    {
+      "name": "Miriam Albano",
+      "birth_year": 1991,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Venezia",
+      "wikidata_id": "Q112041641"
+    },
+    {
+      "name": "Vittorio De Campo",
+      "birth_year": 1992,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "",
+      "wikidata_id": "Q142274511"
+    },
+    {
+      "name": "Lea Desandre",
+      "birth_year": 1993,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "",
+      "wikidata_id": "Q74449052"
+    },
+    {
+      "name": "Matteo Bocelli",
+      "birth_year": 1997,
+      "death_year": "",
+      "voice_type": "tenore",
+      "birthplace": "Forte dei Marmi",
+      "wikidata_id": "Q79278241"
+    },
+    {
+      "name": "Nicolò Balducci",
+      "birth_year": 1999,
+      "death_year": "",
+      "voice_type": "sopranista, contraltista",
+      "birthplace": "Canosa di Puglia",
+      "wikidata_id": "Q118391023"
+    },
+    {
+      "name": "Anna Bonitatibus",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Potenza",
+      "wikidata_id": "Q518538"
+    },
+    {
+      "name": "Anna Daniela Sestito",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Calabria",
+      "wikidata_id": "Q2850482"
+    },
+    {
+      "name": "Clara Polito",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "Palermo",
+      "wikidata_id": "Q118396257"
+    },
+    {
+      "name": "Elena Cecchi Fedi",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "",
+      "birthplace": "",
+      "wikidata_id": "Q106730034"
+    },
+    {
+      "name": "Gaia Petrone",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Macerata",
+      "wikidata_id": "Q15479839"
+    },
+    {
+      "name": "Gianluca Buratto",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "basso",
+      "birthplace": "Cernusco sul Naviglio",
+      "wikidata_id": "Q15812243"
+    },
+    {
+      "name": "Manuela Custer",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Novara",
+      "wikidata_id": "Q3845077"
+    },
+    {
+      "name": "Maria Ercolano",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "soprano",
+      "birthplace": "",
+      "wikidata_id": "Q3290941"
+    },
+    {
+      "name": "Paolo Rúmetz",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "baritono",
+      "birthplace": "Trieste",
+      "wikidata_id": "Q19298207"
+    },
+    {
+      "name": "Romina Basso",
+      "birth_year": 2000,
+      "death_year": "",
+      "voice_type": "mezzosoprano",
+      "birthplace": "Gorizia",
+      "wikidata_id": "Q7363223"
+    }
+  ],
+  "meta": {
+    "title": "Cantanti lirici italiani - Free Download",
+    "description": "Cantanti d'opera italiani — anno di nascita e di morte, registro vocale e luogo di nascita (dati Wikidata). Contains 740 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Cantanti lirici italiani | ListBase",
+    "seo_description": "Download Cantanti lirici italiani — 740 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 740 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://www.wikidata.org/wiki/Wikidata:Main_Page"
+    ]
+  }
+}

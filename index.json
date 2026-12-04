@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-04T02:17:02.593Z",
-  "total_datasets": 599,
-  "total_records": 152344,
+  "generated": "2026-12-04T02:17:26.436Z",
+  "total_datasets": 600,
+  "total_records": 153084,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -3282,6 +3282,33 @@
         "xlsx": {
           "name": "it-brani-numero-uno-fimi-2023-2025_IT.xlsx",
           "size": 13534
+        }
+      }
+    },
+    {
+      "id": "it-cantanti-lirici-italiani",
+      "name": "Cantanti lirici italiani",
+      "category": "music",
+      "record_count": 740,
+      "columns": [
+        "name",
+        "birth_year",
+        "death_year",
+        "voice_type",
+        "birthplace",
+        "wikidata_id"
+      ],
+      "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+      "updated": "2026-12",
+      "size": 144715,
+      "files": {
+        "csv": {
+          "name": "it-cantanti-lirici-italiani_IT.csv",
+          "size": 47089
+        },
+        "xlsx": {
+          "name": "it-cantanti-lirici-italiani_IT.xlsx",
+          "size": 41852
         }
       }
     },
