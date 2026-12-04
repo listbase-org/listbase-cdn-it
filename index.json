@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-04T02:16:50.688Z",
-  "total_datasets": 598,
-  "total_records": 152264,
+  "generated": "2026-12-04T02:17:02.593Z",
+  "total_datasets": 599,
+  "total_records": 152344,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "economy",
@@ -519,6 +519,31 @@
         "xlsx": {
           "name": "it-premio-strega-vincitori_IT.xlsx",
           "size": 10816
+        }
+      }
+    },
+    {
+      "id": "it-premio-viareggio-vincitori",
+      "name": "Premio Viareggio — vincitori (dal 1946)",
+      "category": "culture",
+      "record_count": 80,
+      "columns": [
+        "year",
+        "narrativa",
+        "poesia",
+        "saggistica"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Premio_Viareggio",
+      "updated": "2026-12",
+      "size": 21705,
+      "files": {
+        "csv": {
+          "name": "it-premio-viareggio-vincitori_IT.csv",
+          "size": 13400
+        },
+        "xlsx": {
+          "name": "it-premio-viareggio-vincitori_IT.xlsx",
+          "size": 14069
         }
       }
     },

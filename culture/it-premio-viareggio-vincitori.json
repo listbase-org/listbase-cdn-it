@@ -1,0 +1,526 @@
+{
+  "id": "it-premio-viareggio-vincitori",
+  "name": "Premio Viareggio — vincitori (dal 1946)",
+  "title": "Premio Viareggio — vincitori (dal 1946)",
+  "description": "Vincitori del Premio letterario Viareggio-Rèpaci per anno nelle sezioni narrativa, poesia e saggistica (autore, titolo ed editore); celle vuote dove la sezione non risulta assegnata.",
+  "category": "culture",
+  "source": "https://it.wikipedia.org/wiki/Premio_Viareggio",
+  "source_url": "https://it.wikipedia.org/wiki/Premio_Viareggio",
+  "updated": "2026-12",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "narrativa",
+      "label": "Narrativa",
+      "type": "string"
+    },
+    {
+      "key": "poesia",
+      "label": "Poesia",
+      "type": "string"
+    },
+    {
+      "key": "saggistica",
+      "label": "Saggistica",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1946,
+      "narrativa": "Silvio Micheli, Pane duro (Einaudi)",
+      "poesia": "Umberto Saba, Il Canzoniere (Einaudi)",
+      "saggistica": ""
+    },
+    {
+      "year": 1947,
+      "narrativa": "Antonio Gramsci, Lettere dal carcere (Einaudi)",
+      "poesia": "",
+      "saggistica": ""
+    },
+    {
+      "year": 1948,
+      "narrativa": "Aldo Palazzeschi, I fratelli Cuccoli (Vallecchi) / Elsa Morante, Menzogna e sortilegio (Einaudi)",
+      "poesia": "Sibilla Aleramo, Selva d'amore (Mondadori)",
+      "saggistica": ""
+    },
+    {
+      "year": 1949,
+      "narrativa": "Arturo Carlo Jemolo, Chiesa e Stato in Italia negli ultimi cento anni (Einaudi)",
+      "poesia": "",
+      "saggistica": ""
+    },
+    {
+      "year": 1950,
+      "narrativa": "Francesco Jovine, Le terre del Sacramento (Einaudi) / Carlo Bernari, Speranzella (Einaudi)",
+      "poesia": "Corrado Govoni, per l'opera complessiva",
+      "saggistica": "Massimo Mila, L'esperienza musicale e l'estetica (Einaudi)"
+    },
+    {
+      "year": 1951,
+      "narrativa": "Domenico Rea, Gesù, fate luce (Mondadori)",
+      "poesia": "Attilio Bertolucci, La capanna indiana (Sansoni)",
+      "saggistica": "Ruggero Zangrandi e Marcello Venturoli, Dizionario della paura (Nistri-Lischi)"
+    },
+    {
+      "year": 1952,
+      "narrativa": "Tommaso Fiore, Un popolo di formiche (Laterza)",
+      "poesia": "",
+      "saggistica": ""
+    },
+    {
+      "year": 1953,
+      "narrativa": "Carlo Emilio Gadda, Novelle dal ducato in fiamme (Vallecchi)",
+      "poesia": "Raffaele Carrieri, Il trovatore (Mondadori)",
+      "saggistica": "Roberto Battaglia, Storia della Resistenza italiana (Einaudi)"
+    },
+    {
+      "year": 1954,
+      "narrativa": "Rocco Scotellaro, È fatto giorno (Mondadori)",
+      "poesia": "",
+      "saggistica": "Giuseppe Giarrizzo, Edward Gibbon e la cultura europea del '700 (Istituto italiano per gli studi storici)"
+    },
+    {
+      "year": 1955,
+      "narrativa": "Vasco Pratolini, Metello (Vallecchi)",
+      "poesia": "Carlo Betocchi, Poesie (Vallecchi)",
+      "saggistica": "Eugenio Garin, Cronache di filosofia italiana (Mondadori) / Giuseppe Ravegnani, Uomini visti (Mondadori)"
+    },
+    {
+      "year": 1956,
+      "narrativa": "Carlo Levi, Le parole sono pietre (Einaudi) / Gianna Manzini, La sparviera (Mondadori)",
+      "poesia": "Giacomo Noventa, Versi e poesie (Ed. di Comunità)",
+      "saggistica": "Nino Valeri, Da Giolitti a Mussolini (Parenti) / Giancarlo Vigorelli, Gronchi, battaglie di ieri e di oggi (Vallecchi)"
+    },
+    {
+      "year": 1957,
+      "narrativa": "Italo Calvino, Il barone rampante (Einaudi) / Arturo Tofanelli, L'uomo d'oro (Mondadori) / Natalia Ginzburg, Valentino (Einaudi)",
+      "poesia": "Pier Paolo Pasolini, Le ceneri di Gramsci (Garzanti) / Sandro Penna, Poesie (Garzanti) / Alberto Mondadori, Quasi una vicenda (Mondadori)",
+      "saggistica": "Marcello Venturoli, La patria di marmo (Nistri-Lischi) / Dino Del Bo, La volontà dello Stato (Garzanti) / Danilo Dolci, Inchiesta a Palermo (Einaudi)"
+    },
+    {
+      "year": 1958,
+      "narrativa": "Tommaso Landolfi, Ottavio di Saint Vincent (Vallecchi)",
+      "poesia": "Salvatore Quasimodo, La terra impareggiabile (Mondadori)",
+      "saggistica": "Ernesto de Martino, Morte e pianto rituale nel mondo antico (Einaudi)"
+    },
+    {
+      "year": 1959,
+      "narrativa": "Marino Moretti, Tutte le novelle (Mondadori)",
+      "poesia": "Giorgio Caproni, Il seme del piangere (Garzanti)",
+      "saggistica": "Giorgio Levi Della Vida, Aneddoti e svaghi arabi e non arabi (Ricciardi)"
+    },
+    {
+      "year": 1960,
+      "narrativa": "Laudomia Bonanni, L'imputata (Bompiani) / Giovanni Battista Angioletti, I grandi ospiti (Vallecchi)",
+      "poesia": "Paolo Volponi, Le porte dell'Appennino (Feltrinelli)",
+      "saggistica": "Ettore Lo Gatto, Puškin. Storia di un poeta e di un eroe (Mursia) / Bruno Migliorini, Storia della lingua italiana (Sansoni)"
+    },
+    {
+      "year": 1961,
+      "narrativa": "Alberto Moravia, La noia (Bompiani)",
+      "poesia": "",
+      "saggistica": ""
+    },
+    {
+      "year": 1962,
+      "narrativa": "Giorgio Bassani, Il giardino dei Finzi-Contini (Einaudi)",
+      "poesia": "",
+      "saggistica": "Carlo Ludovico Ragghianti, Mondrian e l'arte del XX secolo (Ed. di Comunità)"
+    },
+    {
+      "year": 1963,
+      "narrativa": "Antonio Delfini, Racconti (Garzanti)",
+      "poesia": "",
+      "saggistica": "Sergio Solmi, Scrittori negli anni (Il Saggiatore)"
+    },
+    {
+      "year": 1964,
+      "narrativa": "Giuseppe Berto, Il male oscuro (Rizzoli)",
+      "poesia": "",
+      "saggistica": "Manara Valgimigli, Poeti e filosofi di Grecia (Sansoni)"
+    },
+    {
+      "year": 1965,
+      "narrativa": "Goffredo Parise, Il padrone (Feltrinelli)",
+      "poesia": "",
+      "saggistica": "Angelo Maria Ripellino, Il trucco e l'anima. I maestri della regia nel teatro russo del Novecento (Einaudi)"
+    },
+    {
+      "year": 1966,
+      "narrativa": "",
+      "poesia": "Alfonso Gatto, La storia delle vittime (Mondadori)",
+      "saggistica": "Ottiero Ottieri, Irrealtà quotidiana (Bompiani)"
+    },
+    {
+      "year": 1967,
+      "narrativa": "Raffaele Brignetti, Il gabbiano azzurro (Einaudi)",
+      "poesia": "Diego Valeri, Poesie (Mondadori)",
+      "saggistica": "Santo Mazzarino, Il pensiero storico classico (Laterza)"
+    },
+    {
+      "year": 1968,
+      "narrativa": "Libero Bigiaretti, La controfigura (Bompiani)",
+      "poesia": "Giorgio Vigolo, La luce ricorda (Mondadori)",
+      "saggistica": "Giuliano Procacci, Storia degli italiani (Laterza)"
+    },
+    {
+      "year": 1969,
+      "narrativa": "Fulvio Tomizza, L'albero dei sogni (Mondadori)",
+      "poesia": "Giovanni Giudici, Autobiologia (Mondadori)",
+      "saggistica": "Giovanni Getto, Barocco in prosa e in poesia (Rizzoli)"
+    },
+    {
+      "year": 1970,
+      "narrativa": "Nello Saito, Dentro e fuori (Rizzoli)",
+      "poesia": "Nelo Risi, Di certe cose che dette in versi suonano meglio che in prosa (Mondadori)",
+      "saggistica": "Pietro Citati, Goethe (Mondadori)"
+    },
+    {
+      "year": 1971,
+      "narrativa": "Ugo Attardi, L'erede selvaggio (Rizzoli)",
+      "poesia": "Libero de Libero, Di brace in brace (Mondadori)",
+      "saggistica": "Nino Valeri, Giolitti (Utet)"
+    },
+    {
+      "year": 1972,
+      "narrativa": "Romano Bilenchi, Il bottone di Stalingrado (Vallecchi)",
+      "poesia": "Ignazio Buttitta, Io faccio il poeta (Feltrinelli)",
+      "saggistica": "Lucio Lombardo Radice, Gli accusati: Franz Kafka, Michail Bulgakov, Aleksandr Solženicyn, Milan Kundera (De Donati)"
+    },
+    {
+      "year": 1973,
+      "narrativa": "Achille Campanile, Manuale di conversazione (Rizzoli)",
+      "poesia": "Ferdinando Camon, Liberare l'animale (Garzanti)",
+      "saggistica": "Mario Praz, Il patto col serpente: paralipomeni di La carne, la morte e il diavolo nella letteratura romantica (Mondadori)"
+    },
+    {
+      "year": 1974,
+      "narrativa": "Clotilde Marghieri, Amati enigmi (Vallecchi)",
+      "poesia": "Rossana Ombres, Bestiario d'amore (Rizzoli)",
+      "saggistica": "Giorgio Amendola, Lettere a Milano (Editori Riuniti)"
+    },
+    {
+      "year": 1975,
+      "narrativa": "Paolo Volponi, Il sipario ducale (Garzanti)",
+      "poesia": "Leonardo Sinisgalli, Mosche in bottiglia (Mondadori)",
+      "saggistica": "Gianandrea Gavazzeni, Non eseguire Beethoven (Il Saggiatore)"
+    },
+    {
+      "year": 1976,
+      "narrativa": "Mario Tobino, La bella degli specchi",
+      "poesia": "Dario Bellezza, Morte segreta (Garzanti)",
+      "saggistica": "Sergio Solmi, La luna di Laforgue (Mondadori)"
+    },
+    {
+      "year": 1977,
+      "narrativa": "Davide Lajolo, Veder l'erba dalla parte delle radici (Rizzoli)",
+      "poesia": "Tommaso Landolfi, Il tradimento (Rizzoli)",
+      "saggistica": "Cesare Brandi, Scritti sull'arte contemporanea (Einaudi)"
+    },
+    {
+      "year": 1978,
+      "narrativa": "Antonio Altomonte, Dopo il presidente (Rusconi)",
+      "poesia": "Mario Luzi, Al fuoco della controversia (Garzanti)",
+      "saggistica": "Ludovico Zorzi, Il teatro e la città (Einaudi)"
+    },
+    {
+      "year": 1979,
+      "narrativa": "Giorgio Manganelli, Centuria (Rizzoli)",
+      "poesia": "Andrea Zanzotto, Il Galateo in Bosco (Mondadori)",
+      "saggistica": "Giuseppe Boffa, Storia dell'Unione Sovietica (Mondadori)"
+    },
+    {
+      "year": 1980,
+      "narrativa": "Stefano Terra, Le porte di ferro (Rizzoli)",
+      "poesia": "Luciano Erba, Il nastro di Moebius (Mondadori)",
+      "saggistica": "Elvio Fachinelli, La freccia ferma. Tre tentativi di annullare il tempo (L'erba voglio)"
+    },
+    {
+      "year": 1981,
+      "narrativa": "Enzo Siciliano, La principessa e l'antiquario (Rizzoli)",
+      "poesia": "Maria Luisa Spaziani, Geometria del disordine (Mondadori)",
+      "saggistica": "Gennaro Sasso, Niccolò Machiavelli (Il Mulino)"
+    },
+    {
+      "year": 1982,
+      "narrativa": "Primo Levi, Se non ora, quando? (Einaudi)",
+      "poesia": "Vittorio Sereni, Stella variabile (Garzanti)",
+      "saggistica": "Luigi Lombardi Satriani e Mariano Meligrana, Il ponte di San Giacomo (Rizzoli)"
+    },
+    {
+      "year": 1983,
+      "narrativa": "Giuliana Morandini, Caffè Specchi (Bompiani)",
+      "poesia": "Maurizio Cucchi, Glenn (Edizioni San Marco dei Giustiniani)",
+      "saggistica": "Gianfranco Folena, L'Italiano in Europa. Esperienze linguistiche del Settecento (Einaudi)"
+    },
+    {
+      "year": 1984,
+      "narrativa": "Gina Lagorio, Tosca dei gatti",
+      "poesia": "Antonio Porta, Invasioni (Mondadori)",
+      "saggistica": "Bruno Gentili"
+    },
+    {
+      "year": 1985,
+      "narrativa": "Manlio Cancogni, Quella strana felicità (Rizzoli)",
+      "poesia": "Vasco Pratolini, Il mannello di Natascia (Mondadori)",
+      "saggistica": "Rosellina Balbi, Madre Paura (Mondadori)"
+    },
+    {
+      "year": 1986,
+      "narrativa": "Marisa Volpi, Il maestro della betulla (Vallecchi)",
+      "poesia": "Mario Socrate, Il punto di vista (Garzanti)",
+      "saggistica": "Giorgio Candeloro, Storia dell'Italia moderna (Feltrinelli)"
+    },
+    {
+      "year": 1987,
+      "narrativa": "Mario Spinella, Lettera da Kupjansk (Mondadori)",
+      "poesia": "Valerio Magrelli, Nature e venature (Mondadori)",
+      "saggistica": "Nino Pirrotta, Scelte poetiche di musicisti (Marsilio)"
+    },
+    {
+      "year": 1988,
+      "narrativa": "Rosetta Loy, Le strade di polvere (Einaudi)",
+      "poesia": "Raffaello Baldini, Furistír (Einaudi)",
+      "saggistica": "Gianfranco Contini, Ultimi esercizi ed elzeviri (Einaudi)"
+    },
+    {
+      "year": 1989,
+      "narrativa": "Salvatore Mannuzzu, Procedura (Einaudi)",
+      "poesia": "Attilio Bertolucci, La camera da letto (Garzanti)",
+      "saggistica": "Carlo Dionisotti, Appunti sui moderni (Il Mulino)"
+    },
+    {
+      "year": 1990,
+      "narrativa": "Luisa Adorno, Arco di luminara (Sellerio)",
+      "poesia": "Cesare Viviani, Preghiera del nome (Mondadori)",
+      "saggistica": "Maurizio Calvesi, Le realtà del Caravaggio (Einaudi)"
+    },
+    {
+      "year": 1991,
+      "narrativa": "Antonio Debenedetti, Se la vita non è vita (Rizzoli)",
+      "poesia": "Gabriella Leto, Nostalgia dell'acqua (Einaudi)",
+      "saggistica": "Grazia Livi, Le lettere del mio nome (La Tartaruga)"
+    },
+    {
+      "year": 1992,
+      "narrativa": "Luigi Malerba, Le pietre volanti (Rizzoli)",
+      "poesia": "Franco Marcoaldi, A mosca cieca (Einaudi)",
+      "saggistica": "Paolo Rossi, Il passato, la memoria, l'oblio (Il Mulino)"
+    },
+    {
+      "year": 1993,
+      "narrativa": "Alessandro Baricco, Oceano mare (Rizzoli)",
+      "poesia": "Pier Luigi Bacchini, Visi e foglie (Garzanti)",
+      "saggistica": "Antonio Gambino, Il mito della politica (Il Mulino)"
+    },
+    {
+      "year": 1994,
+      "narrativa": "Antonio Tabucchi, Sostiene Pereira (Feltrinelli)",
+      "poesia": "Giovanni Raboni, Ogni terzo pensiero (Mondadori)",
+      "saggistica": "Chiara Frugoni, Francesco e l'invenzione delle stimmate (Einaudi)"
+    },
+    {
+      "year": 1995,
+      "narrativa": "Maurizio Maggiani, Il coraggio del pettirosso (Feltrinelli)",
+      "poesia": "Elio Pagliarani, La ballata di Rudi (Marsilio)",
+      "saggistica": "Serena Vitale, Il bottone di Puškin (Adelphi)"
+    },
+    {
+      "year": 1996,
+      "narrativa": "Ermanno Rea, Mistero napoletano (Einaudi)",
+      "poesia": "Alda Merini, Ballate non pagate (Einaudi)",
+      "saggistica": "Padre Giovanni Pozzi, Alternatim (Adelphi)"
+    },
+    {
+      "year": 1997,
+      "narrativa": "Claudio Piersanti, Luisa e il silenzio (Feltrinelli)",
+      "poesia": "Franca Grisoni, De chì (Scheiwiller)",
+      "saggistica": "Corrado Stajano, Promemoria (Garzanti)"
+    },
+    {
+      "year": 1998,
+      "narrativa": "Giorgio Pressburger, La neve e la colpa (Einaudi)",
+      "poesia": "Michele Sovente Cumae (Marsilio)",
+      "saggistica": "Carlo Ginzburg, Occhiacci di legno (Feltrinelli)"
+    },
+    {
+      "year": 1999,
+      "narrativa": "Ernesto Franco, Vite senza fine (Einaudi)",
+      "poesia": "Patrizia Cavalli, Sempre aperto teatro (Einaudi)",
+      "saggistica": "Alessandro Portelli, L'ordine è già stato eseguito. Roma, le Fosse Ardeatine, la memoria (Donzelli)"
+    },
+    {
+      "year": 2000,
+      "narrativa": "Giorgio van Straten, Il mio nome a memoria (Mondadori) / Sandro Veronesi, La forza del passato (Bompiani)",
+      "poesia": "Tiziano Rossi, Gente di corsa (Garzanti)",
+      "saggistica": "Mimmo Franzinelli, I tentacoli dell'OVRA (Bollati Boringhieri)"
+    },
+    {
+      "year": 2001,
+      "narrativa": "Niccolò Ammaniti, Io non ho paura (Einaudi)",
+      "poesia": "Michele Ranchetti, Verbale (Garzanti)",
+      "saggistica": "Giorgio Pestelli, Canti del destino (Einaudi)"
+    },
+    {
+      "year": 2002,
+      "narrativa": "Fleur Jaeggy, Proleterka (Adelphi)",
+      "poesia": "Jolanda Insana, La stortura (Garzanti) / Ludovica Ripa di Meana, Kouros (Aragno)",
+      "saggistica": "Alfonso Berardinelli, La forma del saggio (Marsilio)"
+    },
+    {
+      "year": 2003,
+      "narrativa": "Giuseppe Montesano, Di questa vita menzognera (Feltrinelli)",
+      "poesia": "Roberto Amato, Le cucine celesti (Diabasis)",
+      "saggistica": "Salvatore Settis, Italia S.p.A.. L'assalto al patrimonio culturale (Einaudi)"
+    },
+    {
+      "year": 2004,
+      "narrativa": "Edoardo Albinati, Svenimenti (Einaudi)",
+      "poesia": "Livia Livi, Antifona (Aragno) / Maria Marchesi, L'occhio dell'ala (Lepisma)",
+      "saggistica": "Andrea Tagliapietra, La virtù crudele (Einaudi)"
+    },
+    {
+      "year": 2005,
+      "narrativa": "Raffaele La Capria, L'estro quotidiano (Mondadori)",
+      "poesia": "Milo De Angelis, Tema dell'addio (Mondadori)",
+      "saggistica": "Alberto Arbasino, Marescialle e libertini (Adelphi)"
+    },
+    {
+      "year": 2006,
+      "narrativa": "Gianni Celati, Vite di pascolanti (Nottetempo)",
+      "poesia": "Giuseppe Conte, Ferite e rifioriture (Mondadori)",
+      "saggistica": "Giovanni Agosti, Su Mantegna (Feltrinelli)"
+    },
+    {
+      "year": 2007,
+      "narrativa": "Filippo Tuena, Ultimo parallelo (Rizzoli)",
+      "poesia": "Silvia Bre, Marmo (Einaudi)",
+      "saggistica": "Paolo Mauri, Buio (Einaudi)"
+    },
+    {
+      "year": 2008,
+      "narrativa": "Francesca Sanvitale, L'inizio è in autunno (Einaudi)",
+      "poesia": "Eugenio De Signoribus, Poesie (1976-2007) (Garzanti)",
+      "saggistica": "Miguel Gotor, Aldo Moro. Lettere dalla prigionia (Einaudi)"
+    },
+    {
+      "year": 2009,
+      "narrativa": "Edith Bruck, Quanta stella c'è nel cielo (Garzanti)",
+      "poesia": "Ennio Cavalli, Libro Grosso (Aragno)",
+      "saggistica": "Adriano Prosperi, Giustizia bendata (Einaudi)"
+    },
+    {
+      "year": 2010,
+      "narrativa": "Nicola Lagioia, Riportando tutto a casa (Einaudi)",
+      "poesia": "Pierluigi Cappello, Mandate a dire all'Imperatore (Crocetti)",
+      "saggistica": "Michele Emmer, Bolle di sapone. Tra arte e matematica (Bollati Boringhieri)"
+    },
+    {
+      "year": 2011,
+      "narrativa": "Alessandro Mari, Troppo umana speranza (Feltrinelli)",
+      "poesia": "Gian Mario Villalta, Vanità della mente (Mondadori)",
+      "saggistica": "Mario Lavagetto, Quel Marcel! Frammenti dalla biografia di Proust (Einaudi)"
+    },
+    {
+      "year": 2012,
+      "narrativa": "Nicola Gardini, Le parole perdute di Amelia Lynd (Feltrinelli)",
+      "poesia": "Antonella Anedda, Salva con nome (Mondadori)",
+      "saggistica": "Franco Lo Piparo, I due carceri di Gramsci (Donzelli)"
+    },
+    {
+      "year": 2013,
+      "narrativa": "Paolo Di Stefano, Giallo d'Avola (Sellerio)",
+      "poesia": "Enrico Testa, Ablativo (Einaudi)",
+      "saggistica": "Giulio Guidorizzi, Il compagno dell'anima. I Greci e il sogno (Raffaello Cortina)"
+    },
+    {
+      "year": 2014,
+      "narrativa": "Francesco Pecoraro, La vita in tempo di pace (Ponte alle Grazie)",
+      "poesia": "Alessandro Fo, Mancanze (Einaudi)",
+      "saggistica": "Luciano Mecacci, La Ghirlanda fiorentina (Adelphi)"
+    },
+    {
+      "year": 2015,
+      "narrativa": "Antonio Scurati Il tempo migliore della nostra vita (Bompiani)",
+      "poesia": "Franco Buffoni Jucci (Mondadori)",
+      "saggistica": "Massimo Bucciantini Campo dei fiori (Einaudi)"
+    },
+    {
+      "year": 2016,
+      "narrativa": "Franco Cordelli Una sostanza sottile (Einaudi)",
+      "poesia": "Sonia Gentili Viaggio mentre morivo (Aragno)",
+      "saggistica": "Bruno Pischedda L'idioma molesto (Aragno)"
+    },
+    {
+      "year": 2017,
+      "narrativa": "Gianfranco Calligarich La malinconia dei Crusich (Bompiani)",
+      "poesia": "Stefano Carrai La traversata del Gobi (Aragno)",
+      "saggistica": "Giuseppe Montesano Lettori selvaggi (Giunti)"
+    },
+    {
+      "year": 2018,
+      "narrativa": "Fabio Genovesi, Il mare dove non si tocca (Mondadori) / Giuseppe Lupo, Gli anni del nostro incanto (Marsilio)",
+      "poesia": "Roberta Dapunt, Sincope (Einaudi)",
+      "saggistica": "Guido Melis, La macchina imperfetta. Immagine e realtà dello Stato fascista (Il Mulino)"
+    },
+    {
+      "year": 2019,
+      "narrativa": "Emanuele Trevi, Sogni e favole, (Ponte alle Grazie)",
+      "poesia": "Renato Minore, O caro pensiero, (Aragno)",
+      "saggistica": "Saverio Ricci, Tommaso Campanella (Salerno editrice)"
+    },
+    {
+      "year": 2020,
+      "narrativa": "Paolo Di Paolo, Lontano dagli occhi (libro), (Feltrinelli)",
+      "poesia": "Luciano Cecchinel, Da sponda a sponda, (Arcipelago Itaca)",
+      "saggistica": "Giulio Ferroni, L'Italia di Dante (La nave di Teseo)"
+    },
+    {
+      "year": 2021,
+      "narrativa": "Edith Bruck, Il pane perduto, (La nave di Teseo)",
+      "poesia": "Flavio Santi, Quanti - Truciolature, scie, onde. 1999-2019, (Industria&Letteratura)",
+      "saggistica": "Walter Siti, Contro l'impegno (Rizzoli)"
+    },
+    {
+      "year": 2022,
+      "narrativa": "Veronica Raimo, Niente di vero (Einaudi)",
+      "poesia": "Claudio Damiani, Prima di nascere (Fazi)",
+      "saggistica": "Silvia Ronchey, L'ultima immagine (Rizzoli)"
+    },
+    {
+      "year": 2023,
+      "narrativa": "Niccolò Ammaniti, La vita intima (Einaudi)",
+      "poesia": "Vivian Lamarque, L'amore da vecchia (Mondadori)",
+      "saggistica": "Francesco Piccolo, La bella confusione (Einaudi)"
+    },
+    {
+      "year": 2024,
+      "narrativa": "Silvia Avallone, Cuore Nero (Rizzoli)",
+      "poesia": "Stefano Dal Bianco, Paradiso (Garzanti)",
+      "saggistica": "Vincenzo Trione, Prologo celeste (Einaudi)"
+    },
+    {
+      "year": 2025,
+      "narrativa": "Diego De Silva, I titoli di coda di una vita insieme (Einaudi)",
+      "poesia": "Mariangela Gualtieri, Ruvido umano (Einaudi)",
+      "saggistica": "Ernesto Galli della Loggia, Una capitale per l'Italia. Per un racconto della Roma fascista (Il Mulino)"
+    }
+  ],
+  "meta": {
+    "title": "Premio Viareggio — vincitori (dal 1946) - Free Download",
+    "description": "Vincitori del Premio letterario Viareggio-Rèpaci per anno nelle sezioni narrativa, poesia e saggistica (autore, titolo ed editore); celle vuote dove la sezione non risulta assegnata. Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premio Viareggio — vincitori (dal 1946) | ListBase",
+    "seo_description": "Download Premio Viareggio — vincitori (dal 1946) — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Premio_Viareggio"
+    ]
+  }
+}
