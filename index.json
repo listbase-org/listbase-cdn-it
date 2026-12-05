@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-05T02:18:21.725Z",
-  "total_datasets": 602,
-  "total_records": 153149,
+  "generated": "2026-12-05T02:18:32.516Z",
+  "total_datasets": 603,
+  "total_records": 153175,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -17506,6 +17506,36 @@
         "xlsx": {
           "name": "it-stranieri-residenti-per-regione_IT.xlsx",
           "size": 7418
+        }
+      }
+    },
+    {
+      "id": "it-struttura-per-eta-e-indici-di-dipendenza",
+      "name": "Struttura per età della popolazione italiana e indici di dipendenza (2000–2025)",
+      "category": "society",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "population_1_january",
+        "median_age",
+        "share_0_14_pct",
+        "share_65_plus_pct",
+        "share_80_plus_pct",
+        "young_age_dependency_ratio",
+        "old_age_dependency_ratio",
+        "total_dependency_ratio"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+      "updated": "2026-12",
+      "size": 10758,
+      "files": {
+        "csv": {
+          "name": "it-struttura-per-eta-e-indici-di-dipendenza_IT.csv",
+          "size": 1861
+        },
+        "xlsx": {
+          "name": "it-struttura-per-eta-e-indici-di-dipendenza_IT.xlsx",
+          "size": 8197
         }
       }
     },
