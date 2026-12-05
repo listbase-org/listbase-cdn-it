@@ -1,0 +1,366 @@
+{
+  "id": "it-pil-e-componenti-principali-per-anno",
+  "name": "PIL dell'Italia e principali componenti per anno (1996–2025)",
+  "title": "PIL dell'Italia e principali componenti per anno (1996–2025)",
+  "description": "Prodotto interno lordo dell'Italia a prezzi correnti, crescita reale, PIL pro capite, consumi finali, investimenti fissi lordi, esportazioni e importazioni di beni e servizi per anno, secondo i conti nazionali Eurostat.",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "gdp_mln_eur",
+      "label": "Gdp Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "real_gdp_growth_pct",
+      "label": "Real Gdp Growth Pct",
+      "type": "number"
+    },
+    {
+      "key": "gdp_per_capita_eur",
+      "label": "Gdp Per Capita Eur",
+      "type": "number"
+    },
+    {
+      "key": "final_consumption_mln_eur",
+      "label": "Final Consumption Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "gross_fixed_capital_formation_mln_eur",
+      "label": "Gross Fixed Capital Formation Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "exports_goods_services_mln_eur",
+      "label": "Exports Goods Services Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "imports_goods_services_mln_eur",
+      "label": "Imports Goods Services Mln Eur",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1996,
+      "gdp_mln_eur": 1035610.7,
+      "real_gdp_growth_pct": 1.3,
+      "gdp_per_capita_eur": 18210,
+      "final_consumption_mln_eur": 783400.6,
+      "gross_fixed_capital_formation_mln_eur": 203684.3,
+      "exports_goods_services_mln_eur": 245049.4,
+      "imports_goods_services_mln_eur": 198213.3
+    },
+    {
+      "year": 1997,
+      "gdp_mln_eur": 1099046.2,
+      "real_gdp_growth_pct": 1.9,
+      "gdp_per_capita_eur": 19320,
+      "final_consumption_mln_eur": 838408.8,
+      "gross_fixed_capital_formation_mln_eur": 215885.4,
+      "exports_goods_services_mln_eur": 264754.6,
+      "imports_goods_services_mln_eur": 224069.9
+    },
+    {
+      "year": 1998,
+      "gdp_mln_eur": 1136926.5,
+      "real_gdp_growth_pct": 1.8,
+      "gdp_per_capita_eur": 19980,
+      "final_consumption_mln_eur": 872477.7,
+      "gross_fixed_capital_formation_mln_eur": 226975.3,
+      "exports_goods_services_mln_eur": 273002.5,
+      "imports_goods_services_mln_eur": 238590.3
+    },
+    {
+      "year": 1999,
+      "gdp_mln_eur": 1177549.7,
+      "real_gdp_growth_pct": 1.7,
+      "gdp_per_capita_eur": 20690,
+      "final_consumption_mln_eur": 912813.5,
+      "gross_fixed_capital_formation_mln_eur": 239884.8,
+      "exports_goods_services_mln_eur": 272643.4,
+      "imports_goods_services_mln_eur": 251717.6
+    },
+    {
+      "year": 2000,
+      "gdp_mln_eur": 1244744.2,
+      "real_gdp_growth_pct": 3.9,
+      "gdp_per_capita_eur": 21860,
+      "final_consumption_mln_eur": 968768.7,
+      "gross_fixed_capital_formation_mln_eur": 264206.4,
+      "exports_goods_services_mln_eur": 318171.5,
+      "imports_goods_services_mln_eur": 307620.3
+    },
+    {
+      "year": 2001,
+      "gdp_mln_eur": 1308623.1,
+      "real_gdp_growth_pct": 2,
+      "gdp_per_capita_eur": 22970,
+      "final_consumption_mln_eur": 1013341,
+      "gross_fixed_capital_formation_mln_eur": 277322,
+      "exports_goods_services_mln_eur": 334498.2,
+      "imports_goods_services_mln_eur": 318024.1
+    },
+    {
+      "year": 2002,
+      "gdp_mln_eur": 1355522.3,
+      "real_gdp_growth_pct": 0.3,
+      "gdp_per_capita_eur": 23740,
+      "final_consumption_mln_eur": 1046381.6,
+      "gross_fixed_capital_formation_mln_eur": 295667.7,
+      "exports_goods_services_mln_eur": 329564,
+      "imports_goods_services_mln_eur": 319342.4
+    },
+    {
+      "year": 2003,
+      "gdp_mln_eur": 1399386,
+      "real_gdp_growth_pct": 0.1,
+      "gdp_per_capita_eur": 24380,
+      "final_consumption_mln_eur": 1091041.5,
+      "gross_fixed_capital_formation_mln_eur": 297848.6,
+      "exports_goods_services_mln_eur": 324994.1,
+      "imports_goods_services_mln_eur": 318640.7
+    },
+    {
+      "year": 2004,
+      "gdp_mln_eur": 1457356.2,
+      "real_gdp_growth_pct": 1.5,
+      "gdp_per_capita_eur": 25200,
+      "final_consumption_mln_eur": 1133396.3,
+      "gross_fixed_capital_formation_mln_eur": 311288.4,
+      "exports_goods_services_mln_eur": 348699.3,
+      "imports_goods_services_mln_eur": 340140.4
+    },
+    {
+      "year": 2005,
+      "gdp_mln_eur": 1499073.1,
+      "real_gdp_growth_pct": 0.8,
+      "gdp_per_capita_eur": 25770,
+      "final_consumption_mln_eur": 1177858.5,
+      "gross_fixed_capital_formation_mln_eur": 324900.7,
+      "exports_goods_services_mln_eur": 367450.6,
+      "imports_goods_services_mln_eur": 368926.7
+    },
+    {
+      "year": 2006,
+      "gdp_mln_eur": 1559864.2,
+      "real_gdp_growth_pct": 1.8,
+      "gdp_per_capita_eur": 26710,
+      "final_consumption_mln_eur": 1223823.4,
+      "gross_fixed_capital_formation_mln_eur": 341988.4,
+      "exports_goods_services_mln_eur": 406392.4,
+      "imports_goods_services_mln_eur": 419143
+    },
+    {
+      "year": 2007,
+      "gdp_mln_eur": 1621714.5,
+      "real_gdp_growth_pct": 1.5,
+      "gdp_per_capita_eur": 27600,
+      "final_consumption_mln_eur": 1260361.9,
+      "gross_fixed_capital_formation_mln_eur": 356687.6,
+      "exports_goods_services_mln_eur": 441837,
+      "imports_goods_services_mln_eur": 447317.3
+    },
+    {
+      "year": 2008,
+      "gdp_mln_eur": 1643718.8,
+      "real_gdp_growth_pct": -1,
+      "gdp_per_capita_eur": 27760,
+      "final_consumption_mln_eur": 1293441.6,
+      "gross_fixed_capital_formation_mln_eur": 354419.4,
+      "exports_goods_services_mln_eur": 439575.8,
+      "imports_goods_services_mln_eur": 451554.1
+    },
+    {
+      "year": 2009,
+      "gdp_mln_eur": 1584106.8,
+      "real_gdp_growth_pct": -5.3,
+      "gdp_per_capita_eur": 26600,
+      "final_consumption_mln_eur": 1281301.3,
+      "gross_fixed_capital_formation_mln_eur": 321826.5,
+      "exports_goods_services_mln_eur": 352894,
+      "imports_goods_services_mln_eur": 362195.2
+    },
+    {
+      "year": 2010,
+      "gdp_mln_eur": 1615671.1,
+      "real_gdp_growth_pct": 1.5,
+      "gdp_per_capita_eur": 27010,
+      "final_consumption_mln_eur": 1309566.5,
+      "gross_fixed_capital_formation_mln_eur": 327704.9,
+      "exports_goods_services_mln_eur": 400660.3,
+      "imports_goods_services_mln_eur": 431504
+    },
+    {
+      "year": 2011,
+      "gdp_mln_eur": 1655357.1,
+      "real_gdp_growth_pct": 0.7,
+      "gdp_per_capita_eur": 27580,
+      "final_consumption_mln_eur": 1336157.1,
+      "gross_fixed_capital_formation_mln_eur": 330072.3,
+      "exports_goods_services_mln_eur": 437251.5,
+      "imports_goods_services_mln_eur": 461049.3
+    },
+    {
+      "year": 2012,
+      "gdp_mln_eur": 1630709.8,
+      "real_gdp_growth_pct": -3,
+      "gdp_per_capita_eur": 27090,
+      "final_consumption_mln_eur": 1321258.7,
+      "gross_fixed_capital_formation_mln_eur": 301823,
+      "exports_goods_services_mln_eur": 453571.9,
+      "imports_goods_services_mln_eur": 437695.4
+    },
+    {
+      "year": 2013,
+      "gdp_mln_eur": 1618965,
+      "real_gdp_growth_pct": -1.6,
+      "gdp_per_capita_eur": 26840,
+      "final_consumption_mln_eur": 1307486.2,
+      "gross_fixed_capital_formation_mln_eur": 280699.4,
+      "exports_goods_services_mln_eur": 453163.2,
+      "imports_goods_services_mln_eur": 417490
+    },
+    {
+      "year": 2014,
+      "gdp_mln_eur": 1633104.1,
+      "real_gdp_growth_pct": 0,
+      "gdp_per_capita_eur": 27070,
+      "final_consumption_mln_eur": 1311246.6,
+      "gross_fixed_capital_formation_mln_eur": 275607.8,
+      "exports_goods_services_mln_eur": 463124.9,
+      "imports_goods_services_mln_eur": 420799.5
+    },
+    {
+      "year": 2015,
+      "gdp_mln_eur": 1660512.5,
+      "real_gdp_growth_pct": 1,
+      "gdp_per_capita_eur": 27570,
+      "final_consumption_mln_eur": 1328655.2,
+      "gross_fixed_capital_formation_mln_eur": 284331.3,
+      "exports_goods_services_mln_eur": 479539,
+      "imports_goods_services_mln_eur": 435330.7
+    },
+    {
+      "year": 2016,
+      "gdp_mln_eur": 1701884.8,
+      "real_gdp_growth_pct": 1.5,
+      "gdp_per_capita_eur": 28310,
+      "final_consumption_mln_eur": 1348800.7,
+      "gross_fixed_capital_formation_mln_eur": 295046.8,
+      "exports_goods_services_mln_eur": 485805.2,
+      "imports_goods_services_mln_eur": 434989.2
+    },
+    {
+      "year": 2017,
+      "gdp_mln_eur": 1741307.4,
+      "real_gdp_growth_pct": 1.7,
+      "gdp_per_capita_eur": 29020,
+      "final_consumption_mln_eur": 1380666.7,
+      "gross_fixed_capital_formation_mln_eur": 306887.8,
+      "exports_goods_services_mln_eur": 519797.7,
+      "imports_goods_services_mln_eur": 476394.5
+    },
+    {
+      "year": 2018,
+      "gdp_mln_eur": 1774453.9,
+      "real_gdp_growth_pct": 1,
+      "gdp_per_capita_eur": 29630,
+      "final_consumption_mln_eur": 1404794.4,
+      "gross_fixed_capital_formation_mln_eur": 319814.3,
+      "exports_goods_services_mln_eur": 541502,
+      "imports_goods_services_mln_eur": 503972.1
+    },
+    {
+      "year": 2019,
+      "gdp_mln_eur": 1800281.8,
+      "real_gdp_growth_pct": 0.6,
+      "gdp_per_capita_eur": 30140,
+      "final_consumption_mln_eur": 1415593.8,
+      "gross_fixed_capital_formation_mln_eur": 327457.5,
+      "exports_goods_services_mln_eur": 550623.7,
+      "imports_goods_services_mln_eur": 497347
+    },
+    {
+      "year": 2020,
+      "gdp_mln_eur": 1665979.4,
+      "real_gdp_growth_pct": -8.7,
+      "gdp_per_capita_eur": 28030,
+      "final_consumption_mln_eur": 1312963,
+      "gross_fixed_capital_formation_mln_eur": 304389.3,
+      "exports_goods_services_mln_eur": 472872.4,
+      "imports_goods_services_mln_eur": 419654.1
+    },
+    {
+      "year": 2021,
+      "gdp_mln_eur": 1838674.8,
+      "real_gdp_growth_pct": 9.2,
+      "gdp_per_capita_eur": 31090,
+      "final_consumption_mln_eur": 1400229.9,
+      "gross_fixed_capital_formation_mln_eur": 383248.3,
+      "exports_goods_services_mln_eur": 565753.1,
+      "imports_goods_services_mln_eur": 533608.1
+    },
+    {
+      "year": 2022,
+      "gdp_mln_eur": 1998269.1,
+      "real_gdp_growth_pct": 4.9,
+      "gdp_per_capita_eur": 33860,
+      "final_consumption_mln_eur": 1541461.2,
+      "gross_fixed_capital_formation_mln_eur": 436372.6,
+      "exports_goods_services_mln_eur": 693125.1,
+      "imports_goods_services_mln_eur": 730757.4
+    },
+    {
+      "year": 2023,
+      "gdp_mln_eur": 2141760.8,
+      "real_gdp_growth_pct": 1,
+      "gdp_per_capita_eur": 36310,
+      "final_consumption_mln_eur": 1616313.5,
+      "gross_fixed_capital_formation_mln_eur": 487442.9,
+      "exports_goods_services_mln_eur": 703631.9,
+      "imports_goods_services_mln_eur": 674953.4
+    },
+    {
+      "year": 2024,
+      "gdp_mln_eur": 2210594.7,
+      "real_gdp_growth_pct": 1.1,
+      "gdp_per_capita_eur": 37490,
+      "final_consumption_mln_eur": 1670359.3,
+      "gross_fixed_capital_formation_mln_eur": 477213.7,
+      "exports_goods_services_mln_eur": 699550.6,
+      "imports_goods_services_mln_eur": 661086.7
+    },
+    {
+      "year": 2025,
+      "gdp_mln_eur": 2265002.5,
+      "real_gdp_growth_pct": 0.6,
+      "gdp_per_capita_eur": 38430,
+      "final_consumption_mln_eur": 1716747.3,
+      "gross_fixed_capital_formation_mln_eur": 498308.7,
+      "exports_goods_services_mln_eur": 716382.9,
+      "imports_goods_services_mln_eur": 684020.7
+    }
+  ],
+  "meta": {
+    "title": "PIL dell'Italia e principali componenti per anno (1996–2025) - Free Download",
+    "description": "Prodotto interno lordo dell'Italia a prezzi correnti, crescita reale, PIL pro capite, consumi finali, investimenti fissi lordi, esportazioni e importazioni di beni e servizi per anno, secondo i conti nazionali Eurostat. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "PIL dell'Italia e principali componenti per anno (1996–2025) | ListBase",
+    "seo_description": "Download PIL dell'Italia e principali componenti per anno (1996–2025) — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table"
+    ]
+  }
+}

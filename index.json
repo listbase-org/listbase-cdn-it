@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-04T02:17:26.436Z",
-  "total_datasets": 600,
-  "total_records": 153084,
+  "generated": "2026-12-05T02:18:08.978Z",
+  "total_datasets": 601,
+  "total_records": 153114,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -714,6 +714,35 @@
         "xlsx": {
           "name": "it-maggiori-aziende-fatturato-2022_IT.xlsx",
           "size": 7622
+        }
+      }
+    },
+    {
+      "id": "it-pil-e-componenti-principali-per-anno",
+      "name": "PIL dell'Italia e principali componenti per anno (1996–2025)",
+      "category": "economy",
+      "record_count": 30,
+      "columns": [
+        "year",
+        "gdp_mln_eur",
+        "real_gdp_growth_pct",
+        "gdp_per_capita_eur",
+        "final_consumption_mln_eur",
+        "gross_fixed_capital_formation_mln_eur",
+        "exports_goods_services_mln_eur",
+        "imports_goods_services_mln_eur"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nama_10_gdp/default/table",
+      "updated": "2026-12",
+      "size": 12587,
+      "files": {
+        "csv": {
+          "name": "it-pil-e-componenti-principali-per-anno_IT.csv",
+          "size": 2496
+        },
+        "xlsx": {
+          "name": "it-pil-e-componenti-principali-per-anno_IT.xlsx",
+          "size": 8618
         }
       }
     },
