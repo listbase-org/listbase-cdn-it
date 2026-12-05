@@ -1,0 +1,376 @@
+{
+  "id": "it-speranza-di-vita-per-sesso-serie-storica",
+  "name": "Speranza di vita alla nascita e a 65 anni in Italia per sesso (1990–2024)",
+  "title": "Speranza di vita alla nascita e a 65 anni in Italia per sesso (1990–2024)",
+  "description": "Speranza di vita alla nascita e a 65 anni in Italia, totale, uomini e donne, per anno dal 1990, secondo i dati demografici di Eurostat.",
+  "category": "health",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "life_expectancy_at_birth_total",
+      "label": "Life Expectancy At Birth Total",
+      "type": "number"
+    },
+    {
+      "key": "life_expectancy_at_birth_men",
+      "label": "Life Expectancy At Birth Men",
+      "type": "number"
+    },
+    {
+      "key": "life_expectancy_at_birth_women",
+      "label": "Life Expectancy At Birth Women",
+      "type": "number"
+    },
+    {
+      "key": "life_expectancy_at_65_total",
+      "label": "Life Expectancy At 65 Total",
+      "type": "number"
+    },
+    {
+      "key": "life_expectancy_at_65_men",
+      "label": "Life Expectancy At 65 Men",
+      "type": "number"
+    },
+    {
+      "key": "life_expectancy_at_65_women",
+      "label": "Life Expectancy At 65 Women",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "life_expectancy_at_birth_total": 77.1,
+      "life_expectancy_at_birth_men": 73.8,
+      "life_expectancy_at_birth_women": 80.3,
+      "life_expectancy_at_65_total": 17.2,
+      "life_expectancy_at_65_men": 15.2,
+      "life_expectancy_at_65_women": 18.9
+    },
+    {
+      "year": 1991,
+      "life_expectancy_at_birth_total": 77.1,
+      "life_expectancy_at_birth_men": 73.8,
+      "life_expectancy_at_birth_women": 80.4,
+      "life_expectancy_at_65_total": 17.3,
+      "life_expectancy_at_65_men": 15.2,
+      "life_expectancy_at_65_women": 19.1
+    },
+    {
+      "year": 1992,
+      "life_expectancy_at_birth_total": 77.5,
+      "life_expectancy_at_birth_men": 74.2,
+      "life_expectancy_at_birth_women": 80.8,
+      "life_expectancy_at_65_total": 17.6,
+      "life_expectancy_at_65_men": 15.5,
+      "life_expectancy_at_65_women": 19.4
+    },
+    {
+      "year": 1993,
+      "life_expectancy_at_birth_total": 77.8,
+      "life_expectancy_at_birth_men": 74.6,
+      "life_expectancy_at_birth_women": 81,
+      "life_expectancy_at_65_total": 17.7,
+      "life_expectancy_at_65_men": 15.6,
+      "life_expectancy_at_65_women": 19.5
+    },
+    {
+      "year": 1994,
+      "life_expectancy_at_birth_total": 78,
+      "life_expectancy_at_birth_men": 74.8,
+      "life_expectancy_at_birth_women": 81.2,
+      "life_expectancy_at_65_total": 17.8,
+      "life_expectancy_at_65_men": 15.7,
+      "life_expectancy_at_65_women": 19.6
+    },
+    {
+      "year": 1995,
+      "life_expectancy_at_birth_total": 78.3,
+      "life_expectancy_at_birth_men": 75,
+      "life_expectancy_at_birth_women": 81.5,
+      "life_expectancy_at_65_total": 18.1,
+      "life_expectancy_at_65_men": 15.8,
+      "life_expectancy_at_65_women": 19.9
+    },
+    {
+      "year": 1996,
+      "life_expectancy_at_birth_total": 78.7,
+      "life_expectancy_at_birth_men": 75.4,
+      "life_expectancy_at_birth_women": 81.8,
+      "life_expectancy_at_65_total": 18.3,
+      "life_expectancy_at_65_men": 16,
+      "life_expectancy_at_65_women": 20.1
+    },
+    {
+      "year": 1997,
+      "life_expectancy_at_birth_total": 79,
+      "life_expectancy_at_birth_men": 75.8,
+      "life_expectancy_at_birth_women": 82,
+      "life_expectancy_at_65_total": 18.4,
+      "life_expectancy_at_65_men": 16.2,
+      "life_expectancy_at_65_women": 20.2
+    },
+    {
+      "year": 1998,
+      "life_expectancy_at_birth_total": 79.1,
+      "life_expectancy_at_birth_men": 76,
+      "life_expectancy_at_birth_women": 82.1,
+      "life_expectancy_at_65_total": 18.4,
+      "life_expectancy_at_65_men": 16.2,
+      "life_expectancy_at_65_women": 20.3
+    },
+    {
+      "year": 1999,
+      "life_expectancy_at_birth_total": 79.6,
+      "life_expectancy_at_birth_men": 76.4,
+      "life_expectancy_at_birth_women": 82.6,
+      "life_expectancy_at_65_total": 18.7,
+      "life_expectancy_at_65_men": 16.5,
+      "life_expectancy_at_65_women": 20.5
+    },
+    {
+      "year": 2000,
+      "life_expectancy_at_birth_total": 79.9,
+      "life_expectancy_at_birth_men": 76.9,
+      "life_expectancy_at_birth_women": 82.8,
+      "life_expectancy_at_65_total": 18.9,
+      "life_expectancy_at_65_men": 16.7,
+      "life_expectancy_at_65_women": 20.7
+    },
+    {
+      "year": 2001,
+      "life_expectancy_at_birth_total": 80.3,
+      "life_expectancy_at_birth_men": 77.2,
+      "life_expectancy_at_birth_women": 83.2,
+      "life_expectancy_at_65_total": 19.2,
+      "life_expectancy_at_65_men": 17,
+      "life_expectancy_at_65_women": 21
+    },
+    {
+      "year": 2002,
+      "life_expectancy_at_birth_total": 80.4,
+      "life_expectancy_at_birth_men": 77.4,
+      "life_expectancy_at_birth_women": 83.2,
+      "life_expectancy_at_65_total": 19.1,
+      "life_expectancy_at_65_men": 16.9,
+      "life_expectancy_at_65_women": 20.9
+    },
+    {
+      "year": 2003,
+      "life_expectancy_at_birth_total": 80.1,
+      "life_expectancy_at_birth_men": 77.3,
+      "life_expectancy_at_birth_women": 82.8,
+      "life_expectancy_at_65_total": 18.8,
+      "life_expectancy_at_65_men": 16.7,
+      "life_expectancy_at_65_women": 20.4
+    },
+    {
+      "year": 2004,
+      "life_expectancy_at_birth_total": 80.9,
+      "life_expectancy_at_birth_men": 78,
+      "life_expectancy_at_birth_women": 83.7,
+      "life_expectancy_at_65_total": 19.5,
+      "life_expectancy_at_65_men": 17.3,
+      "life_expectancy_at_65_women": 21.3
+    },
+    {
+      "year": 2005,
+      "life_expectancy_at_birth_total": 80.9,
+      "life_expectancy_at_birth_men": 78.1,
+      "life_expectancy_at_birth_women": 83.6,
+      "life_expectancy_at_65_total": 19.4,
+      "life_expectancy_at_65_men": 17.3,
+      "life_expectancy_at_65_women": 21.1
+    },
+    {
+      "year": 2006,
+      "life_expectancy_at_birth_total": 81.4,
+      "life_expectancy_at_birth_men": 78.6,
+      "life_expectancy_at_birth_women": 84.1,
+      "life_expectancy_at_65_total": 19.9,
+      "life_expectancy_at_65_men": 17.7,
+      "life_expectancy_at_65_women": 21.6
+    },
+    {
+      "year": 2007,
+      "life_expectancy_at_birth_total": 81.6,
+      "life_expectancy_at_birth_men": 78.8,
+      "life_expectancy_at_birth_women": 84.2,
+      "life_expectancy_at_65_total": 19.9,
+      "life_expectancy_at_65_men": 17.9,
+      "life_expectancy_at_65_women": 21.7
+    },
+    {
+      "year": 2008,
+      "life_expectancy_at_birth_total": 81.7,
+      "life_expectancy_at_birth_men": 78.9,
+      "life_expectancy_at_birth_women": 84.2,
+      "life_expectancy_at_65_total": 20,
+      "life_expectancy_at_65_men": 17.9,
+      "life_expectancy_at_65_women": 21.7
+    },
+    {
+      "year": 2009,
+      "life_expectancy_at_birth_total": 81.8,
+      "life_expectancy_at_birth_men": 79.1,
+      "life_expectancy_at_birth_women": 84.3,
+      "life_expectancy_at_65_total": 20.1,
+      "life_expectancy_at_65_men": 18.1,
+      "life_expectancy_at_65_women": 21.8
+    },
+    {
+      "year": 2010,
+      "life_expectancy_at_birth_total": 82.2,
+      "life_expectancy_at_birth_men": 79.5,
+      "life_expectancy_at_birth_women": 84.7,
+      "life_expectancy_at_65_total": 20.4,
+      "life_expectancy_at_65_men": 18.3,
+      "life_expectancy_at_65_women": 22.1
+    },
+    {
+      "year": 2011,
+      "life_expectancy_at_birth_total": 82.4,
+      "life_expectancy_at_birth_men": 79.7,
+      "life_expectancy_at_birth_women": 84.8,
+      "life_expectancy_at_65_total": 20.5,
+      "life_expectancy_at_65_men": 18.5,
+      "life_expectancy_at_65_women": 22.2
+    },
+    {
+      "year": 2012,
+      "life_expectancy_at_birth_total": 82.4,
+      "life_expectancy_at_birth_men": 79.8,
+      "life_expectancy_at_birth_women": 84.8,
+      "life_expectancy_at_65_total": 20.5,
+      "life_expectancy_at_65_men": 18.5,
+      "life_expectancy_at_65_women": 22.1
+    },
+    {
+      "year": 2013,
+      "life_expectancy_at_birth_total": 82.9,
+      "life_expectancy_at_birth_men": 80.3,
+      "life_expectancy_at_birth_women": 85.2,
+      "life_expectancy_at_65_total": 20.9,
+      "life_expectancy_at_65_men": 18.9,
+      "life_expectancy_at_65_women": 22.6
+    },
+    {
+      "year": 2014,
+      "life_expectancy_at_birth_total": 82.8,
+      "life_expectancy_at_birth_men": 80.4,
+      "life_expectancy_at_birth_women": 85,
+      "life_expectancy_at_65_total": 20.8,
+      "life_expectancy_at_65_men": 18.9,
+      "life_expectancy_at_65_women": 22.3
+    },
+    {
+      "year": 2015,
+      "life_expectancy_at_birth_total": 82.4,
+      "life_expectancy_at_birth_men": 80.1,
+      "life_expectancy_at_birth_women": 84.6,
+      "life_expectancy_at_65_total": 20.4,
+      "life_expectancy_at_65_men": 18.7,
+      "life_expectancy_at_65_women": 21.9
+    },
+    {
+      "year": 2016,
+      "life_expectancy_at_birth_total": 83,
+      "life_expectancy_at_birth_men": 80.7,
+      "life_expectancy_at_birth_women": 85.2,
+      "life_expectancy_at_65_total": 20.9,
+      "life_expectancy_at_65_men": 19.1,
+      "life_expectancy_at_65_women": 22.4
+    },
+    {
+      "year": 2017,
+      "life_expectancy_at_birth_total": 82.8,
+      "life_expectancy_at_birth_men": 80.6,
+      "life_expectancy_at_birth_women": 84.9,
+      "life_expectancy_at_65_total": 20.7,
+      "life_expectancy_at_65_men": 19,
+      "life_expectancy_at_65_women": 22.1
+    },
+    {
+      "year": 2018,
+      "life_expectancy_at_birth_total": 83.1,
+      "life_expectancy_at_birth_men": 80.9,
+      "life_expectancy_at_birth_women": 85.2,
+      "life_expectancy_at_65_total": 21,
+      "life_expectancy_at_65_men": 19.3,
+      "life_expectancy_at_65_women": 22.5
+    },
+    {
+      "year": 2019,
+      "life_expectancy_at_birth_total": 83.4,
+      "life_expectancy_at_birth_men": 81.2,
+      "life_expectancy_at_birth_women": 85.5,
+      "life_expectancy_at_65_total": 21.1,
+      "life_expectancy_at_65_men": 19.5,
+      "life_expectancy_at_65_women": 22.6
+    },
+    {
+      "year": 2020,
+      "life_expectancy_at_birth_total": 82.2,
+      "life_expectancy_at_birth_men": 79.9,
+      "life_expectancy_at_birth_women": 84.5,
+      "life_expectancy_at_65_total": 20,
+      "life_expectancy_at_65_men": 18.3,
+      "life_expectancy_at_65_women": 21.7
+    },
+    {
+      "year": 2021,
+      "life_expectancy_at_birth_total": 82.6,
+      "life_expectancy_at_birth_men": 80.4,
+      "life_expectancy_at_birth_women": 84.8,
+      "life_expectancy_at_65_total": 20.5,
+      "life_expectancy_at_65_men": 18.8,
+      "life_expectancy_at_65_women": 22
+    },
+    {
+      "year": 2022,
+      "life_expectancy_at_birth_total": 82.8,
+      "life_expectancy_at_birth_men": 80.6,
+      "life_expectancy_at_birth_women": 84.8,
+      "life_expectancy_at_65_total": 20.5,
+      "life_expectancy_at_65_men": 18.9,
+      "life_expectancy_at_65_women": 21.9
+    },
+    {
+      "year": 2023,
+      "life_expectancy_at_birth_total": 83.3,
+      "life_expectancy_at_birth_men": 81.2,
+      "life_expectancy_at_birth_women": 85.3,
+      "life_expectancy_at_65_total": 21,
+      "life_expectancy_at_65_men": 19.5,
+      "life_expectancy_at_65_women": 22.4
+    },
+    {
+      "year": 2024,
+      "life_expectancy_at_birth_total": 83.7,
+      "life_expectancy_at_birth_men": 81.6,
+      "life_expectancy_at_birth_women": 85.7,
+      "life_expectancy_at_65_total": 21.4,
+      "life_expectancy_at_65_men": 19.9,
+      "life_expectancy_at_65_women": 22.7
+    }
+  ],
+  "meta": {
+    "title": "Speranza di vita alla nascita e a 65 anni in Italia per sesso (1990–2024) - Free Download",
+    "description": "Speranza di vita alla nascita e a 65 anni in Italia, totale, uomini e donne, per anno dal 1990, secondo i dati demografici di Eurostat. Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Speranza di vita alla nascita e a 65 anni in Italia per sesso (1990–2024) | ListBase",
+    "seo_description": "Download Speranza di vita alla nascita e a 65 anni in Italia per sesso (1990–2024) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table"
+    ]
+  }
+}
