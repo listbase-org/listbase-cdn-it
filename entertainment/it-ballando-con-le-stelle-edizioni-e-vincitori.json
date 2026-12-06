@@ -1,0 +1,266 @@
+{
+  "id": "it-ballando-con-le-stelle-edizioni-e-vincitori",
+  "name": "Ballando con le stelle — edizioni e vincitori",
+  "title": "Ballando con le stelle — edizioni e vincitori",
+  "description": "Tutte le edizioni concluse di Ballando con le stelle (Rai 1) dal 2005: date di inizio e fine, numero di puntate e di coppie in gara, coppie vincitrici, seconde e terze classificate, da Wikipedia in italiano.",
+  "category": "entertainment",
+  "source": "https://it.wikipedia.org/wiki/Ballando_con_le_stelle",
+  "source_url": "https://it.wikipedia.org/wiki/Ballando_con_le_stelle",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "episodes",
+      "label": "Episodes",
+      "type": "number"
+    },
+    {
+      "key": "couples",
+      "label": "Couples",
+      "type": "number"
+    },
+    {
+      "key": "winners",
+      "label": "Winners",
+      "type": "string"
+    },
+    {
+      "key": "second_place",
+      "label": "Second Place",
+      "type": "string"
+    },
+    {
+      "key": "third_place",
+      "label": "Third Place",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "1ª",
+      "start": "8 gennaio 2005",
+      "end": "26 febbraio 2005",
+      "episodes": 8,
+      "couples": 8,
+      "winners": "Hoara Borselli e Simone Di Pasquale",
+      "second_place": "Francesco Salvi e Natalia Titova",
+      "third_place": "Gianni Ippoliti e Valentina Vincenzi"
+    },
+    {
+      "edition": "2ª",
+      "start": "17 settembre 2005",
+      "end": "26 novembre 2005",
+      "episodes": 11,
+      "couples": 12,
+      "winners": "Cristina Chiabotto e Raimondo Todaro",
+      "second_place": "Loredana Cannata e Samuel Peron",
+      "third_place": "Vincenzo Peluso e Natalia Titova"
+    },
+    {
+      "edition": "3ª",
+      "start": "16 settembre 2006",
+      "end": "2 dicembre 2006",
+      "episodes": 11,
+      "couples": 14,
+      "winners": "Fiona May e Raimondo Todaro",
+      "second_place": "Pamela Camassa e Angelo Madonia",
+      "third_place": "Antonio Cupo e Giada Giacomoni"
+    },
+    {
+      "edition": "4ª",
+      "start": "28 settembre 2007",
+      "end": "23 novembre 2007",
+      "episodes": 9,
+      "couples": 12,
+      "winners": "Maria Elena Vandone e Samuel Peron",
+      "second_place": "Anna Falchi e Stefano Di Filippo",
+      "third_place": "Ivan Zazzaroni e Natalia Titova"
+    },
+    {
+      "edition": "5ª",
+      "start": "10 gennaio 2009",
+      "end": "21 marzo 2009",
+      "episodes": 10,
+      "couples": 12,
+      "winners": "Emanuele Filiberto di Savoia e Natalia Titova",
+      "second_place": "Andrea Montovoli e Ola Karieva",
+      "third_place": "Alessio Di Clemente e Alessandra Mason"
+    },
+    {
+      "edition": "6ª",
+      "start": "9 gennaio 2010",
+      "end": "20 marzo 2010",
+      "episodes": 10,
+      "couples": 12,
+      "winners": "Veronica Olivier e Raimondo Todaro",
+      "second_place": "Ronn Moss e Sara Di Vaira",
+      "third_place": "Barbara De Rossi e Simone Di Pasquale"
+    },
+    {
+      "edition": "7ª",
+      "start": "26 febbraio 2011",
+      "end": "30 aprile 2011",
+      "episodes": 10,
+      "couples": 12,
+      "winners": "Kaspar Capparoni e Yulia Musikhina",
+      "second_place": "Sara Santostasi e Umberto Gaudino",
+      "third_place": "Bruno Cabrerizo e Ola Karieva Vittoria Belvedere e Stefano Di Filippo"
+    },
+    {
+      "edition": "8ª",
+      "start": "7 gennaio 2012",
+      "end": "17 marzo 2012",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Andrés Gil e Anastasia Kuzmina",
+      "second_place": "Marco Delvecchio e Sara Di Vaira",
+      "third_place": "Anna Tatangelo e Stefano Di Filippo Ria Antōniou e Raimondo Todaro"
+    },
+    {
+      "edition": "9ª",
+      "start": "5 ottobre 2013",
+      "end": "7 dicembre 2013",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Elisa Di Francisca e Raimondo Todaro",
+      "second_place": "Amaurys Pérez e Veera Kinnunen",
+      "third_place": "Francesca Testasecca e Stefano Oradei"
+    },
+    {
+      "edition": "10ª",
+      "start": "4 ottobre 2014",
+      "end": "6 dicembre 2014",
+      "episodes": 10,
+      "couples": 15,
+      "winners": "Giusy Versace e Raimondo Todaro",
+      "second_place": "Andrew Howe e Sara Di Vaira",
+      "third_place": "Giulio Berruti e Samanta Togni Giorgia Surina e Maykel Fonts"
+    },
+    {
+      "edition": "11ª",
+      "start": "20 febbraio 2016",
+      "end": "23 aprile 2016",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Iago García e Samanta Togni",
+      "second_place": "Michele Morrone ed Ekaterina Vaganova",
+      "third_place": "Rita Pavone e Simone Di Pasquale Luca Sguazzini e Veera Kinnunen"
+    },
+    {
+      "edition": "12ª",
+      "start": "25 febbraio 2017",
+      "end": "29 aprile 2017",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Oney Tapia e Veera Kinnunen",
+      "second_place": "Fabio Basile e Anastasia Kuzmina",
+      "third_place": "Xenya e Raimondo Todaro Martina Stella e Samuel Peron"
+    },
+    {
+      "edition": "13ª",
+      "start": "10 marzo 2018",
+      "end": "19 maggio 2018",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Cesare Bocci e Alessandra Tripoli",
+      "second_place": "Francisco Porcella e Anastasia Kuzmina",
+      "third_place": "Gessica Notaro e Stefano Oradei Giaro Giarratana e Lucrezia Lando"
+    },
+    {
+      "edition": "14ª",
+      "start": "30 marzo 2019",
+      "end": "31 maggio 2019",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Lasse Matberg e Sara Di Vaira",
+      "second_place": "Ettore Bassi e Alessandra Tripoli",
+      "third_place": "Milena Vukotic e Simone Di Pasquale Dani Osvaldo e Veera Kinnunen"
+    },
+    {
+      "edition": "15ª",
+      "start": "19 settembre 2020",
+      "end": "21 novembre 2020",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Gilles Rocca e Lucrezia Lando",
+      "second_place": "Paolo Conticini e Veera Kinnunen",
+      "third_place": "Alessandra Mussolini e Maykel Fonts"
+    },
+    {
+      "edition": "16ª",
+      "start": "16 ottobre 2021",
+      "end": "18 dicembre 2021",
+      "episodes": 10,
+      "couples": 13,
+      "winners": "Arisa e Vito Coppola",
+      "second_place": "Bianca Gascoigne e Simone Di Pasquale",
+      "third_place": "Morgan e Alessandra Tripoli Sabrina Salerno e Samuel Peron"
+    },
+    {
+      "edition": "17ª",
+      "start": "8 ottobre 2022",
+      "end": "23 dicembre 2022",
+      "episodes": 11,
+      "couples": 13,
+      "winners": "Luisella Costamagna e Pasquale La Rocca",
+      "second_place": "Alessandro Egger e Tove Villför",
+      "third_place": "Ema Stokholma e Angelo Madonia"
+    },
+    {
+      "edition": "18ª",
+      "start": "21 ottobre 2023",
+      "end": "23 dicembre 2023",
+      "episodes": 10,
+      "couples": 12,
+      "winners": "Wanda Nara e Pasquale La Rocca",
+      "second_place": "Simona Ventura e Samuel Peron",
+      "third_place": "Teo Mammucari e Anastasia Kuzmina Lorenzo Tano e Lucrezia Lando"
+    },
+    {
+      "edition": "19ª",
+      "start": "28 settembre 2024",
+      "end": "21 dicembre 2024",
+      "episodes": 12,
+      "couples": 13,
+      "winners": "Bianca Guaccero e Giovanni Pernice",
+      "second_place": "Federica Pellegrini e Pasquale La Rocca",
+      "third_place": "Federica Nargi e Luca Favilla"
+    },
+    {
+      "edition": "20ª",
+      "start": "27 settembre 2025",
+      "end": "20 dicembre 2025",
+      "episodes": 13,
+      "couples": 12,
+      "winners": "Andrea Delogu e Nikita Perotti",
+      "second_place": "Francesca Fialdini e Giovanni Pernice",
+      "third_place": "Barbara D'Urso e Pasquale La Rocca Fabio Fognini e Giada Lini"
+    }
+  ],
+  "meta": {
+    "title": "Ballando con le stelle — edizioni e vincitori - Free Download",
+    "description": "Tutte le edizioni concluse di Ballando con le stelle (Rai 1) dal 2005: date di inizio e fine, numero di puntate e di coppie in gara, coppie vincitrici, seconde e terze classificate, da Wikipedia in italiano. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ballando con le stelle — edizioni e vincitori | ListBase",
+    "seo_description": "Download Ballando con le stelle — edizioni e vincitori — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Ballando_con_le_stelle"
+    ]
+  }
+}

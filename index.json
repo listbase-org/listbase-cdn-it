@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-05T02:18:32.516Z",
-  "total_datasets": 603,
-  "total_records": 153175,
+  "generated": "2026-12-06T02:28:39.856Z",
+  "total_datasets": 604,
+  "total_records": 153195,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "environment",
@@ -1060,6 +1060,35 @@
         "xlsx": {
           "name": "it-universita-per-numero-di-studenti_IT.xlsx",
           "size": 10819
+        }
+      }
+    },
+    {
+      "id": "it-ballando-con-le-stelle-edizioni-e-vincitori",
+      "name": "Ballando con le stelle — edizioni e vincitori",
+      "category": "entertainment",
+      "record_count": 20,
+      "columns": [
+        "edition",
+        "start",
+        "end",
+        "episodes",
+        "couples",
+        "winners",
+        "second_place",
+        "third_place"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Ballando_con_le_stelle",
+      "updated": "2026-12",
+      "size": 8780,
+      "files": {
+        "csv": {
+          "name": "it-ballando-con-le-stelle-edizioni-e-vincitori_IT.csv",
+          "size": 3569
+        },
+        "xlsx": {
+          "name": "it-ballando-con-le-stelle-edizioni-e-vincitori_IT.xlsx",
+          "size": 8873
         }
       }
     },
