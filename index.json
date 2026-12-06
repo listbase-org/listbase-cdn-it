@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-06T02:28:39.856Z",
-  "total_datasets": 604,
-  "total_records": 153195,
+  "generated": "2026-12-06T02:28:51.773Z",
+  "total_datasets": 605,
+  "total_records": 153221,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -1859,6 +1859,39 @@
         "xlsx": {
           "name": "it-formaggi_IT.xlsx",
           "size": 25251
+        }
+      }
+    },
+    {
+      "id": "it-inflazione-prezzi-alimentari-per-tipo",
+      "name": "Inflazione dei prodotti alimentari in Italia per tipologia (2000–2025)",
+      "category": "food",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "food_total",
+        "bread_cereals",
+        "meat",
+        "fish_seafood",
+        "milk_cheese_eggs",
+        "oils_fats",
+        "fruit",
+        "vegetables",
+        "sugar_jam_honey_chocolate",
+        "coffee_tea_cocoa",
+        "mineral_waters_soft_drinks_juices"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table",
+      "updated": "2026-12",
+      "size": 12027,
+      "files": {
+        "csv": {
+          "name": "it-inflazione-prezzi-alimentari-per-tipo_IT.csv",
+          "size": 2092
+        },
+        "xlsx": {
+          "name": "it-inflazione-prezzi-alimentari-per-tipo_IT.xlsx",
+          "size": 8409
         }
       }
     },
