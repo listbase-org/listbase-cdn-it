@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-06T02:28:51.773Z",
-  "total_datasets": 605,
-  "total_records": 153221,
+  "generated": "2026-12-06T02:29:03.249Z",
+  "total_datasets": 606,
+  "total_records": 153241,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "environment",
@@ -1301,6 +1301,39 @@
         "xlsx": {
           "name": "it-treviso-comuni_IT.xlsx",
           "size": 11641
+        }
+      }
+    },
+    {
+      "id": "it-x-factor-edizioni-vincitori-ascolti",
+      "name": "X Factor Italia — edizioni, vincitori e ascolti",
+      "category": "entertainment",
+      "record_count": 20,
+      "columns": [
+        "edition",
+        "network",
+        "host",
+        "episodes",
+        "start",
+        "end",
+        "contestants",
+        "judges",
+        "winner",
+        "winning_judge",
+        "avg_viewers",
+        "avg_share_pct"
+      ],
+      "source": "https://it.wikipedia.org/wiki/X_Factor_(Italia)",
+      "updated": "2026-12",
+      "size": 10577,
+      "files": {
+        "csv": {
+          "name": "it-x-factor-edizioni-vincitori-ascolti_IT.csv",
+          "size": 3608
+        },
+        "xlsx": {
+          "name": "it-x-factor-edizioni-vincitori-ascolti_IT.xlsx",
+          "size": 8855
         }
       }
     },

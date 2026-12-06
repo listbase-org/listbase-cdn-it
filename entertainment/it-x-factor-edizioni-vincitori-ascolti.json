@@ -1,0 +1,366 @@
+{
+  "id": "it-x-factor-edizioni-vincitori-ascolti",
+  "name": "X Factor Italia — edizioni, vincitori e ascolti",
+  "title": "X Factor Italia — edizioni, vincitori e ascolti",
+  "description": "Le edizioni di X Factor in Italia dal 2008: rete, conduttore, puntate, date, numero di concorrenti, giudici, vincitore e giudice vincente, con telespettatori medi e share, da Wikipedia in italiano.",
+  "category": "entertainment",
+  "source": "https://it.wikipedia.org/wiki/X_Factor_(Italia)",
+  "source_url": "https://it.wikipedia.org/wiki/X_Factor_(Italia)",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "string"
+    },
+    {
+      "key": "network",
+      "label": "Network",
+      "type": "string"
+    },
+    {
+      "key": "host",
+      "label": "Host",
+      "type": "string"
+    },
+    {
+      "key": "episodes",
+      "label": "Episodes",
+      "type": "number"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "type": "string"
+    },
+    {
+      "key": "end",
+      "label": "End",
+      "type": "string"
+    },
+    {
+      "key": "contestants",
+      "label": "Contestants",
+      "type": "number"
+    },
+    {
+      "key": "judges",
+      "label": "Judges",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "winning_judge",
+      "label": "Winning Judge",
+      "type": "string"
+    },
+    {
+      "key": "avg_viewers",
+      "label": "Avg Viewers",
+      "type": "number"
+    },
+    {
+      "key": "avg_share_pct",
+      "label": "Avg Share Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "edition": "1ª",
+      "network": "Rai 2",
+      "host": "Francesco Facchinetti",
+      "episodes": 12,
+      "start": "10 marzo 2008",
+      "end": "27 maggio 2008",
+      "contestants": 19,
+      "judges": "Morgan, Simona Ventura, Mara Maionchi",
+      "winner": "Aram Quartet",
+      "winning_judge": "Morgan",
+      "avg_viewers": 2291000,
+      "avg_share_pct": 10.69
+    },
+    {
+      "edition": "2ª",
+      "network": "Rai 2",
+      "host": "Francesco Facchinetti",
+      "episodes": 14,
+      "start": "12 gennaio 2009",
+      "end": "19 aprile 2009",
+      "contestants": 16,
+      "judges": "Morgan, Simona Ventura, Mara Maionchi",
+      "winner": "Matteo Becucci",
+      "winning_judge": "Morgan",
+      "avg_viewers": 3186000,
+      "avg_share_pct": 14.67
+    },
+    {
+      "edition": "3ª",
+      "network": "Rai 2",
+      "host": "Francesco Facchinetti",
+      "episodes": 13,
+      "start": "10 settembre 2009",
+      "end": "2 dicembre 2009",
+      "contestants": 16,
+      "judges": "Morgan, Claudia Mori, Mara Maionchi",
+      "winner": "Marco Mengoni",
+      "winning_judge": "Morgan",
+      "avg_viewers": 2383000,
+      "avg_share_pct": 12.08
+    },
+    {
+      "edition": "4ª",
+      "network": "Rai 2",
+      "host": "Francesco Facchinetti",
+      "episodes": 13,
+      "start": "7 settembre 2010",
+      "end": "23 novembre 2010",
+      "contestants": 15,
+      "judges": "Enrico Ruggeri, Anna Tatangelo, Mara Maionchi, Elio",
+      "winner": "Nathalie",
+      "winning_judge": "Elio",
+      "avg_viewers": 2609000,
+      "avg_share_pct": 11.45
+    },
+    {
+      "edition": "5ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 12,
+      "start": "20 ottobre 2011",
+      "end": "5 gennaio 2012",
+      "contestants": 12,
+      "judges": "Morgan, Simona Ventura, Arisa, Elio",
+      "winner": "Francesca Michielin",
+      "winning_judge": "Simona Ventura",
+      "avg_viewers": 687000,
+      "avg_share_pct": 2.55
+    },
+    {
+      "edition": "6ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 13,
+      "start": "20 settembre 2012",
+      "end": "7 dicembre 2012",
+      "contestants": 13,
+      "judges": "Morgan, Simona Ventura, Arisa, Elio",
+      "winner": "Chiara Galiazzo",
+      "winning_judge": "Morgan",
+      "avg_viewers": 794000,
+      "avg_share_pct": 3.27
+    },
+    {
+      "edition": "7ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 12,
+      "start": "26 settembre 2013",
+      "end": "12 dicembre 2013",
+      "contestants": 13,
+      "judges": "Morgan, Simona Ventura, Mika, Elio",
+      "winner": "Michele Bravi",
+      "winning_judge": "Morgan",
+      "avg_viewers": 875000,
+      "avg_share_pct": 3.62
+    },
+    {
+      "edition": "8ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 13,
+      "start": "18 settembre 2014",
+      "end": "11 dicembre 2014",
+      "contestants": 13,
+      "judges": "Morgan, Fedez, Mika, Victoria Cabello",
+      "winner": "Lorenzo Fragola",
+      "winning_judge": "Fedez",
+      "avg_viewers": 1159000,
+      "avg_share_pct": 4.56
+    },
+    {
+      "edition": "9ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 14,
+      "start": "10 settembre 2015",
+      "end": "10 dicembre 2015",
+      "contestants": 12,
+      "judges": "Skin, Fedez, Mika, Elio",
+      "winner": "Giò Sada",
+      "winning_judge": "Elio",
+      "avg_viewers": 1284000,
+      "avg_share_pct": 3.61
+    },
+    {
+      "edition": "10ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 14,
+      "start": "15 settembre 2016",
+      "end": "15 dicembre 2016",
+      "contestants": 12,
+      "judges": "Manuel Agnelli, Fedez, Arisa, Álvaro Soler",
+      "winner": "Soul System",
+      "winning_judge": "Álvaro Soler",
+      "avg_viewers": 1332000,
+      "avg_share_pct": 5.16
+    },
+    {
+      "edition": "11ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 14,
+      "start": "14 settembre 2017",
+      "end": "14 dicembre 2017",
+      "contestants": 12,
+      "judges": "Manuel Agnelli, Fedez, Mara Maionchi, Levante",
+      "winner": "Lorenzo Licitra",
+      "winning_judge": "Mara Maionchi",
+      "avg_viewers": 1257000,
+      "avg_share_pct": 5.15
+    },
+    {
+      "edition": "12ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 15,
+      "start": "6 settembre 2018",
+      "end": "13 dicembre 2018",
+      "contestants": 12,
+      "judges": "Manuel Agnelli, Fedez, Mara Maionchi, Asia Argento e Lodo Guenzi",
+      "winner": "Anastasio",
+      "winning_judge": "Mara Maionchi",
+      "avg_viewers": 1119000,
+      "avg_share_pct": 4.96
+    },
+    {
+      "edition": "13ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 14,
+      "start": "12 settembre 2019",
+      "end": "12 dicembre 2019",
+      "contestants": 12,
+      "judges": "Samuel, Malika Ayane, Mara Maionchi, Sfera Ebbasta",
+      "winner": "Sofia Tornambene",
+      "winning_judge": "Sfera Ebbasta",
+      "avg_viewers": 769000,
+      "avg_share_pct": 3.5
+    },
+    {
+      "edition": "14ª",
+      "network": "Sky Uno",
+      "host": "Alessandro Cattelan",
+      "episodes": 13,
+      "start": "17 settembre 2020",
+      "end": "10 dicembre 2020",
+      "contestants": 12,
+      "judges": "Manuel Agnelli, Emma, Mika, Hell Raton",
+      "winner": "Casadilego",
+      "winning_judge": "Hell Raton",
+      "avg_viewers": 881000,
+      "avg_share_pct": 3.46
+    },
+    {
+      "edition": "15ª",
+      "network": "Sky Uno",
+      "host": "Ludovico Tersigni",
+      "episodes": 13,
+      "start": "16 settembre 2021",
+      "end": "9 dicembre 2021",
+      "contestants": 12,
+      "judges": "Manuel Agnelli, Emma, Mika, Hell Raton",
+      "winner": "Baltimora",
+      "winning_judge": "Hell Raton",
+      "avg_viewers": 604000,
+      "avg_share_pct": 2.58
+    },
+    {
+      "edition": "16ª",
+      "network": "Sky Uno",
+      "host": "Francesca Michielin",
+      "episodes": 13,
+      "start": "15 settembre 2022",
+      "end": "8 dicembre 2022",
+      "contestants": 12,
+      "judges": "Rkomi, Fedez, Ambra Angiolini, Dargen D'Amico",
+      "winner": "Santi Francesi",
+      "winning_judge": "Rkomi",
+      "avg_viewers": 624000,
+      "avg_share_pct": 3.06
+    },
+    {
+      "edition": "17ª",
+      "network": "Sky Uno",
+      "host": "Francesca Michielin",
+      "episodes": 13,
+      "start": "14 settembre 2023",
+      "end": "7 dicembre 2023",
+      "contestants": 13,
+      "judges": "Morgan, Fedez, Ambra Angiolini, Dargen D'Amico",
+      "winner": "Sarafine",
+      "winning_judge": "Fedez",
+      "avg_viewers": 555300,
+      "avg_share_pct": 2.76
+    },
+    {
+      "edition": "18ª",
+      "network": "Sky Uno",
+      "host": "Giorgia",
+      "episodes": 13,
+      "start": "12 settembre 2024",
+      "end": "5 dicembre 2024",
+      "contestants": 12,
+      "judges": "Manuel Agnelli, Jake La Furia, Paola Iezzi, Achille Lauro",
+      "winner": "Mimì Caruso",
+      "winning_judge": "Manuel Agnelli",
+      "avg_viewers": 739000,
+      "avg_share_pct": 3.82
+    },
+    {
+      "edition": "19ª",
+      "network": "Sky Uno",
+      "host": "Giorgia",
+      "episodes": 13,
+      "start": "11 settembre 2025",
+      "end": "4 dicembre 2025",
+      "contestants": 12,
+      "judges": "Francesco Gabbani, Jake La Furia, Paola Iezzi, Achille Lauro",
+      "winner": "Rob",
+      "winning_judge": "Paola Iezzi",
+      "avg_viewers": 746000,
+      "avg_share_pct": 3.76
+    },
+    {
+      "edition": "20ª",
+      "network": "Sky Uno",
+      "host": "Giorgia",
+      "episodes": 13,
+      "start": "10 settembre 2026",
+      "end": "3 dicembre 2026",
+      "contestants": 13,
+      "judges": "Francesco Gabbani, Jake La Furia, Paola Iezzi, Irama",
+      "winner": "Alex Fontana",
+      "winning_judge": "Jake La Furia",
+      "avg_viewers": 820000,
+      "avg_share_pct": 4.1
+    }
+  ],
+  "meta": {
+    "title": "X Factor Italia — edizioni, vincitori e ascolti - Free Download",
+    "description": "Le edizioni di X Factor in Italia dal 2008: rete, conduttore, puntate, date, numero di concorrenti, giudici, vincitore e giudice vincente, con telespettatori medi e share, da Wikipedia in italiano. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "X Factor Italia — edizioni, vincitori e ascolti | ListBase",
+    "seo_description": "Download X Factor Italia — edizioni, vincitori e ascolti — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/X_Factor_(Italia)"
+    ]
+  }
+}
