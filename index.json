@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-07T02:17:18.018Z",
-  "total_datasets": 609,
-  "total_records": 153320,
+  "generated": "2026-12-07T02:17:28.994Z",
+  "total_datasets": 610,
+  "total_records": 153332,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "entertainment",
@@ -1005,6 +1005,40 @@
         "xlsx": {
           "name": "it-scuole-superiori-universitarie_IT.xlsx",
           "size": 8186
+        }
+      }
+    },
+    {
+      "id": "it-studenti-universitari-per-area-di-studio",
+      "name": "Studenti dell'istruzione terziaria in Italia per area di studio (2013–2024)",
+      "category": "education",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "students_total",
+        "female_students",
+        "education",
+        "arts_humanities",
+        "social_sciences_journalism_information",
+        "business_administration_law",
+        "natural_sciences_mathematics_statistics",
+        "ict",
+        "engineering_manufacturing_construction",
+        "agriculture_forestry_fisheries_veterinary",
+        "health_welfare",
+        "services"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrt03/default/table",
+      "updated": "2026-12",
+      "size": 9505,
+      "files": {
+        "csv": {
+          "name": "it-studenti-universitari-per-area-di-studio_IT.csv",
+          "size": 1662
+        },
+        "xlsx": {
+          "name": "it-studenti-universitari-per-area-di-studio_IT.xlsx",
+          "size": 8103
         }
       }
     },
