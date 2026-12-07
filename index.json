@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-06T02:29:03.249Z",
-  "total_datasets": 606,
-  "total_records": 153241,
+  "generated": "2026-12-07T02:16:55.167Z",
+  "total_datasets": 607,
+  "total_records": 153274,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -17396,6 +17396,34 @@
         "xlsx": {
           "name": "it-comuni-piu-popolosi_IT.xlsx",
           "size": 11523
+        }
+      }
+    },
+    {
+      "id": "it-matrimoni-e-divorzi-per-anno",
+      "name": "Matrimoni e divorzi in Italia per anno (1990–2024)",
+      "category": "society",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "marriages",
+        "crude_marriage_rate_per_1000",
+        "mean_age_first_marriage_men",
+        "mean_age_first_marriage_women",
+        "divorces",
+        "crude_divorce_rate_per_1000"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+      "updated": "2026-12",
+      "size": 10657,
+      "files": {
+        "csv": {
+          "name": "it-matrimoni-e-divorzi-per-anno_IT.csv",
+          "size": 1784
+        },
+        "xlsx": {
+          "name": "it-matrimoni-e-divorzi-per-anno_IT.xlsx",
+          "size": 8107
         }
       }
     },
