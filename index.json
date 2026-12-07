@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-07T02:16:55.167Z",
-  "total_datasets": 607,
-  "total_records": 153274,
+  "generated": "2026-12-07T02:17:07.124Z",
+  "total_datasets": 608,
+  "total_records": 153299,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 24
+      "dataset_count": 25
     },
     {
       "id": "units",
@@ -19408,6 +19408,36 @@
         "xlsx": {
           "name": "it-molise-aeroporti_IT.xlsx",
           "size": 7741
+        }
+      }
+    },
+    {
+      "id": "it-morti-in-incidenti-stradali-per-anno",
+      "name": "Morti in incidenti stradali in Italia per anno (2000–2024)",
+      "category": "transport",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "deaths_total",
+        "deaths_per_100k_inhabitants",
+        "on_motorways",
+        "on_urban_roads",
+        "on_rural_roads",
+        "drivers_killed",
+        "passengers_killed",
+        "pedestrians_killed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+      "updated": "2026-12",
+      "size": 9640,
+      "files": {
+        "csv": {
+          "name": "it-morti-in-incidenti-stradali-per-anno_IT.csv",
+          "size": 1645
+        },
+        "xlsx": {
+          "name": "it-morti-in-incidenti-stradali-per-anno_IT.xlsx",
+          "size": 8133
         }
       }
     },

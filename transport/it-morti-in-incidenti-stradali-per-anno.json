@@ -1,0 +1,346 @@
+{
+  "id": "it-morti-in-incidenti-stradali-per-anno",
+  "name": "Morti in incidenti stradali in Italia per anno (2000–2024)",
+  "title": "Morti in incidenti stradali in Italia per anno (2000–2024)",
+  "description": "Numero di vittime della strada in Italia per anno — totale e ogni 100.000 abitanti, per tipo di strada (autostrade, strade urbane ed extraurbane) e per categoria (conducenti, passeggeri, pedoni), secondo i dati Eurostat.",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "deaths_total",
+      "label": "Deaths Total",
+      "type": "number"
+    },
+    {
+      "key": "deaths_per_100k_inhabitants",
+      "label": "Deaths Per 100k Inhabitants",
+      "type": "number"
+    },
+    {
+      "key": "on_motorways",
+      "label": "On Motorways",
+      "type": "number"
+    },
+    {
+      "key": "on_urban_roads",
+      "label": "On Urban Roads",
+      "type": "number"
+    },
+    {
+      "key": "on_rural_roads",
+      "label": "On Rural Roads",
+      "type": "number"
+    },
+    {
+      "key": "drivers_killed",
+      "label": "Drivers Killed",
+      "type": "number"
+    },
+    {
+      "key": "passengers_killed",
+      "label": "Passengers Killed",
+      "type": "number"
+    },
+    {
+      "key": "pedestrians_killed",
+      "label": "Pedestrians Killed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "deaths_total": 7061,
+      "deaths_per_100k_inhabitants": 12.4,
+      "on_motorways": 764,
+      "on_urban_roads": 3167,
+      "on_rural_roads": 3130,
+      "drivers_killed": 4534,
+      "passengers_killed": 1533,
+      "pedestrians_killed": 982
+    },
+    {
+      "year": 2001,
+      "deaths_total": 7096,
+      "deaths_per_100k_inhabitants": 12.5,
+      "on_motorways": 773,
+      "on_urban_roads": 3351,
+      "on_rural_roads": 2972,
+      "drivers_killed": 4523,
+      "passengers_killed": 1541,
+      "pedestrians_killed": 1032
+    },
+    {
+      "year": 2002,
+      "deaths_total": 6980,
+      "deaths_per_100k_inhabitants": 12.2,
+      "on_motorways": 801,
+      "on_urban_roads": 3083,
+      "on_rural_roads": 3096,
+      "drivers_killed": 4282,
+      "passengers_killed": 1472,
+      "pedestrians_killed": 1226
+    },
+    {
+      "year": 2003,
+      "deaths_total": 6563,
+      "deaths_per_100k_inhabitants": 11.4,
+      "on_motorways": 711,
+      "on_urban_roads": 2746,
+      "on_rural_roads": 3106,
+      "drivers_killed": 4279,
+      "passengers_killed": 1413,
+      "pedestrians_killed": 871
+    },
+    {
+      "year": 2004,
+      "deaths_total": 6122,
+      "deaths_per_100k_inhabitants": 10.6,
+      "on_motorways": 648,
+      "on_urban_roads": 2596,
+      "on_rural_roads": 2878,
+      "drivers_killed": 4067,
+      "passengers_killed": 1245,
+      "pedestrians_killed": 810
+    },
+    {
+      "year": 2005,
+      "deaths_total": 5818,
+      "deaths_per_100k_inhabitants": 10,
+      "on_motorways": 577,
+      "on_urban_roads": 2588,
+      "on_rural_roads": 2653,
+      "drivers_killed": 3895,
+      "passengers_killed": 1137,
+      "pedestrians_killed": 786
+    },
+    {
+      "year": 2006,
+      "deaths_total": 5669,
+      "deaths_per_100k_inhabitants": 9.7,
+      "on_motorways": 590,
+      "on_urban_roads": 2494,
+      "on_rural_roads": 2585,
+      "drivers_killed": 3748,
+      "passengers_killed": 1163,
+      "pedestrians_killed": 758
+    },
+    {
+      "year": 2007,
+      "deaths_total": 5131,
+      "deaths_per_100k_inhabitants": 8.7,
+      "on_motorways": 526,
+      "on_urban_roads": 2269,
+      "on_rural_roads": 2336,
+      "drivers_killed": 3645,
+      "passengers_killed": 859,
+      "pedestrians_killed": 627
+    },
+    {
+      "year": 2008,
+      "deaths_total": 4725,
+      "deaths_per_100k_inhabitants": 8,
+      "on_motorways": 452,
+      "on_urban_roads": 2070,
+      "on_rural_roads": 2203,
+      "drivers_killed": 3299,
+      "passengers_killed": 780,
+      "pedestrians_killed": 646
+    },
+    {
+      "year": 2009,
+      "deaths_total": 4237,
+      "deaths_per_100k_inhabitants": 7.1,
+      "on_motorways": 350,
+      "on_urban_roads": 1892,
+      "on_rural_roads": 1995,
+      "drivers_killed": 2934,
+      "passengers_killed": 636,
+      "pedestrians_killed": 667
+    },
+    {
+      "year": 2010,
+      "deaths_total": 4114,
+      "deaths_per_100k_inhabitants": 6.9,
+      "on_motorways": 376,
+      "on_urban_roads": 1782,
+      "on_rural_roads": 1956,
+      "drivers_killed": 2852,
+      "passengers_killed": 641,
+      "pedestrians_killed": 621
+    },
+    {
+      "year": 2011,
+      "deaths_total": 3860,
+      "deaths_per_100k_inhabitants": 6.4,
+      "on_motorways": 338,
+      "on_urban_roads": 1744,
+      "on_rural_roads": 1778,
+      "drivers_killed": 2690,
+      "passengers_killed": 581,
+      "pedestrians_killed": 589
+    },
+    {
+      "year": 2012,
+      "deaths_total": 3753,
+      "deaths_per_100k_inhabitants": 6.2,
+      "on_motorways": 330,
+      "on_urban_roads": 1602,
+      "on_rural_roads": 1821,
+      "drivers_killed": 2622,
+      "passengers_killed": 555,
+      "pedestrians_killed": 576
+    },
+    {
+      "year": 2013,
+      "deaths_total": 3401,
+      "deaths_per_100k_inhabitants": 5.6,
+      "on_motorways": 321,
+      "on_urban_roads": 1428,
+      "on_rural_roads": 1652,
+      "drivers_killed": 2308,
+      "passengers_killed": 542,
+      "pedestrians_killed": 551
+    },
+    {
+      "year": 2014,
+      "deaths_total": 3381,
+      "deaths_per_100k_inhabitants": 5.6,
+      "on_motorways": 287,
+      "on_urban_roads": 1505,
+      "on_rural_roads": 1589,
+      "drivers_killed": 2291,
+      "passengers_killed": 512,
+      "pedestrians_killed": 578
+    },
+    {
+      "year": 2015,
+      "deaths_total": 3428,
+      "deaths_per_100k_inhabitants": 5.7,
+      "on_motorways": 305,
+      "on_urban_roads": 1502,
+      "on_rural_roads": 1621,
+      "drivers_killed": 2349,
+      "passengers_killed": 477,
+      "pedestrians_killed": 602
+    },
+    {
+      "year": 2016,
+      "deaths_total": 3283,
+      "deaths_per_100k_inhabitants": 5.5,
+      "on_motorways": 274,
+      "on_urban_roads": 1463,
+      "on_rural_roads": 1546,
+      "drivers_killed": 2261,
+      "passengers_killed": 452,
+      "pedestrians_killed": 570
+    },
+    {
+      "year": 2017,
+      "deaths_total": 3378,
+      "deaths_per_100k_inhabitants": 5.6,
+      "on_motorways": 296,
+      "on_urban_roads": 1467,
+      "on_rural_roads": 1615,
+      "drivers_killed": 2319,
+      "passengers_killed": 459,
+      "pedestrians_killed": 600
+    },
+    {
+      "year": 2018,
+      "deaths_total": 3334,
+      "deaths_per_100k_inhabitants": 5.6,
+      "on_motorways": 330,
+      "on_urban_roads": 1401,
+      "on_rural_roads": 1603,
+      "drivers_killed": 2258,
+      "passengers_killed": 464,
+      "pedestrians_killed": 612
+    },
+    {
+      "year": 2019,
+      "deaths_total": 3173,
+      "deaths_per_100k_inhabitants": 5.3,
+      "on_motorways": 310,
+      "on_urban_roads": 1331,
+      "on_rural_roads": 1532,
+      "drivers_killed": 2222,
+      "passengers_killed": 417,
+      "pedestrians_killed": 534
+    },
+    {
+      "year": 2020,
+      "deaths_total": 2395,
+      "deaths_per_100k_inhabitants": 4,
+      "on_motorways": 195,
+      "on_urban_roads": 1061,
+      "on_rural_roads": 1139,
+      "drivers_killed": 1697,
+      "passengers_killed": 289,
+      "pedestrians_killed": 409
+    },
+    {
+      "year": 2021,
+      "deaths_total": 2875,
+      "deaths_per_100k_inhabitants": 4.9,
+      "on_motorways": 246,
+      "on_urban_roads": 1264,
+      "on_rural_roads": 1365,
+      "drivers_killed": 2072,
+      "passengers_killed": 332,
+      "pedestrians_killed": 471
+    },
+    {
+      "year": 2022,
+      "deaths_total": 3159,
+      "deaths_per_100k_inhabitants": 5.4,
+      "on_motorways": 295,
+      "on_urban_roads": 1333,
+      "on_rural_roads": 1531,
+      "drivers_killed": 2245,
+      "passengers_killed": 429,
+      "pedestrians_killed": 485
+    },
+    {
+      "year": 2023,
+      "deaths_total": 3039,
+      "deaths_per_100k_inhabitants": 5.2,
+      "on_motorways": 239,
+      "on_urban_roads": 1329,
+      "on_rural_roads": 1471,
+      "drivers_killed": 2135,
+      "passengers_killed": 419,
+      "pedestrians_killed": 485
+    },
+    {
+      "year": 2024,
+      "deaths_total": 3030,
+      "deaths_per_100k_inhabitants": 5.1,
+      "on_motorways": 256,
+      "on_urban_roads": 1301,
+      "on_rural_roads": 1473,
+      "drivers_killed": 2175,
+      "passengers_killed": 385,
+      "pedestrians_killed": 470
+    }
+  ],
+  "meta": {
+    "title": "Morti in incidenti stradali in Italia per anno (2000–2024) - Free Download",
+    "description": "Numero di vittime della strada in Italia per anno — totale e ogni 100.000 abitanti, per tipo di strada (autostrade, strade urbane ed extraurbane) e per categoria (conducenti, passeggeri, pedoni), secondo i dati Eurostat. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Morti in incidenti stradali in Italia per anno (2000–2024) | ListBase",
+    "seo_description": "Download Morti in incidenti stradali in Italia per anno (2000–2024) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table"
+    ]
+  }
+}
