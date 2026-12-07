@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-07T02:17:07.124Z",
-  "total_datasets": 608,
-  "total_records": 153299,
+  "generated": "2026-12-07T02:17:18.018Z",
+  "total_datasets": 609,
+  "total_records": 153320,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -1562,6 +1562,32 @@
         "xlsx": {
           "name": "it-parchi-regionali_IT.xlsx",
           "size": 11125
+        }
+      }
+    },
+    {
+      "id": "it-quota-energia-da-fonti-rinnovabili-per-anno",
+      "name": "Quota di energia da fonti rinnovabili in Italia per anno (2004–2024)",
+      "category": "environment",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "renewable_share_gross_final_consumption_pct",
+        "transport_pct",
+        "electricity_pct",
+        "heating_cooling_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+      "updated": "2026-12",
+      "size": 6129,
+      "files": {
+        "csv": {
+          "name": "it-quota-energia-da-fonti-rinnovabili-per-anno_IT.csv",
+          "size": 893
+        },
+        "xlsx": {
+          "name": "it-quota-energia-da-fonti-rinnovabili-per-anno_IT.xlsx",
+          "size": 7461
         }
       }
     },

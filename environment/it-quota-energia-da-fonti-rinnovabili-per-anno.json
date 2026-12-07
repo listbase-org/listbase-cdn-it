@@ -1,0 +1,198 @@
+{
+  "id": "it-quota-energia-da-fonti-rinnovabili-per-anno",
+  "name": "Quota di energia da fonti rinnovabili in Italia per anno (2004–2024)",
+  "title": "Quota di energia da fonti rinnovabili in Italia per anno (2004–2024)",
+  "description": "Quota (%) di energia da fonti rinnovabili sul consumo finale lordo di energia in Italia — totale e nei settori trasporti, elettricità, riscaldamento e raffrescamento, secondo i dati Eurostat.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "renewable_share_gross_final_consumption_pct",
+      "label": "Renewable Share Gross Final Consumption Pct",
+      "type": "number"
+    },
+    {
+      "key": "transport_pct",
+      "label": "Transport Pct",
+      "type": "number"
+    },
+    {
+      "key": "electricity_pct",
+      "label": "Electricity Pct",
+      "type": "number"
+    },
+    {
+      "key": "heating_cooling_pct",
+      "label": "Heating Cooling Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2004,
+      "renewable_share_gross_final_consumption_pct": 6.32,
+      "transport_pct": 1.21,
+      "electricity_pct": 16.09,
+      "heating_cooling_pct": 5.71
+    },
+    {
+      "year": 2005,
+      "renewable_share_gross_final_consumption_pct": 7.55,
+      "transport_pct": 1.05,
+      "electricity_pct": 16.29,
+      "heating_cooling_pct": 8.22
+    },
+    {
+      "year": 2006,
+      "renewable_share_gross_final_consumption_pct": 8.33,
+      "transport_pct": 0.99,
+      "electricity_pct": 15.93,
+      "heating_cooling_pct": 10.09
+    },
+    {
+      "year": 2007,
+      "renewable_share_gross_final_consumption_pct": 9.81,
+      "transport_pct": 0.96,
+      "electricity_pct": 15.95,
+      "heating_cooling_pct": 13.33
+    },
+    {
+      "year": 2008,
+      "renewable_share_gross_final_consumption_pct": 11.49,
+      "transport_pct": 2.62,
+      "electricity_pct": 16.64,
+      "heating_cooling_pct": 15.31
+    },
+    {
+      "year": 2009,
+      "renewable_share_gross_final_consumption_pct": 12.78,
+      "transport_pct": 4,
+      "electricity_pct": 18.81,
+      "heating_cooling_pct": 16.43
+    },
+    {
+      "year": 2010,
+      "renewable_share_gross_final_consumption_pct": 13.02,
+      "transport_pct": 4.92,
+      "electricity_pct": 20.09,
+      "heating_cooling_pct": 15.64
+    },
+    {
+      "year": 2011,
+      "renewable_share_gross_final_consumption_pct": 12.88,
+      "transport_pct": 5.06,
+      "electricity_pct": 23.55,
+      "heating_cooling_pct": 13.82
+    },
+    {
+      "year": 2012,
+      "renewable_share_gross_final_consumption_pct": 15.44,
+      "transport_pct": 6.16,
+      "electricity_pct": 27.42,
+      "heating_cooling_pct": 16.98
+    },
+    {
+      "year": 2013,
+      "renewable_share_gross_final_consumption_pct": 16.74,
+      "transport_pct": 5.41,
+      "electricity_pct": 31.3,
+      "heating_cooling_pct": 18.09
+    },
+    {
+      "year": 2014,
+      "renewable_share_gross_final_consumption_pct": 17.08,
+      "transport_pct": 5.02,
+      "electricity_pct": 33.42,
+      "heating_cooling_pct": 18.91
+    },
+    {
+      "year": 2015,
+      "renewable_share_gross_final_consumption_pct": 17.52,
+      "transport_pct": 6.5,
+      "electricity_pct": 33.46,
+      "heating_cooling_pct": 19.25
+    },
+    {
+      "year": 2016,
+      "renewable_share_gross_final_consumption_pct": 17.41,
+      "transport_pct": 7.41,
+      "electricity_pct": 34.01,
+      "heating_cooling_pct": 18.89
+    },
+    {
+      "year": 2017,
+      "renewable_share_gross_final_consumption_pct": 18.27,
+      "transport_pct": 6.48,
+      "electricity_pct": 34.1,
+      "heating_cooling_pct": 20.08
+    },
+    {
+      "year": 2018,
+      "renewable_share_gross_final_consumption_pct": 17.8,
+      "transport_pct": 7.66,
+      "electricity_pct": 33.93,
+      "heating_cooling_pct": 19.28
+    },
+    {
+      "year": 2019,
+      "renewable_share_gross_final_consumption_pct": 18.18,
+      "transport_pct": 9.05,
+      "electricity_pct": 34.97,
+      "heating_cooling_pct": 19.7
+    },
+    {
+      "year": 2020,
+      "renewable_share_gross_final_consumption_pct": 20.36,
+      "transport_pct": 10.74,
+      "electricity_pct": 38.08,
+      "heating_cooling_pct": 19.95
+    },
+    {
+      "year": 2021,
+      "renewable_share_gross_final_consumption_pct": 18.89,
+      "transport_pct": 9.87,
+      "electricity_pct": 36,
+      "heating_cooling_pct": 19.35
+    },
+    {
+      "year": 2022,
+      "renewable_share_gross_final_consumption_pct": 18.83,
+      "transport_pct": 10.05,
+      "electricity_pct": 37.1,
+      "heating_cooling_pct": 19.9
+    },
+    {
+      "year": 2023,
+      "renewable_share_gross_final_consumption_pct": 19.18,
+      "transport_pct": 10.44,
+      "electricity_pct": 38.91,
+      "heating_cooling_pct": 20.28
+    },
+    {
+      "year": 2024,
+      "renewable_share_gross_final_consumption_pct": 19.39,
+      "transport_pct": 9.95,
+      "electricity_pct": 40.65,
+      "heating_cooling_pct": 20.22
+    }
+  ],
+  "meta": {
+    "title": "Quota di energia da fonti rinnovabili in Italia per anno (2004–2024) - Free Download",
+    "description": "Quota (%) di energia da fonti rinnovabili sul consumo finale lordo di energia in Italia — totale e nei settori trasporti, elettricità, riscaldamento e raffrescamento, secondo i dati Eurostat. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Quota di energia da fonti rinnovabili in Italia per anno (2004–2024) | ListBase",
+    "seo_description": "Download Quota di energia da fonti rinnovabili in Italia per anno (2004–2024) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table"
+    ]
+  }
+}
