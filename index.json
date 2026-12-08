@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-08T02:16:37.643Z",
-  "total_datasets": 612,
-  "total_records": 153365,
+  "generated": "2026-12-08T02:16:49.706Z",
+  "total_datasets": 613,
+  "total_records": 153449,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "reference",
@@ -3885,6 +3885,36 @@
         "xlsx": {
           "name": "it-presidenti-della-repubblica_IT.xlsx",
           "size": 8084
+        }
+      }
+    },
+    {
+      "id": "it-referendum-nazionali-risultati",
+      "name": "Referendum nazionali in Italia — risultati (1946–2026)",
+      "category": "politics",
+      "record_count": 84,
+      "columns": [
+        "data",
+        "anno",
+        "tipo",
+        "titolo",
+        "affluenza_pct",
+        "quorum",
+        "si_pct",
+        "no_pct",
+        "risultato"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Consultazioni_referendarie_in_Italia",
+      "updated": "2026-12",
+      "size": 28525,
+      "files": {
+        "csv": {
+          "name": "it-referendum-nazionali-risultati_IT.csv",
+          "size": 12636
+        },
+        "xlsx": {
+          "name": "it-referendum-nazionali-risultati_IT.xlsx",
+          "size": 12666
         }
       }
     },
