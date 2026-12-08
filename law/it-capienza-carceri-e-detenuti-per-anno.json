@@ -1,0 +1,170 @@
+{
+  "id": "it-capienza-carceri-e-detenuti-per-anno",
+  "name": "Capienza delle carceri e detenuti in Italia per anno (2008–2024)",
+  "title": "Capienza delle carceri e detenuti in Italia per anno (2008–2024)",
+  "description": "Capienza regolamentare degli istituti penitenziari, numero effettivo di persone detenute (in custodia cautelare e condannate), detenuti ogni 100.000 abitanti e tasso di affollamento (%) in Italia per anno, secondo i dati Eurostat.",
+  "category": "law",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "official_capacity",
+      "label": "Official Capacity",
+      "type": "number"
+    },
+    {
+      "key": "prisoners",
+      "label": "Prisoners",
+      "type": "number"
+    },
+    {
+      "key": "prisoners_per_100k",
+      "label": "Prisoners Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "occupancy_pct",
+      "label": "Occupancy Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2008,
+      "official_capacity": 43843,
+      "prisoners": 59284,
+      "prisoners_per_100k": 101.1,
+      "occupancy_pct": 135.2
+    },
+    {
+      "year": 2009,
+      "official_capacity": 44838,
+      "prisoners": 65598,
+      "prisoners_per_100k": 111.2,
+      "occupancy_pct": 146.3
+    },
+    {
+      "year": 2010,
+      "official_capacity": 45791,
+      "prisoners": 69263,
+      "prisoners_per_100k": 117,
+      "occupancy_pct": 151.3
+    },
+    {
+      "year": 2011,
+      "official_capacity": 46452,
+      "prisoners": 68325,
+      "prisoners_per_100k": 115.1,
+      "occupancy_pct": 147.1
+    },
+    {
+      "year": 2012,
+      "official_capacity": 47864,
+      "prisoners": 67102,
+      "prisoners_per_100k": 113,
+      "occupancy_pct": 140.2
+    },
+    {
+      "year": 2013,
+      "official_capacity": 48559,
+      "prisoners": 63848,
+      "prisoners_per_100k": 107,
+      "occupancy_pct": 131.5
+    },
+    {
+      "year": 2014,
+      "official_capacity": 50282,
+      "prisoners": 54745,
+      "prisoners_per_100k": 90.1,
+      "occupancy_pct": 108.9
+    },
+    {
+      "year": 2015,
+      "official_capacity": 50239,
+      "prisoners": 53410,
+      "prisoners_per_100k": 87.8,
+      "occupancy_pct": 106.3
+    },
+    {
+      "year": 2016,
+      "official_capacity": 50806,
+      "prisoners": 55978,
+      "prisoners_per_100k": 92.3,
+      "occupancy_pct": 110.2
+    },
+    {
+      "year": 2017,
+      "official_capacity": 51078,
+      "prisoners": 59038,
+      "prisoners_per_100k": 97.4,
+      "occupancy_pct": 115.6
+    },
+    {
+      "year": 2018,
+      "official_capacity": 51141,
+      "prisoners": 61131,
+      "prisoners_per_100k": 101.1,
+      "occupancy_pct": 119.5
+    },
+    {
+      "year": 2019,
+      "official_capacity": 51252,
+      "prisoners": 62232,
+      "prisoners_per_100k": 104,
+      "occupancy_pct": 121.4
+    },
+    {
+      "year": 2020,
+      "official_capacity": 51126,
+      "prisoners": 54605,
+      "prisoners_per_100k": 91.6,
+      "occupancy_pct": 106.8
+    },
+    {
+      "year": 2021,
+      "official_capacity": 51392,
+      "prisoners": 55349,
+      "prisoners_per_100k": 93.4,
+      "occupancy_pct": 107.7
+    },
+    {
+      "year": 2022,
+      "official_capacity": 51767,
+      "prisoners": 57455,
+      "prisoners_per_100k": 97.3,
+      "occupancy_pct": 111
+    },
+    {
+      "year": 2023,
+      "official_capacity": 51704,
+      "prisoners": 61568,
+      "prisoners_per_100k": 104.4,
+      "occupancy_pct": 119.1
+    },
+    {
+      "year": 2024,
+      "official_capacity": 51901,
+      "prisoners": 63524,
+      "prisoners_per_100k": 107.7,
+      "occupancy_pct": 122.4
+    }
+  ],
+  "meta": {
+    "title": "Capienza delle carceri e detenuti in Italia per anno (2008–2024) - Free Download",
+    "description": "Capienza regolamentare degli istituti penitenziari, numero effettivo di persone detenute (in custodia cautelare e condannate), detenuti ogni 100.000 abitanti e tasso di affollamento (%) in Italia per anno, secondo i dati Eurostat. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Capienza delle carceri e detenuti in Italia per anno (2008–2024) | ListBase",
+    "seo_description": "Download Capienza delle carceri e detenuti in Italia per anno (2008–2024) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table"
+    ]
+  }
+}

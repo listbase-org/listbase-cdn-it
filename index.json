@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-08T02:16:49.706Z",
-  "total_datasets": 613,
-  "total_records": 153449,
+  "generated": "2026-12-08T02:23:51.722Z",
+  "total_datasets": 614,
+  "total_records": 153466,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -3237,6 +3237,32 @@
         "xlsx": {
           "name": "it-studio-lingue-straniere-a-scuola_IT.xlsx",
           "size": 7375
+        }
+      }
+    },
+    {
+      "id": "it-capienza-carceri-e-detenuti-per-anno",
+      "name": "Capienza delle carceri e detenuti in Italia per anno (2008–2024)",
+      "category": "law",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "official_capacity",
+        "prisoners",
+        "prisoners_per_100k",
+        "occupancy_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+      "updated": "2026-12",
+      "size": 4805,
+      "files": {
+        "csv": {
+          "name": "it-capienza-carceri-e-detenuti-per-anno_IT.csv",
+          "size": 724
+        },
+        "xlsx": {
+          "name": "it-capienza-carceri-e-detenuti-per-anno_IT.xlsx",
+          "size": 7328
         }
       }
     },
