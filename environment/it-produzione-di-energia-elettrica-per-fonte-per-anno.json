@@ -1,0 +1,366 @@
+{
+  "id": "it-produzione-di-energia-elettrica-per-fonte-per-anno",
+  "name": "Produzione lorda di energia elettrica in Italia per fonte (2005–2024)",
+  "title": "Produzione lorda di energia elettrica in Italia per fonte (2005–2024)",
+  "description": "Produzione lorda di energia elettrica in Italia per anno (GWh): totale e per fonte — combustibili fossili solidi (carbone), gas naturale, prodotti petroliferi, idroelettrica, eolica, fotovoltaica, geotermica, bioenergie — e quota delle fonti rinnovabili, secondo i dati Eurostat.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_gwh",
+      "label": "Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solid_fossil_fuels_gwh",
+      "label": "Solid Fossil Fuels Gwh",
+      "type": "number"
+    },
+    {
+      "key": "natural_gas_gwh",
+      "label": "Natural Gas Gwh",
+      "type": "number"
+    },
+    {
+      "key": "oil_products_gwh",
+      "label": "Oil Products Gwh",
+      "type": "number"
+    },
+    {
+      "key": "hydro_gwh",
+      "label": "Hydro Gwh",
+      "type": "number"
+    },
+    {
+      "key": "wind_gwh",
+      "label": "Wind Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solar_pv_gwh",
+      "label": "Solar Pv Gwh",
+      "type": "number"
+    },
+    {
+      "key": "geothermal_gwh",
+      "label": "Geothermal Gwh",
+      "type": "number"
+    },
+    {
+      "key": "bioenergy_gwh",
+      "label": "Bioenergy Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_total_gwh",
+      "label": "Renewables Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_share_pct",
+      "label": "Renewables Share Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "total_gwh": 303701.6,
+      "solid_fossil_fuels_gwh": 43606,
+      "natural_gas_gwh": 149262,
+      "oil_products_gwh": 47124,
+      "hydro_gwh": 36066.7,
+      "wind_gwh": 2343.4,
+      "solar_pv_gwh": 31,
+      "geothermal_gwh": 5324.5,
+      "bioenergy_gwh": 4674.4,
+      "renewables_total_gwh": 48439.9,
+      "renewables_share_pct": 15.9
+    },
+    {
+      "year": 2006,
+      "total_gwh": 314121.7,
+      "solid_fossil_fuels_gwh": 44208,
+      "natural_gas_gwh": 158079,
+      "oil_products_gwh": 45875,
+      "hydro_gwh": 36994.3,
+      "wind_gwh": 2970.7,
+      "solar_pv_gwh": 35,
+      "geothermal_gwh": 5527.4,
+      "bioenergy_gwh": 5106.8,
+      "renewables_total_gwh": 50634.2,
+      "renewables_share_pct": 16.1
+    },
+    {
+      "year": 2007,
+      "total_gwh": 313888.4,
+      "solid_fossil_fuels_gwh": 44112,
+      "natural_gas_gwh": 172646,
+      "oil_products_gwh": 35409,
+      "hydro_gwh": 32815.2,
+      "wind_gwh": 4034.4,
+      "solar_pv_gwh": 39,
+      "geothermal_gwh": 5569.1,
+      "bioenergy_gwh": 5257.2,
+      "renewables_total_gwh": 47714.9,
+      "renewables_share_pct": 15.2
+    },
+    {
+      "year": 2008,
+      "total_gwh": 319131.8,
+      "solid_fossil_fuels_gwh": 43073,
+      "natural_gas_gwh": 172699,
+      "oil_products_gwh": 31459,
+      "hydro_gwh": 41623,
+      "wind_gwh": 4861.3,
+      "solar_pv_gwh": 193,
+      "geothermal_gwh": 5520.3,
+      "bioenergy_gwh": 5966.3,
+      "renewables_total_gwh": 58163.9,
+      "renewables_share_pct": 18.2
+    },
+    {
+      "year": 2009,
+      "total_gwh": 292641,
+      "solid_fossil_fuels_gwh": 39745,
+      "natural_gas_gwh": 147269,
+      "oil_products_gwh": 26020,
+      "hydro_gwh": 49137.5,
+      "wind_gwh": 6542.9,
+      "solar_pv_gwh": 676.5,
+      "geothermal_gwh": 5341.8,
+      "bioenergy_gwh": 7556.7,
+      "renewables_total_gwh": 69255.4,
+      "renewables_share_pct": 23.7
+    },
+    {
+      "year": 2010,
+      "total_gwh": 302061.9,
+      "solid_fossil_fuels_gwh": 39734,
+      "natural_gas_gwh": 152738,
+      "oil_products_gwh": 21714,
+      "hydro_gwh": 51116.8,
+      "wind_gwh": 9125.9,
+      "solar_pv_gwh": 1905.7,
+      "geothermal_gwh": 5375.9,
+      "bioenergy_gwh": 9440.1,
+      "renewables_total_gwh": 76964.4,
+      "renewables_share_pct": 25.5
+    },
+    {
+      "year": 2011,
+      "total_gwh": 302580.3,
+      "solid_fossil_fuels_gwh": 44726,
+      "natural_gas_gwh": 144548,
+      "oil_products_gwh": 19885,
+      "hydro_gwh": 45822.7,
+      "wind_gwh": 9856.4,
+      "solar_pv_gwh": 10795.7,
+      "geothermal_gwh": 5654.3,
+      "bioenergy_gwh": 10832.4,
+      "renewables_total_gwh": 82961.5,
+      "renewables_share_pct": 27.4
+    },
+    {
+      "year": 2012,
+      "total_gwh": 299276.4,
+      "solid_fossil_fuels_gwh": 49141,
+      "natural_gas_gwh": 129058,
+      "oil_products_gwh": 18890,
+      "hydro_gwh": 41874.9,
+      "wind_gwh": 13407.1,
+      "solar_pv_gwh": 18861.7,
+      "geothermal_gwh": 5591.7,
+      "bioenergy_gwh": 12486.9,
+      "renewables_total_gwh": 92222.4,
+      "renewables_share_pct": 30.8
+    },
+    {
+      "year": 2013,
+      "total_gwh": 289802.3,
+      "solid_fossil_fuels_gwh": 45105,
+      "natural_gas_gwh": 108875,
+      "oil_products_gwh": 15482,
+      "hydro_gwh": 52773.4,
+      "wind_gwh": 14897,
+      "solar_pv_gwh": 21588.6,
+      "geothermal_gwh": 5659.2,
+      "bioenergy_gwh": 17090.1,
+      "renewables_total_gwh": 112008.3,
+      "renewables_share_pct": 38.6
+    },
+    {
+      "year": 2014,
+      "total_gwh": 279826.5,
+      "solid_fossil_fuels_gwh": 43454,
+      "natural_gas_gwh": 93637,
+      "oil_products_gwh": 14163,
+      "hydro_gwh": 58545.4,
+      "wind_gwh": 15178.3,
+      "solar_pv_gwh": 22306.4,
+      "geothermal_gwh": 5916.3,
+      "bioenergy_gwh": 18732.4,
+      "renewables_total_gwh": 120678.9,
+      "renewables_share_pct": 43.1
+    },
+    {
+      "year": 2015,
+      "total_gwh": 282991.1,
+      "solid_fossil_fuels_gwh": 43201,
+      "natural_gas_gwh": 110860,
+      "oil_products_gwh": 13384,
+      "hydro_gwh": 45537.3,
+      "wind_gwh": 14843.9,
+      "solar_pv_gwh": 22942.2,
+      "geothermal_gwh": 6185,
+      "bioenergy_gwh": 19395.7,
+      "renewables_total_gwh": 108904.1,
+      "renewables_share_pct": 38.5
+    },
+    {
+      "year": 2016,
+      "total_gwh": 289768.4,
+      "solid_fossil_fuels_gwh": 35607,
+      "natural_gas_gwh": 126148,
+      "oil_products_gwh": 12131,
+      "hydro_gwh": 42431.8,
+      "wind_gwh": 17688.7,
+      "solar_pv_gwh": 22104.3,
+      "geothermal_gwh": 6288.6,
+      "bioenergy_gwh": 19508.6,
+      "renewables_total_gwh": 108021.9,
+      "renewables_share_pct": 37.3
+    },
+    {
+      "year": 2017,
+      "total_gwh": 295830,
+      "solid_fossil_fuels_gwh": 32627.4,
+      "natural_gas_gwh": 140349.3,
+      "oil_products_gwh": 11526.7,
+      "hydro_gwh": 36198.7,
+      "wind_gwh": 17741.9,
+      "solar_pv_gwh": 24377.7,
+      "geothermal_gwh": 6201.2,
+      "bioenergy_gwh": 19394.6,
+      "renewables_total_gwh": 103897.7,
+      "renewables_share_pct": 35.1
+    },
+    {
+      "year": 2018,
+      "total_gwh": 289708.4,
+      "solid_fossil_fuels_gwh": 28469.9,
+      "natural_gas_gwh": 128537.6,
+      "oil_products_gwh": 11029.1,
+      "hydro_gwh": 48786.4,
+      "wind_gwh": 17716.4,
+      "solar_pv_gwh": 22653.8,
+      "geothermal_gwh": 6105.4,
+      "bioenergy_gwh": 19202.5,
+      "renewables_total_gwh": 114414.7,
+      "renewables_share_pct": 39.5
+    },
+    {
+      "year": 2019,
+      "total_gwh": 293853,
+      "solid_fossil_fuels_gwh": 18839.4,
+      "natural_gas_gwh": 141687,
+      "oil_products_gwh": 10153.1,
+      "hydro_gwh": 46318.5,
+      "wind_gwh": 20202,
+      "solar_pv_gwh": 23688.9,
+      "geothermal_gwh": 6074.9,
+      "bioenergy_gwh": 19657.4,
+      "renewables_total_gwh": 115846.7,
+      "renewables_share_pct": 39.4
+    },
+    {
+      "year": 2020,
+      "total_gwh": 280531,
+      "solid_fossil_fuels_gwh": 13379.5,
+      "natural_gas_gwh": 133682.8,
+      "oil_products_gwh": 10043.3,
+      "hydro_gwh": 47551.8,
+      "wind_gwh": 18761.6,
+      "solar_pv_gwh": 24941.5,
+      "geothermal_gwh": 6026.1,
+      "bioenergy_gwh": 19821.7,
+      "renewables_total_gwh": 116914.7,
+      "renewables_share_pct": 41.7
+    },
+    {
+      "year": 2021,
+      "total_gwh": 289069.5,
+      "solid_fossil_fuels_gwh": 14021.9,
+      "natural_gas_gwh": 143997.9,
+      "oil_products_gwh": 7748.1,
+      "hydro_gwh": 45388.2,
+      "wind_gwh": 20927.3,
+      "solar_pv_gwh": 25039,
+      "geothermal_gwh": 5913.8,
+      "bioenergy_gwh": 19385,
+      "renewables_total_gwh": 116339,
+      "renewables_share_pct": 40.2
+    },
+    {
+      "year": 2022,
+      "total_gwh": 283961.3,
+      "solid_fossil_fuels_gwh": 22606.7,
+      "natural_gas_gwh": 141445.3,
+      "oil_products_gwh": 12861.9,
+      "hydro_gwh": 28397.6,
+      "wind_gwh": 20494.2,
+      "solar_pv_gwh": 28121.5,
+      "geothermal_gwh": 5836.9,
+      "bioenergy_gwh": 18080.5,
+      "renewables_total_gwh": 100466.1,
+      "renewables_share_pct": 35.4
+    },
+    {
+      "year": 2023,
+      "total_gwh": 264716.4,
+      "solid_fossil_fuels_gwh": 13219.9,
+      "natural_gas_gwh": 118986.5,
+      "oil_products_gwh": 10191.5,
+      "hydro_gwh": 40517.3,
+      "wind_gwh": 23640.5,
+      "solar_pv_gwh": 30711.1,
+      "geothermal_gwh": 5692.2,
+      "bioenergy_gwh": 16547.7,
+      "renewables_total_gwh": 116578.6,
+      "renewables_share_pct": 44
+    },
+    {
+      "year": 2024,
+      "total_gwh": 271007.2,
+      "solid_fossil_fuels_gwh": 3948.4,
+      "natural_gas_gwh": 118553.7,
+      "oil_products_gwh": 8575.9,
+      "hydro_gwh": 53130.8,
+      "wind_gwh": 22321.9,
+      "solar_pv_gwh": 35993.1,
+      "geothermal_gwh": 5675,
+      "bioenergy_gwh": 17880.6,
+      "renewables_total_gwh": 134357.4,
+      "renewables_share_pct": 49.6
+    }
+  ],
+  "meta": {
+    "title": "Produzione lorda di energia elettrica in Italia per fonte (2005–2024) - Free Download",
+    "description": "Produzione lorda di energia elettrica in Italia per anno (GWh): totale e per fonte — combustibili fossili solidi (carbone), gas naturale, prodotti petroliferi, idroelettrica, eolica, fotovoltaica, geotermica, bioenergie — e quota delle fonti rinnovabili, secondo i dati Eurostat. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produzione lorda di energia elettrica in Italia per fonte (2005–2024) | ListBase",
+    "seo_description": "Download Produzione lorda di energia elettrica in Italia per fonte (2005–2024) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table"
+    ]
+  }
+}

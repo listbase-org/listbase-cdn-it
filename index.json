@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-08T02:16:26.151Z",
-  "total_datasets": 611,
-  "total_records": 153345,
+  "generated": "2026-12-08T02:16:37.643Z",
+  "total_datasets": 612,
+  "total_records": 153365,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -1596,6 +1596,39 @@
         "xlsx": {
           "name": "it-parchi-regionali_IT.xlsx",
           "size": 11125
+        }
+      }
+    },
+    {
+      "id": "it-produzione-di-energia-elettrica-per-fonte-per-anno",
+      "name": "Produzione lorda di energia elettrica in Italia per fonte (2005–2024)",
+      "category": "environment",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "total_gwh",
+        "solid_fossil_fuels_gwh",
+        "natural_gas_gwh",
+        "oil_products_gwh",
+        "hydro_gwh",
+        "wind_gwh",
+        "solar_pv_gwh",
+        "geothermal_gwh",
+        "bioenergy_gwh",
+        "renewables_total_gwh",
+        "renewables_share_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+      "updated": "2026-12",
+      "size": 10820,
+      "files": {
+        "csv": {
+          "name": "it-produzione-di-energia-elettrica-per-fonte-per-anno_IT.csv",
+          "size": 2373
+        },
+        "xlsx": {
+          "name": "it-produzione-di-energia-elettrica-per-fonte-per-anno_IT.xlsx",
+          "size": 8590
         }
       }
     },
