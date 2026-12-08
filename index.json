@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-07T02:17:28.994Z",
-  "total_datasets": 610,
-  "total_records": 153332,
+  "generated": "2026-12-08T02:16:26.151Z",
+  "total_datasets": 611,
+  "total_records": 153345,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 25
+      "dataset_count": 26
     },
     {
       "id": "units",
@@ -19048,6 +19048,36 @@
         "xlsx": {
           "name": "it-autostrade_IT.xlsx",
           "size": 12678
+        }
+      }
+    },
+    {
+      "id": "it-autovetture-per-alimentazione-per-anno",
+      "name": "Autovetture circolanti in Italia per tipo di alimentazione (2013–2025)",
+      "category": "transport",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "cars_total",
+        "petrol",
+        "diesel",
+        "lpg",
+        "natural_gas",
+        "battery_electric",
+        "hybrid_petrol_electric",
+        "hybrid_diesel_electric"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+      "updated": "2026-12",
+      "size": 6142,
+      "files": {
+        "csv": {
+          "name": "it-autovetture-per-alimentazione-per-anno_IT.csv",
+          "size": 1221
+        },
+        "xlsx": {
+          "name": "it-autovetture-per-alimentazione-per-anno_IT.xlsx",
+          "size": 7700
         }
       }
     },

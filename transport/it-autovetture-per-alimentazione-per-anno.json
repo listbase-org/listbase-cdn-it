@@ -1,0 +1,214 @@
+{
+  "id": "it-autovetture-per-alimentazione-per-anno",
+  "name": "Autovetture circolanti in Italia per tipo di alimentazione (2013–2025)",
+  "title": "Autovetture circolanti in Italia per tipo di alimentazione (2013–2025)",
+  "description": "Numero di autovetture immatricolate (parco circolante) in Italia per anno: totale e per alimentazione — benzina, gasolio, GPL, metano, elettriche, ibride benzina-elettrico e gasolio-elettrico, secondo i dati Eurostat.",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cars_total",
+      "label": "Cars Total",
+      "type": "number"
+    },
+    {
+      "key": "petrol",
+      "label": "Petrol",
+      "type": "number"
+    },
+    {
+      "key": "diesel",
+      "label": "Diesel",
+      "type": "number"
+    },
+    {
+      "key": "lpg",
+      "label": "Lpg",
+      "type": "number"
+    },
+    {
+      "key": "natural_gas",
+      "label": "Natural Gas",
+      "type": "number"
+    },
+    {
+      "key": "battery_electric",
+      "label": "Battery Electric",
+      "type": "number"
+    },
+    {
+      "key": "hybrid_petrol_electric",
+      "label": "Hybrid Petrol Electric",
+      "type": "number"
+    },
+    {
+      "key": "hybrid_diesel_electric",
+      "label": "Hybrid Diesel Electric",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2013,
+      "cars_total": 36963000,
+      "petrol": 19304000,
+      "diesel": 14932000,
+      "lpg": 1944000,
+      "natural_gas": 774000,
+      "battery_electric": 4500,
+      "hybrid_petrol_electric": 41000,
+      "hybrid_diesel_electric": 2000
+    },
+    {
+      "year": 2014,
+      "cars_total": 37080753,
+      "petrol": 18955087,
+      "diesel": 15240069,
+      "lpg": 2042120,
+      "natural_gas": 833668,
+      "battery_electric": 3430,
+      "hybrid_petrol_electric": 59949,
+      "hybrid_diesel_electric": 2461
+    },
+    {
+      "year": 2015,
+      "cars_total": 37351233,
+      "petrol": 18650786,
+      "diesel": 15669276,
+      "lpg": 2137078,
+      "natural_gas": 883190,
+      "battery_electric": 4584,
+      "hybrid_petrol_electric": 82381,
+      "hybrid_diesel_electric": 2967
+    },
+    {
+      "year": 2016,
+      "cars_total": 37876138,
+      "petrol": 18477538,
+      "diesel": 16263957,
+      "lpg": 2211368,
+      "natural_gas": 911246,
+      "battery_electric": 5743,
+      "hybrid_petrol_electric": 117433,
+      "hybrid_diesel_electric": 3332
+    },
+    {
+      "year": 2017,
+      "cars_total": 38520321,
+      "petrol": 18370650,
+      "diesel": 16900141,
+      "lpg": 2309020,
+      "natural_gas": 926704,
+      "battery_electric": 7560,
+      "hybrid_petrol_electric": 174087,
+      "hybrid_diesel_electric": 3405
+    },
+    {
+      "year": 2018,
+      "cars_total": 39018170,
+      "petrol": 18323181,
+      "diesel": 17321593,
+      "lpg": 2409840,
+      "natural_gas": 945184,
+      "battery_electric": 12156,
+      "hybrid_petrol_electric": 239779,
+      "hybrid_diesel_electric": 4705
+    },
+    {
+      "year": 2019,
+      "cars_total": 39545232,
+      "petrol": 18490547,
+      "diesel": 17486135,
+      "lpg": 2574287,
+      "natural_gas": 965340,
+      "battery_electric": 22728,
+      "hybrid_petrol_electric": 316209,
+      "hybrid_diesel_electric": 18359
+    },
+    {
+      "year": 2020,
+      "cars_total": 39717874,
+      "petrol": 18574363,
+      "diesel": 17426703,
+      "lpg": 2678656,
+      "natural_gas": 978832,
+      "battery_electric": 53079,
+      "hybrid_petrol_electric": 501868,
+      "hybrid_diesel_electric": 40860
+    },
+    {
+      "year": 2021,
+      "cars_total": 39822723,
+      "petrol": 18733662,
+      "diesel": 17197765,
+      "lpg": 2782057,
+      "natural_gas": 984964,
+      "battery_electric": 118034,
+      "hybrid_petrol_electric": 927006,
+      "hybrid_diesel_electric": 104488
+    },
+    {
+      "year": 2022,
+      "cars_total": 40213061,
+      "petrol": 19075917,
+      "diesel": 17100357,
+      "lpg": 2900799,
+      "natural_gas": 971583,
+      "battery_electric": 158131,
+      "hybrid_petrol_electric": 1384340,
+      "hybrid_diesel_electric": 172280
+    },
+    {
+      "year": 2023,
+      "cars_total": 40915229,
+      "petrol": 19666808,
+      "diesel": 17039273,
+      "lpg": 3032796,
+      "natural_gas": 950500,
+      "battery_electric": 219540,
+      "hybrid_petrol_electric": 1734917,
+      "hybrid_diesel_electric": 224377
+    },
+    {
+      "year": 2024,
+      "cars_total": 41340516,
+      "petrol": 20178631,
+      "diesel": 16796038,
+      "lpg": 3153648,
+      "natural_gas": 925583,
+      "battery_electric": 279607,
+      "hybrid_petrol_electric": 2298150,
+      "hybrid_diesel_electric": 315465
+    },
+    {
+      "year": 2025,
+      "cars_total": 41795962,
+      "petrol": 20771442,
+      "diesel": 16496092,
+      "lpg": 3257734,
+      "natural_gas": 899801,
+      "battery_electric": 362224,
+      "hybrid_petrol_electric": 2880887,
+      "hybrid_diesel_electric": 387203
+    }
+  ],
+  "meta": {
+    "title": "Autovetture circolanti in Italia per tipo di alimentazione (2013–2025) - Free Download",
+    "description": "Numero di autovetture immatricolate (parco circolante) in Italia per anno: totale e per alimentazione — benzina, gasolio, GPL, metano, elettriche, ibride benzina-elettrico e gasolio-elettrico, secondo i dati Eurostat. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Autovetture circolanti in Italia per tipo di alimentazione (2013–2025) | ListBase",
+    "seo_description": "Download Autovetture circolanti in Italia per tipo di alimentazione (2013–2025) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table"
+    ]
+  }
+}
