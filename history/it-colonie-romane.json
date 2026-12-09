@@ -1,0 +1,1216 @@
+{
+  "id": "it-colonie-romane",
+  "name": "Colonie romane — elenco con nome latino, nome moderno e data di fondazione",
+  "title": "Colonie romane — elenco con nome latino, nome moderno e data di fondazione",
+  "description": "Elenco delle colonie romane fondate in età regia, repubblicana e imperiale, in Italia e nelle province: nome latino, località moderna corrispondente, anno (o fondatore) della deduzione, provincia o regione augustea, periodo e note.",
+  "category": "history",
+  "source": "https://it.wikipedia.org/wiki/Colonia_romana",
+  "source_url": "https://it.wikipedia.org/wiki/Colonia_romana",
+  "updated": "2026-12",
+  "record_count": 145,
+  "columns": [
+    {
+      "key": "nome_latino",
+      "label": "Nome Latino",
+      "type": "string"
+    },
+    {
+      "key": "nome_moderno",
+      "label": "Nome Moderno",
+      "type": "string"
+    },
+    {
+      "key": "data_fondazione",
+      "label": "Data Fondazione",
+      "type": "string"
+    },
+    {
+      "key": "provincia_o_regio",
+      "label": "Provincia O Regio",
+      "type": "string"
+    },
+    {
+      "key": "periodo",
+      "label": "Periodo",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "nome_latino": "Fidene",
+      "nome_moderno": "",
+      "data_fondazione": "745 a.C. - 737 / 736 a.C.",
+      "provincia_o_regio": "Latium vetus",
+      "periodo": "età regia",
+      "note": ""
+    },
+    {
+      "nome_latino": "Cameria",
+      "nome_moderno": "",
+      "data_fondazione": "737 / 736 a.C.",
+      "provincia_o_regio": "Latium vetus",
+      "periodo": "età regia",
+      "note": ""
+    },
+    {
+      "nome_latino": "Fanum Fortunae/Julia Fanestris",
+      "nome_moderno": "Fano",
+      "data_fondazione": "",
+      "provincia_o_regio": "Regio VI Umbria et ager Gallicus",
+      "periodo": "età repubblicana",
+      "note": "Benché non vi sia una certa data di fondazione per la colonia di Fanum Fortunae, l'erezione del Tempio della Fortuna (attorno al quale fu edificata la città) è stata ipotizzata intorno al 390 a.C. (dopo una vittoriosa battaglia sul Metauro in cui il dittatore Furio Camillo sconfisse le forze galliche di Brenno dopo il Sacco di Roma), al 284 (dopo una vittoriosa battaglia presso Marotta che portò alla fuga definitiva dei Senoni dall' Ager Gallicus) o al 207 a.C. (in seguito alla Battaglia del Metauro). Intorno al 9 d.C. fu rinominata da Augusto Colonia Julia Fanestris."
+    },
+    {
+      "nome_latino": "Ostia",
+      "nome_moderno": "Ostia",
+      "data_fondazione": "338 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": "Rifondata"
+    },
+    {
+      "nome_latino": "Antium",
+      "nome_moderno": "Anzio e Nettuno",
+      "data_fondazione": "338 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": "Rifondata nel territorio dei Volsci"
+    },
+    {
+      "nome_latino": "Cales",
+      "nome_moderno": "Calvi Risorta",
+      "data_fondazione": "335 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": "Ausoni"
+    },
+    {
+      "nome_latino": "Anxur",
+      "nome_moderno": "Terracina",
+      "data_fondazione": "329 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": "Nel paese dei Volsci"
+    },
+    {
+      "nome_latino": "Canusium",
+      "nome_moderno": "Canosa di Puglia",
+      "data_fondazione": "89 a.C.",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Luceria",
+      "nome_moderno": "Lucera",
+      "data_fondazione": "314 a.C.",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età repubblicana",
+      "note": "municipio nel 90 a.C. e successivamente capitale provinciale"
+    },
+    {
+      "nome_latino": "Sora",
+      "nome_moderno": "Sora",
+      "data_fondazione": "303 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Minturnae",
+      "nome_moderno": "Minturno",
+      "data_fondazione": "296 a.C.",
+      "provincia_o_regio": "",
+      "periodo": "età repubblicana",
+      "note": "Nel paese degli Aurunci"
+    },
+    {
+      "nome_latino": "Venusia",
+      "nome_moderno": "Venosa",
+      "data_fondazione": "291 a.C.",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età repubblicana",
+      "note": "20.000(ventimila!) coloni. Dall'88 a.C.municipio assegnato alla tribus Horatia."
+    },
+    {
+      "nome_latino": "Castrum Novum Picenii",
+      "nome_moderno": "Giulianova",
+      "data_fondazione": "tra il 290 / 286 a.C. e il 264 a.C.",
+      "provincia_o_regio": "Regio V Picenum",
+      "periodo": "età repubblicana",
+      "note": "Tra i Piceni"
+    },
+    {
+      "nome_latino": "Hatria",
+      "nome_moderno": "Atri",
+      "data_fondazione": "",
+      "provincia_o_regio": "Regio Abruzzese",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Sena Gallica",
+      "nome_moderno": "Senigallia",
+      "data_fondazione": "289 a.C.",
+      "provincia_o_regio": "Regio VI Umbria et ager Gallicus",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Paestum",
+      "nome_moderno": "Paestum",
+      "data_fondazione": "273 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Cosa",
+      "nome_moderno": "Ansedonia",
+      "data_fondazione": "273 a.C.",
+      "provincia_o_regio": "Regio VII Etruria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Beneventum",
+      "nome_moderno": "Benevento",
+      "data_fondazione": "268 a.C.",
+      "provincia_o_regio": "Regio IV Samnium",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Ariminum",
+      "nome_moderno": "Rimini",
+      "data_fondazione": "268 a.C.",
+      "provincia_o_regio": "Regio VIII Aemilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Firmum Picenum",
+      "nome_moderno": "Fermo",
+      "data_fondazione": "264 a.C.",
+      "provincia_o_regio": "",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Aesernia",
+      "nome_moderno": "Isernia",
+      "data_fondazione": "263 a.C.",
+      "provincia_o_regio": "Regio IV Samnium",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Brundisium",
+      "nome_moderno": "Brindisi",
+      "data_fondazione": "244 a.C.",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Mediolanum",
+      "nome_moderno": "Milano",
+      "data_fondazione": "222 a.C.?",
+      "provincia_o_regio": "Regio XI Transpadana",
+      "periodo": "età repubblicana",
+      "note": "colonia nell' 89 a.C. e municipio nel 49 a.C."
+    },
+    {
+      "nome_latino": "Placentia",
+      "nome_moderno": "Piacenza",
+      "data_fondazione": "218 a.C.",
+      "provincia_o_regio": "Regio VIII Aemilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Cremona",
+      "nome_moderno": "Cremona",
+      "data_fondazione": "218 a.C.",
+      "provincia_o_regio": "Regio X Venetia et Histria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Volturnum",
+      "nome_moderno": "Castel Volturno",
+      "data_fondazione": "197 - 192 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Liternum",
+      "nome_moderno": "Lago Patria (Giugliano in Campania)",
+      "data_fondazione": "197 - 192 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Puteoli",
+      "nome_moderno": "Pozzuoli",
+      "data_fondazione": "197 - 192 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Salernum",
+      "nome_moderno": "Salerno",
+      "data_fondazione": "197 - 192 a.C.",
+      "provincia_o_regio": "Regio I Latium et Campania",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Sipontum",
+      "nome_moderno": "Manfredonia",
+      "data_fondazione": "197 - 192 a.C.",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Buxentum",
+      "nome_moderno": "Policastro Bussentino",
+      "data_fondazione": "197 - 192 a.C.",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Brixia",
+      "nome_moderno": "Brescia",
+      "data_fondazione": "196 a.C.",
+      "provincia_o_regio": "Regio X Venetia et Histria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Copia",
+      "nome_moderno": "Sibari",
+      "data_fondazione": "193 a.C.",
+      "provincia_o_regio": "Regio III Lucania et Bruttii",
+      "periodo": "età repubblicana",
+      "note": "Colonia di diritto latino. I coloni erano 3.000 fanti che ricevettero 20 iugeri ciascuno, e 300 cavalieri che ricevettero 40 iugeri.(Liv.35.9.7-8)"
+    },
+    {
+      "nome_latino": "Croto",
+      "nome_moderno": "Crotone",
+      "data_fondazione": "194 a.C.",
+      "provincia_o_regio": "Regio III Lucania et Bruttii",
+      "periodo": "età repubblicana",
+      "note": "Colonia di diritto romano (Liv. 34, 45, 4-5.)"
+    },
+    {
+      "nome_latino": "Tempsa",
+      "nome_moderno": "Sulla costa tirrenica tra Amantea e Lamezia Terme",
+      "data_fondazione": "194 a.C.",
+      "provincia_o_regio": "Regio III Lucania et Bruttii",
+      "periodo": "età repubblicana",
+      "note": "Colonia di diritto romano (Liv. 34, 45, 4-5.)"
+    },
+    {
+      "nome_latino": "Valentia",
+      "nome_moderno": "Vibo Valentia",
+      "data_fondazione": "192 a.C.",
+      "provincia_o_regio": "Regio III Lucania et Bruttii",
+      "periodo": "età repubblicana",
+      "note": "Colonia di diritto latino. I coloni erano 3.700 fanti che ricevettero 15 iugeri ciascuno, e 300 cavalieri che ricevettero 30 iugeri. (Liv.35.40.5-6)"
+    },
+    {
+      "nome_latino": "Bononia",
+      "nome_moderno": "Bologna",
+      "data_fondazione": "189 a.C.",
+      "provincia_o_regio": "Regio VIII Aemilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Pisaurum",
+      "nome_moderno": "Pesaro",
+      "data_fondazione": "184 a.C.",
+      "provincia_o_regio": "Regio VI Umbria et ager Gallicus",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Potentia Romanorum",
+      "nome_moderno": "Potenza",
+      "data_fondazione": "184 a.C.",
+      "provincia_o_regio": "Regio III Lucania et Bruttii",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Mutina",
+      "nome_moderno": "Modena",
+      "data_fondazione": "183 a.C.",
+      "provincia_o_regio": "Regio VIII Aemilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Parma",
+      "nome_moderno": "Parma",
+      "data_fondazione": "183 a.C.",
+      "provincia_o_regio": "Regio VIII Aemilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Aquileia",
+      "nome_moderno": "Aquileia",
+      "data_fondazione": "181 a.C.",
+      "provincia_o_regio": "Regio X Venetia et Histria",
+      "periodo": "età repubblicana",
+      "note": "I coloni erano 3.000 fanti (che ricevettero 50 iugeri ciascuno), centurioni (100 iugeri) e cavalieri (150 iugeri)."
+    },
+    {
+      "nome_latino": "Gravisca",
+      "nome_moderno": "Porto Clementino",
+      "data_fondazione": "181 a.C.",
+      "provincia_o_regio": "",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Luna",
+      "nome_moderno": "Luni",
+      "data_fondazione": "177 a.C.",
+      "provincia_o_regio": "Regio VII Etruria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Pollentia",
+      "nome_moderno": "Pollenzo",
+      "data_fondazione": "125 a.C. / 123 a.C.",
+      "provincia_o_regio": "Regio IX Liguria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Vardacate",
+      "nome_moderno": "Casale Monferrato",
+      "data_fondazione": "125 a.C. / 123 a.C.",
+      "provincia_o_regio": "Regio IX Liguria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Hasta",
+      "nome_moderno": "Asti",
+      "data_fondazione": "123 a.C. - 118 a.C.",
+      "provincia_o_regio": "Regio IX Liguria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Dertona",
+      "nome_moderno": "Tortona",
+      "data_fondazione": "123 a.C. - 118 a.C.",
+      "provincia_o_regio": "Regio IX Liguria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Narbo Martius",
+      "nome_moderno": "Narbona",
+      "data_fondazione": "118 a.C.",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Uchi Maius",
+      "nome_moderno": "Hanshir ad Dawamis",
+      "data_fondazione": "Gaio Mario",
+      "provincia_o_regio": "Africa Vetus",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Eporedia",
+      "nome_moderno": "Ivrea",
+      "data_fondazione": "100 a.C.",
+      "provincia_o_regio": "Regio XI Transpadana",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Alba Pompeia",
+      "nome_moderno": "Alba",
+      "data_fondazione": "89 a.C.",
+      "provincia_o_regio": "Regio IX Liguria",
+      "periodo": "età repubblicana",
+      "note": "municipio tra il 49 a.C. ed il 45 a.C."
+    },
+    {
+      "nome_latino": "Laus Pompeia",
+      "nome_moderno": "Lodi Vecchio",
+      "data_fondazione": "89 a.C.",
+      "provincia_o_regio": "Regio XI Transpadana",
+      "periodo": "età repubblicana",
+      "note": "municipio nel 49 a.C."
+    },
+    {
+      "nome_latino": "Nicopolis",
+      "nome_moderno": "Koyulhisar",
+      "data_fondazione": "65 a.C.",
+      "provincia_o_regio": "Bitinia e Ponto",
+      "periodo": "età repubblicana",
+      "note": "Durante l'ultima fase della terza guerra mitridatica, Gneo Pompeo Magno decise di fondare la città di Nicopoli, nel luogo dove aveva sconfitto in battaglia Mitridate (in Armenia Minore). Qui egli inviò ad abitarla quei soldati che erano ancora feriti o in età avanzata (veterani)."
+    },
+    {
+      "nome_latino": "Karalis",
+      "nome_moderno": "Cagliari",
+      "data_fondazione": "",
+      "provincia_o_regio": "Sardegna e Corsica",
+      "periodo": "età repubblicana",
+      "note": "municipio nel 48 a.C."
+    },
+    {
+      "nome_latino": "Philippi",
+      "nome_moderno": "Filippi",
+      "data_fondazione": "48 - 47 a.C.",
+      "provincia_o_regio": "Macedonia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Cnossus",
+      "nome_moderno": "Cnosso",
+      "data_fondazione": "48 - 47 a.C.",
+      "provincia_o_regio": "Creta",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Sinope",
+      "nome_moderno": "Sinop",
+      "data_fondazione": "47 a.C.",
+      "provincia_o_regio": "Bitinia e Ponto",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Arelate",
+      "nome_moderno": "Arles",
+      "data_fondazione": "46 a.C.",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Thabraca",
+      "nome_moderno": "Tabarka",
+      "data_fondazione": "46 - 44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Hippo Diarrhytus",
+      "nome_moderno": "Biserta",
+      "data_fondazione": "46 - 44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Thuburbo Minor",
+      "nome_moderno": "Henchir Menzel El Gorschi",
+      "data_fondazione": "46 - 44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Uthina (nei pressi di Cartagine)",
+      "nome_moderno": "Udhnah",
+      "data_fondazione": "46 - 44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Clupea",
+      "nome_moderno": "Kélibia",
+      "data_fondazione": "46 - 44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Carpis",
+      "nome_moderno": "",
+      "data_fondazione": "46 - 44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Curubis",
+      "nome_moderno": "Korba",
+      "data_fondazione": "45 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Neapolis",
+      "nome_moderno": "Nabeul",
+      "data_fondazione": "46 - 44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Colonia Iulia Turris Libisonis",
+      "nome_moderno": "Porto Torres",
+      "data_fondazione": "46 a.C.",
+      "provincia_o_regio": "Sardegna e Corsica",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Carthago Nova",
+      "nome_moderno": "Cartagena",
+      "data_fondazione": "45 a.C.",
+      "provincia_o_regio": "Tarraconense",
+      "periodo": "età repubblicana",
+      "note": "Fondata da Gaio Giulio Cesare"
+    },
+    {
+      "nome_latino": "Tarraco",
+      "nome_moderno": "Tarragona",
+      "data_fondazione": "45 a.C.",
+      "provincia_o_regio": "Tarraconense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Olisipo",
+      "nome_moderno": "Lisbona",
+      "data_fondazione": "",
+      "provincia_o_regio": "Lusitania",
+      "periodo": "età repubblicana",
+      "note": "45 a.C. (municipio?)"
+    },
+    {
+      "nome_latino": "Gades",
+      "nome_moderno": "Cadice",
+      "data_fondazione": "45 a.C.",
+      "provincia_o_regio": "Betica",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Narbo Martius",
+      "nome_moderno": "Narbona",
+      "data_fondazione": "45 a.C.",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età repubblicana",
+      "note": "nuovi veterani"
+    },
+    {
+      "nome_latino": "Carthago",
+      "nome_moderno": "Cartagine",
+      "data_fondazione": "44 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Corinthus",
+      "nome_moderno": "Corinto",
+      "data_fondazione": "44 a.C.",
+      "provincia_o_regio": "Achaia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Arretium",
+      "nome_moderno": "Arezzo",
+      "data_fondazione": "Cesare",
+      "provincia_o_regio": "Regio VII Etruria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Castrum Novum",
+      "nome_moderno": "Santa Marinella",
+      "data_fondazione": "Cesare",
+      "provincia_o_regio": "Regio VII Etruria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Lucus Feroniae",
+      "nome_moderno": "Capena",
+      "data_fondazione": "Cesare",
+      "provincia_o_regio": "Regio VII Etruria",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Apta",
+      "nome_moderno": "Apt",
+      "data_fondazione": "Cesare",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Carcaso",
+      "nome_moderno": "Carcassonne",
+      "data_fondazione": "Cesare",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Vienna",
+      "nome_moderno": "Vienne (Francia)",
+      "data_fondazione": "Cesare",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Lugdunum",
+      "nome_moderno": "Lione",
+      "data_fondazione": "43 a.C.",
+      "provincia_o_regio": "Gallia Lugdunense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Ancona",
+      "nome_moderno": "Ancona",
+      "data_fondazione": "post 42 a.C.",
+      "provincia_o_regio": "Regio V Picenum",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Arausio",
+      "nome_moderno": "Orange",
+      "data_fondazione": "40 - 36 a.C.",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Sicca Veneria",
+      "nome_moderno": "Le Kef",
+      "data_fondazione": "40 - 36 a.C.",
+      "provincia_o_regio": "Numidia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Cirta",
+      "nome_moderno": "Costantina",
+      "data_fondazione": "40 - 36 a.C.",
+      "provincia_o_regio": "Numidia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Banasa",
+      "nome_moderno": "Sidi Ali Bou Djenoun",
+      "data_fondazione": "40 - 36 a.C.",
+      "provincia_o_regio": "Mauretania Tingitana",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Babba",
+      "nome_moderno": "",
+      "data_fondazione": "40 - 36 a.C.",
+      "provincia_o_regio": "Mauretania Tingitana",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Zilil",
+      "nome_moderno": "Dechra Jdid",
+      "data_fondazione": "40 - 36 a.C.",
+      "provincia_o_regio": "Mauretania Tingitana",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Tingi",
+      "nome_moderno": "Tangeri",
+      "data_fondazione": "38 a.C.",
+      "provincia_o_regio": "Mauretania Tingitana",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Utica",
+      "nome_moderno": "Utique",
+      "data_fondazione": "36 a.C.",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Tauromenium",
+      "nome_moderno": "Taormina",
+      "data_fondazione": "36 a.C.",
+      "provincia_o_regio": "Sicilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Catina",
+      "nome_moderno": "Catania",
+      "data_fondazione": "21 a.C.",
+      "provincia_o_regio": "Sicilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Syracusæ",
+      "nome_moderno": "Siracusa",
+      "data_fondazione": "21 a.C.",
+      "provincia_o_regio": "Sicilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Thermæ",
+      "nome_moderno": "Termini Imerese",
+      "data_fondazione": "21 a.C.",
+      "provincia_o_regio": "Sicilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Tyndaris",
+      "nome_moderno": "Tindari",
+      "data_fondazione": "21 a.C.",
+      "provincia_o_regio": "Sicilia",
+      "periodo": "età repubblicana",
+      "note": ""
+    },
+    {
+      "nome_latino": "Beneventum",
+      "nome_moderno": "Benevento",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Parma",
+      "nome_moderno": "Parma",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Regio VIII Aemilia",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Caesaraugusta",
+      "nome_moderno": "Saragozza",
+      "data_fondazione": "Augusto (14 a.C.?)",
+      "provincia_o_regio": "Tarraconense",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Volterra",
+      "nome_moderno": "Volterra",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Regio VII Etruria",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione?"
+    },
+    {
+      "nome_latino": "Nemausus",
+      "nome_moderno": "Nîmes",
+      "data_fondazione": "Augusto (15 a.C.?)",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Reii Apollinaris",
+      "nome_moderno": "Riez",
+      "data_fondazione": "Augusto (15 a.C.?)",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Thuburnica",
+      "nome_moderno": "",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Numidia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Simitthu",
+      "nome_moderno": "Shimtu",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Numidia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Assuras",
+      "nome_moderno": "Az Zunfur",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Igilgili",
+      "nome_moderno": "Jijel",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Saldae",
+      "nome_moderno": "Béjaïa",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Tubusuctu",
+      "nome_moderno": "El Kseur",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Rusazu",
+      "nome_moderno": "Tizi Tharoust",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Rusguniae",
+      "nome_moderno": "Matifu",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Aquae Calidae Mauretaniae",
+      "nome_moderno": "Hamman Rirha",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Zuccabar",
+      "nome_moderno": "Affreville",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Gunugu",
+      "nome_moderno": "",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Cartenna",
+      "nome_moderno": "Mostaganem",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Germe",
+      "nome_moderno": "Masut",
+      "data_fondazione": "Augusto",
+      "provincia_o_regio": "Galatia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Lystra",
+      "nome_moderno": "Katin Serai",
+      "data_fondazione": "25 a.C.",
+      "provincia_o_regio": "Asia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Antiochia Pisidiae",
+      "nome_moderno": "Yalvac",
+      "data_fondazione": "25 a.C.",
+      "provincia_o_regio": "Pisidia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Emerita Augusta",
+      "nome_moderno": "Santa Lucia del Trampal",
+      "data_fondazione": "25 a.C.",
+      "provincia_o_regio": "Betica",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Caesarea",
+      "nome_moderno": "Cherchell",
+      "data_fondazione": "Claudio",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Narbo Martius",
+      "nome_moderno": "Narbona",
+      "data_fondazione": "Claudio",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Augusta Treverorum",
+      "nome_moderno": "Treviri",
+      "data_fondazione": "Claudio",
+      "provincia_o_regio": "Gallia Belgica",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Colonia Agrippina",
+      "nome_moderno": "Colonia",
+      "data_fondazione": "Claudio",
+      "provincia_o_regio": "Germania inferiore",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Apri",
+      "nome_moderno": "",
+      "data_fondazione": "Claudio",
+      "provincia_o_regio": "Tracia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Rusadir",
+      "nome_moderno": "Melilla",
+      "data_fondazione": "Vespasiano",
+      "provincia_o_regio": "Mauretania Tingitana",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Sirmium",
+      "nome_moderno": "Sremska Mitrovica",
+      "data_fondazione": "Vespasiano",
+      "provincia_o_regio": "Pannonia inferiore",
+      "periodo": "età imperiale",
+      "note": "capitale della Pannonia prima della divisione"
+    },
+    {
+      "nome_latino": "Corinthus",
+      "nome_moderno": "Corinto",
+      "data_fondazione": "Vespasiano",
+      "provincia_o_regio": "Achaia",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Thamugadi",
+      "nome_moderno": "Timgad",
+      "data_fondazione": "100",
+      "provincia_o_regio": "Numidia - Africa proconsolare",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Theveste",
+      "nome_moderno": "Tébessa",
+      "data_fondazione": "100 circa",
+      "provincia_o_regio": "Numidia - Africa proconsolare",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Ulpia Traiana Sarmizegetusa",
+      "nome_moderno": "Sarmizegetusa (Hunedoara)",
+      "data_fondazione": "106",
+      "provincia_o_regio": "Dacia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Hadrumetum (Colonia Concordia Ulpia Traiana Augusta Frugifera Hadrumetina)",
+      "nome_moderno": "Susa",
+      "data_fondazione": "sotto Traiano (98 - 117",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Aelia Augusta Aeclanum",
+      "nome_moderno": "Mirabella Eclano",
+      "data_fondazione": "120 circa",
+      "provincia_o_regio": "Regio II Apulia et Calabria",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Utica",
+      "nome_moderno": "Utique",
+      "data_fondazione": "Adriano",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Tipasa",
+      "nome_moderno": "",
+      "data_fondazione": "Adriano",
+      "provincia_o_regio": "Mauretania Tingitana",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Apta",
+      "nome_moderno": "Apt",
+      "data_fondazione": "Adriano",
+      "provincia_o_regio": "Gallia Narbonense",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Banasa",
+      "nome_moderno": "Sidi Ali Bou Djenoun",
+      "data_fondazione": "Marco Aurelio",
+      "provincia_o_regio": "Mauretania Tingitana",
+      "periodo": "età imperiale",
+      "note": "nuovi insediamenti"
+    },
+    {
+      "nome_latino": "Apulum",
+      "nome_moderno": "Alba Iulia",
+      "data_fondazione": "Commodo",
+      "provincia_o_regio": "Dacia",
+      "periodo": "età imperiale",
+      "note": "municipio sotto Marco Aurelio e sotto Settimio Severo"
+    },
+    {
+      "nome_latino": "Thuburbo Maior",
+      "nome_moderno": "Henchir el Kasba",
+      "data_fondazione": "Commodo",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Auzia",
+      "nome_moderno": "Sour el Ghozlane",
+      "data_fondazione": "Settimio Severo",
+      "provincia_o_regio": "Mauretania Caesariensis",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Aquincum",
+      "nome_moderno": "Budapest",
+      "data_fondazione": "194",
+      "provincia_o_regio": "Pannonia inferiore",
+      "periodo": "età imperiale",
+      "note": "capitale provinciale"
+    },
+    {
+      "nome_latino": "Nisibis",
+      "nome_moderno": "Nusaybin",
+      "data_fondazione": "197",
+      "provincia_o_regio": "Mesopotamia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Carthago",
+      "nome_moderno": "Cartagine",
+      "data_fondazione": "Caracalla",
+      "provincia_o_regio": "Africa proconsolare",
+      "periodo": "età imperiale",
+      "note": "nuova colonizzazione"
+    },
+    {
+      "nome_latino": "Carnuntum",
+      "nome_moderno": "Petronell-Carnuntum",
+      "data_fondazione": "Caracalla",
+      "provincia_o_regio": "Pannonia superiore",
+      "periodo": "età imperiale",
+      "note": "capitale provinciale"
+    },
+    {
+      "nome_latino": "Brigetio",
+      "nome_moderno": "Komárom",
+      "data_fondazione": "Caracalla / Eliogabalo",
+      "provincia_o_regio": "Pannonia inferiore",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Edessa",
+      "nome_moderno": "Urfa",
+      "data_fondazione": "Caracalla (216?)",
+      "provincia_o_regio": "Mesopotamia",
+      "periodo": "età imperiale",
+      "note": ""
+    },
+    {
+      "nome_latino": "Viminacium",
+      "nome_moderno": "Kostolac",
+      "data_fondazione": "Gordiano III",
+      "provincia_o_regio": "Mesia superiore",
+      "periodo": "età imperiale",
+      "note": "capitale provinciale"
+    }
+  ],
+  "meta": {
+    "title": "Colonie romane — elenco con nome latino, nome moderno e data di fondazione - Free Download",
+    "description": "Elenco delle colonie romane fondate in età regia, repubblicana e imperiale, in Italia e nelle province: nome latino, località moderna corrispondente, anno (o fondatore) della deduzione, provincia o regione augustea, periodo e note. Contains 145 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Colonie romane — elenco con nome latino, nome moderno e data di fondazione | ListBase",
+    "seo_description": "Download Colonie romane — elenco con nome latino, nome moderno e data di fondazione — 145 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 145 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Colonia_romana"
+    ]
+  }
+}

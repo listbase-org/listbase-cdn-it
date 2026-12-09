@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-08T02:23:51.722Z",
-  "total_datasets": 614,
-  "total_records": 153466,
+  "generated": "2026-12-09T02:31:12.284Z",
+  "total_datasets": 615,
+  "total_records": 153611,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -2828,6 +2828,33 @@
         "xlsx": {
           "name": "it-capi-di-governo-regno-d-italia_IT.xlsx",
           "size": 10808
+        }
+      }
+    },
+    {
+      "id": "it-colonie-romane",
+      "name": "Colonie romane — elenco con nome latino, nome moderno e data di fondazione",
+      "category": "history",
+      "record_count": 145,
+      "columns": [
+        "nome_latino",
+        "nome_moderno",
+        "data_fondazione",
+        "provincia_o_regio",
+        "periodo",
+        "note"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Colonia_romana",
+      "updated": "2026-12",
+      "size": 36706,
+      "files": {
+        "csv": {
+          "name": "it-colonie-romane_IT.csv",
+          "size": 13725
+        },
+        "xlsx": {
+          "name": "it-colonie-romane_IT.xlsx",
+          "size": 14014
         }
       }
     },
