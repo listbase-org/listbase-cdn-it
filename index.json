@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-09T02:31:22.905Z",
-  "total_datasets": 616,
-  "total_records": 153641,
+  "generated": "2026-12-09T02:31:34.411Z",
+  "total_datasets": 617,
+  "total_records": 153676,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -19029,6 +19029,37 @@
         "xlsx": {
           "name": "it-presenze-turistiche-per-regione_IT.xlsx",
           "size": 9480
+        }
+      }
+    },
+    {
+      "id": "it-traffico-passeggeri-aeroporti-italiani-per-anno",
+      "name": "Traffico passeggeri negli aeroporti italiani per anno (2019–2025)",
+      "category": "tourism",
+      "record_count": 35,
+      "columns": [
+        "aeroporto",
+        "citta",
+        "codice_icao",
+        "passeggeri_2019",
+        "passeggeri_2020",
+        "passeggeri_2021",
+        "passeggeri_2022",
+        "passeggeri_2023",
+        "passeggeri_2024",
+        "passeggeri_2025"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+      "updated": "2026-12",
+      "size": 15526,
+      "files": {
+        "csv": {
+          "name": "it-traffico-passeggeri-aeroporti-italiani-per-anno_IT.csv",
+          "size": 4702
+        },
+        "xlsx": {
+          "name": "it-traffico-passeggeri-aeroporti-italiani-per-anno_IT.xlsx",
+          "size": 10172
         }
       }
     },

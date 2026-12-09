@@ -1,0 +1,496 @@
+{
+  "id": "it-traffico-passeggeri-aeroporti-italiani-per-anno",
+  "name": "Traffico passeggeri negli aeroporti italiani per anno (2019–2025)",
+  "title": "Traffico passeggeri negli aeroporti italiani per anno (2019–2025)",
+  "description": "Numero di passeggeri trasportati (arrivi + partenze) nei principali aeroporti italiani per anno dal 2019 al 2025, con città e codice ICAO, ordinati per traffico 2025. Dati Eurostat (statistiche del trasporto aereo, avia_paoa).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "updated": "2026-12",
+  "record_count": 35,
+  "columns": [
+    {
+      "key": "aeroporto",
+      "label": "Aeroporto",
+      "type": "string"
+    },
+    {
+      "key": "citta",
+      "label": "Citta",
+      "type": "string"
+    },
+    {
+      "key": "codice_icao",
+      "label": "Codice Icao",
+      "type": "string"
+    },
+    {
+      "key": "passeggeri_2019",
+      "label": "Passeggeri 2019",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_2020",
+      "label": "Passeggeri 2020",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_2021",
+      "label": "Passeggeri 2021",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_2022",
+      "label": "Passeggeri 2022",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_2023",
+      "label": "Passeggeri 2023",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_2024",
+      "label": "Passeggeri 2024",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_2025",
+      "label": "Passeggeri 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aeroporto": "Aeroporto di Roma-Fiumicino \"Leonardo da Vinci\"",
+      "citta": "Roma",
+      "codice_icao": "LIRF",
+      "passeggeri_2019": 43397751,
+      "passeggeri_2020": 9773291,
+      "passeggeri_2021": 11586431,
+      "passeggeri_2022": 29173270,
+      "passeggeri_2023": 40312143,
+      "passeggeri_2024": 48680785,
+      "passeggeri_2025": 50859561
+    },
+    {
+      "aeroporto": "Aeroporto di Milano-Malpensa",
+      "citta": "Milano",
+      "codice_icao": "LIMC",
+      "passeggeri_2019": 28705273,
+      "passeggeri_2020": 7205500,
+      "passeggeri_2021": 9578245,
+      "passeggeri_2022": 21220295,
+      "passeggeri_2023": 25900552,
+      "passeggeri_2024": 28745196,
+      "passeggeri_2025": 31226087
+    },
+    {
+      "aeroporto": "Aeroporto di Bergamo-Orio al Serio",
+      "citta": "Bergamo",
+      "codice_icao": "LIME",
+      "passeggeri_2019": 13844026,
+      "passeggeri_2020": 3831564,
+      "passeggeri_2021": 6465073,
+      "passeggeri_2022": 13154408,
+      "passeggeri_2023": 15973212,
+      "passeggeri_2024": 17353250,
+      "passeggeri_2025": 16931864
+    },
+    {
+      "aeroporto": "Aeroporto di Napoli-Capodichino",
+      "citta": "Napoli",
+      "codice_icao": "LIRN",
+      "passeggeri_2019": 10834496,
+      "passeggeri_2020": 2771310,
+      "passeggeri_2021": 4615885,
+      "passeggeri_2022": 10903505,
+      "passeggeri_2023": 12380460,
+      "passeggeri_2024": 12637541,
+      "passeggeri_2025": 13254548
+    },
+    {
+      "aeroporto": "Aeroporto di Catania-Fontanarossa",
+      "citta": "Catania",
+      "codice_icao": "LICC",
+      "passeggeri_2019": 10200929,
+      "passeggeri_2020": 3648322,
+      "passeggeri_2021": 6113965,
+      "passeggeri_2022": 10085924,
+      "passeggeri_2023": 10724798,
+      "passeggeri_2024": 12330493,
+      "passeggeri_2025": 12356128
+    },
+    {
+      "aeroporto": "Aeroporto di Venezia-Tessera \"Marco Polo\"",
+      "citta": "Venezia",
+      "codice_icao": "LIPZ",
+      "passeggeri_2019": 11541290,
+      "passeggeri_2020": 2795285,
+      "passeggeri_2021": 3430093,
+      "passeggeri_2022": 9303758,
+      "passeggeri_2023": 11314612,
+      "passeggeri_2024": 11579304,
+      "passeggeri_2025": 11836223
+    },
+    {
+      "aeroporto": "Aeroporto di Bologna-Borgo Panigale \"Guglielmo Marconi\"",
+      "citta": "Bologna",
+      "codice_icao": "LIPE",
+      "passeggeri_2019": 9460393,
+      "passeggeri_2020": 2521460,
+      "passeggeri_2021": 4133201,
+      "passeggeri_2022": 8555184,
+      "passeggeri_2023": 10039776,
+      "passeggeri_2024": 10849135,
+      "passeggeri_2025": 11207940
+    },
+    {
+      "aeroporto": "Aeroporto di Milano-Linate",
+      "citta": "Milano",
+      "codice_icao": "LIML",
+      "passeggeri_2019": 6536653,
+      "passeggeri_2020": 2267111,
+      "passeggeri_2021": 4337624,
+      "passeggeri_2022": 7707058,
+      "passeggeri_2023": 9415320,
+      "passeggeri_2024": 10638727,
+      "passeggeri_2025": 11118379
+    },
+    {
+      "aeroporto": "Aeroporto di Palermo-Punta Raisi \"Falcone e Borsellino\"",
+      "citta": "Palermo",
+      "codice_icao": "LICJ",
+      "passeggeri_2019": 7056467,
+      "passeggeri_2020": 2711868,
+      "passeggeri_2021": 4597052,
+      "passeggeri_2022": 7159723,
+      "passeggeri_2023": 8153844,
+      "passeggeri_2024": 8980848,
+      "passeggeri_2025": 9280993
+    },
+    {
+      "aeroporto": "Aeroporto di Bari-Palese \"Karol Wojtyła\"",
+      "citta": "Bari",
+      "codice_icao": "LIBD",
+      "passeggeri_2019": 5574041,
+      "passeggeri_2020": 1712506,
+      "passeggeri_2021": 3305976,
+      "passeggeri_2022": 6236683,
+      "passeggeri_2023": 6512753,
+      "passeggeri_2024": 7312785,
+      "passeggeri_2025": 8018794
+    },
+    {
+      "aeroporto": "Aeroporto di Pisa-San Giusto \"Galileo Galilei\"",
+      "citta": "Pisa",
+      "codice_icao": "LIRP",
+      "passeggeri_2019": 5371381,
+      "passeggeri_2020": 1313414,
+      "passeggeri_2021": 1995230,
+      "passeggeri_2022": 4501977,
+      "passeggeri_2023": 5103073,
+      "passeggeri_2024": 5539261,
+      "passeggeri_2025": 5991608
+    },
+    {
+      "aeroporto": "Aeroporto di Cagliari-Elmas \"Mario Mameli\"",
+      "citta": "Cagliari",
+      "codice_icao": "LIEE",
+      "passeggeri_2019": 4779989,
+      "passeggeri_2020": 1775972,
+      "passeggeri_2021": 2764388,
+      "passeggeri_2022": 4426095,
+      "passeggeri_2023": 4886727,
+      "passeggeri_2024": 5196426,
+      "passeggeri_2025": 5286718
+    },
+    {
+      "aeroporto": "Aeroporto di Torino-Caselle \"Sandro Pertini\"",
+      "citta": "Torino",
+      "codice_icao": "LIMF",
+      "passeggeri_2019": 3966332,
+      "passeggeri_2020": 1415360,
+      "passeggeri_2021": 2081039,
+      "passeggeri_2022": 4223570,
+      "passeggeri_2023": 4559213,
+      "passeggeri_2024": 4723746,
+      "passeggeri_2025": 5038916
+    },
+    {
+      "aeroporto": "Aeroporto di Olbia-Costa Smeralda",
+      "citta": "Olbia",
+      "codice_icao": "LIEO",
+      "passeggeri_2019": 2931531,
+      "passeggeri_2020": 1019145,
+      "passeggeri_2021": 2071630,
+      "passeggeri_2022": 3157453,
+      "passeggeri_2023": 3274745,
+      "passeggeri_2024": 3874540,
+      "passeggeri_2025": 4150363
+    },
+    {
+      "aeroporto": "Aeroporto di Verona-Villafranca \"Valerio Catullo\"",
+      "citta": "Verona",
+      "codice_icao": "LIPX",
+      "passeggeri_2019": 3615343,
+      "passeggeri_2020": 1034215,
+      "passeggeri_2021": 1453868,
+      "passeggeri_2022": 2974562,
+      "passeggeri_2023": 3425395,
+      "passeggeri_2024": 3688248,
+      "passeggeri_2025": 4008002
+    },
+    {
+      "aeroporto": "Aeroporto di Roma-Ciampino \"G. B. Pastine\"",
+      "citta": "Roma",
+      "codice_icao": "LIRA",
+      "passeggeri_2019": 5851912,
+      "passeggeri_2020": 1618209,
+      "passeggeri_2021": 2321687,
+      "passeggeri_2022": 3473030,
+      "passeggeri_2023": 3880503,
+      "passeggeri_2024": 3857726,
+      "passeggeri_2025": 3980337
+    },
+    {
+      "aeroporto": "Aeroporto di Firenze-Peretola \"Amerigo Vespucci\"",
+      "citta": "Firenze",
+      "codice_icao": "LIRQ",
+      "passeggeri_2019": 2861498,
+      "passeggeri_2020": 667657,
+      "passeggeri_2021": 834724,
+      "passeggeri_2022": 2223980,
+      "passeggeri_2023": 3073950,
+      "passeggeri_2024": 3512029,
+      "passeggeri_2025": 3843423
+    },
+    {
+      "aeroporto": "Aeroporto di Brindisi-Casale \"Salento\"",
+      "citta": "Brindisi",
+      "codice_icao": "LIBR",
+      "passeggeri_2019": 2720227,
+      "passeggeri_2020": 1023833,
+      "passeggeri_2021": 1867151,
+      "passeggeri_2022": 3088516,
+      "passeggeri_2023": 3199908,
+      "passeggeri_2024": 3411428,
+      "passeggeri_2025": 3467702
+    },
+    {
+      "aeroporto": "Aeroporto di Treviso-Sant'Angelo \"Antonio Canova\"",
+      "citta": "Treviso",
+      "codice_icao": "LIPH",
+      "passeggeri_2019": 3247521,
+      "passeggeri_2020": 463312,
+      "passeggeri_2021": 1221047,
+      "passeggeri_2022": 2633797,
+      "passeggeri_2023": 3033314,
+      "passeggeri_2024": 3047282,
+      "passeggeri_2025": 3198306
+    },
+    {
+      "aeroporto": "Aeroporto di Lamezia Terme",
+      "citta": "Lamezia Terme",
+      "codice_icao": "LICA",
+      "passeggeri_2019": 2997559,
+      "passeggeri_2020": 969473,
+      "passeggeri_2021": 1719745,
+      "passeggeri_2022": 2642102,
+      "passeggeri_2023": 2857983,
+      "passeggeri_2024": 2735492,
+      "passeggeri_2025": 3071826
+    },
+    {
+      "aeroporto": "Aeroporto di Alghero-Fertilia \"Riviera del Corallo\"",
+      "citta": "Alghero",
+      "codice_icao": "LIEA",
+      "passeggeri_2019": 1385164,
+      "passeggeri_2020": 535071,
+      "passeggeri_2021": 906897,
+      "passeggeri_2022": 1527796,
+      "passeggeri_2023": 1493197,
+      "passeggeri_2024": 1610130,
+      "passeggeri_2025": 1768930
+    },
+    {
+      "aeroporto": "Aeroporto di Trieste-Ronchi dei Legionari",
+      "citta": "Ronchi dei Legionari",
+      "codice_icao": "LIPQ",
+      "passeggeri_2019": 779776,
+      "passeggeri_2020": 207231,
+      "passeggeri_2021": 346777,
+      "passeggeri_2022": 696912,
+      "passeggeri_2023": 930816,
+      "passeggeri_2024": 1315579,
+      "passeggeri_2025": 1647092
+    },
+    {
+      "aeroporto": "Aeroporto di Genova-Sestri \"Cristoforo Colombo\"",
+      "citta": "Genova",
+      "codice_icao": "LIMJ",
+      "passeggeri_2019": 1539240,
+      "passeggeri_2020": 397174,
+      "passeggeri_2021": 613629,
+      "passeggeri_2022": 1230706,
+      "passeggeri_2023": 1287315,
+      "passeggeri_2024": 1342363,
+      "passeggeri_2025": 1585262
+    },
+    {
+      "aeroporto": "Aeroporto di Pescara \"Abruzzo\"",
+      "citta": "Pescara",
+      "codice_icao": "LIBP",
+      "passeggeri_2019": 699295,
+      "passeggeri_2020": 171875,
+      "passeggeri_2021": 380982,
+      "passeggeri_2022": 713046,
+      "passeggeri_2023": 871399,
+      "passeggeri_2024": 844260,
+      "passeggeri_2025": 1108618
+    },
+    {
+      "aeroporto": "Aeroporto di Trapani-Birgi \"Vincenzo Florio\"",
+      "citta": "Trapani",
+      "codice_icao": "LICT",
+      "passeggeri_2019": 406518,
+      "passeggeri_2020": 194308,
+      "passeggeri_2021": 427122,
+      "passeggeri_2022": 899149,
+      "passeggeri_2023": 1344811,
+      "passeggeri_2024": 1083163,
+      "passeggeri_2025": 1014092
+    },
+    {
+      "aeroporto": "Aeroporto di Reggio Calabria \"Tito Minniti\"",
+      "citta": "Reggio Calabria",
+      "codice_icao": "LICR",
+      "passeggeri_2019": 366615,
+      "passeggeri_2020": 110571,
+      "passeggeri_2021": 144389,
+      "passeggeri_2022": 203120,
+      "passeggeri_2023": 294146,
+      "passeggeri_2024": 629088,
+      "passeggeri_2025": 986304
+    },
+    {
+      "aeroporto": "Aeroporto di Perugia-Sant'Egidio \"San Francesco d'Assisi\"",
+      "citta": "Perugia",
+      "codice_icao": "LIRZ",
+      "passeggeri_2019": 218172,
+      "passeggeri_2020": 77589,
+      "passeggeri_2021": 145452,
+      "passeggeri_2022": 372682,
+      "passeggeri_2023": 538025,
+      "passeggeri_2024": 538891,
+      "passeggeri_2025": 626044
+    },
+    {
+      "aeroporto": "Aeroporto di Ancona-Falconara \"Raffaello Sanzio\"",
+      "citta": "Ancona",
+      "codice_icao": "LIPY",
+      "passeggeri_2019": 481804,
+      "passeggeri_2020": 150538,
+      "passeggeri_2021": 241533,
+      "passeggeri_2022": 466331,
+      "passeggeri_2023": 515331,
+      "passeggeri_2024": 595325,
+      "passeggeri_2025": 600787
+    },
+    {
+      "aeroporto": "Aeroporto di Rimini-Miramare \"Federico Fellini\"",
+      "citta": "Rimini",
+      "codice_icao": "LIPR",
+      "passeggeri_2019": 394469,
+      "passeggeri_2020": 38724,
+      "passeggeri_2021": 66027,
+      "passeggeri_2022": 215368,
+      "passeggeri_2023": 280321,
+      "passeggeri_2024": 323494,
+      "passeggeri_2025": 419704
+    },
+    {
+      "aeroporto": "Aeroporto di Lampedusa",
+      "citta": "Lampedusa",
+      "codice_icao": "LICD",
+      "passeggeri_2019": 275811,
+      "passeggeri_2020": 175257,
+      "passeggeri_2021": 283115,
+      "passeggeri_2022": 325842,
+      "passeggeri_2023": 338614,
+      "passeggeri_2024": 351813,
+      "passeggeri_2025": 360046
+    },
+    {
+      "aeroporto": "Aeroporto di Crotone \"Sant'Anna\"",
+      "citta": "Crotone",
+      "codice_icao": "LIBC",
+      "passeggeri_2019": 171506,
+      "passeggeri_2020": 54009,
+      "passeggeri_2021": 97003,
+      "passeggeri_2022": 173379,
+      "passeggeri_2023": 230069,
+      "passeggeri_2024": 276640,
+      "passeggeri_2025": 343528
+    },
+    {
+      "aeroporto": "Aeroporto di Pantelleria",
+      "citta": "Pantelleria",
+      "codice_icao": "LICG",
+      "passeggeri_2019": "",
+      "passeggeri_2020": 106620,
+      "passeggeri_2021": 170249,
+      "passeggeri_2022": 186078,
+      "passeggeri_2023": 200432,
+      "passeggeri_2024": 204105,
+      "passeggeri_2025": 211975
+    },
+    {
+      "aeroporto": "Aeroporto di Parma \"Giuseppe Verdi\"",
+      "citta": "Parma",
+      "codice_icao": "LIMP",
+      "passeggeri_2019": 72310,
+      "passeggeri_2020": 27880,
+      "passeggeri_2021": 95401,
+      "passeggeri_2022": 115771,
+      "passeggeri_2023": 133747,
+      "passeggeri_2024": 132748,
+      "passeggeri_2025": 144384
+    },
+    {
+      "aeroporto": "Aeroporto di Comiso \"Pio La Torre\"",
+      "citta": "Comiso",
+      "codice_icao": "LICB",
+      "passeggeri_2019": 353251,
+      "passeggeri_2020": 91358,
+      "passeggeri_2021": 200851,
+      "passeggeri_2022": 368119,
+      "passeggeri_2023": 305278,
+      "passeggeri_2024": 262620,
+      "passeggeri_2025": 134494
+    },
+    {
+      "aeroporto": "Aeroporto di Brescia-Montichiari \"Gabriele D'Annunzio\"",
+      "citta": "Brescia",
+      "codice_icao": "LIPO",
+      "passeggeri_2019": 9587,
+      "passeggeri_2020": 1882,
+      "passeggeri_2021": 2294,
+      "passeggeri_2022": 3178,
+      "passeggeri_2023": 4994,
+      "passeggeri_2024": 3790,
+      "passeggeri_2025": 4392
+    }
+  ],
+  "meta": {
+    "title": "Traffico passeggeri negli aeroporti italiani per anno (2019–2025) - Free Download",
+    "description": "Numero di passeggeri trasportati (arrivi + partenze) nei principali aeroporti italiani per anno dal 2019 al 2025, con città e codice ICAO, ordinati per traffico 2025. Dati Eurostat (statistiche del trasporto aereo, avia_paoa). Contains 35 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Traffico passeggeri negli aeroporti italiani per anno (2019–2025) | ListBase",
+    "seo_description": "Download Traffico passeggeri negli aeroporti italiani per anno (2019–2025) — 35 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 35 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table"
+    ]
+  }
+}
