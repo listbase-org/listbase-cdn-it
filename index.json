@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-09T02:31:12.284Z",
-  "total_datasets": 615,
-  "total_records": 153611,
+  "generated": "2026-12-09T02:31:22.905Z",
+  "total_datasets": 616,
+  "total_records": 153641,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -17689,6 +17689,35 @@
         "xlsx": {
           "name": "it-regioni-indice-sviluppo-umano_IT.xlsx",
           "size": 8284
+        }
+      }
+    },
+    {
+      "id": "it-richiedenti-asilo-per-cittadinanza",
+      "name": "Richiedenti asilo in Italia per paese di cittadinanza (2019–2025)",
+      "category": "society",
+      "record_count": 30,
+      "columns": [
+        "paese_di_cittadinanza",
+        "richiedenti_2019",
+        "richiedenti_2020",
+        "richiedenti_2021",
+        "richiedenti_2022",
+        "richiedenti_2023",
+        "richiedenti_2024",
+        "richiedenti_2025"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table",
+      "updated": "2026-12",
+      "size": 10961,
+      "files": {
+        "csv": {
+          "name": "it-richiedenti-asilo-per-cittadinanza_IT.csv",
+          "size": 1860
+        },
+        "xlsx": {
+          "name": "it-richiedenti-asilo-per-cittadinanza_IT.xlsx",
+          "size": 8309
         }
       }
     },
