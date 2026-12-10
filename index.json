@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-09T02:31:34.411Z",
-  "total_datasets": 617,
-  "total_records": 153676,
+  "generated": "2026-12-10T02:17:37.321Z",
+  "total_datasets": 618,
+  "total_records": 153688,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -865,6 +865,41 @@
         "xlsx": {
           "name": "it-accademie-di-belle-arti_IT.xlsx",
           "size": 7834
+        }
+      }
+    },
+    {
+      "id": "it-docenti-e-alunni-per-livello-di-istruzione-per-anno",
+      "name": "Docenti e alunni in Italia per livello di istruzione (2013–2024)",
+      "category": "education",
+      "record_count": 12,
+      "columns": [
+        "anno",
+        "docenti_scuola_infanzia",
+        "docenti_primaria",
+        "docenti_secondaria_primo_grado",
+        "docenti_secondaria_secondo_grado",
+        "docenti_terziaria",
+        "iscritti_scuola_infanzia",
+        "alunni_primaria",
+        "alunni_secondaria_primo_grado",
+        "alunni_secondaria_secondo_grado",
+        "iscritti_totale_tutti_i_livelli",
+        "alunni_per_docente_primaria",
+        "alunni_per_docente_secondaria_primo_grado",
+        "alunni_per_docente_secondaria_secondo_grado"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+      "updated": "2026-12",
+      "size": 11137,
+      "files": {
+        "csv": {
+          "name": "it-docenti-e-alunni-per-livello-di-istruzione-per-anno_IT.csv",
+          "size": 1837
+        },
+        "xlsx": {
+          "name": "it-docenti-e-alunni-per-livello-di-istruzione-per-anno_IT.xlsx",
+          "size": 8062
         }
       }
     },

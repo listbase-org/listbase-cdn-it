@@ -1,0 +1,288 @@
+{
+  "id": "it-docenti-e-alunni-per-livello-di-istruzione-per-anno",
+  "name": "Docenti e alunni in Italia per livello di istruzione (2013–2024)",
+  "title": "Docenti e alunni in Italia per livello di istruzione (2013–2024)",
+  "description": "Numero di docenti (scuola dell'infanzia, primaria, secondaria di primo e secondo grado, istruzione terziaria), iscritti per livello, totale degli iscritti a tutti i livelli e rapporto alunni/docente in Italia per anno, 2013–2024. Livelli secondo la classificazione ISCED 2011 (0, 1, 2, 3, 5–8). Dati Eurostat (UOE); celle vuote = dato non disponibile.",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "anno",
+      "label": "Anno",
+      "type": "number"
+    },
+    {
+      "key": "docenti_scuola_infanzia",
+      "label": "Docenti Scuola Infanzia",
+      "type": "number"
+    },
+    {
+      "key": "docenti_primaria",
+      "label": "Docenti Primaria",
+      "type": "number"
+    },
+    {
+      "key": "docenti_secondaria_primo_grado",
+      "label": "Docenti Secondaria Primo Grado",
+      "type": "number"
+    },
+    {
+      "key": "docenti_secondaria_secondo_grado",
+      "label": "Docenti Secondaria Secondo Grado",
+      "type": "number"
+    },
+    {
+      "key": "docenti_terziaria",
+      "label": "Docenti Terziaria",
+      "type": "number"
+    },
+    {
+      "key": "iscritti_scuola_infanzia",
+      "label": "Iscritti Scuola Infanzia",
+      "type": "number"
+    },
+    {
+      "key": "alunni_primaria",
+      "label": "Alunni Primaria",
+      "type": "number"
+    },
+    {
+      "key": "alunni_secondaria_primo_grado",
+      "label": "Alunni Secondaria Primo Grado",
+      "type": "number"
+    },
+    {
+      "key": "alunni_secondaria_secondo_grado",
+      "label": "Alunni Secondaria Secondo Grado",
+      "type": "number"
+    },
+    {
+      "key": "iscritti_totale_tutti_i_livelli",
+      "label": "Iscritti Totale Tutti I Livelli",
+      "type": "number"
+    },
+    {
+      "key": "alunni_per_docente_primaria",
+      "label": "Alunni Per Docente Primaria",
+      "type": "number"
+    },
+    {
+      "key": "alunni_per_docente_secondaria_primo_grado",
+      "label": "Alunni Per Docente Secondaria Primo Grado",
+      "type": "number"
+    },
+    {
+      "key": "alunni_per_docente_secondaria_secondo_grado",
+      "label": "Alunni Per Docente Secondaria Secondo Grado",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "anno": 2013,
+      "docenti_scuola_infanzia": 132718,
+      "docenti_primaria": 237735,
+      "docenti_secondaria_primo_grado": 167389,
+      "docenti_secondaria_secondo_grado": 236489,
+      "docenti_terziaria": 98421,
+      "iscritti_scuola_infanzia": "",
+      "alunni_primaria": 2860957,
+      "alunni_secondaria_primo_grado": 1813862,
+      "alunni_secondaria_secondo_grado": 2780440,
+      "iscritti_totale_tutti_i_livelli": "",
+      "alunni_per_docente_primaria": 12.3,
+      "alunni_per_docente_secondaria_primo_grado": 11.7,
+      "alunni_per_docente_secondaria_secondo_grado": 12.6
+    },
+    {
+      "anno": 2014,
+      "docenti_scuola_infanzia": "",
+      "docenti_primaria": 237214,
+      "docenti_secondaria_primo_grado": 166192,
+      "docenti_secondaria_secondo_grado": 239908,
+      "docenti_terziaria": 98008,
+      "iscritti_scuola_infanzia": "",
+      "alunni_primaria": 2862666,
+      "alunni_secondaria_primo_grado": 1795246,
+      "alunni_secondaria_secondo_grado": 2801670,
+      "iscritti_totale_tutti_i_livelli": "",
+      "alunni_per_docente_primaria": 12.4,
+      "alunni_per_docente_secondaria_primo_grado": 11.6,
+      "alunni_per_docente_secondaria_secondo_grado": 12.5
+    },
+    {
+      "anno": 2015,
+      "docenti_scuola_infanzia": 131922,
+      "docenti_primaria": 237483,
+      "docenti_secondaria_primo_grado": 165705,
+      "docenti_secondaria_secondo_grado": 242161,
+      "docenti_terziaria": 89972,
+      "iscritti_scuola_infanzia": 1637110,
+      "alunni_primaria": 2856247,
+      "alunni_secondaria_primo_grado": 1772841,
+      "alunni_secondaria_secondo_grado": 2833176,
+      "iscritti_totale_tutti_i_livelli": 10927554,
+      "alunni_per_docente_primaria": 12.4,
+      "alunni_per_docente_secondaria_primo_grado": 11.5,
+      "alunni_per_docente_secondaria_secondo_grado": 12.5
+    },
+    {
+      "anno": 2016,
+      "docenti_scuola_infanzia": 132880,
+      "docenti_primaria": 254572,
+      "docenti_secondaria_primo_grado": 172925,
+      "docenti_secondaria_secondo_grado": 283966,
+      "docenti_terziaria": 89530,
+      "iscritti_scuola_infanzia": 1599777,
+      "alunni_primaria": 2831821,
+      "alunni_secondaria_primo_grado": 1759690,
+      "alunni_secondaria_secondo_grado": 2829860,
+      "iscritti_totale_tutti_i_livelli": 10838801,
+      "alunni_per_docente_primaria": 11.6,
+      "alunni_per_docente_secondaria_primo_grado": 10.9,
+      "alunni_per_docente_secondaria_secondo_grado": 10.4
+    },
+    {
+      "anno": 2017,
+      "docenti_scuola_infanzia": 132170,
+      "docenti_primaria": 252806,
+      "docenti_secondaria_primo_grado": 173995,
+      "docenti_secondaria_secondo_grado": 286901,
+      "docenti_terziaria": 91291,
+      "iscritti_scuola_infanzia": 1535493,
+      "alunni_primaria": 2902379,
+      "alunni_secondaria_primo_grado": 1771379,
+      "alunni_secondaria_secondo_grado": 2830490,
+      "iscritti_totale_tutti_i_livelli": 10876792,
+      "alunni_per_docente_primaria": 11.7,
+      "alunni_per_docente_secondaria_primo_grado": 11,
+      "alunni_per_docente_secondaria_secondo_grado": 10.3
+    },
+    {
+      "anno": 2018,
+      "docenti_scuola_infanzia": 131040,
+      "docenti_primaria": 252933,
+      "docenti_secondaria_primo_grado": 173246,
+      "docenti_secondaria_secondo_grado": 287278,
+      "docenti_terziaria": 92744,
+      "iscritti_scuola_infanzia": 1491290,
+      "alunni_primaria": 2870763,
+      "alunni_secondaria_primo_grado": 1775876,
+      "alunni_secondaria_secondo_grado": 2854562,
+      "iscritti_totale_tutti_i_livelli": 10888481,
+      "alunni_per_docente_primaria": 11.5,
+      "alunni_per_docente_secondaria_primo_grado": 11,
+      "alunni_per_docente_secondaria_secondo_grado": 10.4
+    },
+    {
+      "anno": 2019,
+      "docenti_scuola_infanzia": 130238,
+      "docenti_primaria": 251885,
+      "docenti_secondaria_primo_grado": 173749,
+      "docenti_secondaria_secondo_grado": 290169,
+      "docenti_terziaria": 95064,
+      "iscritti_scuola_infanzia": 1450793,
+      "alunni_primaria": 2834910,
+      "alunni_secondaria_primo_grado": 1779062,
+      "alunni_secondaria_secondo_grado": 2861108,
+      "iscritti_totale_tutti_i_livelli": 10863634,
+      "alunni_per_docente_primaria": 11.4,
+      "alunni_per_docente_secondaria_primo_grado": 10.9,
+      "alunni_per_docente_secondaria_secondo_grado": 10.3
+    },
+    {
+      "anno": 2020,
+      "docenti_scuola_infanzia": 128701,
+      "docenti_primaria": 251650,
+      "docenti_secondaria_primo_grado": 175385,
+      "docenti_secondaria_secondo_grado": 295657,
+      "docenti_terziaria": 96581,
+      "iscritti_scuola_infanzia": 1415006,
+      "alunni_primaria": 2762544,
+      "alunni_secondaria_primo_grado": 1777516,
+      "alunni_secondaria_secondo_grado": 2858684,
+      "iscritti_totale_tutti_i_livelli": 10848348,
+      "alunni_per_docente_primaria": 11.2,
+      "alunni_per_docente_secondaria_primo_grado": 10.8,
+      "alunni_per_docente_secondaria_secondo_grado": 10.1
+    },
+    {
+      "anno": 2021,
+      "docenti_scuola_infanzia": 128423,
+      "docenti_primaria": 248937,
+      "docenti_secondaria_primo_grado": 174355,
+      "docenti_secondaria_secondo_grado": 297338,
+      "docenti_terziaria": 100999,
+      "iscritti_scuola_infanzia": 1338067,
+      "alunni_primaria": 2671011,
+      "alunni_secondaria_primo_grado": 1750809,
+      "alunni_secondaria_secondo_grado": 2898191,
+      "iscritti_totale_tutti_i_livelli": 10757432,
+      "alunni_per_docente_primaria": 11,
+      "alunni_per_docente_secondaria_primo_grado": 10.7,
+      "alunni_per_docente_secondaria_secondo_grado": 10.1
+    },
+    {
+      "anno": 2022,
+      "docenti_scuola_infanzia": 128027,
+      "docenti_primaria": 250409,
+      "docenti_secondaria_primo_grado": 175324,
+      "docenti_secondaria_secondo_grado": 302400,
+      "docenti_terziaria": 104575,
+      "iscritti_scuola_infanzia": 1319456,
+      "alunni_primaria": 2629447,
+      "alunni_secondaria_primo_grado": 1730763,
+      "alunni_secondaria_secondo_grado": 2909381,
+      "iscritti_totale_tutti_i_livelli": 10737356,
+      "alunni_per_docente_primaria": 10.8,
+      "alunni_per_docente_secondaria_primo_grado": 10.5,
+      "alunni_per_docente_secondaria_secondo_grado": 10
+    },
+    {
+      "anno": 2023,
+      "docenti_scuola_infanzia": 125063,
+      "docenti_primaria": 250733,
+      "docenti_secondaria_primo_grado": 173447,
+      "docenti_secondaria_secondo_grado": 285216,
+      "docenti_terziaria": 111316,
+      "iscritti_scuola_infanzia": 1287798,
+      "alunni_primaria": 2625062,
+      "alunni_secondaria_primo_grado": 1715689,
+      "alunni_secondaria_secondo_grado": 2890357,
+      "iscritti_totale_tutti_i_livelli": 10740453,
+      "alunni_per_docente_primaria": 10.7,
+      "alunni_per_docente_secondaria_primo_grado": 10.5,
+      "alunni_per_docente_secondaria_secondo_grado": 10.6
+    },
+    {
+      "anno": 2024,
+      "docenti_scuola_infanzia": "",
+      "docenti_primaria": 250961,
+      "docenti_secondaria_primo_grado": 172836,
+      "docenti_secondaria_secondo_grado": 285781,
+      "docenti_terziaria": 116947,
+      "iscritti_scuola_infanzia": 1249628,
+      "alunni_primaria": 2595292,
+      "alunni_secondaria_primo_grado": 1697504,
+      "alunni_secondaria_secondo_grado": 2884698,
+      "iscritti_totale_tutti_i_livelli": 10744149,
+      "alunni_per_docente_primaria": 10.5,
+      "alunni_per_docente_secondaria_primo_grado": 10.4,
+      "alunni_per_docente_secondaria_secondo_grado": 10.6
+    }
+  ],
+  "meta": {
+    "title": "Docenti e alunni in Italia per livello di istruzione (2013–2024) - Free Download",
+    "description": "Numero di docenti (scuola dell'infanzia, primaria, secondaria di primo e secondo grado, istruzione terziaria), iscritti per livello, totale degli iscritti a tutti i livelli e rapporto alunni/docente in Italia per anno, 2013–2024. Livelli secondo la classificazione ISCED 2011 (0, 1, 2, 3, 5–8). Dati Eurostat (UOE); celle vuote = dato non disponibile. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Docenti e alunni in Italia per livello di istruzione (2013–2024) | ListBase",
+    "seo_description": "Download Docenti e alunni in Italia per livello di istruzione (2013–2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 14 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table"
+    ]
+  }
+}
