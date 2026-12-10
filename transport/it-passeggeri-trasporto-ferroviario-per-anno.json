@@ -1,0 +1,172 @@
+{
+  "id": "it-passeggeri-trasporto-ferroviario-per-anno",
+  "name": "Passeggeri del trasporto ferroviario in Italia per anno (2004–2025)",
+  "title": "Passeggeri del trasporto ferroviario in Italia per anno (2004–2025)",
+  "description": "Numero di passeggeri trasportati su ferrovia (migliaia), passeggeri-km (milioni) e percorrenza media per passeggero (km, calcolata) in Italia per anno. Dati Eurostat (rail_pa_total).",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "anno",
+      "label": "Anno",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_migliaia",
+      "label": "Passeggeri Migliaia",
+      "type": "number"
+    },
+    {
+      "key": "passeggeri_km_milioni",
+      "label": "Passeggeri Km Milioni",
+      "type": "number"
+    },
+    {
+      "key": "percorrenza_media_km",
+      "label": "Percorrenza Media Km",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "anno": 2004,
+      "passeggeri_migliaia": 728177,
+      "passeggeri_km_milioni": 49254,
+      "percorrenza_media_km": 67.6
+    },
+    {
+      "anno": 2005,
+      "passeggeri_migliaia": 759863,
+      "passeggeri_km_milioni": 50088,
+      "percorrenza_media_km": 65.9
+    },
+    {
+      "anno": 2006,
+      "passeggeri_migliaia": 753536,
+      "passeggeri_km_milioni": 50185,
+      "percorrenza_media_km": 66.6
+    },
+    {
+      "anno": 2007,
+      "passeggeri_migliaia": 774480,
+      "passeggeri_km_milioni": 49780,
+      "percorrenza_media_km": 64.3
+    },
+    {
+      "anno": 2008,
+      "passeggeri_migliaia": 802440,
+      "passeggeri_km_milioni": 49524,
+      "percorrenza_media_km": 61.7
+    },
+    {
+      "anno": 2009,
+      "passeggeri_migliaia": 799873,
+      "passeggeri_km_milioni": 48124,
+      "percorrenza_media_km": 60.2
+    },
+    {
+      "anno": 2010,
+      "passeggeri_migliaia": 838892,
+      "passeggeri_km_milioni": 47172,
+      "percorrenza_media_km": 56.2
+    },
+    {
+      "anno": 2012,
+      "passeggeri_migliaia": 854836,
+      "passeggeri_km_milioni": 46759,
+      "percorrenza_media_km": 54.7
+    },
+    {
+      "anno": 2013,
+      "passeggeri_migliaia": 854756,
+      "passeggeri_km_milioni": 48739,
+      "percorrenza_media_km": 57
+    },
+    {
+      "anno": 2014,
+      "passeggeri_migliaia": 864123,
+      "passeggeri_km_milioni": 49957,
+      "percorrenza_media_km": 57.8
+    },
+    {
+      "anno": 2015,
+      "passeggeri_migliaia": 872623,
+      "passeggeri_km_milioni": 52207,
+      "percorrenza_media_km": 59.8
+    },
+    {
+      "anno": 2016,
+      "passeggeri_migliaia": 869199,
+      "passeggeri_km_milioni": 52178,
+      "percorrenza_media_km": 60
+    },
+    {
+      "anno": 2017,
+      "passeggeri_migliaia": 864570,
+      "passeggeri_km_milioni": 53231,
+      "percorrenza_media_km": 61.6
+    },
+    {
+      "anno": 2018,
+      "passeggeri_migliaia": 882243,
+      "passeggeri_km_milioni": 55493,
+      "percorrenza_media_km": 62.9
+    },
+    {
+      "anno": 2019,
+      "passeggeri_migliaia": 898472,
+      "passeggeri_km_milioni": 56586,
+      "percorrenza_media_km": 63
+    },
+    {
+      "anno": 2020,
+      "passeggeri_migliaia": 389883,
+      "passeggeri_km_milioni": 22269,
+      "percorrenza_media_km": 57.1
+    },
+    {
+      "anno": 2021,
+      "passeggeri_migliaia": 491782,
+      "passeggeri_km_milioni": 27693,
+      "percorrenza_media_km": 56.3
+    },
+    {
+      "anno": 2022,
+      "passeggeri_migliaia": 693604,
+      "passeggeri_km_milioni": 46498,
+      "percorrenza_media_km": 67
+    },
+    {
+      "anno": 2023,
+      "passeggeri_migliaia": 814441,
+      "passeggeri_km_milioni": 54791,
+      "percorrenza_media_km": 67.3
+    },
+    {
+      "anno": 2024,
+      "passeggeri_migliaia": 842822,
+      "passeggeri_km_milioni": 55872,
+      "percorrenza_media_km": 66.3
+    },
+    {
+      "anno": 2025,
+      "passeggeri_migliaia": 844111,
+      "passeggeri_km_milioni": 55566,
+      "percorrenza_media_km": 65.8
+    }
+  ],
+  "meta": {
+    "title": "Passeggeri del trasporto ferroviario in Italia per anno (2004–2025) - Free Download",
+    "description": "Numero di passeggeri trasportati su ferrovia (migliaia), passeggeri-km (milioni) e percorrenza media per passeggero (km, calcolata) in Italia per anno. Dati Eurostat (rail_pa_total). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Passeggeri del trasporto ferroviario in Italia per anno (2004–2025) | ListBase",
+    "seo_description": "Download Passeggeri del trasporto ferroviario in Italia per anno (2004–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table"
+    ]
+  }
+}

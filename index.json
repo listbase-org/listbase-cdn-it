@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-10T02:17:37.321Z",
-  "total_datasets": 618,
-  "total_records": 153688,
+  "generated": "2026-12-10T02:17:48.237Z",
+  "total_datasets": 619,
+  "total_records": 153709,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 26
+      "dataset_count": 27
     },
     {
       "id": "units",
@@ -19739,6 +19739,31 @@
         "xlsx": {
           "name": "it-morti-in-incidenti-stradali-per-anno_IT.xlsx",
           "size": 8133
+        }
+      }
+    },
+    {
+      "id": "it-passeggeri-trasporto-ferroviario-per-anno",
+      "name": "Passeggeri del trasporto ferroviario in Italia per anno (2004–2025)",
+      "category": "transport",
+      "record_count": 21,
+      "columns": [
+        "anno",
+        "passeggeri_migliaia",
+        "passeggeri_km_milioni",
+        "percorrenza_media_km"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+      "updated": "2026-12",
+      "size": 5012,
+      "files": {
+        "csv": {
+          "name": "it-passeggeri-trasporto-ferroviario-per-anno_IT.csv",
+          "size": 721
+        },
+        "xlsx": {
+          "name": "it-passeggeri-trasporto-ferroviario-per-anno_IT.xlsx",
+          "size": 7331
         }
       }
     },
