@@ -1,12 +1,12 @@
 {
   "lang": "it",
-  "generated": "2026-12-10T02:17:48.237Z",
-  "total_datasets": 619,
-  "total_records": 153709,
+  "generated": "2026-12-10T02:18:00.587Z",
+  "total_datasets": 620,
+  "total_records": 153735,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -207,6 +207,37 @@
         "xlsx": {
           "name": "it-prodotti-dop-igp_IT.xlsx",
           "size": 24810
+        }
+      }
+    },
+    {
+      "id": "it-produzione-cereali-e-colture-industriali-per-anno",
+      "name": "Produzione di cereali, semi oleosi, patate e barbabietola da zucchero in Italia per anno (2000–2025)",
+      "category": "agriculture",
+      "record_count": 26,
+      "columns": [
+        "anno",
+        "frumento_tenero_migliaia_t",
+        "frumento_duro_migliaia_t",
+        "orzo_migliaia_t",
+        "mais_da_granella_migliaia_t",
+        "colza_migliaia_t",
+        "girasole_migliaia_t",
+        "soia_migliaia_t",
+        "patate_migliaia_t",
+        "barbabietola_da_zucchero_migliaia_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+      "updated": "2026-12",
+      "size": 13255,
+      "files": {
+        "csv": {
+          "name": "it-produzione-cereali-e-colture-industriali-per-anno_IT.csv",
+          "size": 2563
+        },
+        "xlsx": {
+          "name": "it-produzione-cereali-e-colture-industriali-per-anno_IT.xlsx",
+          "size": 8741
         }
       }
     },

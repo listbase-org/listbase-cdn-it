@@ -1,0 +1,388 @@
+{
+  "id": "it-produzione-cereali-e-colture-industriali-per-anno",
+  "name": "Produzione di cereali, semi oleosi, patate e barbabietola da zucchero in Italia per anno (2000–2025)",
+  "title": "Produzione di cereali, semi oleosi, patate e barbabietola da zucchero in Italia per anno (2000–2025)",
+  "description": "Produzione raccolta (migliaia di tonnellate, all'umidità standard UE) delle principali colture in Italia per anno dal 2000 al 2025: frumento tenero, frumento duro, orzo, mais da granella, colza, girasole, soia, patate e barbabietola da zucchero. Dati Eurostat (apro_cpsh1, statistiche sulle colture).",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "anno",
+      "label": "Anno",
+      "type": "number"
+    },
+    {
+      "key": "frumento_tenero_migliaia_t",
+      "label": "Frumento Tenero Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "frumento_duro_migliaia_t",
+      "label": "Frumento Duro Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "orzo_migliaia_t",
+      "label": "Orzo Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "mais_da_granella_migliaia_t",
+      "label": "Mais Da Granella Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "colza_migliaia_t",
+      "label": "Colza Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "girasole_migliaia_t",
+      "label": "Girasole Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "soia_migliaia_t",
+      "label": "Soia Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "patate_migliaia_t",
+      "label": "Patate Migliaia T",
+      "type": "number"
+    },
+    {
+      "key": "barbabietola_da_zucchero_migliaia_t",
+      "label": "Barbabietola Da Zucchero Migliaia T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "anno": 2000,
+      "frumento_tenero_migliaia_t": 3081.05,
+      "frumento_duro_migliaia_t": 4260.18,
+      "orzo_migliaia_t": 1246.93,
+      "mais_da_granella_migliaia_t": 10021.7,
+      "colza_migliaia_t": 41,
+      "girasole_migliaia_t": 460.7,
+      "soia_migliaia_t": 903.5,
+      "patate_migliaia_t": 2067.5,
+      "barbabietola_da_zucchero_migliaia_t": 11569.2
+    },
+    {
+      "anno": 2001,
+      "frumento_tenero_migliaia_t": 2756.87,
+      "frumento_duro_migliaia_t": 3581.86,
+      "orzo_migliaia_t": 1112.61,
+      "mais_da_granella_migliaia_t": 10430.98,
+      "colza_migliaia_t": 28.9,
+      "girasole_migliaia_t": 411.4,
+      "soia_migliaia_t": 881.8,
+      "patate_migliaia_t": 1971.3,
+      "barbabietola_da_zucchero_migliaia_t": 9909.8
+    },
+    {
+      "anno": 2002,
+      "frumento_tenero_migliaia_t": 3241.76,
+      "frumento_duro_migliaia_t": 4218.17,
+      "orzo_migliaia_t": 1176.46,
+      "mais_da_granella_migliaia_t": 10431.67,
+      "colza_migliaia_t": 13.4,
+      "girasole_migliaia_t": 354.2,
+      "soia_migliaia_t": 566.2,
+      "patate_migliaia_t": 1855.3,
+      "barbabietola_da_zucchero_migliaia_t": 12726
+    },
+    {
+      "anno": 2003,
+      "frumento_tenero_migliaia_t": 2482.79,
+      "frumento_duro_migliaia_t": 3674.27,
+      "orzo_migliaia_t": 1008.93,
+      "mais_da_granella_migliaia_t": 8601.11,
+      "colza_migliaia_t": 6.6,
+      "girasole_migliaia_t": 237.4,
+      "soia_migliaia_t": 388.5,
+      "patate_migliaia_t": 1610.4,
+      "barbabietola_da_zucchero_migliaia_t": 7136.5
+    },
+    {
+      "anno": 2004,
+      "frumento_tenero_migliaia_t": 3057.03,
+      "frumento_duro_migliaia_t": 5481.22,
+      "orzo_migliaia_t": 1155.01,
+      "mais_da_granella_migliaia_t": 11234.73,
+      "colza_migliaia_t": 5.2,
+      "girasole_migliaia_t": 274,
+      "soia_migliaia_t": 518.1,
+      "patate_migliaia_t": 1821.5,
+      "barbabietola_da_zucchero_migliaia_t": 8473
+    },
+    {
+      "anno": 2005,
+      "frumento_tenero_migliaia_t": 3247.89,
+      "frumento_duro_migliaia_t": 4379.48,
+      "orzo_migliaia_t": 1199.98,
+      "mais_da_granella_migliaia_t": 10387.59,
+      "colza_migliaia_t": 6.1,
+      "girasole_migliaia_t": 289.4,
+      "soia_migliaia_t": 553,
+      "patate_migliaia_t": 1753.5,
+      "barbabietola_da_zucchero_migliaia_t": 14155.7
+    },
+    {
+      "anno": 2006,
+      "frumento_tenero_migliaia_t": 3155.87,
+      "frumento_duro_migliaia_t": 3942.32,
+      "orzo_migliaia_t": 1267.09,
+      "mais_da_granella_migliaia_t": 9558.74,
+      "colza_migliaia_t": 6,
+      "girasole_migliaia_t": 308,
+      "soia_migliaia_t": 551.3,
+      "patate_migliaia_t": 1782.8,
+      "barbabietola_da_zucchero_migliaia_t": 4769.6
+    },
+    {
+      "anno": 2007,
+      "frumento_tenero_migliaia_t": 3209.74,
+      "frumento_duro_migliaia_t": 3877.09,
+      "orzo_migliaia_t": 1211.05,
+      "mais_da_granella_migliaia_t": 9695.24,
+      "colza_migliaia_t": 14.6,
+      "girasole_migliaia_t": 277.4,
+      "soia_migliaia_t": 408.5,
+      "patate_migliaia_t": 1781.6,
+      "barbabietola_da_zucchero_migliaia_t": 4629.9
+    },
+    {
+      "anno": 2008,
+      "frumento_tenero_migliaia_t": 3702.64,
+      "frumento_duro_migliaia_t": 5053.74,
+      "orzo_migliaia_t": 1222.32,
+      "mais_da_granella_migliaia_t": 9609.84,
+      "colza_migliaia_t": 28.1,
+      "girasole_migliaia_t": 261.3,
+      "soia_migliaia_t": 346.2,
+      "patate_migliaia_t": 1729.8,
+      "barbabietola_da_zucchero_migliaia_t": 4390
+    },
+    {
+      "anno": 2009,
+      "frumento_tenero_migliaia_t": 2661.59,
+      "frumento_duro_migliaia_t": 3605.68,
+      "orzo_migliaia_t": 1037,
+      "mais_da_granella_migliaia_t": 7786.1,
+      "colza_migliaia_t": 50.7,
+      "girasole_migliaia_t": 280.2,
+      "soia_migliaia_t": 468.2,
+      "patate_migliaia_t": 1753.2,
+      "barbabietola_da_zucchero_migliaia_t": 3307.7
+    },
+    {
+      "anno": 2010,
+      "frumento_tenero_migliaia_t": 2918.47,
+      "frumento_duro_migliaia_t": 3779.99,
+      "orzo_migliaia_t": 979.21,
+      "mais_da_granella_migliaia_t": 8508.36,
+      "colza_migliaia_t": 50.27,
+      "girasole_migliaia_t": 212.9,
+      "soia_migliaia_t": 552.45,
+      "patate_migliaia_t": 1558.03,
+      "barbabietola_da_zucchero_migliaia_t": 3550.07
+    },
+    {
+      "anno": 2011,
+      "frumento_tenero_migliaia_t": 2795.98,
+      "frumento_duro_migliaia_t": 3749.02,
+      "orzo_migliaia_t": 889.61,
+      "mais_da_granella_migliaia_t": 9639.19,
+      "colza_migliaia_t": 44.23,
+      "girasole_migliaia_t": 274.42,
+      "soia_migliaia_t": 564.64,
+      "patate_migliaia_t": 1536.85,
+      "barbabietola_da_zucchero_migliaia_t": 3547.95
+    },
+    {
+      "anno": 2012,
+      "frumento_tenero_migliaia_t": 3453.55,
+      "frumento_duro_migliaia_t": 4111.7,
+      "orzo_migliaia_t": 929.3,
+      "mais_da_granella_migliaia_t": 7796.94,
+      "colza_migliaia_t": 25.19,
+      "girasole_migliaia_t": 185.49,
+      "soia_migliaia_t": 422.13,
+      "patate_migliaia_t": 1491.25,
+      "barbabietola_da_zucchero_migliaia_t": 2501.16
+    },
+    {
+      "anno": 2013,
+      "frumento_tenero_migliaia_t": 3436.98,
+      "frumento_duro_migliaia_t": 4112.43,
+      "orzo_migliaia_t": 898.9,
+      "mais_da_granella_migliaia_t": 7946.46,
+      "colza_migliaia_t": 40.76,
+      "girasole_migliaia_t": 287.52,
+      "soia_migliaia_t": 651.59,
+      "patate_migliaia_t": 1272.21,
+      "barbabietola_da_zucchero_migliaia_t": 2159.38
+    },
+    {
+      "anno": 2014,
+      "frumento_tenero_migliaia_t": 3167.98,
+      "frumento_duro_migliaia_t": 4185.3,
+      "orzo_migliaia_t": 875.52,
+      "mais_da_granella_migliaia_t": 9278.02,
+      "colza_migliaia_t": 42.1,
+      "girasole_migliaia_t": 251.98,
+      "soia_migliaia_t": 971.77,
+      "patate_migliaia_t": 1365.44,
+      "barbabietola_da_zucchero_migliaia_t": 3784.44
+    },
+    {
+      "anno": 2015,
+      "frumento_tenero_migliaia_t": 3056.79,
+      "frumento_duro_migliaia_t": 4509.82,
+      "orzo_migliaia_t": 985.35,
+      "mais_da_granella_migliaia_t": 6612.41,
+      "colza_migliaia_t": 28.14,
+      "girasole_migliaia_t": 250.22,
+      "soia_migliaia_t": 1162.7,
+      "patate_migliaia_t": 1305.32,
+      "barbabietola_da_zucchero_migliaia_t": 2183.88
+    },
+    {
+      "anno": 2016,
+      "frumento_tenero_migliaia_t": 3052.49,
+      "frumento_duro_migliaia_t": 5242.49,
+      "orzo_migliaia_t": 1018.28,
+      "mais_da_granella_migliaia_t": 6861.77,
+      "colza_migliaia_t": 35.32,
+      "girasole_migliaia_t": 270.07,
+      "soia_migliaia_t": 1126.34,
+      "patate_migliaia_t": 1368.92,
+      "barbabietola_da_zucchero_migliaia_t": 2046.3
+    },
+    {
+      "anno": 2017,
+      "frumento_tenero_migliaia_t": 2812.61,
+      "frumento_duro_migliaia_t": 4373.93,
+      "orzo_migliaia_t": 1014.15,
+      "mais_da_granella_migliaia_t": 6068.19,
+      "colza_migliaia_t": 41.99,
+      "girasole_migliaia_t": 245.25,
+      "soia_migliaia_t": 1062.23,
+      "patate_migliaia_t": 1346.94,
+      "barbabietola_da_zucchero_migliaia_t": 2453.57
+    },
+    {
+      "anno": 2018,
+      "frumento_tenero_migliaia_t": 2848.06,
+      "frumento_duro_migliaia_t": 4303.1,
+      "orzo_migliaia_t": 1040.99,
+      "mais_da_granella_migliaia_t": 6199.15,
+      "colza_migliaia_t": 39.7,
+      "girasole_migliaia_t": 250.46,
+      "soia_migliaia_t": 1186.35,
+      "patate_migliaia_t": 1307.6,
+      "barbabietola_da_zucchero_migliaia_t": 1941.48
+    },
+    {
+      "anno": 2019,
+      "frumento_tenero_migliaia_t": 2785.8,
+      "frumento_duro_migliaia_t": 3996.39,
+      "orzo_migliaia_t": 1104.99,
+      "mais_da_granella_migliaia_t": 6279.12,
+      "colza_migliaia_t": 37.99,
+      "girasole_migliaia_t": 294.73,
+      "soia_migliaia_t": 1042.83,
+      "patate_migliaia_t": 1338.43,
+      "barbabietola_da_zucchero_migliaia_t": 1779.13
+    },
+    {
+      "anno": 2020,
+      "frumento_tenero_migliaia_t": 2725.74,
+      "frumento_duro_migliaia_t": 4033.85,
+      "orzo_migliaia_t": 1123.73,
+      "mais_da_granella_migliaia_t": 6793.13,
+      "colza_migliaia_t": 48.69,
+      "girasole_migliaia_t": 299.88,
+      "soia_migliaia_t": 1005.63,
+      "patate_migliaia_t": 1434.65,
+      "barbabietola_da_zucchero_migliaia_t": 1831.09
+    },
+    {
+      "anno": 2021,
+      "frumento_tenero_migliaia_t": 3118.59,
+      "frumento_duro_migliaia_t": 4220.52,
+      "orzo_migliaia_t": 1091.97,
+      "mais_da_granella_migliaia_t": 6079.96,
+      "colza_migliaia_t": 55.16,
+      "girasole_migliaia_t": 282.4,
+      "soia_migliaia_t": 923.47,
+      "patate_migliaia_t": 1362.13,
+      "barbabietola_da_zucchero_migliaia_t": 1510.71
+    },
+    {
+      "anno": 2022,
+      "frumento_tenero_migliaia_t": 2818.79,
+      "frumento_duro_migliaia_t": 3831.2,
+      "orzo_migliaia_t": 1158.41,
+      "mais_da_granella_migliaia_t": 4697.17,
+      "colza_migliaia_t": 53.97,
+      "girasole_migliaia_t": 266.03,
+      "soia_migliaia_t": 943.4,
+      "patate_migliaia_t": 1332.98,
+      "barbabietola_da_zucchero_migliaia_t": 1110.28
+    },
+    {
+      "anno": 2023,
+      "frumento_tenero_migliaia_t": 3104.83,
+      "frumento_duro_migliaia_t": 3829.14,
+      "orzo_migliaia_t": 1193.93,
+      "mais_da_granella_migliaia_t": 5348.7,
+      "colza_migliaia_t": 83.51,
+      "girasole_migliaia_t": 307.32,
+      "soia_migliaia_t": 1095.94,
+      "patate_migliaia_t": 1265.45,
+      "barbabietola_da_zucchero_migliaia_t": 1398.54
+    },
+    {
+      "anno": 2024,
+      "frumento_tenero_migliaia_t": 2617.8,
+      "frumento_duro_migliaia_t": 3633.97,
+      "orzo_migliaia_t": 918.58,
+      "mais_da_granella_migliaia_t": 4940.53,
+      "colza_migliaia_t": 80.84,
+      "girasole_migliaia_t": 287.68,
+      "soia_migliaia_t": 1125.58,
+      "patate_migliaia_t": 1412.7,
+      "barbabietola_da_zucchero_migliaia_t": 1534.44
+    },
+    {
+      "anno": 2025,
+      "frumento_tenero_migliaia_t": 2564.57,
+      "frumento_duro_migliaia_t": 3756.67,
+      "orzo_migliaia_t": 869.61,
+      "mais_da_granella_migliaia_t": 5529.06,
+      "colza_migliaia_t": 53.16,
+      "girasole_migliaia_t": 292.37,
+      "soia_migliaia_t": 1104.54,
+      "patate_migliaia_t": 1413.38,
+      "barbabietola_da_zucchero_migliaia_t": 914.03
+    }
+  ],
+  "meta": {
+    "title": "Produzione di cereali, semi oleosi, patate e barbabietola da zucchero in Italia per anno (2000–2025) - Free Download",
+    "description": "Produzione raccolta (migliaia di tonnellate, all'umidità standard UE) delle principali colture in Italia per anno dal 2000 al 2025: frumento tenero, frumento duro, orzo, mais da granella, colza, girasole, soia, patate e barbabietola da zucchero. Dati Eurostat (apro_cpsh1, statistiche sulle colture). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produzione di cereali, semi oleosi, patate e barbabietola da zucchero in Italia per anno (2000–2025) | ListBase",
+    "seo_description": "Download Produzione di cereali, semi oleosi, patate e barbabietola da zucchero in Italia per anno (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table"
+    ]
+  }
+}
