@@ -1,0 +1,490 @@
+{
+  "id": "it-premio-bancarella-vincitori",
+  "name": "Vincitori del Premio Bancarella (1953–2026)",
+  "title": "Vincitori del Premio Bancarella (1953–2026)",
+  "description": "Albo d'oro del Premio Bancarella, il premio letterario assegnato dai librai di Pontremoli: anno, autore vincitore, titolo del libro premiato ed editore. Dati dalla Wikipedia in italiano.",
+  "category": "culture",
+  "source": "https://it.wikipedia.org/wiki/Premio_Bancarella",
+  "source_url": "https://it.wikipedia.org/wiki/Premio_Bancarella",
+  "updated": "2026-12",
+  "record_count": 74,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    },
+    {
+      "key": "book_title",
+      "label": "Book Title",
+      "type": "string"
+    },
+    {
+      "key": "publisher",
+      "label": "Publisher",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1953,
+      "winner": "Ernest Hemingway",
+      "book_title": "Il vecchio e il mare",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1954,
+      "winner": "Giovannino Guareschi",
+      "book_title": "Don Camillo e il suo gregge",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1955,
+      "winner": "Hervé Le Boterf",
+      "book_title": "Lo spretato",
+      "publisher": "Aldo Martello Editore"
+    },
+    {
+      "year": 1956,
+      "winner": "Han Suyin",
+      "book_title": "L'amore è una cosa meravigliosa",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 1957,
+      "winner": "Werner Keller",
+      "book_title": "La Bibbia aveva ragione",
+      "publisher": "Garzanti"
+    },
+    {
+      "year": 1958,
+      "winner": "Boris Leonidovič Pasternak",
+      "book_title": "Il dottor Živago",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 1959,
+      "winner": "Heinrich Gerlach",
+      "book_title": "L'armata tradita",
+      "publisher": "Garzanti"
+    },
+    {
+      "year": 1960,
+      "winner": "Bonaventura Tecchi",
+      "book_title": "Gli egoisti",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 1961,
+      "winner": "André Schwarz Bart",
+      "book_title": "L'ultimo dei giusti",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 1962,
+      "winner": "Cornelius Ryan",
+      "book_title": "Il giorno più lungo",
+      "publisher": "Garzanti"
+    },
+    {
+      "year": 1963,
+      "winner": "Paolo Caccia Dominioni",
+      "book_title": "Alamein 1933-1962",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 1964,
+      "winner": "Giulio Bedeschi",
+      "book_title": "Centomila gavette di ghiaccio",
+      "publisher": "Mursia"
+    },
+    {
+      "year": 1965,
+      "winner": "Luigi Preti",
+      "book_title": "Giovinezza, giovinezza...",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1966,
+      "winner": "Vincenzo Pappalettera",
+      "book_title": "Tu passerai per il camino",
+      "publisher": "Mursia"
+    },
+    {
+      "year": 1967,
+      "winner": "Indro Montanelli, Roberto Gervaso",
+      "book_title": "L'Italia dei comuni",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1968,
+      "winner": "Isaac Bashevis Singer",
+      "book_title": "La famiglia Moskat",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 1969,
+      "winner": "Peter Kolosimo",
+      "book_title": "Non è terrestre",
+      "publisher": "Sugar"
+    },
+    {
+      "year": 1970,
+      "winner": "Oriana Fallaci",
+      "book_title": "Niente e così sia",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1971,
+      "winner": "Enzo Biagi",
+      "book_title": "Testimone del tempo",
+      "publisher": "SEI"
+    },
+    {
+      "year": 1972,
+      "winner": "Alberto Bevilacqua",
+      "book_title": "Il viaggio misterioso",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1973,
+      "winner": "Roberto Gervaso",
+      "book_title": "Cagliostro",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1974,
+      "winner": "Giuseppe Berto",
+      "book_title": "Oh, Serafina!",
+      "publisher": "Rusconi"
+    },
+    {
+      "year": 1975,
+      "winner": "Susanna Agnelli",
+      "book_title": "Vestivamo alla marinara",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1976,
+      "winner": "Carlo Cassola",
+      "book_title": "L'antagonista",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1977,
+      "winner": "Giorgio Saviane",
+      "book_title": "Eutanasia di un amore",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1978,
+      "winner": "Alex Haley",
+      "book_title": "Radici",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1979,
+      "winner": "Massimo Grillandi",
+      "book_title": "La contessa di Castiglione",
+      "publisher": "Rusconi"
+    },
+    {
+      "year": 1980,
+      "winner": "Maurice Denuzière",
+      "book_title": "Louisiana",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1981,
+      "winner": "Sergio Zavoli",
+      "book_title": "Socialista di Dio",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1982,
+      "winner": "Gary Jennings",
+      "book_title": "L'azteco",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1983,
+      "winner": "Renato Barneschi",
+      "book_title": "Vita e morte di Mafalda di Savoia a Buchenwald",
+      "publisher": "Rusconi"
+    },
+    {
+      "year": 1984,
+      "winner": "Luciano De Crescenzo",
+      "book_title": "Storia della filosofia greca. I presocratici",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1985,
+      "winner": "Giulio Andreotti",
+      "book_title": "Visti da vicino III",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1986,
+      "winner": "Pasquale Festa Campanile",
+      "book_title": "La strega innamorata",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 1987,
+      "winner": "Enzo Biagi",
+      "book_title": "Il boss è solo",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1988,
+      "winner": "Cesare Marchi",
+      "book_title": "Grandi peccatori Grandi cattedrali",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1989,
+      "winner": "Umberto Eco",
+      "book_title": "Il pendolo di Foucault",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 1990,
+      "winner": "Vittorio Sgarbi",
+      "book_title": "Davanti all'immagine",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 1991,
+      "winner": "Antonio Spinosa",
+      "book_title": "Vittorio Emanuele III. L'astuzia di un re",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1992,
+      "winner": "Alberto Bevilacqua",
+      "book_title": "I sensi incantati",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1993,
+      "winner": "Carmen Covito",
+      "book_title": "La bruttina stagionata",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 1994,
+      "winner": "John Grisham",
+      "book_title": "Il cliente",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1995,
+      "winner": "Jostein Gaarder",
+      "book_title": "Il mondo di Sofia",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 1996,
+      "winner": "Stefano Zecchi",
+      "book_title": "Sensualità",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 1997,
+      "winner": "Giampaolo Pansa",
+      "book_title": "I nostri giorni proibiti",
+      "publisher": "Sperling & Kupfer"
+    },
+    {
+      "year": 1998,
+      "winner": "Paco Ignacio Taibo II",
+      "book_title": "Senza perdere la tenerezza",
+      "publisher": "il Saggiatore"
+    },
+    {
+      "year": 1999,
+      "winner": "Ken Follett",
+      "book_title": "Il martello dell'Eden",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2000,
+      "winner": "Michael Connelly",
+      "book_title": "Il ragno",
+      "publisher": "Piemme"
+    },
+    {
+      "year": 2001,
+      "winner": "Andrea Camilleri",
+      "book_title": "La gita a Tindari",
+      "publisher": "Sellerio editore"
+    },
+    {
+      "year": 2002,
+      "winner": "Federico Audisio di Somma",
+      "book_title": "L'uomo che curava con i fiori",
+      "publisher": "Piemme"
+    },
+    {
+      "year": 2003,
+      "winner": "Alessandra Appiano",
+      "book_title": "Amiche di salvataggio",
+      "publisher": "Sperling & Kupfer"
+    },
+    {
+      "year": 2004,
+      "winner": "Bruno Vespa",
+      "book_title": "Il cavaliere e il professore",
+      "publisher": "RAI Eri/Mondadori"
+    },
+    {
+      "year": 2005,
+      "winner": "Gianrico Carofiglio",
+      "book_title": "Il passato è una terra straniera",
+      "publisher": "Rizzoli"
+    },
+    {
+      "year": 2006,
+      "winner": "Andrea Vitali",
+      "book_title": "La figlia del podestà",
+      "publisher": "Garzanti"
+    },
+    {
+      "year": 2007,
+      "winner": "Frank Schätzing",
+      "book_title": "Il diavolo nella cattedrale",
+      "publisher": "Nord"
+    },
+    {
+      "year": 2008,
+      "winner": "Valerio Massimo Manfredi",
+      "book_title": "L'armata perduta",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2009,
+      "winner": "Donato Carrisi",
+      "book_title": "Il suggeritore",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 2010,
+      "winner": "Elizabeth Strout",
+      "book_title": "Olive Kitteridge",
+      "publisher": "Fazi"
+    },
+    {
+      "year": 2011,
+      "winner": "Mauro Corona",
+      "book_title": "La fine del mondo storto",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2012,
+      "winner": "Marcello Simoni",
+      "book_title": "Il mercante di libri maledetti",
+      "publisher": "Newton Compton"
+    },
+    {
+      "year": 2013,
+      "winner": "Anna Premoli",
+      "book_title": "Ti prego lasciati odiare",
+      "publisher": "Newton Compton"
+    },
+    {
+      "year": 2014,
+      "winner": "Michela Marzano",
+      "book_title": "L'amore è tutto: è tutto ciò che so dell'amore",
+      "publisher": "UTET"
+    },
+    {
+      "year": 2015,
+      "winner": "Sara Rattaro",
+      "book_title": "Niente è come te",
+      "publisher": "Garzanti"
+    },
+    {
+      "year": 2016,
+      "winner": "Margherita Oggero",
+      "book_title": "La ragazza di fronte",
+      "publisher": "Mondadori"
+    },
+    {
+      "year": 2017,
+      "winner": "Matteo Strukul",
+      "book_title": "I Medici. Una dinastia al potere",
+      "publisher": "Newton Compton"
+    },
+    {
+      "year": 2018,
+      "winner": "Dolores Redondo",
+      "book_title": "Tutto questo ti darò",
+      "publisher": "DeA Planeta"
+    },
+    {
+      "year": 2019,
+      "winner": "Alessia Gazzola",
+      "book_title": "Il ladro gentiluomo",
+      "publisher": "Longanesi"
+    },
+    {
+      "year": 2020,
+      "winner": "Angela Marsons",
+      "book_title": "Le verità sepolte",
+      "publisher": "Newton Compton"
+    },
+    {
+      "year": 2021,
+      "winner": "Ema Stokholma",
+      "book_title": "Per il mio bene",
+      "publisher": "HarperCollins"
+    },
+    {
+      "year": 2022,
+      "winner": "Stefania Auci",
+      "book_title": "L'inverno dei leoni",
+      "publisher": "Nord"
+    },
+    {
+      "year": 2023,
+      "winner": "Francesca Giannone",
+      "book_title": "La portalettere",
+      "publisher": "Nord"
+    },
+    {
+      "year": 2024,
+      "winner": "Aurora Tamigio",
+      "book_title": "Il cognome delle donne",
+      "publisher": "Feltrinelli"
+    },
+    {
+      "year": 2025,
+      "winner": "Milena Palminteri",
+      "book_title": "Come l'arancio amaro",
+      "publisher": "Bompiani"
+    },
+    {
+      "year": 2026,
+      "winner": "Lorenza Gentile",
+      "book_title": "La volta giusta",
+      "publisher": "Feltrinelli"
+    }
+  ],
+  "meta": {
+    "title": "Vincitori del Premio Bancarella (1953–2026) - Free Download",
+    "description": "Albo d'oro del Premio Bancarella, il premio letterario assegnato dai librai di Pontremoli: anno, autore vincitore, titolo del libro premiato ed editore. Dati dalla Wikipedia in italiano. Contains 74 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vincitori del Premio Bancarella (1953–2026) | ListBase",
+    "seo_description": "Download Vincitori del Premio Bancarella (1953–2026) — 74 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 74 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Premio_Bancarella"
+    ]
+  }
+}

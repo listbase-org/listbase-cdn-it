@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-11T02:21:25.607Z",
-  "total_datasets": 622,
-  "total_records": 153927,
+  "generated": "2026-12-11T02:21:38.131Z",
+  "total_datasets": 623,
+  "total_records": 154001,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "economy",
@@ -499,6 +499,31 @@
         "xlsx": {
           "name": "it-patrimonio-mondiale-unesco_IT.xlsx",
           "size": 24377
+        }
+      }
+    },
+    {
+      "id": "it-premio-bancarella-vincitori",
+      "name": "Vincitori del Premio Bancarella (1953–2026)",
+      "category": "culture",
+      "record_count": 74,
+      "columns": [
+        "year",
+        "winner",
+        "book_title",
+        "publisher"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Premio_Bancarella",
+      "updated": "2026-12",
+      "size": 12436,
+      "files": {
+        "csv": {
+          "name": "it-premio-bancarella-vincitori_IT.csv",
+          "size": 4599
+        },
+        "xlsx": {
+          "name": "it-premio-bancarella-vincitori_IT.xlsx",
+          "size": 10319
         }
       }
     },
