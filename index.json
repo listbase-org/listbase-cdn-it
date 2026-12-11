@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-11T02:21:13.420Z",
-  "total_datasets": 621,
-  "total_records": 153782,
+  "generated": "2026-12-11T02:21:25.607Z",
+  "total_datasets": 622,
+  "total_records": 153927,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -17486,6 +17486,32 @@
         "xlsx": {
           "name": "it-enti-pubblici-di-ricerca_IT.xlsx",
           "size": 7922
+        }
+      }
+    },
+    {
+      "id": "it-mammiferi-in-italia",
+      "name": "Mammiferi presenti in Italia",
+      "category": "science",
+      "record_count": 145,
+      "columns": [
+        "family",
+        "common_name",
+        "scientific_name",
+        "status_code",
+        "status"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Mammiferi_in_Italia",
+      "updated": "2026-12",
+      "size": 31234,
+      "files": {
+        "csv": {
+          "name": "it-mammiferi-in-italia_IT.csv",
+          "size": 12571
+        },
+        "xlsx": {
+          "name": "it-mammiferi-in-italia_IT.xlsx",
+          "size": 13354
         }
       }
     },
