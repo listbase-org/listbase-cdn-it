@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-10T02:18:00.587Z",
-  "total_datasets": 620,
-  "total_records": 153735,
+  "generated": "2026-12-11T02:21:13.420Z",
+  "total_datasets": 621,
+  "total_records": 153782,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "society",
@@ -17408,6 +17408,31 @@
         "xlsx": {
           "name": "it-viterbo-unlocode_IT.xlsx",
           "size": 10831
+        }
+      }
+    },
+    {
+      "id": "it-anfibi-in-italia",
+      "name": "Anfibi presenti in Italia",
+      "category": "science",
+      "record_count": 47,
+      "columns": [
+        "family",
+        "common_name",
+        "scientific_name",
+        "endemic"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Anfibi_in_Italia",
+      "updated": "2026-12",
+      "size": 9012,
+      "files": {
+        "csv": {
+          "name": "it-anfibi-in-italia_IT.csv",
+          "size": 2964
+        },
+        "xlsx": {
+          "name": "it-anfibi-in-italia_IT.xlsx",
+          "size": 8471
         }
       }
     },

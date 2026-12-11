@@ -1,0 +1,328 @@
+{
+  "id": "it-anfibi-in-italia",
+  "name": "Anfibi presenti in Italia",
+  "title": "Anfibi presenti in Italia",
+  "description": "Elenco delle specie di anfibi (anuri e urodeli) presenti in Italia con famiglia, nome comune, nome scientifico e indicazione delle specie endemiche. Dati dalla Wikipedia in italiano.",
+  "category": "science",
+  "source": "https://it.wikipedia.org/wiki/Anfibi_in_Italia",
+  "source_url": "https://it.wikipedia.org/wiki/Anfibi_in_Italia",
+  "updated": "2026-12",
+  "record_count": 47,
+  "columns": [
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "common_name",
+      "label": "Common Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "endemic",
+      "label": "Endemic",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "family": "Ranidi",
+      "common_name": "Rana agile",
+      "scientific_name": "Rana dalmatina",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana appenninica",
+      "scientific_name": "Rana italica",
+      "endemic": "sì"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana di Lataste",
+      "scientific_name": "Rana latastei",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana temporaria",
+      "scientific_name": "Rana temporaria",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana toro (invasiva)",
+      "scientific_name": "Lithobates catesbeianus",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana verde minore o rana comune",
+      "scientific_name": "Pelophylax esculentus",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana verde italiana",
+      "scientific_name": "Pelophylax hispanicus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana verde balcanica",
+      "scientific_name": "Pelophylax kurtmuelleri",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana di Lessona",
+      "scientific_name": "Pelophylax lessonae",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana di Perez",
+      "scientific_name": "Pelophylax perezi",
+      "endemic": "no"
+    },
+    {
+      "family": "Ranidi",
+      "common_name": "Rana verde maggiore",
+      "scientific_name": "Pelophylax ridibundus",
+      "endemic": "no"
+    },
+    {
+      "family": "Discoglossidi",
+      "common_name": "Discoglosso dipinto",
+      "scientific_name": "Discoglossus pictus",
+      "endemic": "no"
+    },
+    {
+      "family": "Discoglossidi",
+      "common_name": "Discoglosso sardo",
+      "scientific_name": "Discoglossus sardus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Bombinatoridi",
+      "common_name": "Ululone dal ventre giallo",
+      "scientific_name": "Bombina variegata",
+      "endemic": "no"
+    },
+    {
+      "family": "Bombinatoridi",
+      "common_name": "Ululone appenninico",
+      "scientific_name": "Bombina pachypus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Ilidi",
+      "common_name": "Raganella comune",
+      "scientific_name": "Hyla arborea",
+      "endemic": "no"
+    },
+    {
+      "family": "Ilidi",
+      "common_name": "Raganella italiana",
+      "scientific_name": "Hyla intermedia",
+      "endemic": "no"
+    },
+    {
+      "family": "Ilidi",
+      "common_name": "Raganella padana",
+      "scientific_name": "Hyla perrini",
+      "endemic": "no"
+    },
+    {
+      "family": "Ilidi",
+      "common_name": "Raganella mediterranea",
+      "scientific_name": "Hyla meridionalis",
+      "endemic": "no"
+    },
+    {
+      "family": "Ilidi",
+      "common_name": "Raganella tirrenica",
+      "scientific_name": "Hyla sarda",
+      "endemic": "sì"
+    },
+    {
+      "family": "Bufonidi",
+      "common_name": "Rospo comune",
+      "scientific_name": "Bufo bufo",
+      "endemic": "no"
+    },
+    {
+      "family": "Bufonidi",
+      "common_name": "Rospo smeraldino settentrionale",
+      "scientific_name": "Bufotes viridis",
+      "endemic": "no"
+    },
+    {
+      "family": "Bufonidi",
+      "common_name": "Rospo smeraldino siciliano",
+      "scientific_name": "Bufotes boulengeri siculus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Bufonidi",
+      "common_name": "Rospo smeraldino appenninico",
+      "scientific_name": "Bufotes balearicus",
+      "endemic": "no"
+    },
+    {
+      "family": "Bufonidi",
+      "common_name": "Rospo smeraldino lampedusano",
+      "scientific_name": "Bufotes boulengeri",
+      "endemic": "no"
+    },
+    {
+      "family": "Pelobatidi",
+      "common_name": "Pelobate fosco",
+      "scientific_name": "Pelobates fuscus",
+      "endemic": "no"
+    },
+    {
+      "family": "Peloditidi",
+      "common_name": "Pelodite punteggiato",
+      "scientific_name": "Pelodytes punctatus",
+      "endemic": "no"
+    },
+    {
+      "family": "Pipidi",
+      "common_name": "Xenopo liscio (invasivo)",
+      "scientific_name": "Xenopus laevis",
+      "endemic": "no"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Euprotto sardo",
+      "scientific_name": "Euproctus platycephalus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Salamandra alpina",
+      "scientific_name": "Salamandra atra",
+      "endemic": "no"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Salamandra di Lanza",
+      "scientific_name": "Salamandra lanzai",
+      "endemic": "sì"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Salamandra pezzata",
+      "scientific_name": "Salamandra salamandra",
+      "endemic": "no"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Salamandrina dagli occhiali",
+      "scientific_name": "Salamandrina terdigitata",
+      "endemic": "sì"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Salamandrina settentrionale",
+      "scientific_name": "Salamandrina perspicillata",
+      "endemic": "sì"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Tritone alpino",
+      "scientific_name": "Ichthyosaura alpestris",
+      "endemic": "no"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Tritone crestato",
+      "scientific_name": "Triturus carnifex",
+      "endemic": "no"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Tritone italiano",
+      "scientific_name": "Lissotriton italicus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Salamandridi",
+      "common_name": "Tritone punteggiato",
+      "scientific_name": "Lissotriton vulgaris",
+      "endemic": "no"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone del Supramonte",
+      "scientific_name": "Speleomantes supramontis",
+      "endemic": "sì"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone del sarrabus",
+      "scientific_name": "Speleomantes sarrabusensis",
+      "endemic": "sì"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone di Strinati",
+      "scientific_name": "Speleomantes strinatii",
+      "endemic": "no"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone italiano",
+      "scientific_name": "Speleomantes italicus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone occidentale",
+      "scientific_name": "Speleomantes ambrosii",
+      "endemic": "sì"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone sardo giallo",
+      "scientific_name": "Speleomantes flavus",
+      "endemic": "sì"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone sardo sud-occidentale",
+      "scientific_name": "Speleomantes genei",
+      "endemic": "sì"
+    },
+    {
+      "family": "Pletodontidi",
+      "common_name": "Geotritone sardo sud-orientale",
+      "scientific_name": "Speleomantes imperialis",
+      "endemic": "sì"
+    },
+    {
+      "family": "Proteidi",
+      "common_name": "Proteo",
+      "scientific_name": "Proteus anguinus",
+      "endemic": "no"
+    }
+  ],
+  "meta": {
+    "title": "Anfibi presenti in Italia - Free Download",
+    "description": "Elenco delle specie di anfibi (anuri e urodeli) presenti in Italia con famiglia, nome comune, nome scientifico e indicazione delle specie endemiche. Dati dalla Wikipedia in italiano. Contains 47 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Anfibi presenti in Italia | ListBase",
+    "seo_description": "Download Anfibi presenti in Italia — 47 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 47 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Anfibi_in_Italia"
+    ]
+  }
+}
