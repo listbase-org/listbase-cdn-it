@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-11T02:21:38.131Z",
-  "total_datasets": 623,
-  "total_records": 154001,
+  "generated": "2026-12-14T02:26:21.875Z",
+  "total_datasets": 624,
+  "total_records": 154035,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -18844,6 +18844,34 @@
         "xlsx": {
           "name": "it-giornate-nazionali-celebrative_IT.xlsx",
           "size": 8597
+        }
+      }
+    },
+    {
+      "id": "it-giorni-del-mese-nel-calendario-romano",
+      "name": "Giorni del mese nel calendario romano (Calende, None e Idi)",
+      "category": "time",
+      "record_count": 34,
+      "columns": [
+        "latin_name",
+        "abbreviation",
+        "mar_mag_lug_ott",
+        "ago_dic_gen",
+        "apr_giu_set_nov",
+        "febbraio_bisestile",
+        "febbraio_non_bisestile"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Calendario_romano",
+      "updated": "2026-12",
+      "size": 10732,
+      "files": {
+        "csv": {
+          "name": "it-giorni-del-mese-nel-calendario-romano_IT.csv",
+          "size": 2291
+        },
+        "xlsx": {
+          "name": "it-giorni-del-mese-nel-calendario-romano_IT.xlsx",
+          "size": 8154
         }
       }
     },

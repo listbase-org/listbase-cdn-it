@@ -1,0 +1,367 @@
+{
+  "id": "it-giorni-del-mese-nel-calendario-romano",
+  "name": "Giorni del mese nel calendario romano (Calende, None e Idi)",
+  "title": "Giorni del mese nel calendario romano (Calende, None e Idi)",
+  "description": "Corrispondenza tra la denominazione latina dei giorni nel calendario romano giuliano (Calende, None, Idi e 'ante diem...') con abbreviazione e il giorno del mese moderno, per gruppi di mesi e per febbraio bisestile e non bisestile. Dati dalla Wikipedia in italiano.",
+  "category": "time",
+  "source": "https://it.wikipedia.org/wiki/Calendario_romano",
+  "source_url": "https://it.wikipedia.org/wiki/Calendario_romano",
+  "updated": "2026-12",
+  "record_count": 34,
+  "columns": [
+    {
+      "key": "latin_name",
+      "label": "Latin Name",
+      "type": "string"
+    },
+    {
+      "key": "abbreviation",
+      "label": "Abbreviation",
+      "type": "string"
+    },
+    {
+      "key": "mar_mag_lug_ott",
+      "label": "Mar Mag Lug Ott",
+      "type": "number"
+    },
+    {
+      "key": "ago_dic_gen",
+      "label": "Ago Dic Gen",
+      "type": "number"
+    },
+    {
+      "key": "apr_giu_set_nov",
+      "label": "Apr Giu Set Nov",
+      "type": "number"
+    },
+    {
+      "key": "febbraio_bisestile",
+      "label": "Febbraio Bisestile",
+      "type": "number"
+    },
+    {
+      "key": "febbraio_non_bisestile",
+      "label": "Febbraio Non Bisestile",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "latin_name": "Kalendis",
+      "abbreviation": "Kal.",
+      "mar_mag_lug_ott": 1,
+      "ago_dic_gen": 1,
+      "apr_giu_set_nov": 1,
+      "febbraio_bisestile": 1,
+      "febbraio_non_bisestile": 1
+    },
+    {
+      "latin_name": "ante diem sextum Nonas",
+      "abbreviation": "a.d. VI Non.",
+      "mar_mag_lug_ott": 2,
+      "ago_dic_gen": "",
+      "apr_giu_set_nov": "",
+      "febbraio_bisestile": "",
+      "febbraio_non_bisestile": ""
+    },
+    {
+      "latin_name": "ante diem quintum Nonas",
+      "abbreviation": "a.d. V Non.",
+      "mar_mag_lug_ott": 3,
+      "ago_dic_gen": "",
+      "apr_giu_set_nov": "",
+      "febbraio_bisestile": "",
+      "febbraio_non_bisestile": ""
+    },
+    {
+      "latin_name": "ante diem quartum Nonas",
+      "abbreviation": "a.d. IV Non.",
+      "mar_mag_lug_ott": 4,
+      "ago_dic_gen": 2,
+      "apr_giu_set_nov": 2,
+      "febbraio_bisestile": 2,
+      "febbraio_non_bisestile": 2
+    },
+    {
+      "latin_name": "ante diem tertium Nonas",
+      "abbreviation": "a.d. III Non.",
+      "mar_mag_lug_ott": 5,
+      "ago_dic_gen": 3,
+      "apr_giu_set_nov": 3,
+      "febbraio_bisestile": 3,
+      "febbraio_non_bisestile": 3
+    },
+    {
+      "latin_name": "pridie Nonas",
+      "abbreviation": "prid. Non.",
+      "mar_mag_lug_ott": 6,
+      "ago_dic_gen": 4,
+      "apr_giu_set_nov": 4,
+      "febbraio_bisestile": 4,
+      "febbraio_non_bisestile": 4
+    },
+    {
+      "latin_name": "Nonis",
+      "abbreviation": "Non.",
+      "mar_mag_lug_ott": 7,
+      "ago_dic_gen": 5,
+      "apr_giu_set_nov": 5,
+      "febbraio_bisestile": 5,
+      "febbraio_non_bisestile": 5
+    },
+    {
+      "latin_name": "ante diem octavum Idus",
+      "abbreviation": "a.d. VIII Id.",
+      "mar_mag_lug_ott": 8,
+      "ago_dic_gen": 6,
+      "apr_giu_set_nov": 6,
+      "febbraio_bisestile": 6,
+      "febbraio_non_bisestile": 6
+    },
+    {
+      "latin_name": "ante diem septimum Idus",
+      "abbreviation": "a.d. VII Id.",
+      "mar_mag_lug_ott": 9,
+      "ago_dic_gen": 7,
+      "apr_giu_set_nov": 7,
+      "febbraio_bisestile": 7,
+      "febbraio_non_bisestile": 7
+    },
+    {
+      "latin_name": "ante diem sextum Idus",
+      "abbreviation": "a.d. VI Id.",
+      "mar_mag_lug_ott": 10,
+      "ago_dic_gen": 8,
+      "apr_giu_set_nov": 8,
+      "febbraio_bisestile": 8,
+      "febbraio_non_bisestile": 8
+    },
+    {
+      "latin_name": "ante diem quintum Idus",
+      "abbreviation": "a.d. V Id.",
+      "mar_mag_lug_ott": 11,
+      "ago_dic_gen": 9,
+      "apr_giu_set_nov": 9,
+      "febbraio_bisestile": 9,
+      "febbraio_non_bisestile": 9
+    },
+    {
+      "latin_name": "ante diem quartum Idus",
+      "abbreviation": "a.d. IV Id.",
+      "mar_mag_lug_ott": 12,
+      "ago_dic_gen": 10,
+      "apr_giu_set_nov": 10,
+      "febbraio_bisestile": 10,
+      "febbraio_non_bisestile": 10
+    },
+    {
+      "latin_name": "ante diem tertium Idus",
+      "abbreviation": "a.d. III Id.",
+      "mar_mag_lug_ott": 13,
+      "ago_dic_gen": 11,
+      "apr_giu_set_nov": 11,
+      "febbraio_bisestile": 11,
+      "febbraio_non_bisestile": 11
+    },
+    {
+      "latin_name": "pridie Idus",
+      "abbreviation": "prid. Id.",
+      "mar_mag_lug_ott": 14,
+      "ago_dic_gen": 12,
+      "apr_giu_set_nov": 12,
+      "febbraio_bisestile": 12,
+      "febbraio_non_bisestile": 12
+    },
+    {
+      "latin_name": "Idibus",
+      "abbreviation": "Id.",
+      "mar_mag_lug_ott": 15,
+      "ago_dic_gen": 13,
+      "apr_giu_set_nov": 13,
+      "febbraio_bisestile": 13,
+      "febbraio_non_bisestile": 13
+    },
+    {
+      "latin_name": "ante diem nonum decimum Kalendas",
+      "abbreviation": "a.d. XIX Kal.",
+      "mar_mag_lug_ott": "",
+      "ago_dic_gen": 14,
+      "apr_giu_set_nov": "",
+      "febbraio_bisestile": "",
+      "febbraio_non_bisestile": ""
+    },
+    {
+      "latin_name": "ante diem octavum decimum Kalendas",
+      "abbreviation": "a.d. XVIII Kal.",
+      "mar_mag_lug_ott": "",
+      "ago_dic_gen": 15,
+      "apr_giu_set_nov": 14,
+      "febbraio_bisestile": "",
+      "febbraio_non_bisestile": ""
+    },
+    {
+      "latin_name": "ante diem septimum decimum Kalendas",
+      "abbreviation": "a.d. XVII Kal.",
+      "mar_mag_lug_ott": 16,
+      "ago_dic_gen": 16,
+      "apr_giu_set_nov": 15,
+      "febbraio_bisestile": "",
+      "febbraio_non_bisestile": ""
+    },
+    {
+      "latin_name": "ante diem sextum decimum Kalendas",
+      "abbreviation": "a.d. XVI Kal.",
+      "mar_mag_lug_ott": 17,
+      "ago_dic_gen": 17,
+      "apr_giu_set_nov": 16,
+      "febbraio_bisestile": 14,
+      "febbraio_non_bisestile": 14
+    },
+    {
+      "latin_name": "ante diem quintum decimum Kalendas",
+      "abbreviation": "a.d. XV Kal.",
+      "mar_mag_lug_ott": 18,
+      "ago_dic_gen": 18,
+      "apr_giu_set_nov": 17,
+      "febbraio_bisestile": 15,
+      "febbraio_non_bisestile": 15
+    },
+    {
+      "latin_name": "ante diem quartum decimum Kalendas",
+      "abbreviation": "a.d. XIV Kal.",
+      "mar_mag_lug_ott": 19,
+      "ago_dic_gen": 19,
+      "apr_giu_set_nov": 18,
+      "febbraio_bisestile": 16,
+      "febbraio_non_bisestile": 16
+    },
+    {
+      "latin_name": "ante diem tertium decimum Kalendas",
+      "abbreviation": "a.d. XIII Kal.",
+      "mar_mag_lug_ott": 20,
+      "ago_dic_gen": 20,
+      "apr_giu_set_nov": 19,
+      "febbraio_bisestile": 17,
+      "febbraio_non_bisestile": 17
+    },
+    {
+      "latin_name": "ante diem duodecimum Kalendas",
+      "abbreviation": "a.d. XII Kal.",
+      "mar_mag_lug_ott": 21,
+      "ago_dic_gen": 21,
+      "apr_giu_set_nov": 20,
+      "febbraio_bisestile": 18,
+      "febbraio_non_bisestile": 18
+    },
+    {
+      "latin_name": "ante diem undecimum Kalendas",
+      "abbreviation": "a.d. XI Kal.",
+      "mar_mag_lug_ott": 22,
+      "ago_dic_gen": 22,
+      "apr_giu_set_nov": 21,
+      "febbraio_bisestile": 19,
+      "febbraio_non_bisestile": 19
+    },
+    {
+      "latin_name": "ante diem decimum Kalendas",
+      "abbreviation": "a.d. X Kal.",
+      "mar_mag_lug_ott": 23,
+      "ago_dic_gen": 23,
+      "apr_giu_set_nov": 22,
+      "febbraio_bisestile": 20,
+      "febbraio_non_bisestile": 20
+    },
+    {
+      "latin_name": "ante diem nonum Kalendas",
+      "abbreviation": "a.d. IX Kal.",
+      "mar_mag_lug_ott": 24,
+      "ago_dic_gen": 24,
+      "apr_giu_set_nov": 23,
+      "febbraio_bisestile": 21,
+      "febbraio_non_bisestile": 21
+    },
+    {
+      "latin_name": "ante diem octavum Kalendas",
+      "abbreviation": "a.d. VIII Kal.",
+      "mar_mag_lug_ott": 25,
+      "ago_dic_gen": 25,
+      "apr_giu_set_nov": 24,
+      "febbraio_bisestile": 22,
+      "febbraio_non_bisestile": 22
+    },
+    {
+      "latin_name": "ante diem septimum Kalendas",
+      "abbreviation": "a.d. VII Kal.",
+      "mar_mag_lug_ott": 26,
+      "ago_dic_gen": 26,
+      "apr_giu_set_nov": 25,
+      "febbraio_bisestile": 23,
+      "febbraio_non_bisestile": 23
+    },
+    {
+      "latin_name": "ante diem bis sextum Kalendas",
+      "abbreviation": "a.d. bis VI Kal.",
+      "mar_mag_lug_ott": "",
+      "ago_dic_gen": "",
+      "apr_giu_set_nov": "",
+      "febbraio_bisestile": 24,
+      "febbraio_non_bisestile": ""
+    },
+    {
+      "latin_name": "ante diem sextum Kalendas",
+      "abbreviation": "a.d. VI Kal.",
+      "mar_mag_lug_ott": 27,
+      "ago_dic_gen": 27,
+      "apr_giu_set_nov": 26,
+      "febbraio_bisestile": 25,
+      "febbraio_non_bisestile": 24
+    },
+    {
+      "latin_name": "ante diem quintum Kalendas",
+      "abbreviation": "a.d. V Kal.",
+      "mar_mag_lug_ott": 28,
+      "ago_dic_gen": 28,
+      "apr_giu_set_nov": 27,
+      "febbraio_bisestile": 26,
+      "febbraio_non_bisestile": 25
+    },
+    {
+      "latin_name": "ante diem quartum Kalendas",
+      "abbreviation": "a.d. IV Kal.",
+      "mar_mag_lug_ott": 29,
+      "ago_dic_gen": 29,
+      "apr_giu_set_nov": 28,
+      "febbraio_bisestile": 27,
+      "febbraio_non_bisestile": 26
+    },
+    {
+      "latin_name": "ante diem tertium Kalendas",
+      "abbreviation": "a.d. III Kal.",
+      "mar_mag_lug_ott": 30,
+      "ago_dic_gen": 30,
+      "apr_giu_set_nov": 29,
+      "febbraio_bisestile": 28,
+      "febbraio_non_bisestile": 27
+    },
+    {
+      "latin_name": "pridie Kalendas",
+      "abbreviation": "prid. Kal.",
+      "mar_mag_lug_ott": 31,
+      "ago_dic_gen": 31,
+      "apr_giu_set_nov": 30,
+      "febbraio_bisestile": 29,
+      "febbraio_non_bisestile": 28
+    }
+  ],
+  "meta": {
+    "title": "Giorni del mese nel calendario romano (Calende, None e Idi) - Free Download",
+    "description": "Corrispondenza tra la denominazione latina dei giorni nel calendario romano giuliano (Calende, None, Idi e 'ante diem...') con abbreviazione e il giorno del mese moderno, per gruppi di mesi e per febbraio bisestile e non bisestile. Dati dalla Wikipedia in italiano. Contains 34 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Giorni del mese nel calendario romano (Calende, None e Idi) | ListBase",
+    "seo_description": "Download Giorni del mese nel calendario romano (Calende, None e Idi) — 34 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 34 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Calendario_romano"
+    ]
+  }
+}
