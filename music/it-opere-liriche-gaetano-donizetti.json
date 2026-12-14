@@ -1,0 +1,718 @@
+{
+  "id": "it-opere-liriche-gaetano-donizetti",
+  "name": "Opere liriche di Gaetano Donizetti",
+  "title": "Opere liriche di Gaetano Donizetti",
+  "description": "Elenco delle opere di Gaetano Donizetti con anno e data della prima rappresentazione, teatro della prima, librettista e genere. Dati da Wikidata (CC0).",
+  "category": "music",
+  "source": "https://query.wikidata.org/#SELECT%20%3Fo%20%3Fl%20%28MIN%28%3Fd%29%20AS%20%3Fdate%29%20%28SAMPLE%28%3Fpl%29%20AS%20%3Fplace%29%20%28SAMPLE%28%3Flib%29%20AS%20%3Flibr%29%20%28SAMPLE%28%3Fgl%29%20AS%20%3Fgenre%29%20WHERE%20%7B%0A%3Fo%20wdt%3AP86%20wd%3AQ101698%3B%20wdt%3AP31%20wd%3AQ58483083%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27it%27%29%0AOPTIONAL%7B%3Fo%20wdt%3AP1191%20%3Fd%7D%20OPTIONAL%7B%3Fo%20wdt%3AP4647%20%3Fp.%20%3Fp%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP87%20%3Fli.%20%3Fli%20rdfs%3Alabel%20%3Flib%20FILTER%28lang%28%3Flib%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP136%20%3Fg.%20%3Fg%20rdfs%3Alabel%20%3Fgl%20FILTER%28lang%28%3Fgl%29%3D%27it%27%29%7D%0A%7D%20GROUP%20BY%20%3Fo%20%3Fl%20ORDER%20BY%20%3Fdate",
+  "source_url": "https://query.wikidata.org/#SELECT%20%3Fo%20%3Fl%20%28MIN%28%3Fd%29%20AS%20%3Fdate%29%20%28SAMPLE%28%3Fpl%29%20AS%20%3Fplace%29%20%28SAMPLE%28%3Flib%29%20AS%20%3Flibr%29%20%28SAMPLE%28%3Fgl%29%20AS%20%3Fgenre%29%20WHERE%20%7B%0A%3Fo%20wdt%3AP86%20wd%3AQ101698%3B%20wdt%3AP31%20wd%3AQ58483083%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27it%27%29%0AOPTIONAL%7B%3Fo%20wdt%3AP1191%20%3Fd%7D%20OPTIONAL%7B%3Fo%20wdt%3AP4647%20%3Fp.%20%3Fp%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP87%20%3Fli.%20%3Fli%20rdfs%3Alabel%20%3Flib%20FILTER%28lang%28%3Flib%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP136%20%3Fg.%20%3Fg%20rdfs%3Alabel%20%3Fgl%20FILTER%28lang%28%3Fgl%29%3D%27it%27%29%7D%0A%7D%20GROUP%20BY%20%3Fo%20%3Fl%20ORDER%20BY%20%3Fdate",
+  "updated": "2026-12",
+  "record_count": 73,
+  "columns": [
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "premiere_year",
+      "label": "Premiere Year",
+      "type": "number"
+    },
+    {
+      "key": "premiere_date",
+      "label": "Premiere Date",
+      "type": "date"
+    },
+    {
+      "key": "premiere_theatre",
+      "label": "Premiere Theatre",
+      "type": "string"
+    },
+    {
+      "key": "librettist",
+      "label": "Librettist",
+      "type": "string"
+    },
+    {
+      "key": "genre",
+      "label": "Genre",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "title": "Enrico di Borgogna",
+      "premiere_year": 1818,
+      "premiere_date": "1818-11-14",
+      "premiere_theatre": "",
+      "librettist": "Bartolomeo Merelli",
+      "genre": "",
+      "wikidata": "Q263045"
+    },
+    {
+      "title": "Una follia",
+      "premiere_year": 1818,
+      "premiere_date": "1818-12-15",
+      "premiere_theatre": "",
+      "librettist": "Bartolomeo Merelli",
+      "genre": "",
+      "wikidata": "Q845828"
+    },
+    {
+      "title": "Il falegname di Livonia",
+      "premiere_year": 1819,
+      "premiere_date": "1819-12-26",
+      "premiere_theatre": "Teatro San Samuele",
+      "librettist": "Gherardo Bevilacqua-Aldobrandini",
+      "genre": "opera lirica",
+      "wikidata": "Q69155"
+    },
+    {
+      "title": "Le nozze in villa",
+      "premiere_year": 1820,
+      "premiere_date": "",
+      "premiere_theatre": "",
+      "librettist": "Bartolomeo Merelli",
+      "genre": "opera buffa",
+      "wikidata": "Q753323"
+    },
+    {
+      "title": "Zoraida di Granata",
+      "premiere_year": 1822,
+      "premiere_date": "1822-01-28",
+      "premiere_theatre": "Teatro Argentina",
+      "librettist": "Jacopo Ferretti",
+      "genre": "opera lirica",
+      "wikidata": "Q911022"
+    },
+    {
+      "title": "La zingara",
+      "premiere_year": 1822,
+      "premiere_date": "1822-05-12",
+      "premiere_theatre": "Teatro Nuovo",
+      "librettist": "Andrea Leone Tottola",
+      "genre": "opera lirica",
+      "wikidata": "Q464514"
+    },
+    {
+      "title": "La lettera anonima",
+      "premiere_year": 1822,
+      "premiere_date": "1822-06-29",
+      "premiere_theatre": "Teatro Mercadante",
+      "librettist": "Giulio Genoino",
+      "genre": "farsa",
+      "wikidata": "Q845656"
+    },
+    {
+      "title": "Chiara e Serafina",
+      "premiere_year": 1822,
+      "premiere_date": "1822-10-26",
+      "premiere_theatre": "teatro alla Scala",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q753250"
+    },
+    {
+      "title": "Alfredo il Grande",
+      "premiere_year": 1823,
+      "premiere_date": "1823-07-02",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Andrea Leone Tottola",
+      "genre": "opera seria",
+      "wikidata": "Q1039890"
+    },
+    {
+      "title": "Il fortunato inganno",
+      "premiere_year": 1823,
+      "premiere_date": "1823-09-03",
+      "premiere_theatre": "",
+      "librettist": "Andrea Leone Tottola",
+      "genre": "dramma giocoso",
+      "wikidata": "Q585313"
+    },
+    {
+      "title": "L'ajo nell'imbarazzo",
+      "premiere_year": 1824,
+      "premiere_date": "1824-02-04",
+      "premiere_theatre": "Teatro Valle",
+      "librettist": "Jacopo Ferretti",
+      "genre": "opera lirica",
+      "wikidata": "Q463726"
+    },
+    {
+      "title": "Emilia di Liverpool",
+      "premiere_year": 1824,
+      "premiere_date": "1824-07-28",
+      "premiere_theatre": "Teatro Nuovo",
+      "librettist": "Giuseppe Ceccherini",
+      "genre": "opera lirica",
+      "wikidata": "Q426071"
+    },
+    {
+      "title": "Alahor in Granata",
+      "premiere_year": 1826,
+      "premiere_date": "1826-01-07",
+      "premiere_theatre": "",
+      "librettist": "",
+      "genre": "opera seria",
+      "wikidata": "Q517060"
+    },
+    {
+      "title": "Elvida",
+      "premiere_year": 1826,
+      "premiere_date": "1826-07-06",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Giovanni Schmidt",
+      "genre": "opera seria",
+      "wikidata": "Q989156"
+    },
+    {
+      "title": "Olivo e Pasquale",
+      "premiere_year": 1827,
+      "premiere_date": "1827-01-07",
+      "premiere_theatre": "Teatro Valle",
+      "librettist": "Jacopo Ferretti",
+      "genre": "opera lirica",
+      "wikidata": "Q1040611"
+    },
+    {
+      "title": "Gli esiliati in Siberia",
+      "premiere_year": 1827,
+      "premiere_date": "1827-05-13",
+      "premiere_theatre": "Teatro Nuovo",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q109002181"
+    },
+    {
+      "title": "Otto mesi in due ore",
+      "premiere_year": 1827,
+      "premiere_date": "1827-05-13",
+      "premiere_theatre": "",
+      "librettist": "Domenico Gilardoni",
+      "genre": "",
+      "wikidata": "Q690606"
+    },
+    {
+      "title": "Il borgomastro di Saardam",
+      "premiere_year": 1827,
+      "premiere_date": "1827-08-19",
+      "premiere_theatre": "Teatro Mercadante",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q471226"
+    },
+    {
+      "title": "Le convenienze ed inconvenienze teatrali",
+      "premiere_year": 1827,
+      "premiere_date": "1827-11-21",
+      "premiere_theatre": "Teatro Nuovo",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q681820"
+    },
+    {
+      "title": "Il giovedì grasso",
+      "premiere_year": 1828,
+      "premiere_date": "",
+      "premiere_theatre": "Teatro Mercadante",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q465270"
+    },
+    {
+      "title": "L'esule di Roma",
+      "premiere_year": 1828,
+      "premiere_date": "",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q471164"
+    },
+    {
+      "title": "Alina, regina di Golconda",
+      "premiere_year": 1828,
+      "premiere_date": "1828-05-12",
+      "premiere_theatre": "Opera Carlo Felice Genova",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q648981"
+    },
+    {
+      "title": "Gianni di Calais",
+      "premiere_year": 1828,
+      "premiere_date": "1828-08-02",
+      "premiere_theatre": "Teatro Mercadante",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera semiseria",
+      "wikidata": "Q539410"
+    },
+    {
+      "title": "Il paria",
+      "premiere_year": 1829,
+      "premiere_date": "1829-01-12",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q470876"
+    },
+    {
+      "title": "Elisabetta al castello di Kenilworth",
+      "premiere_year": 1829,
+      "premiere_date": "1829-07-06",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Andrea Leone Tottola",
+      "genre": "opera lirica",
+      "wikidata": "Q637613"
+    },
+    {
+      "title": "I pazzi per progetto",
+      "premiere_year": 1830,
+      "premiere_date": "1830-02-07",
+      "premiere_theatre": "Teatro Mercadante",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q756048"
+    },
+    {
+      "title": "Il diluvio universale",
+      "premiere_year": 1830,
+      "premiere_date": "1830-03-06",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Domenico Gilardoni",
+      "genre": "",
+      "wikidata": "Q786494"
+    },
+    {
+      "title": "Imelda de' Lambertazzi",
+      "premiere_year": 1830,
+      "premiere_date": "1830-09-05",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Andrea Leone Tottola",
+      "genre": "",
+      "wikidata": "Q846289"
+    },
+    {
+      "title": "Anna Bolena",
+      "premiere_year": 1830,
+      "premiere_date": "1830-12-26",
+      "premiere_theatre": "Teatro Carcano",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q559848"
+    },
+    {
+      "title": "Francesca di Foix",
+      "premiere_year": 1831,
+      "premiere_date": "1831-05-30",
+      "premiere_theatre": "",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera semiseria",
+      "wikidata": "Q749217"
+    },
+    {
+      "title": "La romanziera e l'uomo nero",
+      "premiere_year": 1831,
+      "premiere_date": "1831-06-18",
+      "premiere_theatre": "Teatro Mercadante",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q781142"
+    },
+    {
+      "title": "Fausta",
+      "premiere_year": 1832,
+      "premiere_date": "1832-01-12",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Domenico Gilardoni",
+      "genre": "opera lirica",
+      "wikidata": "Q755445"
+    },
+    {
+      "title": "Ugo, Conte di Parigi",
+      "premiere_year": 1832,
+      "premiere_date": "1832-03-13",
+      "premiere_theatre": "teatro alla Scala",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q755439"
+    },
+    {
+      "title": "L'elisir d'amore",
+      "premiere_year": 1832,
+      "premiere_date": "1832-05-12",
+      "premiere_theatre": "Teatro Lirico",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q332536"
+    },
+    {
+      "title": "Sancia di Castiglia",
+      "premiere_year": 1832,
+      "premiere_date": "1832-11-04",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Pietro Saladino",
+      "genre": "opera lirica",
+      "wikidata": "Q847087"
+    },
+    {
+      "title": "Il furioso all'isola di San Domingo",
+      "premiere_year": 1833,
+      "premiere_date": "1833-01-02",
+      "premiere_theatre": "Teatro Valle",
+      "librettist": "Jacopo Ferretti",
+      "genre": "opera lirica",
+      "wikidata": "Q461182"
+    },
+    {
+      "title": "Parisina",
+      "premiere_year": 1833,
+      "premiere_date": "1833-03-17",
+      "premiere_theatre": "Teatro della Pergola",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q652926"
+    },
+    {
+      "title": "Torquato Tasso",
+      "premiere_year": 1833,
+      "premiere_date": "1833-09-09",
+      "premiere_theatre": "Teatro Valle",
+      "librettist": "Jacopo Ferretti",
+      "genre": "opera lirica",
+      "wikidata": "Q520950"
+    },
+    {
+      "title": "Lucrezia Borgia",
+      "premiere_year": 1833,
+      "premiere_date": "1833-12-26",
+      "premiere_theatre": "teatro alla Scala",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q685501"
+    },
+    {
+      "title": "Rosmunda d'Inghilterra",
+      "premiere_year": 1834,
+      "premiere_date": "1834-02-26",
+      "premiere_theatre": "Teatro della Pergola",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q109242628"
+    },
+    {
+      "title": "Rosmonda d'Inghilterra",
+      "premiere_year": 1834,
+      "premiere_date": "1834-02-27",
+      "premiere_theatre": "",
+      "librettist": "Felice Romani",
+      "genre": "opera seria",
+      "wikidata": "Q769645"
+    },
+    {
+      "title": "Buondelmonte",
+      "premiere_year": 1834,
+      "premiere_date": "1834-10-18",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Pietro Salatino",
+      "genre": "opera lirica",
+      "wikidata": "Q3647137"
+    },
+    {
+      "title": "Gemma di Vergy",
+      "premiere_year": 1834,
+      "premiere_date": "1834-12-24",
+      "premiere_theatre": "teatro alla Scala",
+      "librettist": "Giovanni Emanuele Bidera",
+      "genre": "opera lirica",
+      "wikidata": "Q913934"
+    },
+    {
+      "title": "Marin Faliero",
+      "premiere_year": 1835,
+      "premiere_date": "1835-03-12",
+      "premiere_theatre": "Théâtre de la comédie italienne",
+      "librettist": "Giovanni Emanuele Bidera",
+      "genre": "opera lirica",
+      "wikidata": "Q914165"
+    },
+    {
+      "title": "Lucia di Lammermoor",
+      "premiere_year": 1835,
+      "premiere_date": "1835-09-26",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q244209"
+    },
+    {
+      "title": "Maria Stuarda",
+      "premiere_year": 1835,
+      "premiere_date": "1835-12-30",
+      "premiere_theatre": "teatro alla Scala",
+      "librettist": "Giuseppe Bardari",
+      "genre": "opera lirica",
+      "wikidata": "Q377685"
+    },
+    {
+      "title": "Belisario",
+      "premiere_year": 1836,
+      "premiere_date": "1836-02-04",
+      "premiere_theatre": "Gran Teatro La Fenice",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q792443"
+    },
+    {
+      "title": "Il campanello",
+      "premiere_year": 1836,
+      "premiere_date": "1836-06-01",
+      "premiere_theatre": "Teatro Nuovo",
+      "librettist": "Gaetano Donizetti",
+      "genre": "opera lirica",
+      "wikidata": "Q464664"
+    },
+    {
+      "title": "Betly",
+      "premiere_year": 1836,
+      "premiere_date": "1836-08-24",
+      "premiere_theatre": "Teatro Nuovo",
+      "librettist": "Gaetano Donizetti",
+      "genre": "opera lirica",
+      "wikidata": "Q794233"
+    },
+    {
+      "title": "L'assedio di Calais",
+      "premiere_year": 1836,
+      "premiere_date": "1836-11-19",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q846737"
+    },
+    {
+      "title": "Pia de' Tolomei",
+      "premiere_year": 1837,
+      "premiere_date": "1837-02-18",
+      "premiere_theatre": "",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera seria",
+      "wikidata": "Q974534"
+    },
+    {
+      "title": "Pia de' Tolomei",
+      "premiere_year": 1837,
+      "premiere_date": "1837-02-28",
+      "premiere_theatre": "Teatro stabile del Veneto \"Carlo Goldoni\"",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q109242164"
+    },
+    {
+      "title": "Roberto Devereux",
+      "premiere_year": 1837,
+      "premiere_date": "1837-10-28",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q672708"
+    },
+    {
+      "title": "Maria de Rudenz",
+      "premiere_year": 1838,
+      "premiere_date": "1838-01-30",
+      "premiere_theatre": "Gran Teatro La Fenice",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q729921"
+    },
+    {
+      "title": "Gianni di Parigi",
+      "premiere_year": 1839,
+      "premiere_date": "1839-09-10",
+      "premiere_theatre": "teatro alla Scala",
+      "librettist": "Felice Romani",
+      "genre": "opera lirica",
+      "wikidata": "Q846285"
+    },
+    {
+      "title": "La figlia del reggimento",
+      "premiere_year": 1840,
+      "premiere_date": "1840-02-11",
+      "premiere_theatre": "Théâtre national de l'Opéra-Comique",
+      "librettist": "Jean-François Bayard",
+      "genre": "opera lirica",
+      "wikidata": "Q729568"
+    },
+    {
+      "title": "Les martyrs",
+      "premiere_year": 1840,
+      "premiere_date": "1840-04-10",
+      "premiere_theatre": "Opéra National de Paris",
+      "librettist": "Eugène Scribe",
+      "genre": "opera lirica",
+      "wikidata": "Q17020379"
+    },
+    {
+      "title": "La favorita",
+      "premiere_year": 1840,
+      "premiere_date": "1840-12-02",
+      "premiere_theatre": "Opéra Le Peletier",
+      "librettist": "Alphonse Royer",
+      "genre": "opera lirica",
+      "wikidata": "Q467394"
+    },
+    {
+      "title": "Adelia",
+      "premiere_year": 1841,
+      "premiere_date": "1841-02-11",
+      "premiere_theatre": "Teatro Tordinona",
+      "librettist": "Girolamo Maria Marini",
+      "genre": "opera lirica",
+      "wikidata": "Q503582"
+    },
+    {
+      "title": "Maria Padilla",
+      "premiere_year": 1841,
+      "premiere_date": "1841-12-26",
+      "premiere_theatre": "teatro alla Scala",
+      "librettist": "Gaetano Rossi",
+      "genre": "opera lirica",
+      "wikidata": "Q756150"
+    },
+    {
+      "title": "Linda di Chamounix",
+      "premiere_year": 1842,
+      "premiere_date": "1842-05-19",
+      "premiere_theatre": "Theater am Kärntnertor",
+      "librettist": "Gaetano Rossi",
+      "genre": "opera lirica",
+      "wikidata": "Q669382"
+    },
+    {
+      "title": "Don Pasquale",
+      "premiere_year": 1843,
+      "premiere_date": "1843-01-03",
+      "premiere_theatre": "Théâtre de la comédie italienne",
+      "librettist": "Michele Accursi",
+      "genre": "opera lirica",
+      "wikidata": "Q723941"
+    },
+    {
+      "title": "Maria di Rohan",
+      "premiere_year": 1843,
+      "premiere_date": "1843-06-05",
+      "premiere_theatre": "Theater am Kärntnertor",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q732789"
+    },
+    {
+      "title": "Don Sebastiano",
+      "premiere_year": 1843,
+      "premiere_date": "1843-11-13",
+      "premiere_theatre": "Opéra National de Paris",
+      "librettist": "Eugène Scribe",
+      "genre": "opera lirica",
+      "wikidata": "Q109001798"
+    },
+    {
+      "title": "Dom Sébastien",
+      "premiere_year": 1843,
+      "premiere_date": "1843-11-13",
+      "premiere_theatre": "",
+      "librettist": "Eugène Scribe",
+      "genre": "",
+      "wikidata": "Q846809"
+    },
+    {
+      "title": "Caterina Cornaro",
+      "premiere_year": 1844,
+      "premiere_date": "1844-01-12",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Giacomo Sacchero",
+      "genre": "opera lirica",
+      "wikidata": "Q859034"
+    },
+    {
+      "title": "Poliuto",
+      "premiere_year": 1848,
+      "premiere_date": "1848-11-30",
+      "premiere_theatre": "Teatro di San Carlo",
+      "librettist": "Salvadore Cammarano",
+      "genre": "opera lirica",
+      "wikidata": "Q240295"
+    },
+    {
+      "title": "Elisabetta",
+      "premiere_year": 1853,
+      "premiere_date": "1853-12-31",
+      "premiere_theatre": "Théâtre Lyrique",
+      "librettist": "Léon Lévy Brunswick",
+      "genre": "opera lirica",
+      "wikidata": "Q109242083"
+    },
+    {
+      "title": "Rita",
+      "premiere_year": 1860,
+      "premiere_date": "1860-05-07",
+      "premiere_theatre": "Théâtre national de l'Opéra-Comique",
+      "librettist": "Gustave Vaëz",
+      "genre": "opera lirica",
+      "wikidata": "Q838597"
+    },
+    {
+      "title": "Gabriella di Vergy",
+      "premiere_year": 1869,
+      "premiere_date": "1869-11-29",
+      "premiere_theatre": "",
+      "librettist": "Andrea Leone Tottola",
+      "genre": "",
+      "wikidata": "Q914134"
+    },
+    {
+      "title": "Le duc d'Albe",
+      "premiere_year": 1882,
+      "premiere_date": "1882-03-22",
+      "premiere_theatre": "Teatro Tordinona",
+      "librettist": "Charles Duveyrier",
+      "genre": "opera lirica",
+      "wikidata": "Q576230"
+    },
+    {
+      "title": "Il Pigmalione",
+      "premiere_year": 1960,
+      "premiere_date": "1960-10-13",
+      "premiere_theatre": "",
+      "librettist": "",
+      "genre": "",
+      "wikidata": "Q1064667"
+    },
+    {
+      "title": "L'ange de Nisida",
+      "premiere_year": 2018,
+      "premiere_date": "2018-07-18",
+      "premiere_theatre": "",
+      "librettist": "Alphonse Royer",
+      "genre": "opera semiseria",
+      "wikidata": "Q3818584"
+    }
+  ],
+  "meta": {
+    "title": "Opere liriche di Gaetano Donizetti - Free Download",
+    "description": "Elenco delle opere di Gaetano Donizetti con anno e data della prima rappresentazione, teatro della prima, librettista e genere. Dati da Wikidata (CC0). Contains 73 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Opere liriche di Gaetano Donizetti | ListBase",
+    "seo_description": "Download Opere liriche di Gaetano Donizetti — 73 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 73 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/#SELECT%20%3Fo%20%3Fl%20%28MIN%28%3Fd%29%20AS%20%3Fdate%29%20%28SAMPLE%28%3Fpl%29%20AS%20%3Fplace%29%20%28SAMPLE%28%3Flib%29%20AS%20%3Flibr%29%20%28SAMPLE%28%3Fgl%29%20AS%20%3Fgenre%29%20WHERE%20%7B%0A%3Fo%20wdt%3AP86%20wd%3AQ101698%3B%20wdt%3AP31%20wd%3AQ58483083%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27it%27%29%0AOPTIONAL%7B%3Fo%20wdt%3AP1191%20%3Fd%7D%20OPTIONAL%7B%3Fo%20wdt%3AP4647%20%3Fp.%20%3Fp%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP87%20%3Fli.%20%3Fli%20rdfs%3Alabel%20%3Flib%20FILTER%28lang%28%3Flib%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP136%20%3Fg.%20%3Fg%20rdfs%3Alabel%20%3Fgl%20FILTER%28lang%28%3Fgl%29%3D%27it%27%29%7D%0A%7D%20GROUP%20BY%20%3Fo%20%3Fl%20ORDER%20BY%20%3Fdate"
+    ]
+  }
+}

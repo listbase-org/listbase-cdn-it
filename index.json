@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-14T02:26:21.875Z",
-  "total_datasets": 624,
-  "total_records": 154035,
+  "generated": "2026-12-14T02:26:32.036Z",
+  "total_datasets": 625,
+  "total_records": 154108,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "politics",
@@ -3800,6 +3800,34 @@
         "xlsx": {
           "name": "it-opere-giuseppe-verdi_IT.xlsx",
           "size": 8936
+        }
+      }
+    },
+    {
+      "id": "it-opere-liriche-gaetano-donizetti",
+      "name": "Opere liriche di Gaetano Donizetti",
+      "category": "music",
+      "record_count": 73,
+      "columns": [
+        "title",
+        "premiere_year",
+        "premiere_date",
+        "premiere_theatre",
+        "librettist",
+        "genre",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/#SELECT%20%3Fo%20%3Fl%20%28MIN%28%3Fd%29%20AS%20%3Fdate%29%20%28SAMPLE%28%3Fpl%29%20AS%20%3Fplace%29%20%28SAMPLE%28%3Flib%29%20AS%20%3Flibr%29%20%28SAMPLE%28%3Fgl%29%20AS%20%3Fgenre%29%20WHERE%20%7B%0A%3Fo%20wdt%3AP86%20wd%3AQ101698%3B%20wdt%3AP31%20wd%3AQ58483083%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27it%27%29%0AOPTIONAL%7B%3Fo%20wdt%3AP1191%20%3Fd%7D%20OPTIONAL%7B%3Fo%20wdt%3AP4647%20%3Fp.%20%3Fp%20rdfs%3Alabel%20%3Fpl%20FILTER%28lang%28%3Fpl%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP87%20%3Fli.%20%3Fli%20rdfs%3Alabel%20%3Flib%20FILTER%28lang%28%3Flib%29%3D%27it%27%29%7D%0AOPTIONAL%7B%3Fo%20wdt%3AP136%20%3Fg.%20%3Fg%20rdfs%3Alabel%20%3Fgl%20FILTER%28lang%28%3Fgl%29%3D%27it%27%29%7D%0A%7D%20GROUP%20BY%20%3Fo%20%3Fl%20ORDER%20BY%20%3Fdate",
+      "updated": "2026-12",
+      "size": 23007,
+      "files": {
+        "csv": {
+          "name": "it-opere-liriche-gaetano-donizetti_IT.csv",
+          "size": 7478
+        },
+        "xlsx": {
+          "name": "it-opere-liriche-gaetano-donizetti_IT.xlsx",
+          "size": 11364
         }
       }
     },
