@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-14T02:26:32.036Z",
-  "total_datasets": 625,
-  "total_records": 154108,
+  "generated": "2026-12-14T02:26:42.616Z",
+  "total_datasets": 626,
+  "total_records": 154611,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "food",
@@ -2026,6 +2026,35 @@
         "xlsx": {
           "name": "it-tirature-monete-euro-italiane_IT.xlsx",
           "size": 8286
+        }
+      }
+    },
+    {
+      "id": "it-tresviri-monetales-eta-repubblicana",
+      "name": "Tresviri monetales (magistrati monetari) della Repubblica romana",
+      "category": "finance",
+      "record_count": 503,
+      "columns": [
+        "rrc",
+        "babelon",
+        "inscription",
+        "start_year_bc",
+        "end_year_bc",
+        "moneyer",
+        "career",
+        "period"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Lista_di_tresviri_monetales_in_età_repubblicana",
+      "updated": "2026-12",
+      "size": 151179,
+      "files": {
+        "csv": {
+          "name": "it-tresviri-monetales-eta-repubblicana_IT.csv",
+          "size": 68327
+        },
+        "xlsx": {
+          "name": "it-tresviri-monetales-eta-repubblicana_IT.xlsx",
+          "size": 36893
         }
       }
     },

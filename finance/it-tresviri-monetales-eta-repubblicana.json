@@ -1,0 +1,5096 @@
+{
+  "id": "it-tresviri-monetales-eta-repubblicana",
+  "name": "Tresviri monetales (magistrati monetari) della Repubblica romana",
+  "title": "Tresviri monetales (magistrati monetari) della Repubblica romana",
+  "description": "Elenco dei magistrati monetari (tresviri monetales) della Repubblica romana con numero di catalogo RRC (Crawford) e Babelon, iscrizione sulle monete, anni di emissione (a.C.), nome del magistrato e carriera politica successiva. Dati dalla Wikipedia in italiano.",
+  "category": "finance",
+  "source": "https://it.wikipedia.org/wiki/Lista_di_tresviri_monetales_in_età_repubblicana",
+  "source_url": "https://it.wikipedia.org/wiki/Lista_di_tresviri_monetales_in_età_repubblicana",
+  "updated": "2026-12",
+  "record_count": 503,
+  "columns": [
+    {
+      "key": "rrc",
+      "label": "Rrc",
+      "type": "number"
+    },
+    {
+      "key": "babelon",
+      "label": "Babelon",
+      "type": "string"
+    },
+    {
+      "key": "inscription",
+      "label": "Inscription",
+      "type": "string"
+    },
+    {
+      "key": "start_year_bc",
+      "label": "Start Year Bc",
+      "type": "number"
+    },
+    {
+      "key": "end_year_bc",
+      "label": "End Year Bc",
+      "type": "number"
+    },
+    {
+      "key": "moneyer",
+      "label": "Moneyer",
+      "type": "string"
+    },
+    {
+      "key": "career",
+      "label": "Career",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "rrc": "63",
+      "babelon": "",
+      "inscription": "C",
+      "start_year_bc": 211,
+      "end_year_bc": 211,
+      "moneyer": "Lucio Cornelio Lentulo (?)",
+      "career": "Pr. 211",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "64",
+      "babelon": "",
+      "inscription": "MA",
+      "start_year_bc": 210,
+      "end_year_bc": 210,
+      "moneyer": "Publio Manlio Vulsone",
+      "career": "Pr. 210",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "65",
+      "babelon": "Aurelia 9-14",
+      "inscription": "AVR",
+      "start_year_bc": 209,
+      "end_year_bc": 209,
+      "moneyer": "Gaio Aurunculeio (?)",
+      "career": "Pr. 209 in Sardegna",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "74",
+      "babelon": "Terentia 2-3",
+      "inscription": "VAR",
+      "start_year_bc": 209,
+      "end_year_bc": 208,
+      "moneyer": "? Terenzio Varrone",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "75",
+      "babelon": "Aelia 2",
+      "inscription": "C.AL",
+      "start_year_bc": 209,
+      "end_year_bc": 208,
+      "moneyer": "Gaio Elio (?)",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "81",
+      "babelon": "",
+      "inscription": "CN.CO",
+      "start_year_bc": 211,
+      "end_year_bc": 209,
+      "moneyer": "Gneo Cornelio Dolabella (?)",
+      "career": "Rex.Sacr. 208-180",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "101",
+      "babelon": "",
+      "inscription": "KOP VAL",
+      "start_year_bc": 211,
+      "end_year_bc": 210,
+      "moneyer": "Marco Valerio Levino",
+      "career": "Cos. 220",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "111",
+      "babelon": "Aelia 1",
+      "inscription": "AL",
+      "start_year_bc": 211,
+      "end_year_bc": 208,
+      "moneyer": "Elio (?)",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "125",
+      "babelon": "Lutatia 1",
+      "inscription": "QLC",
+      "start_year_bc": 206,
+      "end_year_bc": 200,
+      "moneyer": "Quinto Lutazio Catulo o Quinto Lutazio Cerco",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "126",
+      "babelon": "Terentia 1",
+      "inscription": "VAR",
+      "start_year_bc": 206,
+      "end_year_bc": 200,
+      "moneyer": "Aulo Terenzio Varrone (?)",
+      "career": "Pr. 184",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "548",
+      "babelon": "Quinctia 1",
+      "inscription": "T.QVINCTI",
+      "start_year_bc": 196,
+      "end_year_bc": 196,
+      "moneyer": "T. Quinzio T.f. L.n. Flaminino",
+      "career": "Cos. 198",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "132",
+      "babelon": "Caecilia 1-7",
+      "inscription": "ME",
+      "start_year_bc": 194,
+      "end_year_bc": 190,
+      "moneyer": "(?) Cecilio Metello",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "133",
+      "babelon": "Baebia 1,3-11",
+      "inscription": "TAMP",
+      "start_year_bc": 194,
+      "end_year_bc": 190,
+      "moneyer": "Gneo Bebio, figlio di Quinto, Tamfilo o Gneo Bebio, figlio di Marco, Tamfilo",
+      "career": "Pr. 168 o Cos. 181",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "134",
+      "babelon": "Plautia 1-7",
+      "inscription": "LPLH",
+      "start_year_bc": 194,
+      "end_year_bc": 190,
+      "moneyer": "Lucio Plauzio Ipseo",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "138",
+      "babelon": "Maenia 1",
+      "inscription": "P.MAE",
+      "start_year_bc": 194,
+      "end_year_bc": 190,
+      "moneyer": "Publio Menio",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "143",
+      "babelon": "Maenia 2-6",
+      "inscription": "Q.MAE",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Quinto Menio (?)",
+      "career": "Pr. 170",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "144",
+      "babelon": "Furia 1-6",
+      "inscription": "LFP",
+      "start_year_bc": 189,
+      "end_year_bc": 190,
+      "moneyer": "Lucio Furio Filone (?)",
+      "career": "Pr. 171",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "146",
+      "babelon": "Autronia 1",
+      "inscription": "AVTR",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Lucio Autronio (?)",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "147",
+      "babelon": "Domitia 1-2, 6",
+      "inscription": "CN.DOM",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Gneo Domizio Enobarbo Cn.f. L.n.",
+      "career": "Cos. 162",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "148",
+      "babelon": "Maria 1-6",
+      "inscription": "Q.MARI",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Quinto Mario (?)",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "149",
+      "babelon": "Mamilia 1-5",
+      "inscription": "L.MAMILI",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Lucio Mamilio",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "150",
+      "babelon": "Titinia 1-6",
+      "inscription": "M.TITINI",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Marco Titinio M.f o M. Titinio M. f. Curvo",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "151",
+      "babelon": "Furia 17",
+      "inscription": "S.FV",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Servio Furio",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "152",
+      "babelon": "Quinctilia 1",
+      "inscription": "SEX.Q",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Sesto Quintilio",
+      "career": "",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "153",
+      "babelon": "Calpurnia 1",
+      "inscription": "CN.CALP",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Gneo Calpurnio Pisone (?)",
+      "career": "Forse padre di Gneo Calpurnio Pisone",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "154",
+      "babelon": "Coelia 1",
+      "inscription": "L.COIL",
+      "start_year_bc": 189,
+      "end_year_bc": 180,
+      "moneyer": "Lucio Celio (?)",
+      "career": "Leg. 170-169",
+      "period": "211-188 a.C. (dai primi denarii alla pace di Apamea)"
+    },
+    {
+      "rrc": "155",
+      "babelon": "Furia 7,9,11",
+      "inscription": "PVR",
+      "start_year_bc": 179,
+      "end_year_bc": 170,
+      "moneyer": "L. Furio Purpureo (?)",
+      "career": "figlio del Cos. 196 (?)",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "161",
+      "babelon": "Juventia 1-6",
+      "inscription": "TAL",
+      "start_year_bc": 179,
+      "end_year_bc": 170,
+      "moneyer": "P. Iuventio Thalna",
+      "career": "Pr. 149",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "162",
+      "babelon": "Matiena 2-8",
+      "inscription": "MAT",
+      "start_year_bc": 179,
+      "end_year_bc": 170,
+      "moneyer": "Matieno",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "173",
+      "babelon": "Clovia 6-10",
+      "inscription": "C.SAX",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "C. Cluvio Saxula",
+      "career": "figlio di Pr. 173 (?)",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "174",
+      "babelon": "Caecilia 8-12",
+      "inscription": "A.CAE",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "A. Cecilio A.f.",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "176",
+      "babelon": "Aemilia 1",
+      "inscription": "PAE",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Emilio Peto",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "178",
+      "babelon": "Cornelia 11-14",
+      "inscription": "CINA",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Lucio Cornelio Cinna",
+      "career": "Cos. 127",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "180",
+      "babelon": "Clovia 1-5",
+      "inscription": "SAX",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Saxula",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "185",
+      "babelon": "Terentia 4-6, 8-9",
+      "inscription": "VARO",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "A. Terenzio Varone",
+      "career": "legato di L. Mummius, Cos. 146",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "186",
+      "babelon": "Licinia 1-5",
+      "inscription": "MVRENA",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "L. Licinio Murena",
+      "career": "Pr.?, legato di L. Mummius, Cos. 146",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "187",
+      "babelon": "Furia 13,8",
+      "inscription": "PVR",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Furio Purpureo",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "188",
+      "babelon": "Opeimia 1-5",
+      "inscription": "OPEIMI",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Quinto Opimio",
+      "career": "Cos. 154",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "189",
+      "babelon": "Cornelia 6-10",
+      "inscription": "P.BLAS",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "P. Cornelius P.f. Blasio",
+      "career": "Pr. 140s",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "190",
+      "babelon": "Opeimia 7-11",
+      "inscription": "OPEI",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Q. Opimius",
+      "career": "Cos. 154",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "191",
+      "babelon": "Valeria 1-6",
+      "inscription": "VAL",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Valerius",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "193",
+      "babelon": "Papiria 1-5",
+      "inscription": "TVRD",
+      "start_year_bc": 169,
+      "end_year_bc": 158,
+      "moneyer": "Papirius Turdus",
+      "career": "figlio di C. Papirio Tordo, Tr. Pl. 177 (?)",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "199",
+      "babelon": "Atilia 1-6bis",
+      "inscription": "SAR",
+      "start_year_bc": 155,
+      "end_year_bc": 155,
+      "moneyer": "Sex. Atilius Saranus/Serranus",
+      "career": "Cos. 136",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "200",
+      "babelon": "Pinaria 2-7",
+      "inscription": "NAT",
+      "start_year_bc": 155,
+      "end_year_bc": 155,
+      "moneyer": "Pinarius Natta",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "201",
+      "babelon": "Scribonia 1-7",
+      "inscription": "C.SCR",
+      "start_year_bc": 154,
+      "end_year_bc": 154,
+      "moneyer": "C. Scribonius C.f.",
+      "career": "Praef.Soc. 181",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "202",
+      "babelon": "Juventia 7",
+      "inscription": "C.TAL",
+      "start_year_bc": 154,
+      "end_year_bc": 154,
+      "moneyer": "C. Iuventius P.f. Thalna",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "203",
+      "babelon": "Maiania 1-6",
+      "inscription": "C.MAIANI",
+      "start_year_bc": 153,
+      "end_year_bc": 153,
+      "moneyer": "C. Maianius",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "204",
+      "babelon": "Saufeia 1-5",
+      "inscription": "L.SAVF",
+      "start_year_bc": 152,
+      "end_year_bc": 152,
+      "moneyer": "L. Saufeius",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "205",
+      "babelon": "Cornelia 1-5",
+      "inscription": "P.SVLA",
+      "start_year_bc": 151,
+      "end_year_bc": 151,
+      "moneyer": "P. Cornelius P.f. Sulla",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "207",
+      "babelon": "Decimia 1",
+      "inscription": "FLAVS",
+      "start_year_bc": 150,
+      "end_year_bc": 150,
+      "moneyer": "Decimius Flavus C.n.",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "208",
+      "babelon": "Pinaria 1",
+      "inscription": "NATTA",
+      "start_year_bc": 149,
+      "end_year_bc": 149,
+      "moneyer": "Pinarius Natta",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "209",
+      "babelon": "Itia 1",
+      "inscription": "L.ITI",
+      "start_year_bc": 149,
+      "end_year_bc": 149,
+      "moneyer": "L. Iteius o Iteilius",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "210",
+      "babelon": "Junia 1-7",
+      "inscription": "C.IVNI.C.F",
+      "start_year_bc": 149,
+      "end_year_bc": 149,
+      "moneyer": "C. Iunius C.f.",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "211",
+      "babelon": "Caecilius 94",
+      "inscription": "Q.ME",
+      "start_year_bc": 155,
+      "end_year_bc": 149,
+      "moneyer": "Q. Caecilius Metellus Macedonicus",
+      "career": "Cos. 143",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "214",
+      "babelon": "Atilia 8-15",
+      "inscription": "M.ATILI SARAN",
+      "start_year_bc": 148,
+      "end_year_bc": 148,
+      "moneyer": "M. Atilius Saranus/Serranus M.f.",
+      "career": "Pr. 152?",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "215",
+      "babelon": "Marcia 1-7",
+      "inscription": "Q.MARC LIBO",
+      "start_year_bc": 148,
+      "end_year_bc": 148,
+      "moneyer": "Q. Marcus Libo",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "216",
+      "babelon": "Sempronia 2-9",
+      "inscription": "L.SEMP PITIO",
+      "start_year_bc": 148,
+      "end_year_bc": 148,
+      "moneyer": "L. Sempronius Pitio",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "217",
+      "babelon": "Terentia 10-14",
+      "inscription": "C.TER LVC",
+      "start_year_bc": 147,
+      "end_year_bc": 147,
+      "moneyer": "C. Terentius Lucanus",
+      "career": "Forse Terenzio Lucano, il padrone di Terenzio?",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "218",
+      "babelon": "Cupiennia 1",
+      "inscription": "L.CVP",
+      "start_year_bc": 147,
+      "end_year_bc": 147,
+      "moneyer": "L. Cupiennius",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "219",
+      "babelon": "Antestia 1-8",
+      "inscription": "C.ANTESTI",
+      "start_year_bc": 146,
+      "end_year_bc": 146,
+      "moneyer": "C. Antestius",
+      "career": "",
+      "period": "188-146 a.C. (dalla pace di Apamea alla distruzione di Cartagine & Corinto)"
+    },
+    {
+      "rrc": "220",
+      "babelon": "Iunia 8",
+      "inscription": "M.IVNI",
+      "start_year_bc": 145,
+      "end_year_bc": 145,
+      "moneyer": "M. Iunius D.f. Silanus",
+      "career": "Tr.Pl tra il 149 ed il 123/2",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "221",
+      "babelon": "Aurelia 19",
+      "inscription": "AN RVF",
+      "start_year_bc": 144,
+      "end_year_bc": 144,
+      "moneyer": "T. Annius Rufus",
+      "career": "Cos. 128",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "223",
+      "babelon": "Curiatia 1",
+      "inscription": "C.CVR TRIGE",
+      "start_year_bc": 142,
+      "end_year_bc": 142,
+      "moneyer": "C. Curiatius Trigeminus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "224",
+      "babelon": "Julia 1",
+      "inscription": "L.IVLI",
+      "start_year_bc": 141,
+      "end_year_bc": 141,
+      "moneyer": "L. Iulius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "225",
+      "babelon": "Atilia 16",
+      "inscription": "L.ATILI NOM",
+      "start_year_bc": 141,
+      "end_year_bc": 141,
+      "moneyer": "L. Atilius Nomentanus",
+      "career": "dello staff di Q. Mucius Scaevola Pr. 120",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "226",
+      "babelon": "Titinia 7-8",
+      "inscription": "C.TITINI",
+      "start_year_bc": 141,
+      "end_year_bc": 141,
+      "moneyer": "C. Titinius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "227",
+      "babelon": "Aufidia 1",
+      "inscription": "M.AVF RVS",
+      "start_year_bc": 140,
+      "end_year_bc": 140,
+      "moneyer": "M. Aufidius M.f. Rusticus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "228",
+      "babelon": "Valeria 7-10",
+      "inscription": "C.VAL C.F FLAC",
+      "start_year_bc": 140,
+      "end_year_bc": 140,
+      "moneyer": "C. Valerius C.f. Flaccus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "229",
+      "babelon": "Aurelia 16",
+      "inscription": "M.AVRELI COTA",
+      "start_year_bc": 139,
+      "end_year_bc": 139,
+      "moneyer": "M. Aurelius L.f. Cotta",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "230",
+      "babelon": "Spurillia 1",
+      "inscription": "A.SPVRI",
+      "start_year_bc": 139,
+      "end_year_bc": 139,
+      "moneyer": "A. Spurilius or Spurius or Spurinna",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "231",
+      "babelon": "Renia 1-3",
+      "inscription": "C.RENI",
+      "start_year_bc": 138,
+      "end_year_bc": 138,
+      "moneyer": "C. Renius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "232",
+      "babelon": "Gellia 1-6",
+      "inscription": "CN.GELI",
+      "start_year_bc": 138,
+      "end_year_bc": 138,
+      "moneyer": "Cn. Gellius",
+      "career": "storico",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "233",
+      "babelon": "Aelia 3",
+      "inscription": "P.PAETVS",
+      "start_year_bc": 138,
+      "end_year_bc": 138,
+      "moneyer": "P. Aelius Q.n. Paetus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "234",
+      "babelon": "Veturia 1-2",
+      "inscription": "TI.VETVR",
+      "start_year_bc": 137,
+      "end_year_bc": 137,
+      "moneyer": "Ti. Veturius T.f. Gracchi",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "235",
+      "babelon": "Pompeia 1-3",
+      "inscription": "SEX.POM",
+      "start_year_bc": 137,
+      "end_year_bc": 137,
+      "moneyer": "Sex. Pompeius",
+      "career": "? Pr. 119, padre di Gneo Pompeo Strabone",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "236",
+      "babelon": "Baebia 12",
+      "inscription": "M.BAEBI Q.F TAMPIL",
+      "start_year_bc": 137,
+      "end_year_bc": 137,
+      "moneyer": "M. Baebius Q.f. Tampilus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "237",
+      "babelon": "Lucretia 1",
+      "inscription": "CN.LVCR TRIO",
+      "start_year_bc": 136,
+      "end_year_bc": 136,
+      "moneyer": "Gneo Lucrezio Trione",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "238",
+      "babelon": "Antestia 9-11,13",
+      "inscription": "L.ANTES GRAGV",
+      "start_year_bc": 136,
+      "end_year_bc": 136,
+      "moneyer": "L. Antestius Gragulus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "239",
+      "babelon": "Servilia 1-4",
+      "inscription": "C.SERVEILI M.F",
+      "start_year_bc": 136,
+      "end_year_bc": 136,
+      "moneyer": "C. Serveilius M.f. C.n.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "240",
+      "babelon": "Curiatia 2-9",
+      "inscription": "C.CVR F TRIG",
+      "start_year_bc": 135,
+      "end_year_bc": 135,
+      "moneyer": "C. Curiatius Trigeminus filius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "241",
+      "babelon": "Trebania 1-5",
+      "inscription": "L.TREBANI",
+      "start_year_bc": 135,
+      "end_year_bc": 135,
+      "moneyer": "L. Trebanius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "242",
+      "babelon": "Minucia 3-6, 8",
+      "inscription": "C.AVG",
+      "start_year_bc": 135,
+      "end_year_bc": 135,
+      "moneyer": "C. Minucius C.f. Augurinus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "243",
+      "babelon": "Minucia 9-10, 12-14",
+      "inscription": "TI.MINVCI C.F AVGVRINI",
+      "start_year_bc": 134,
+      "end_year_bc": 134,
+      "moneyer": "Ti. Minucius C.f. Augurinus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "244",
+      "babelon": "Aburia 1-5",
+      "inscription": "C.ABVRI GEM",
+      "start_year_bc": 134,
+      "end_year_bc": 134,
+      "moneyer": "C. Aburius Geminus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "245",
+      "babelon": "Marcia 8-10",
+      "inscription": "M.MARC MN.F",
+      "start_year_bc": 134,
+      "end_year_bc": 134,
+      "moneyer": "M. Marcius Mn.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "246",
+      "babelon": "Numitoria 1-6",
+      "inscription": "C.NVMITORI",
+      "start_year_bc": 133,
+      "end_year_bc": 133,
+      "moneyer": "C. Numitorius C.f. Lem",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "247",
+      "babelon": "Calpurnia 2-4",
+      "inscription": "P.CALP",
+      "start_year_bc": 133,
+      "end_year_bc": 133,
+      "moneyer": "P. Calpurnius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "248",
+      "babelon": "Minucia 15-18",
+      "inscription": "L.MINVCI",
+      "start_year_bc": 133,
+      "end_year_bc": 133,
+      "moneyer": "L. Minucius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "249",
+      "babelon": "Maenia 7-10",
+      "inscription": "P.MAE ANT M.F",
+      "start_year_bc": 132,
+      "end_year_bc": 132,
+      "moneyer": "P. Maenius M.f. Antias or Antiaticus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "250",
+      "babelon": "Aburia 6-8",
+      "inscription": "M.ABVRI.M.F GEM",
+      "start_year_bc": 132,
+      "end_year_bc": 132,
+      "moneyer": "M. Aburius M.F. Geminus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "251",
+      "babelon": "Fabrinia 1-4",
+      "inscription": "M.FABRINI",
+      "start_year_bc": 132,
+      "end_year_bc": 132,
+      "moneyer": "M. Fabrinius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "252",
+      "babelon": "Postumia 1",
+      "inscription": "L.POST.ALB",
+      "start_year_bc": 131,
+      "end_year_bc": 131,
+      "moneyer": "L. Postumius L.f. Albinus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "253",
+      "babelon": "Opeimia 12-14",
+      "inscription": "L.OPEIMI",
+      "start_year_bc": 131,
+      "end_year_bc": 131,
+      "moneyer": "L. Opimius Q.f.",
+      "career": "Cos. 121",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "254",
+      "babelon": "Opeimia 16",
+      "inscription": "M.OPEIMI",
+      "start_year_bc": 131,
+      "end_year_bc": 131,
+      "moneyer": "M. Opeimus Q.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "255",
+      "babelon": "Acilia 4-7",
+      "inscription": "M.ACILIVS M.F",
+      "start_year_bc": 130,
+      "end_year_bc": 130,
+      "moneyer": "M. Acilius M.f",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "256",
+      "babelon": "Caecilia 21-26, 15-16",
+      "inscription": "Q.METE",
+      "start_year_bc": 130,
+      "end_year_bc": 130,
+      "moneyer": "Q. Caecilius Metellus",
+      "career": "Cos. 123",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "257",
+      "babelon": "Terentia 7, Vargunteia 1-5",
+      "inscription": "M.VARG",
+      "start_year_bc": 130,
+      "end_year_bc": 130,
+      "moneyer": "M. Vargunteius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "258",
+      "babelon": "Julia 2",
+      "inscription": "SEX.IVLI CAISAR",
+      "start_year_bc": 129,
+      "end_year_bc": 129,
+      "moneyer": "Sex. Julius Caesar",
+      "career": "Pr. 123",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "259",
+      "babelon": "Marcia 11",
+      "inscription": "Q.PILIPVS",
+      "start_year_bc": 129,
+      "end_year_bc": 129,
+      "moneyer": "Q. Marcius Q.n. Philippus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "260",
+      "babelon": "Cloulia 1",
+      "inscription": "T.CLOVLI",
+      "start_year_bc": 128,
+      "end_year_bc": 128,
+      "moneyer": "T. Cloulius (Cloelius)",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "261",
+      "babelon": "Domitia 14,3-5",
+      "inscription": "CN.DOM",
+      "start_year_bc": 128,
+      "end_year_bc": 128,
+      "moneyer": "Cn. Domitius Calvinus or Ahenobarbus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "262",
+      "babelon": "Caecilia 38-42",
+      "inscription": "Testa di elefante",
+      "start_year_bc": 128,
+      "end_year_bc": 128,
+      "moneyer": "L. Caecilius Metellus Diadematus (o Dalmaticus)",
+      "career": "Cos. 117 (o Cos. 119)",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "263",
+      "babelon": "Caecilia 28,29,31-34",
+      "inscription": "M.METELLVS Q.F",
+      "start_year_bc": 127,
+      "end_year_bc": 127,
+      "moneyer": "M. Caecilius Q.f. Q.n. Metellus",
+      "career": "Cos. 115",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "264",
+      "babelon": "Servilia 5,6,8-11",
+      "inscription": "C.SERVEIL",
+      "start_year_bc": 127,
+      "end_year_bc": 127,
+      "moneyer": "C. Servilius Vatia",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "265",
+      "babelon": "Fabia 5,8,10",
+      "inscription": "Q.MAX",
+      "start_year_bc": 127,
+      "end_year_bc": 127,
+      "moneyer": "Q. Fabius Maximus",
+      "career": "Cos. 116",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "266",
+      "babelon": "Cassia 1-3",
+      "inscription": "C.CASSI",
+      "start_year_bc": 126,
+      "end_year_bc": 126,
+      "moneyer": "C. Cassius C.f. Longinus",
+      "career": "? figlio di Gaio Cassio Longino",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "267",
+      "babelon": "Quinctia 2-5",
+      "inscription": "T.Q",
+      "start_year_bc": 126,
+      "end_year_bc": 126,
+      "moneyer": "T. Quinctius T.f. Flaminius",
+      "career": "? figlio dell'omonimo console 123",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "268",
+      "babelon": "Fabia 11",
+      "inscription": "N.FABI PICTOR",
+      "start_year_bc": 126,
+      "end_year_bc": 126,
+      "moneyer": "N. Fabius N.f. Q.n. Pictor",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "269",
+      "babelon": "Caecilia 14,17,19",
+      "inscription": "C.METELLVS",
+      "start_year_bc": 125,
+      "end_year_bc": 125,
+      "moneyer": "C. Caecilius Metellus Caprarius",
+      "career": "COS. 113",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "270",
+      "babelon": "Porcia 3",
+      "inscription": "M.PORC LAECA",
+      "start_year_bc": 125,
+      "end_year_bc": 125,
+      "moneyer": "M. Porcius Laeca",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "271",
+      "babelon": "Acilia 1-3",
+      "inscription": "MN.ACILI BALBVS",
+      "start_year_bc": 125,
+      "end_year_bc": 125,
+      "moneyer": "Mn. Acilius Balbus",
+      "career": "Cos. 114",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "273",
+      "babelon": "Fabia 1,4",
+      "inscription": "Q.FABI LABEO",
+      "start_year_bc": 124,
+      "end_year_bc": 124,
+      "moneyer": "Q. Fabius Q.n. Q.f. Labeo",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "274",
+      "babelon": "Porcia 1-2",
+      "inscription": "C.CATO",
+      "start_year_bc": 123,
+      "end_year_bc": 123,
+      "moneyer": "C. Porcius Cato",
+      "career": "Cos. 114",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "275",
+      "babelon": "Fannia 1-3",
+      "inscription": "M.FAN C.F",
+      "start_year_bc": 123,
+      "end_year_bc": 123,
+      "moneyer": "M. Fannius C.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "276",
+      "babelon": "Papiria 6",
+      "inscription": "M.CARBO",
+      "start_year_bc": 122,
+      "end_year_bc": 122,
+      "moneyer": "M. Papirius Carbo",
+      "career": "Pr.?, Sicilia",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "277",
+      "babelon": "Minucia 1-2",
+      "inscription": "Q.MINV RVF",
+      "start_year_bc": 122,
+      "end_year_bc": 122,
+      "moneyer": "Q. Minucius Rufus",
+      "career": "Leg. 110",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "278",
+      "babelon": "Plutia 1",
+      "inscription": "C.PLVTI",
+      "start_year_bc": 121,
+      "end_year_bc": 121,
+      "moneyer": "C. Plautius C.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "279",
+      "babelon": "Papiria 7,9",
+      "inscription": "CARB",
+      "start_year_bc": 121,
+      "end_year_bc": 121,
+      "moneyer": "Cn. Papirius Carbo",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "280",
+      "babelon": "Tullia 1",
+      "inscription": "M.TVLLI",
+      "start_year_bc": 120,
+      "end_year_bc": 120,
+      "moneyer": "M. Tullius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "281",
+      "babelon": "Furia 18",
+      "inscription": "M.FOVRI L.F PHILI",
+      "start_year_bc": 119,
+      "end_year_bc": 119,
+      "moneyer": "M. Furius L.f Philus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "282/1",
+      "babelon": "Aurelia 20",
+      "inscription": "M.AVRELI SCAVRI",
+      "start_year_bc": 118,
+      "end_year_bc": 118,
+      "moneyer": "M. Aurelius M.f. Scaurus",
+      "career": "Q.?",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "282/1",
+      "babelon": "Licinia 11-15",
+      "inscription": "L.LIC",
+      "start_year_bc": 118,
+      "end_year_bc": 118,
+      "moneyer": "L. Licinius Crassus",
+      "career": "Cos. 95",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "282/1",
+      "babelon": "Domitia 15-19",
+      "inscription": "CN.DOM",
+      "start_year_bc": 118,
+      "end_year_bc": 118,
+      "moneyer": "Cn. Domitius Ahenobarbus",
+      "career": "Cos. 96",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "282/2",
+      "babelon": "Cosconia 1",
+      "inscription": "L.COSCO M.F",
+      "start_year_bc": 118,
+      "end_year_bc": 118,
+      "moneyer": "L. Cosconius M.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "282/3",
+      "babelon": "Poblicia 1",
+      "inscription": "C.MALLE C.F",
+      "start_year_bc": 118,
+      "end_year_bc": 118,
+      "moneyer": "C. Publicius Malleolus C.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "282/4",
+      "babelon": "Pomponia 7",
+      "inscription": "L.POMPONI CN.F",
+      "start_year_bc": 118,
+      "end_year_bc": 118,
+      "moneyer": "L. Pomponius Cn.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "282/5",
+      "babelon": "Porcia 8",
+      "inscription": "L.PORCI LICI",
+      "start_year_bc": 118,
+      "end_year_bc": 118,
+      "moneyer": "L. Porcius Licinus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "283",
+      "babelon": "Marcia 16-17, Fabia 12-13, Roscia 1-2",
+      "inscription": "Q.MAR",
+      "start_year_bc": 118,
+      "end_year_bc": 117,
+      "moneyer": "Q. Marcius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "284",
+      "babelon": "Calidia 1,3",
+      "inscription": "M.CALID",
+      "start_year_bc": 117,
+      "end_year_bc": 116,
+      "moneyer": "M. Calidius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "284",
+      "babelon": "Fulvia 1,2",
+      "inscription": "CN.FOVL",
+      "start_year_bc": 117,
+      "end_year_bc": 116,
+      "moneyer": "Cn. Fulvius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "284",
+      "babelon": "Caecilia 35-36",
+      "inscription": "Q.MET",
+      "start_year_bc": 117,
+      "end_year_bc": 116,
+      "moneyer": "Q. Caecilius Metellus Numidicus o Nepos",
+      "career": "Cos. 109 o Cos. 98",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "285",
+      "babelon": "Domitia 7, 9-13",
+      "inscription": "CN.DOMI",
+      "start_year_bc": 116,
+      "end_year_bc": 115,
+      "moneyer": "Cn. Domitius Cn.f. Cn.n. Ahenobarbus",
+      "career": "Cos. 109 o Cos. 98",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "285",
+      "babelon": "Curtia 2-7",
+      "inscription": "Q.CVRT",
+      "start_year_bc": 116,
+      "end_year_bc": 115,
+      "moneyer": "Q. Curtius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "285",
+      "babelon": "Junia 9-14",
+      "inscription": "M.SILA",
+      "start_year_bc": 116,
+      "end_year_bc": 115,
+      "moneyer": "M. Iunius Silanus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "286",
+      "babelon": "Sergia 1",
+      "inscription": "M.SERGI SILVS Q",
+      "start_year_bc": 116,
+      "end_year_bc": 115,
+      "moneyer": "M. Sergius Silus",
+      "career": "Q. 116 o 115",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "288",
+      "babelon": "Cornelia 18",
+      "inscription": "CETEGVS",
+      "start_year_bc": 115,
+      "end_year_bc": 114,
+      "moneyer": "Cethegus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "289",
+      "babelon": "Cipia 1,3-6",
+      "inscription": "M.CIPI M.F",
+      "start_year_bc": 115,
+      "end_year_bc": 114,
+      "moneyer": "M. Cipius M.f.",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "290",
+      "babelon": "Fonteia 1-6",
+      "inscription": "C.FONT",
+      "start_year_bc": 114,
+      "end_year_bc": 113,
+      "moneyer": "C. Fonteius",
+      "career": "Leg. 91",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "291",
+      "babelon": "Aemilia 7",
+      "inscription": "MN.AEMILIO LEP",
+      "start_year_bc": 114,
+      "end_year_bc": 113,
+      "moneyer": "Mn. Aemilius M.f. Lepidus",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "292",
+      "babelon": "Licinia 7-10",
+      "inscription": "P.NERVA",
+      "start_year_bc": 113,
+      "end_year_bc": 112,
+      "moneyer": "P. Licinius Nerva",
+      "career": "Pr. 104",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "293",
+      "babelon": "Marcia 12-14",
+      "inscription": "L.PHILIPPVS",
+      "start_year_bc": 113,
+      "end_year_bc": 112,
+      "moneyer": "L. Marcius Q.f. Q.n. Philippus",
+      "career": "Cos. 91",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "294",
+      "babelon": "Didia 2",
+      "inscription": "T.DEIDI",
+      "start_year_bc": 113,
+      "end_year_bc": 112,
+      "moneyer": "T. Didius",
+      "career": "Cos. 98",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "295",
+      "babelon": "Manlia 2",
+      "inscription": "L.TORQVA Q",
+      "start_year_bc": 113,
+      "end_year_bc": 112,
+      "moneyer": "L. Manlius Torquatus",
+      "career": "Q. 113 o 112",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "296",
+      "babelon": "Cornelia 19-23",
+      "inscription": "CN.BLASIO CN.F",
+      "start_year_bc": 112,
+      "end_year_bc": 111,
+      "moneyer": "Cn. Cornelius Cn.f. Blasio",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "297",
+      "babelon": "Quinctia 6",
+      "inscription": "TI.Q",
+      "start_year_bc": 112,
+      "end_year_bc": 111,
+      "moneyer": "Ti. Quinctius or Quinctilius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "298",
+      "babelon": "Caesia 1",
+      "inscription": "L.CAESI",
+      "start_year_bc": 112,
+      "end_year_bc": 111,
+      "moneyer": "L. Caesius or Caesilius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "299",
+      "babelon": "Claudia 2-3",
+      "inscription": "AP.CL",
+      "start_year_bc": 111,
+      "end_year_bc": 110,
+      "moneyer": "Ap. Claudius Ap.f. C.n. Pulcher",
+      "career": "Pr. 89, Cos. 79",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "299",
+      "babelon": "Mallia1-2",
+      "inscription": "T.MANL",
+      "start_year_bc": 111,
+      "end_year_bc": 110,
+      "moneyer": "T. Manlius Macinus",
+      "career": "Tr. Pl. 107",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "299",
+      "babelon": "",
+      "inscription": "Q.VR",
+      "start_year_bc": 111,
+      "end_year_bc": 110,
+      "moneyer": "Q. Urbinius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "300",
+      "babelon": "Claudia 1",
+      "inscription": "C.PVLCHER",
+      "start_year_bc": 110,
+      "end_year_bc": 109,
+      "moneyer": "C. Claudius Ap.f. C.n. Pulcher",
+      "career": "Cos. 92",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "301",
+      "babelon": "Porcia 4",
+      "inscription": "P.LAECA",
+      "start_year_bc": 110,
+      "end_year_bc": 109,
+      "moneyer": "P. Porcius Laeca",
+      "career": "Tr. Pl. 90s",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "302",
+      "babelon": "Flaminia 1",
+      "inscription": "L.FLAMINI CILO",
+      "start_year_bc": 109,
+      "end_year_bc": 108,
+      "moneyer": "L. Flaminius Chilo",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "303",
+      "babelon": "Aquillia 1",
+      "inscription": "MN.AQVIL",
+      "start_year_bc": 109,
+      "end_year_bc": 108,
+      "moneyer": "Mn. Aquillius",
+      "career": "Cos. 101",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "304",
+      "babelon": "Memmia 1",
+      "inscription": "L.MEMMI",
+      "start_year_bc": 109,
+      "end_year_bc": 108,
+      "moneyer": "L. Memmius",
+      "career": "visitò l'Egitto come senatore 112",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "305",
+      "babelon": "Lutatia 2,5",
+      "inscription": "Q.LVTATI CERCO Q",
+      "start_year_bc": 109,
+      "end_year_bc": 108,
+      "moneyer": "Q. Lutatius Cerco",
+      "career": "Q. 109 o 108",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "306",
+      "babelon": "Valeria 11",
+      "inscription": "L.VALERI FLACCI",
+      "start_year_bc": 108,
+      "end_year_bc": 107,
+      "moneyer": "L. Valerius L.f. L.n. Flaccus",
+      "career": "Cos. 100",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "307",
+      "babelon": "Fonteia 7,8",
+      "inscription": "MN.FONTEI",
+      "start_year_bc": 108,
+      "end_year_bc": 107,
+      "moneyer": "Mn. Fonteius",
+      "career": "",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "308",
+      "babelon": "Herennia 1-4, Cornelia 37",
+      "inscription": "M.HERENNI",
+      "start_year_bc": 108,
+      "end_year_bc": 107,
+      "moneyer": "M. Herennius M.f.",
+      "career": "Cos. 93",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "309",
+      "babelon": "Manlia 1",
+      "inscription": "A.MANLI Q.F SER",
+      "start_year_bc": 118,
+      "end_year_bc": 107,
+      "moneyer": "A. Manlius Q.f.",
+      "career": "Leg. 107-105",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "310",
+      "babelon": "Cornelia 17",
+      "inscription": "CN.CORNEL.L.F SISENA",
+      "start_year_bc": 118,
+      "end_year_bc": 107,
+      "moneyer": "C. Cornelius L.f. Sisenna",
+      "career": "Pr.?119",
+      "period": "145-106 a.C. (fino al primo consolato di Gaio Mario)"
+    },
+    {
+      "rrc": "311",
+      "babelon": "Cornelia 24",
+      "inscription": "L.SCIP ASIAG",
+      "start_year_bc": 106,
+      "end_year_bc": 106,
+      "moneyer": "Lucio Cornelio Scipione Asiatico",
+      "career": "Cos. 83",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "312",
+      "babelon": "Sulpicia 1-4",
+      "inscription": "C.SVLPICI C.F",
+      "start_year_bc": 106,
+      "end_year_bc": 106,
+      "moneyer": "C. Sulpicius C.f.",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "313",
+      "babelon": "Memmia 2-5",
+      "inscription": "L.MEMMI GAL",
+      "start_year_bc": 106,
+      "end_year_bc": 106,
+      "moneyer": "L. Memmius Galeria",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "314",
+      "babelon": "Aurelia 21",
+      "inscription": "L.COT",
+      "start_year_bc": 105,
+      "end_year_bc": 105,
+      "moneyer": "L. Aurelius Cotta",
+      "career": "Tr.Pl. 103, Pr.?95",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "315",
+      "babelon": "Hostilia 1",
+      "inscription": "L.H.TVB",
+      "start_year_bc": 105,
+      "end_year_bc": 105,
+      "moneyer": "L. Hostilius Tubulus",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "316",
+      "babelon": "Thoria 1",
+      "inscription": "L.THORIVS BALBVS",
+      "start_year_bc": 105,
+      "end_year_bc": 105,
+      "moneyer": "L. Thorius Balbus",
+      "career": "Leg. 79",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "317",
+      "babelon": "Appuleia 1-3",
+      "inscription": "L.SATVRN",
+      "start_year_bc": 104,
+      "end_year_bc": 104,
+      "moneyer": "Lucius Appuleius Saturninus",
+      "career": "Tr.Pl. I:103 II:100",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "318",
+      "babelon": "Coelia 2,3",
+      "inscription": "C.COEL CALD",
+      "start_year_bc": 104,
+      "end_year_bc": 104,
+      "moneyer": "C. Coelius C.f. C.n. Caldus",
+      "career": "Cos. 94",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "319",
+      "babelon": "Minucia 19",
+      "inscription": "Q.THERM M.F",
+      "start_year_bc": 103,
+      "end_year_bc": 103,
+      "moneyer": "Q. Minucius M.f. Thermus",
+      "career": "nel consilium di Pompeus Strabo ad Asculum",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "320",
+      "babelon": "Julia 4",
+      "inscription": "L.IVLI L.F CAESAR",
+      "start_year_bc": 103,
+      "end_year_bc": 103,
+      "moneyer": "L. Julius L.f. Sex.n. Caesar",
+      "career": "Cos. 90",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "321",
+      "babelon": "Cassia 4",
+      "inscription": "L.CASSI CAEICIAN",
+      "start_year_bc": 102,
+      "end_year_bc": 102,
+      "moneyer": "L. Cassius Caeicianus",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "322",
+      "babelon": "Fabia 14-16",
+      "inscription": "C.FABI C.F",
+      "start_year_bc": 102,
+      "end_year_bc": 102,
+      "moneyer": "C. Fabius C.f. Q.n. Hadrianus",
+      "career": "Pr. 84",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "323",
+      "babelon": "Julia 3",
+      "inscription": "L.IVLI",
+      "start_year_bc": 101,
+      "end_year_bc": 101,
+      "moneyer": "L. Julius",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "324",
+      "babelon": "Lucilia 1",
+      "inscription": "M.LVCILI RVF",
+      "start_year_bc": 101,
+      "end_year_bc": 101,
+      "moneyer": "M. Lucilius Mn.f. M.n. Rufus",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "325",
+      "babelon": "Sentia 1",
+      "inscription": "L.SENTI.C.F",
+      "start_year_bc": 101,
+      "end_year_bc": 101,
+      "moneyer": "L. Sentius C.f.",
+      "career": "Pr.?93-89",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "326",
+      "babelon": "Fundania 1,2",
+      "inscription": "C.FVNDAN Q",
+      "start_year_bc": 101,
+      "end_year_bc": 101,
+      "moneyer": "C. Fundanius",
+      "career": "Q. 101",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "327",
+      "babelon": "Servilia 13",
+      "inscription": "M SERVEILI C.F",
+      "start_year_bc": 100,
+      "end_year_bc": 100,
+      "moneyer": "M. Servilius C.f. M.n. Vatia Isauricus",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "328",
+      "babelon": "Servilia 14",
+      "inscription": "P.SERVILI M.F RVLLI",
+      "start_year_bc": 100,
+      "end_year_bc": 100,
+      "moneyer": "P. Servilius M.f. Rullus",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "329",
+      "babelon": "Cornelia 25-27",
+      "inscription": "LENT.MAR.F",
+      "start_year_bc": 100,
+      "end_year_bc": 100,
+      "moneyer": "P. Cornelius Lentulus Marcellinus",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "330",
+      "babelon": "Calpurnia 5",
+      "inscription": "PISO",
+      "start_year_bc": 100,
+      "end_year_bc": 100,
+      "moneyer": "L. Calpurnius Piso Caesoninus",
+      "career": "Q. Ostiensis 100, Pr. 90",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "330",
+      "babelon": "Servilia 12",
+      "inscription": "CAEPIO Q",
+      "start_year_bc": 100,
+      "end_year_bc": 100,
+      "moneyer": "Q. Servilius Caepio",
+      "career": "Q. Urbanus 100,?Pr. 91",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "331",
+      "babelon": "Vettia 1",
+      "inscription": "P.SABIN Q",
+      "start_year_bc": 99,
+      "end_year_bc": 99,
+      "moneyer": "P. (Vettius?) Sabinus",
+      "career": "Q. 99",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "332",
+      "babelon": "Cloulia 2",
+      "inscription": "T.CLOVLI Q",
+      "start_year_bc": 98,
+      "end_year_bc": 98,
+      "moneyer": "T. Cloulius (Cloelius)",
+      "career": "Leg. 83",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "333",
+      "babelon": "Egnatuleia 1",
+      "inscription": "C.EGNATVLEI C.F Q",
+      "start_year_bc": 97,
+      "end_year_bc": 97,
+      "moneyer": "C. Egnatuleius C.f.",
+      "career": "Q. 97",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "334",
+      "babelon": "Pomponia 6, 1-5",
+      "inscription": "L.POMPON MOLO",
+      "start_year_bc": 97,
+      "end_year_bc": 97,
+      "moneyer": "L. Pomponius L.f. M.n. Molo",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "335",
+      "babelon": "Poblicia 2-4, 6-8",
+      "inscription": "C.MALL",
+      "start_year_bc": 96,
+      "end_year_bc": 96,
+      "moneyer": "C. Publicius Malleolus",
+      "career": "Q. 80",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "335",
+      "babelon": "Postumia 2-6",
+      "inscription": "A.ALBINVS S.F",
+      "start_year_bc": 96,
+      "end_year_bc": 96,
+      "moneyer": "A. Postumius S(p).f. Albinus",
+      "career": "presente nella battaglia di Porta Collina dell' 82 a.C.",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "335",
+      "babelon": "Caecilia 45-46",
+      "inscription": "L.METEL",
+      "start_year_bc": 96,
+      "end_year_bc": 96,
+      "moneyer": "L. Caecilius L.f. Q.n. Metellus Delmaticus",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "336",
+      "babelon": "Aelia 4",
+      "inscription": "C.ALLI BALA",
+      "start_year_bc": 92,
+      "end_year_bc": 92,
+      "moneyer": "C. Allius Bala",
+      "career": "",
+      "period": "106-92 a.C. (dai consolati di Gaio Mario alla guerra sociale)"
+    },
+    {
+      "rrc": "337",
+      "babelon": "Iunia 15-21, 23",
+      "inscription": "D.SILANVS L.F",
+      "start_year_bc": 91,
+      "end_year_bc": 91,
+      "moneyer": "D. Junius L.f. Silanus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "340",
+      "babelon": "Calpurnia 6-16, 18-21",
+      "inscription": "L.PISO FRVGI",
+      "start_year_bc": 90,
+      "end_year_bc": 90,
+      "moneyer": "L. Capurnius L.f. L.n. Piso Frugi",
+      "career": "Pr. 74",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "341",
+      "babelon": "Titia 1-7",
+      "inscription": "Q.TITI",
+      "start_year_bc": 90,
+      "end_year_bc": 90,
+      "moneyer": "Q. Titius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "342",
+      "babelon": "Vibia 1-15",
+      "inscription": "C.VIBIVS C.F PANSA",
+      "start_year_bc": 90,
+      "end_year_bc": 90,
+      "moneyer": "C. Vibius C.f. Pansa",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "343",
+      "babelon": "Porcia 5-7",
+      "inscription": "M.CATO",
+      "start_year_bc": 89,
+      "end_year_bc": 89,
+      "moneyer": "M. Porcius Cato",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "344",
+      "babelon": "Tituria 1-7, Turillia 1-2",
+      "inscription": "L.TITVRI L.F SABIN",
+      "start_year_bc": 89,
+      "end_year_bc": 89,
+      "moneyer": "L. Titurius L.f. Sabinus",
+      "career": "Leg. 75",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "345",
+      "babelon": "Cornelia 50-53",
+      "inscription": "CN.LENTVL",
+      "start_year_bc": 88,
+      "end_year_bc": 88,
+      "moneyer": "Cn. Cornelius Cn.f. Lentulus Clodianus",
+      "career": "Cos. 72",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "346",
+      "babelon": "Marcia 18-23",
+      "inscription": "C.CENSORIN",
+      "start_year_bc": 88,
+      "end_year_bc": 88,
+      "moneyer": "C. Marcius Censorinus",
+      "career": "Leg. 82",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "550",
+      "babelon": "Oppia 1-2",
+      "inscription": "Q. OPPIVS PR",
+      "start_year_bc": 88,
+      "end_year_bc": 88,
+      "moneyer": "Q. Oppius",
+      "career": "Pr. 89",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "347",
+      "babelon": "",
+      "inscription": "M.FONTEIUS",
+      "start_year_bc": "",
+      "end_year_bc": 87,
+      "moneyer": "M. Fonteius",
+      "career": "Q. 84, Pr. 75",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "348",
+      "babelon": "Rubria 1-6, 8",
+      "inscription": "L.RVBRI DOSSENI",
+      "start_year_bc": 87,
+      "end_year_bc": 87,
+      "moneyer": "L. Rubrius Dossenus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "349",
+      "babelon": "Memmia 8",
+      "inscription": "L.C.MEMIES L.F GAL",
+      "start_year_bc": 87,
+      "end_year_bc": 87,
+      "moneyer": "L. Memmius L.f. Gal.",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "349",
+      "babelon": "Memmia 8",
+      "inscription": "L.C.MEMIES L.F GAL",
+      "start_year_bc": 87,
+      "end_year_bc": 87,
+      "moneyer": "C. Memmius L.f. Gal.",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "350A",
+      "babelon": "Gargilia 1-5",
+      "inscription": "GAR",
+      "start_year_bc": 86,
+      "end_year_bc": 86,
+      "moneyer": "C. Gargonius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "350A",
+      "babelon": "Ogulnia 1-3, 5-12",
+      "inscription": "OGVL",
+      "start_year_bc": 86,
+      "end_year_bc": 86,
+      "moneyer": "Ogulnius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "350A",
+      "babelon": "Vergilia 1, 3-12",
+      "inscription": "VER",
+      "start_year_bc": 86,
+      "end_year_bc": 86,
+      "moneyer": "M. Vergilius or Verginius",
+      "career": "Tr. Pl. 87",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "351",
+      "babelon": "Fannia 4",
+      "inscription": "M.FAN",
+      "start_year_bc": 86,
+      "end_year_bc": 86,
+      "moneyer": "M. Fannius",
+      "career": "Aed. Pl. 86, Pr. 80",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "351",
+      "babelon": "Critonia 1",
+      "inscription": "L.CRIT",
+      "start_year_bc": 86,
+      "end_year_bc": 86,
+      "moneyer": "L. Critonius",
+      "career": "Aed. Pl. 86",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "352",
+      "babelon": "Julia 5-7",
+      "inscription": "L.IVLI BVRSIO",
+      "start_year_bc": 85,
+      "end_year_bc": 85,
+      "moneyer": "L. Julius Bursio",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "353",
+      "babelon": "Fonteia 9-12, 14",
+      "inscription": "MN.FONTEI C.F",
+      "start_year_bc": 85,
+      "end_year_bc": 85,
+      "moneyer": "Mn. Fonteius C.f.",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "354",
+      "babelon": "Licinia 16,17",
+      "inscription": "C.LICINIVS L.F MACER",
+      "start_year_bc": 84,
+      "end_year_bc": 84,
+      "moneyer": "C. Licinius L.f. Macer",
+      "career": "Pr.?68",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "355",
+      "babelon": "Cassia 5",
+      "inscription": "C.CASSIVS",
+      "start_year_bc": 84,
+      "end_year_bc": 84,
+      "moneyer": "C. Cassius Longinus",
+      "career": "Cos. 73",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "355",
+      "babelon": "Julia 8",
+      "inscription": "L.SALINAT",
+      "start_year_bc": 84,
+      "end_year_bc": 84,
+      "moneyer": "Livius Salinator",
+      "career": "Leg. di Sertorius 81",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "356",
+      "babelon": "Furia 19,20",
+      "inscription": "P.FORIVS CRASSIPES AED.CVR",
+      "start_year_bc": 84,
+      "end_year_bc": 84,
+      "moneyer": "P. Furius Crassipes",
+      "career": "Aed. Cur. 84",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "357",
+      "babelon": "Norbana 1-2",
+      "inscription": "C.NORBANVS",
+      "start_year_bc": 83,
+      "end_year_bc": 83,
+      "moneyer": "C. Norbanus C.f.",
+      "career": "Pr. 43, Cos. 38",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "358",
+      "babelon": "",
+      "inscription": "LATERENS",
+      "start_year_bc": 83,
+      "end_year_bc": 83,
+      "moneyer": "Mn. Iuventius L.f. Laterensis",
+      "career": "Pr. 51",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "359",
+      "babelon": "Cornelia 28-30",
+      "inscription": "L.SVLLA IMPER.ITERVM",
+      "start_year_bc": 84,
+      "end_year_bc": 83,
+      "moneyer": "L. Cornelius L.f. P.n. Sulla Felix",
+      "career": "Cos. I 88, II 80",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "360",
+      "babelon": "Crepusia 2-3",
+      "inscription": "P.CREPVSI",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "P. Crepusius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "360",
+      "babelon": "Mamilia 7-9",
+      "inscription": "C.LIMETAN",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "C. Mamilius C.f. Limetanus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "360",
+      "babelon": "Marcia 25-27",
+      "inscription": "L.CENSORIN",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "L. Marcius Censorinus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "361",
+      "babelon": "Crepusia 1",
+      "inscription": "P.CREPVSI",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "P. Crepusius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "362",
+      "babelon": "Mamilia 6",
+      "inscription": "C.MAMIL LIMETANUS C.F",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "C. Mamilius C.f. Limetanus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "363",
+      "babelon": "Marcia 24",
+      "inscription": "L.CENSORIN",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "L. Marcius Censorinus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "364",
+      "babelon": "Antonia 1",
+      "inscription": "Q.ANTO BALB PR",
+      "start_year_bc": 83,
+      "end_year_bc": 82,
+      "moneyer": "Q. Antonius Balbus",
+      "career": "Pr. 82",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "365",
+      "babelon": "Valeria 12",
+      "inscription": "C.VAL FLA IMPERAT",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "C. Valerius C.f. L.n. Flaccus",
+      "career": "Procos. 82 Gallia transalpina, Cos. 93",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "366",
+      "babelon": "Annia 1-5",
+      "inscription": "C.ANNIVS T.F T.N PRO.COS",
+      "start_year_bc": 82,
+      "end_year_bc": 81,
+      "moneyer": "C. Annius T.f. T.n. (Luscus)",
+      "career": "Procos. 82, Spain",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "366",
+      "babelon": "Fabia 17",
+      "inscription": "L.FABI L.F HISP Q",
+      "start_year_bc": 82,
+      "end_year_bc": 81,
+      "moneyer": "L. Fabius L.f. Hispaniensis",
+      "career": "Q. 82, Spain",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "366",
+      "babelon": "Tarquitia 1",
+      "inscription": "C.TARQVITI P.F Q",
+      "start_year_bc": 82,
+      "end_year_bc": 81,
+      "moneyer": "C. Tarquitius P.f.",
+      "career": "Q. 82, Spain",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "367",
+      "babelon": "Cornelia 38-43",
+      "inscription": "L.SVLLA IMPE",
+      "start_year_bc": 84,
+      "end_year_bc": 83,
+      "moneyer": "L. Cornelius L.f. P.n. Sulla Felix",
+      "career": "Cos. I 88, II 80",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "367",
+      "babelon": "Manlia 3-8",
+      "inscription": "L.MANLI PRO Q",
+      "start_year_bc": 82,
+      "end_year_bc": 82,
+      "moneyer": "L. Manlius L.f. Torquatus",
+      "career": "ProQ. 82, Cos. 65",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "368",
+      "babelon": "Cornelia 34",
+      "inscription": "L.SVLLA IMPE",
+      "start_year_bc": 84,
+      "end_year_bc": 83,
+      "moneyer": "L. Cornelius L.f. P.n. Sulla Felix",
+      "career": "Cos. I 88, II 80",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "369",
+      "babelon": "Caecilia 30",
+      "inscription": "M. METELLVS.Q.F",
+      "start_year_bc": 82,
+      "end_year_bc": 80,
+      "moneyer": "M. Caecilius Q.f. L.n. Metellus Pius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "370",
+      "babelon": "Servilia 7",
+      "inscription": "C.SERVEIL",
+      "start_year_bc": 82,
+      "end_year_bc": 80,
+      "moneyer": "C. Servilius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "371",
+      "babelon": "Fabia 6",
+      "inscription": "Q.MAX",
+      "start_year_bc": 82,
+      "end_year_bc": 80,
+      "moneyer": "Q. Fabius Maximus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "372",
+      "babelon": "Postumia 7,8",
+      "inscription": "A.POST A.F S.N ALBIN",
+      "start_year_bc": 81,
+      "end_year_bc": 81,
+      "moneyer": "A. Postumius A.f. SP.n. Albinus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "374",
+      "babelon": "Caecilia 43,44",
+      "inscription": "Q.C.M.P.IMPER",
+      "start_year_bc": 81,
+      "end_year_bc": 81,
+      "moneyer": "Q. Caecilius Q.f. L.n. Metellus Pius",
+      "career": "Cos. 80",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "377",
+      "babelon": "Volteia 6",
+      "inscription": "L.VOL L.F STRAB",
+      "start_year_bc": 81,
+      "end_year_bc": 81,
+      "moneyer": "L. Volumnius L.f. Ani.",
+      "career": "on the consilium of Pompey Strabo at Asculum",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "378",
+      "babelon": "Maria 7-9",
+      "inscription": "C.MARI C.F CAPIT",
+      "start_year_bc": 81,
+      "end_year_bc": 81,
+      "moneyer": "C. Marius C.f. Capito",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "379",
+      "babelon": "Procilia 1-2",
+      "inscription": "L.PROCILI F",
+      "start_year_bc": 80,
+      "end_year_bc": 80,
+      "moneyer": "L. Procilius Filius",
+      "career": "Senator 56",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "380",
+      "babelon": "Poblicia 9",
+      "inscription": "C.POBLICI Q.F",
+      "start_year_bc": 80,
+      "end_year_bc": 80,
+      "moneyer": "C. Publicius Q.f.",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "381",
+      "babelon": "Cornelia 46-7, Manlia 9-10",
+      "inscription": "A.MANLI A.F Q",
+      "start_year_bc": 80,
+      "end_year_bc": 80,
+      "moneyer": "A. Manlius A.f. Q.n.",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "382",
+      "babelon": "Naevia 6",
+      "inscription": "C.NAE BALB",
+      "start_year_bc": 79,
+      "end_year_bc": 79,
+      "moneyer": "C. Naevius Balbus",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "383",
+      "babelon": "Claudia 5",
+      "inscription": "TI.CLAVD TI.F AP.N",
+      "start_year_bc": 79,
+      "end_year_bc": 79,
+      "moneyer": "Ti. Claudius Ti.f. Ap.n. Nero",
+      "career": "Pr. prima 63 o 67.",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "384",
+      "babelon": "Papia 1",
+      "inscription": "L.PAPI",
+      "start_year_bc": 79,
+      "end_year_bc": 79,
+      "moneyer": "L. Papius",
+      "career": "",
+      "period": "92-79 a.C. (dalla guerra sociale alla dittatura di Silla)"
+    },
+    {
+      "rrc": "385",
+      "babelon": "Volteia 1-5",
+      "inscription": "M.VOLTEI M.F",
+      "start_year_bc": 78,
+      "end_year_bc": 78,
+      "moneyer": "M. Volteius M.f",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "386",
+      "babelon": "Cassia 6",
+      "inscription": "L.CASSI Q.F.",
+      "start_year_bc": 78,
+      "end_year_bc": 78,
+      "moneyer": "L. Cassius Q.f. Longinus",
+      "career": "Pr. 66",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "387",
+      "babelon": "Rutilia 1",
+      "inscription": "L.RVTILI FLAC",
+      "start_year_bc": 77,
+      "end_year_bc": 77,
+      "moneyer": "Lucio Rutilio Flacco",
+      "career": "Senatore 72",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "388",
+      "babelon": "Satriena 1",
+      "inscription": "P.SATRIENVS",
+      "start_year_bc": 77,
+      "end_year_bc": 77,
+      "moneyer": "P. Satrienus",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "389",
+      "babelon": "Rustia 1",
+      "inscription": "L.RVSTI",
+      "start_year_bc": 76,
+      "end_year_bc": 76,
+      "moneyer": "L. Rustius",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "390",
+      "babelon": "Lucretia 2,3",
+      "inscription": "L.LVCRETI TRIO",
+      "start_year_bc": 76,
+      "end_year_bc": 76,
+      "moneyer": "L. Lucretius Trio",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "391",
+      "babelon": "Egnatia 1-3",
+      "inscription": "C.EGNATIVS CN.F CN.N MAXSVMVS",
+      "start_year_bc": 75,
+      "end_year_bc": 75,
+      "moneyer": "C. Egnatius Cn.f. Cn.n. Maximus",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "392",
+      "babelon": "Farsuleia 1-2",
+      "inscription": "L.FARSVLEI MENSOR",
+      "start_year_bc": 75,
+      "end_year_bc": 75,
+      "moneyer": "L. Farsuleius Mensor",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "393",
+      "babelon": "Cornelia 54,55",
+      "inscription": "CN.LEN Q",
+      "start_year_bc": 76,
+      "end_year_bc": 75,
+      "moneyer": "Gneo Cornelio Lentulo Marcellino",
+      "career": "Cos. 56",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "393",
+      "babelon": "Cornelia 54-55",
+      "inscription": "LENT CVR * FL",
+      "start_year_bc": 76,
+      "end_year_bc": 75,
+      "moneyer": "Cn. Cornelius P.f. Lentulus Marcellinus",
+      "career": "Cos. 56",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "394",
+      "babelon": "Postumia 9",
+      "inscription": "C.POSTVMI AT",
+      "start_year_bc": 74,
+      "end_year_bc": 74,
+      "moneyer": "C. Postumius At? or Ta?",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "395",
+      "babelon": "Cossutia 1",
+      "inscription": "L.COSSVTI C.F SABVLA",
+      "start_year_bc": 74,
+      "end_year_bc": 74,
+      "moneyer": "L. Cossutius C.f. Sabula",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "396",
+      "babelon": "Plaetoria 2",
+      "inscription": "L.PLAETORI L.F Q",
+      "start_year_bc": 74,
+      "end_year_bc": 74,
+      "moneyer": "L. Plaetorius L.f. (Cestianus)",
+      "career": "Q. 74",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "397",
+      "babelon": "Cornelia 58",
+      "inscription": "P.LENT P.F L.N Q",
+      "start_year_bc": 74,
+      "end_year_bc": 74,
+      "moneyer": "P. Cornelius P.f. L.n. Lentulus Spinther",
+      "career": "Cos. 57",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "398",
+      "babelon": "Pomponia 23",
+      "inscription": "Q.POMPONI RVFVS",
+      "start_year_bc": 73,
+      "end_year_bc": 73,
+      "moneyer": "Q. Pomponius Cn.f. Rufus",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "399",
+      "babelon": "Crepereia 1-2",
+      "inscription": "Q.CREPEREI M.F ROCVS",
+      "start_year_bc": 72,
+      "end_year_bc": 72,
+      "moneyer": "Q. Crepereius M.f. Rocus",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "400",
+      "babelon": "Axia 1-2",
+      "inscription": "L.AXSIVS L.F NASO",
+      "start_year_bc": 71,
+      "end_year_bc": 71,
+      "moneyer": "L. Axsius L.f Naso",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "401",
+      "babelon": "Aqullia 2",
+      "inscription": "MN.AQVIL MN.F MN.N",
+      "start_year_bc": 71,
+      "end_year_bc": 71,
+      "moneyer": "Mn. Aquillius Mn.f.Mn.n",
+      "career": "Senatore 74",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "402",
+      "babelon": "Pompeia 6",
+      "inscription": "MAGNVS PROCOS",
+      "start_year_bc": 71,
+      "end_year_bc": 71,
+      "moneyer": "Cn. Pompeius Cn.f. Sex.n. Magnus",
+      "career": "Cos. I:70, II:55, III:52",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "403",
+      "babelon": "Fufia 1",
+      "inscription": "KALENI",
+      "start_year_bc": 70,
+      "end_year_bc": 70,
+      "moneyer": "Q. Fufius Calenus",
+      "career": "Cos. 47",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "403",
+      "babelon": "Mucia 1",
+      "inscription": "CORDI",
+      "start_year_bc": 70,
+      "end_year_bc": 70,
+      "moneyer": "P. Mucius Scaevola (Cordus)",
+      "career": "Pont. 69",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "404",
+      "babelon": "Vettia 2",
+      "inscription": "T.VETTIVS SABINVS",
+      "start_year_bc": 70,
+      "end_year_bc": 70,
+      "moneyer": "T. Vettius Sabinus",
+      "career": "Pr. 59",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "405",
+      "babelon": "Plaetoria 5-7,9-10",
+      "inscription": "M.PLAETORIVS CEST",
+      "start_year_bc": 69,
+      "end_year_bc": 69,
+      "moneyer": "M. Plaetorius M.f. Cestianus",
+      "career": "Pr.?64",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "406",
+      "babelon": "Sulpicia 6-7",
+      "inscription": "P.GALB AED.CVR",
+      "start_year_bc": 69,
+      "end_year_bc": 69,
+      "moneyer": "P. Sulpicius Galba",
+      "career": "Pont. 69",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "407",
+      "babelon": "Hosidia 1-2",
+      "inscription": "C.HOSIDI.C.F GETA III.VIR",
+      "start_year_bc": 68,
+      "end_year_bc": 68,
+      "moneyer": "C. Hosidus C.f. Geta",
+      "career": "proscritto 43",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "408",
+      "babelon": "Calpurnia 24-29",
+      "inscription": "C.PISO L.F FRVGI",
+      "start_year_bc": 67,
+      "end_year_bc": 67,
+      "moneyer": "C. Calpurnius Piso L.f. L.n. Frugi",
+      "career": "Q. 58",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "409",
+      "babelon": "Plaetoria 3-4",
+      "inscription": "M.PLAETORIVS M.F CESTIANVS AED.CVR",
+      "start_year_bc": 67,
+      "end_year_bc": 67,
+      "moneyer": "M. Plaetorius M.f. Cestianus",
+      "career": "Pr.?64",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "410",
+      "babelon": "Pomponia 8-22",
+      "inscription": "Q.POMPONI MVSA",
+      "start_year_bc": 66,
+      "end_year_bc": 66,
+      "moneyer": "Quintus Pomponius Musa",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "411",
+      "babelon": "Manlia 11-12",
+      "inscription": "L.TORQVAT III VIR",
+      "start_year_bc": 65,
+      "end_year_bc": 65,
+      "moneyer": "Lucius Manlius Torquatus",
+      "career": "Pr. 49",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "412",
+      "babelon": "Roscia 3",
+      "inscription": "L.ROSCI FABATI",
+      "start_year_bc": 64,
+      "end_year_bc": 64,
+      "moneyer": "L. Roscius Fabatus",
+      "career": "Pr. 49",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "413",
+      "babelon": "Cassia 10",
+      "inscription": "LONGIN III V",
+      "start_year_bc": 63,
+      "end_year_bc": 63,
+      "moneyer": "L. Cassius Longinus",
+      "career": "Procos. 48",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "414",
+      "babelon": "Furia 23",
+      "inscription": "L.FVRI CN.F BROCCHI",
+      "start_year_bc": 63,
+      "end_year_bc": 63,
+      "moneyer": "L. Furius Cn.f. Brocchus",
+      "career": "",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "415",
+      "babelon": "Aemilia 10",
+      "inscription": "PAVLLVS LEPIDVS",
+      "start_year_bc": 62,
+      "end_year_bc": 62,
+      "moneyer": "L. Aemilius Lepidus Paullus",
+      "career": "Cos. 50",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "416",
+      "babelon": "Scribonia 8",
+      "inscription": "LIBO",
+      "start_year_bc": 62,
+      "end_year_bc": 62,
+      "moneyer": "L. Scribonius Libo",
+      "career": "Cos. 34",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "417",
+      "babelon": "Aemilia 11",
+      "inscription": "PAVLLVS LEPIDVS",
+      "start_year_bc": 62,
+      "end_year_bc": 62,
+      "moneyer": "L. Aemilius Paullus Lepidus",
+      "career": "Cos. 50",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "417",
+      "babelon": "Scribonia 9",
+      "inscription": "LIBO",
+      "start_year_bc": 62,
+      "end_year_bc": 62,
+      "moneyer": "L. Scribonius Libo",
+      "career": "Cos. 34",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "418",
+      "babelon": "Calpurnia 22-23",
+      "inscription": "M.PISO M.F FRVGI",
+      "start_year_bc": 61,
+      "end_year_bc": 61,
+      "moneyer": "M. Pupius M.f. Piso Frugi",
+      "career": "Pr. 64",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "419",
+      "babelon": "Aemilia 20-25",
+      "inscription": "M.LEPIDVS",
+      "start_year_bc": 61,
+      "end_year_bc": 61,
+      "moneyer": "M. Aemilius Lepidus",
+      "career": "III vir r.p.c.",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "420",
+      "babelon": "Plautia 11-12",
+      "inscription": "P.YPSAE",
+      "start_year_bc": 60,
+      "end_year_bc": 60,
+      "moneyer": "P. Plautius Hypsaeus",
+      "career": "Pr.?55",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "421",
+      "babelon": "Nonia 1",
+      "inscription": "SEX.NONI SVFENAS",
+      "start_year_bc": 59,
+      "end_year_bc": 59,
+      "moneyer": "M. Nonius Sufenas",
+      "career": "Pr. 55",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "549",
+      "babelon": "Cornelia 57",
+      "inscription": "CN.LNTVL",
+      "start_year_bc": 59,
+      "end_year_bc": 59,
+      "moneyer": "Cn. Cornelius P.f. Lentulus Marcellinus",
+      "career": "Cos. 56",
+      "period": "78-59 a.C. (Pompeo, Crasso ed il primo consolato di Cesare)"
+    },
+    {
+      "rrc": "422",
+      "babelon": "Aemilia 8-9",
+      "inscription": "M.SCAVR AED.CVR",
+      "start_year_bc": 58,
+      "end_year_bc": 58,
+      "moneyer": "M. Aemilius Scaurus",
+      "career": "Aed.Cur. 58, Pr. 56",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "422",
+      "babelon": "Plautia 8-10",
+      "inscription": "P.HVPSAEVS AED.CVR",
+      "start_year_bc": 58,
+      "end_year_bc": 58,
+      "moneyer": "P. Plautius Hypsaeus",
+      "career": "Pr.?55",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "423",
+      "babelon": "Servilia 15",
+      "inscription": "C.SERVEIL C.F",
+      "start_year_bc": 57,
+      "end_year_bc": 57,
+      "moneyer": "C. Servilius C.f.",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "424",
+      "babelon": "Considia 1",
+      "inscription": "C.CONSIDI NONIANI",
+      "start_year_bc": 57,
+      "end_year_bc": 57,
+      "moneyer": "C. Considius Nonianus",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "425",
+      "babelon": "Marcia 28-29",
+      "inscription": "PHILIPPVS",
+      "start_year_bc": 56,
+      "end_year_bc": 56,
+      "moneyer": "L. Marcius Philippus or Q. Marcius Philippus",
+      "career": "Cos. 38 o Pr.?48",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "426",
+      "babelon": "Cornelia 59-63",
+      "inscription": "FAVSTVS",
+      "start_year_bc": 56,
+      "end_year_bc": 56,
+      "moneyer": "Faustus Cornelius L.f. L.n. Sulla",
+      "career": "Q. 54",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "427",
+      "babelon": "Memmia 9-10",
+      "inscription": "C.MEMMI C.F",
+      "start_year_bc": 56,
+      "end_year_bc": 56,
+      "moneyer": "C. Memmius",
+      "career": "Tr. Pl. 54",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "428",
+      "babelon": "Cassia 7-9",
+      "inscription": "Q.CASSIVS",
+      "start_year_bc": 55,
+      "end_year_bc": 55,
+      "moneyer": "Quintus Cassius Longinus",
+      "career": "Q. 52?",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "429",
+      "babelon": "Fonteia 17-18, Didia 1",
+      "inscription": "P.FONTEIVS P.F CAPITO",
+      "start_year_bc": 55,
+      "end_year_bc": 55,
+      "moneyer": "P. Fonteius P.f Capito",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "430",
+      "babelon": "Licinia 18",
+      "inscription": "P.CRASSVS M.F",
+      "start_year_bc": 55,
+      "end_year_bc": 55,
+      "moneyer": "Publius Licinius Crassus",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "431",
+      "babelon": "Plautia 13",
+      "inscription": "A.PLAVTIVS AED.CVR",
+      "start_year_bc": 55,
+      "end_year_bc": 55,
+      "moneyer": "A. Plautius",
+      "career": "Pr. 51",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "432",
+      "babelon": "Plancia 1",
+      "inscription": "CN.PLANCIVS AED.CVR",
+      "start_year_bc": 55,
+      "end_year_bc": 55,
+      "moneyer": "Cn. Plancius",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "433",
+      "babelon": "Iunia 30-32",
+      "inscription": "BRVTVS",
+      "start_year_bc": 54,
+      "end_year_bc": 54,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "434",
+      "babelon": "Pompeia 4-5, Cornelia 48,49",
+      "inscription": "Q.POMPEI RVFI",
+      "start_year_bc": 54,
+      "end_year_bc": 54,
+      "moneyer": "Q. Pompeius Q.n. Rufus",
+      "career": "Tr.Pl. 52",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "435",
+      "babelon": "Valeria 13",
+      "inscription": "MESSAL.F",
+      "start_year_bc": 53,
+      "end_year_bc": 53,
+      "moneyer": "M. Valerius Messala",
+      "career": "Cos. Suff. 32",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "436",
+      "babelon": "Vinicia 1",
+      "inscription": "L.VINICI",
+      "start_year_bc": 52,
+      "end_year_bc": 52,
+      "moneyer": "L. Vinicius",
+      "career": "Cos. Suff. 33",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "437",
+      "babelon": "Coelia 4-5, 7-12",
+      "inscription": "CALDVS IIIVIR",
+      "start_year_bc": 51,
+      "end_year_bc": 51,
+      "moneyer": "C. Coelius Caldus",
+      "career": "Q. 50",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "438",
+      "babelon": "Sulpicia 8",
+      "inscription": "SERV.SVLP",
+      "start_year_bc": 51,
+      "end_year_bc": 51,
+      "moneyer": "Ser. Sulpicius Ser.f. Q.n.",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "439",
+      "babelon": "Cornelia 69, Claudia 11",
+      "inscription": "MARCELLINUS",
+      "start_year_bc": 50,
+      "end_year_bc": 50,
+      "moneyer": "P. Cornelius Lentulus Marcellinus",
+      "career": "Q. 48",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "440",
+      "babelon": "Sicinia 5",
+      "inscription": "Q.SICINIVS III VIR",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "Q. Sicinius",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "441",
+      "babelon": "Claudia 7, Cornelia 68, Neria 1",
+      "inscription": "NERI Q.VRB",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "Cn. Nerius",
+      "career": "Q. Urbanus 49",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "442",
+      "babelon": "Acilia 8",
+      "inscription": "MN.ACILIVS III.VIR",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "Mn. Acilius Glabrio",
+      "career": "",
+      "period": "58-49 a.C. (Cesare in Gallia)"
+    },
+    {
+      "rrc": "443",
+      "babelon": "Iulia 9",
+      "inscription": "CAESAR",
+      "start_year_bc": 49,
+      "end_year_bc": 48,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "444",
+      "babelon": "Coponia 1-3",
+      "inscription": "C.COPONIVS PR",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "C. Coponius",
+      "career": "Pr. 49",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "444",
+      "babelon": "Sicinia 1-2, 4",
+      "inscription": "Q.SICINIVS III.VIR",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "Q. Sicinius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "445",
+      "babelon": "Cornelia 64-67, Neria 2",
+      "inscription": "L.LENTVLVS",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "L. Cornelius P.f. Lentulus Crus",
+      "career": "Cos. 49",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "445",
+      "babelon": "Claudia 9-10",
+      "inscription": "C.MARC COS",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "C. Claudius M.f. M.n. Marcellus",
+      "career": "Cos. 49",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "446",
+      "babelon": "Pompeia 8",
+      "inscription": "MAGN.PRO.COS",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "Cn. Pompeius Cn.f. Sex.n. Magnus",
+      "career": "Cos. I:70, II:55, III:52",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "446",
+      "babelon": "Calpurnia 30",
+      "inscription": "CN.PISO PROQ",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "Cn. Calpurnius Piso (Frugi?)",
+      "career": "proQ. 49, Cos. Suff. 23",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "447",
+      "babelon": "Terentia 15",
+      "inscription": "VARRO PRO.Q",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "M. Terentius Varro",
+      "career": "proQ. 49, Spain",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "447",
+      "babelon": "Pompeia 7",
+      "inscription": "MAGN.PRO.COS",
+      "start_year_bc": 49,
+      "end_year_bc": 49,
+      "moneyer": "Cn. Pompeius Cn.f. Sex.n. Magnus",
+      "career": "Cos. I:70, II:55, III:52",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "448",
+      "babelon": "Hostilia 2, 4-5",
+      "inscription": "L.HOSTILIVS SASERNA",
+      "start_year_bc": 48,
+      "end_year_bc": 48,
+      "moneyer": "L. Hostilius Saserna",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "449",
+      "babelon": "Vibia 16-21",
+      "inscription": "C.VIBIVS C.F C.N PANSA",
+      "start_year_bc": 48,
+      "end_year_bc": 48,
+      "moneyer": "C. Vibius C.f. C.n. Pansa Caetronianus",
+      "career": "Cos. 43",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "450",
+      "babelon": "Iunia 25-26, Postumia 10-11, 13-14",
+      "inscription": "ALBINVS BRVTI F",
+      "start_year_bc": 48,
+      "end_year_bc": 48,
+      "moneyer": "D. Iunius Brutus Albinus",
+      "career": "Cos. Desig. 42",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "451",
+      "babelon": "Vibia 22",
+      "inscription": "C.VIBIVS C.F C.N PANSA",
+      "start_year_bc": 48,
+      "end_year_bc": 48,
+      "moneyer": "C. Vibius C.f. C.n. Pansa Caetronianus",
+      "career": "Cos. 43",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "451",
+      "babelon": "Iunia27",
+      "inscription": "ALBINVS BRVTI F",
+      "start_year_bc": 48,
+      "end_year_bc": 48,
+      "moneyer": "D. Iunius Brutus Albinus",
+      "career": "Cos. Desig. 42",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "452",
+      "babelon": "Iulia 25-29",
+      "inscription": "CAESAR",
+      "start_year_bc": 48,
+      "end_year_bc": 47,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "453",
+      "babelon": "Plautia 14-15",
+      "inscription": "L.PLAVTIVS PLANCVS",
+      "start_year_bc": 47,
+      "end_year_bc": 47,
+      "moneyer": "L. Plautius Plancus",
+      "career": "Pr. 43",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "454",
+      "babelon": "Licinia 23-27",
+      "inscription": "A.LICINI NERVA III VIR",
+      "start_year_bc": 47,
+      "end_year_bc": 47,
+      "moneyer": "A. Licinius Nerva",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "455",
+      "babelon": "Antia 1-6",
+      "inscription": "C.ANTIVS C.F RESTIO",
+      "start_year_bc": 47,
+      "end_year_bc": 47,
+      "moneyer": "C. Antius C.f. Restio",
+      "career": "proscribed 43",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "456",
+      "babelon": "Iulia 15",
+      "inscription": "CAESAR DICT ITER",
+      "start_year_bc": 47,
+      "end_year_bc": 46,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "457",
+      "babelon": "Alliena 1",
+      "inscription": "A. ALLIENVS PRO.COS",
+      "start_year_bc": 47,
+      "end_year_bc": 47,
+      "moneyer": "Aulus Allienus",
+      "career": "Pro.Cos. 47",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "457",
+      "babelon": "Iulia 14",
+      "inscription": "CAESAR",
+      "start_year_bc": 47,
+      "end_year_bc": 47,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "458",
+      "babelon": "Iulia 10",
+      "inscription": "CAESAR",
+      "start_year_bc": 47,
+      "end_year_bc": 47,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "459",
+      "babelon": "Caecilia 47",
+      "inscription": "Q.METEL.PIVS SCIPIO IMP",
+      "start_year_bc": 47,
+      "end_year_bc": 46,
+      "moneyer": "Q. Caecilius Q.f. Q.n. Metellus Pius Scipio Nasica",
+      "career": "Cos. 52",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "460",
+      "babelon": "Caecilia 48-49, 51-52",
+      "inscription": "Q.METEL.PIVS SCIPIO IMP",
+      "start_year_bc": 47,
+      "end_year_bc": 46,
+      "moneyer": "Q. Caecilius Q.f. Q.n. Metellus Pius Scipio Nasica",
+      "career": "Cos. 52",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "460",
+      "babelon": "Licinia 19-22",
+      "inscription": "P.CRASSUS IVN.LEG.PRO.PR",
+      "start_year_bc": 47,
+      "end_year_bc": 46,
+      "moneyer": "P. Crassus Iunius",
+      "career": "Leg., Propr 47",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "461",
+      "babelon": "Caecilia 50",
+      "inscription": "Q.METEL.PIVS SCIPIO IMP",
+      "start_year_bc": 47,
+      "end_year_bc": 46,
+      "moneyer": "Q. Caecilius Q.f. Q.n. Metellus Pius Scipio Nasica",
+      "career": "Cos. 52",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "461",
+      "babelon": "Eppia 1",
+      "inscription": "EPPIUS LEG.F.C",
+      "start_year_bc": 47,
+      "end_year_bc": 46,
+      "moneyer": "M. Eppius",
+      "career": "Q.52, Legatus fisci castrensis 46. Leg. 44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "462",
+      "babelon": "Porcia 9-11",
+      "inscription": "M.CATO PRO.PR",
+      "start_year_bc": 47,
+      "end_year_bc": 46,
+      "moneyer": "M. Porcius Cato (Uticensis)",
+      "career": "Tr.Mil 67-66, 62, Pr. De reptundis 54, Propr 47-46",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "463",
+      "babelon": "Cordia 1-9",
+      "inscription": "MN.CORDIVS RVFVS IIIVIR",
+      "start_year_bc": 46,
+      "end_year_bc": 46,
+      "moneyer": "Mn. Cordius Rufus",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "464",
+      "babelon": "Carisia 1-13",
+      "inscription": "T.CARISIVS IIIVIR",
+      "start_year_bc": 46,
+      "end_year_bc": 46,
+      "moneyer": "T. Carisius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "465",
+      "babelon": "Considia 2-11",
+      "inscription": "C.CONSIDI PAETI",
+      "start_year_bc": 46,
+      "end_year_bc": 46,
+      "moneyer": "C. Considius Paetus",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "466",
+      "babelon": "Iulia 22-23",
+      "inscription": "C.CAESAR COS.TER",
+      "start_year_bc": 46,
+      "end_year_bc": 46,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "466",
+      "babelon": "Hirtia 1-2",
+      "inscription": "A.HIRTIVS PR",
+      "start_year_bc": 46,
+      "end_year_bc": 46,
+      "moneyer": "A. Hirtius",
+      "career": "Pr. 46",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "467",
+      "babelon": "Iulia 16",
+      "inscription": "COS.TERT DICT.ITER AVGVR PONT.MAX",
+      "start_year_bc": 46,
+      "end_year_bc": 46,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "468",
+      "babelon": "Iulia 11-12",
+      "inscription": "CAESAR",
+      "start_year_bc": 46,
+      "end_year_bc": 45,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "469",
+      "babelon": "Pompeia 9",
+      "inscription": "CN.MAGNVS IMP",
+      "start_year_bc": 46,
+      "end_year_bc": 45,
+      "moneyer": "Cn. Pompeius Cn.f. Cn.n. Magnus",
+      "career": "Imp 46-45",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "469",
+      "babelon": "Poblicia 10",
+      "inscription": "M.POBLICI LEG.PRO PR",
+      "start_year_bc": 46,
+      "end_year_bc": 45,
+      "moneyer": "M. Publicius",
+      "career": "Leg., Propr 46-5",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "470",
+      "babelon": "Pompeia 10-12,14",
+      "inscription": "CN. MAGNVS IMP.F",
+      "start_year_bc": 46,
+      "end_year_bc": 45,
+      "moneyer": "Cn. Pompeius Cn.f. Cn.n. Magnus",
+      "career": "Imp 46-45",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "470",
+      "babelon": "Minatia 1-3,5",
+      "inscription": "M. MINAT.SABIN.PR.Q",
+      "start_year_bc": 46,
+      "end_year_bc": 45,
+      "moneyer": "M. Minatius Sabinus",
+      "career": "ProQ. 46-5",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "471",
+      "babelon": "Pompeia 15",
+      "inscription": "CN.MAG.IMP",
+      "start_year_bc": 46,
+      "end_year_bc": 45,
+      "moneyer": "Cn. Pompeius Cn.f. Cn.n. Magnus",
+      "career": "Imp 46-45",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "472",
+      "babelon": "Papia 2-7",
+      "inscription": "L.PAPIVS CELSVS III VIR",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "L. Papius L.f. Celsus",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "473",
+      "babelon": "Lollia 1-4",
+      "inscription": "PALIKANVS",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "? Lollius M.f. Palicanus",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "474",
+      "babelon": "Valeria 14-23",
+      "inscription": "L.VALERIVS ACISCVLVS",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "L. Valerius Acisculus",
+      "career": "Tr. Pl.?",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "475",
+      "babelon": "Munatia 1-3",
+      "inscription": "L.PLANC.PRAEF.VRB",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "L. Plancius",
+      "career": "Praef Urb. 45",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "475",
+      "babelon": "Iulia 18-20",
+      "inscription": "C.CAES.DIC.TER",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "476",
+      "babelon": "Clovia 11",
+      "inscription": "C.CLOVI PRAEF",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "C. Clovius",
+      "career": "Praef. Cisalpine Gaul 46-45",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "476",
+      "babelon": "Iulia 17",
+      "inscription": "CAESAR DIC.TER",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "C. Iulius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "477",
+      "babelon": "Pompeia 16-18",
+      "inscription": "SEX.MAGNVS PIVS IMP",
+      "start_year_bc": 45,
+      "end_year_bc": 45,
+      "moneyer": "Sex. Pompeius Cn.f. Cn.n. Magnus Pius",
+      "career": "Imp 46-45, Cos. Desig 35",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "478",
+      "babelon": "Pompeia 19",
+      "inscription": "MAGNVS PIVS IMP. F",
+      "start_year_bc": 45,
+      "end_year_bc": 44,
+      "moneyer": "Sex. Pompeius Cn.f. Cn.n. Magnus Pius",
+      "career": "Imp 46-45, Cos. Desig 35",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "478",
+      "babelon": "Eppia 2,4",
+      "inscription": "EPPIVS LEG",
+      "start_year_bc": 45,
+      "end_year_bc": 44,
+      "moneyer": "Eppius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "479",
+      "babelon": "Pompeia 20",
+      "inscription": "MAGNVS PIVS IMP",
+      "start_year_bc": 45,
+      "end_year_bc": "",
+      "moneyer": "Sex. Pompeius Cn.f. Cn.n. Magnus Pius",
+      "career": "Imp 46-45, Cos. Desig 35",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/1",
+      "babelon": "Iulia 38, Aemilia 12",
+      "inscription": "L.BVCA",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "L. Aemilius Buca",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/2",
+      "babelon": "Iulia 31, Mettia 3",
+      "inscription": "M.METTIVS CAESAR.DICT.QVART",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "Marcus Mettius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/3",
+      "babelon": "Iulia 32, Mettia 4",
+      "inscription": "M.METTIUS CAESAR IMP",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "M. Mettius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/4",
+      "babelon": "Iulia 34, Aemilia 13",
+      "inscription": "CAESAR.IM P M L. AEMILIVS BVCA",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "L. Aemilius Buca",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/5",
+      "babelon": "Iulia 46, Sepullia 1",
+      "inscription": "CAESAR IMP P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/6",
+      "babelon": "Iulia 37, Aemilia 17",
+      "inscription": "L.BVCA CAESAR.DICT PEREPTVO",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "L. Aemilius Buca",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/7",
+      "babelon": "Iulia 36, Aemilia 15,16",
+      "inscription": "L.BVCA CAESAR.DICT PEREPTVO",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "L. Aemilius Buca",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/8",
+      "babelon": "Iulia 35, Aemilia 14",
+      "inscription": "L.BVCA",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "L. Aemilius Buca",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/9",
+      "babelon": "",
+      "inscription": "CAESAR IMP P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/10",
+      "babelon": "Iulia 48, Sepullia 3",
+      "inscription": "CAESAR IMP P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/11",
+      "babelon": "Iulia 49, Sepullia 4",
+      "inscription": "CAESAR IMP P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/12",
+      "babelon": "",
+      "inscription": "CAESAR DICT.PERPETVO P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/13",
+      "babelon": "Iulia 50, Sepullia 5",
+      "inscription": "CAESAR DICT.PERPETVO P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/14",
+      "babelon": "",
+      "inscription": "CAESAR DICT.PERPETVO P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/15",
+      "babelon": "Iulia 42, Cossutia 4",
+      "inscription": "CAESAR DICT.IN.PERPETVO C.COSSVTIVS MARIDIANVS",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "C. Cossutius Maridianus",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/16",
+      "babelon": "Iulia 41, Cossutia 3",
+      "inscription": "CAESAR DICT.IN.PERPETVO C.COSSVTIVS MARIDIANVS",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "C. Cossutius Maridianus",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/17",
+      "babelon": "Iulia 33, Mettia 5",
+      "inscription": "CAESAR IMPER M.METTIVS",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "M. Mettius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/18",
+      "babelon": "Iulia 47, Sepullia 2",
+      "inscription": "CAESAR IMPER P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/19",
+      "babelon": "Iulia 43, Cossutia 2",
+      "inscription": "CAESAR PARENS.PATRIAE C.COSSVTIVS MARIDIANVS AAAFF",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "C. Cossutius Maridianus",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/20",
+      "babelon": "Iulia 51, Sepullia 6",
+      "inscription": "CAESAR PARENS.PATRIAE P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/21",
+      "babelon": "Iulia 52, Sepullia 7",
+      "inscription": "CLEMENTIAE CAESARIS P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/22",
+      "babelon": "Antonia 2, Sepullia 8",
+      "inscription": "P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/23",
+      "babelon": "Mettia 1",
+      "inscription": "M.METTI",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "M. Mettius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/24",
+      "babelon": "Aemilia 18, Iulia 39",
+      "inscription": "L.AEMILIVS.BVCA.IIIVIR",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "L. Aemilius Buca",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/25",
+      "babelon": "Sepullia 9",
+      "inscription": "P.SEPVLLIVS MACER",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/26",
+      "babelon": "Aemilia 19, Iulia 40",
+      "inscription": "L.AEMILIVS.BVCA",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "L. Aemilius Buca",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/27",
+      "babelon": "Sepullia 11-12",
+      "inscription": "P.SEPVLLIVS",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "P. Sepullius Macer",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "480/28",
+      "babelon": "Mettia 2",
+      "inscription": "M.METTI",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "M. Mettius",
+      "career": "",
+      "period": "49-44 a.C. (guerra civile)"
+    },
+    {
+      "rrc": "481",
+      "babelon": "Julia 30",
+      "inscription": "CAES.DIC.QVAR.COS.QVINC",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "C. Julius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "482",
+      "babelon": "Julia 13",
+      "inscription": "CAESAR IMP",
+      "start_year_bc": 44,
+      "end_year_bc": 44,
+      "moneyer": "C. Julius C.f. C.n. Caesar",
+      "career": "Cos I:59, II:48, III:46, IV:45, V:44",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "483",
+      "babelon": "Nasidia 1,2,4, Pompeia 28-30",
+      "inscription": "Q.NASIDIVS",
+      "start_year_bc": 44,
+      "end_year_bc": 43,
+      "moneyer": "Q. Nasidius",
+      "career": "Praef fleet to 35, Praef. Class. 31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "484",
+      "babelon": "Antonia 148",
+      "inscription": "C. ANTONIVS M.F PROCOS",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "485",
+      "babelon": "Flaminia 2-3, Julia 44-45",
+      "inscription": "L.FLAMINIVS CHILO IIII.VIR PRI.FL",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "L. Flaminius Chilo",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "486",
+      "babelon": "Accoleia 1",
+      "inscription": "P.ACCOLEIVS LARISCOLVS",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "P. Accoleius Lariscolus",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "487",
+      "babelon": "Petillia 1-4",
+      "inscription": "PETILLIVS CAPITOLINVS",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "Petillius Capitolinus",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "488",
+      "babelon": "Antonia 4-6, Julia 54-55",
+      "inscription": "M.ANTONI",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "489",
+      "babelon": "Antonia 8, 10-13, 7, 32",
+      "inscription": "M.ANTONI",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "489",
+      "babelon": "Aemilia 27-31",
+      "inscription": "M.LEPIDVS",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Aemilius M.f. Q.n. Lepidus",
+      "career": "Cos. I:46, II:42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "490",
+      "babelon": "Julia 63-65",
+      "inscription": "C.CAESAR",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "491",
+      "babelon": "Cestia 1-3",
+      "inscription": "L.CESTIVS",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "L. Cestius",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "491",
+      "babelon": "Norbana 3-5",
+      "inscription": "C.NORBANVS PR",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "C. Norbanus",
+      "career": "Pr. 43",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "492",
+      "babelon": "Antonia 36, 39",
+      "inscription": "M.ANTONIVS IIIVIR R.P.C.",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "492",
+      "babelon": "Aemilia 33",
+      "inscription": "M.LEPIDVS.III.VIR.R.P.C.",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "M. Aemilius M.f. Q.n. Lepidus",
+      "career": "Cos. I:46, II:42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "492",
+      "babelon": "Julia 75",
+      "inscription": "C.CAESAR.III.VIR.R.P.C.",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "493",
+      "babelon": "Julia 77",
+      "inscription": "C.CAESAR.III.VIR.R.P.C.PONT.AVG",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "493",
+      "babelon": "Antonia 41",
+      "inscription": "M.ANTONIVS IIIVIR R.P.C.PONT.AVG",
+      "start_year_bc": 43,
+      "end_year_bc": 43,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "547",
+      "babelon": "",
+      "inscription": "[C]N.PISO.FRVGI",
+      "start_year_bc": 43,
+      "end_year_bc": 31,
+      "moneyer": "Cn. Calpurnius Piso Frugi",
+      "career": "Cos.Suff.23",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "494",
+      "babelon": "Livineia 1-13",
+      "inscription": "L.LIVINEIVS REGVLVS",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "L. Livineius Regulus",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "494",
+      "babelon": "Claudia 20,23,Clodia 14-19,21,24",
+      "inscription": "P.CLODIVS M.F",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "P. Clodius M.f.",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "494",
+      "babelon": "Vibia 23-31,33",
+      "inscription": "C.VIBIVS VARVS",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "C. V(e)ibius V(a)arus",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "494",
+      "babelon": "Mussidia 1-15",
+      "inscription": "L.MVSSIDIVS LONGVS",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "L. Mussidius T.f. Longus",
+      "career": "",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "495",
+      "babelon": "Aemilia 34-25",
+      "inscription": "LEPIDVS PONT.MAX.III VIR R.P.C",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "M. Aemilius M.f. Q.n. Lepidus",
+      "career": "Cos. I:46, II:42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "495",
+      "babelon": "Julia 70,71",
+      "inscription": "CAESAR IMP III VIR R.P.C.",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "496",
+      "babelon": "Antonia 34, 31, 29",
+      "inscription": "M.ANTONI IMP.III VIR R.P.C",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "497",
+      "babelon": "Julia 66-67, 89",
+      "inscription": "CAESAR III VIR R.P.C.",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "498",
+      "babelon": "",
+      "inscription": "M.AQVINVS.LEG",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Aquinus",
+      "career": "Leg. 43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "498",
+      "babelon": "Cassia 12",
+      "inscription": "C.CASSI PR.COS",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "C. Cassius Longinus",
+      "career": "ProCos.43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "499",
+      "babelon": "",
+      "inscription": "M.AQVINVS.LEG",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Aquinus",
+      "career": "Leg. 43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "499",
+      "babelon": "Cassia 13",
+      "inscription": "C.CASSI PR.COS",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "C. Cassius Longinus",
+      "career": "Procos.43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "500",
+      "babelon": "Cssia 14-18",
+      "inscription": "C.CASSI IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "C. Cassius Longinus",
+      "career": "Procos.43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "500",
+      "babelon": "Junia 40-41",
+      "inscription": "Q.CAEPIO.BRVTVS",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "500",
+      "babelon": "Cornelia 70-76",
+      "inscription": "LENTVLVS.SPINT",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "L. Cornelius Lentulus Spinther",
+      "career": "Q.44",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "501",
+      "babelon": "Junia 34",
+      "inscription": "CAEPIO.BRVTVS PRO.COS",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "502",
+      "babelon": "Junia 36-39",
+      "inscription": "Q.CAEPIO BRVTVS PRO.COS",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "502",
+      "babelon": "Sestia 1-4",
+      "inscription": "L.SESTI PRO.Q",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "L. Sestius",
+      "career": "ProQ. 43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "503",
+      "babelon": "Junia 35",
+      "inscription": "Q.CAEPIO.BRVTVS IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "504",
+      "babelon": "Flavia 1",
+      "inscription": "C.FLAV.HEMIC.LEG.PROPR",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "C. Flavius Hemic?",
+      "career": "Propr 43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "504",
+      "babelon": "Junia 49",
+      "inscription": "Q.CAEPIO.BRVTVS IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "505",
+      "babelon": "Servilia 38-42",
+      "inscription": "M.SERVLIVS.LEG",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Servilius",
+      "career": "Leg. 43-2",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "505",
+      "babelon": "Cassia 19-21",
+      "inscription": "C.CASSI.IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "C. Cassius Longinus",
+      "career": "Procos.43-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "505",
+      "babelon": "Junia 47-48",
+      "inscription": "Q.CAEPIO.BRVTVS IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "506",
+      "babelon": "Junia 42, 43, 33",
+      "inscription": "BRVTVS IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "506",
+      "babelon": "Pedania 1-2",
+      "inscription": "COSTA LEG",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "Pedanius Costa",
+      "career": "Leg. 43-2",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "507",
+      "babelon": "Junia 44-46",
+      "inscription": "BRVTVS IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "507",
+      "babelon": "Servilia 35-37",
+      "inscription": "CASCA LONGVS",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "P. Servilius Casca Longus",
+      "career": "Tr.Pl. 43, Leg. 42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "508",
+      "babelon": "Junia 50-52",
+      "inscription": "BRVT IMP",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "M. Junius Brutus (Q. Servilius Caepio Brutus)",
+      "career": "Cos. Desig. 41",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "508",
+      "babelon": "Plaetoria 11-13",
+      "inscription": "L.PLAET CEST",
+      "start_year_bc": 43,
+      "end_year_bc": 42,
+      "moneyer": "L. Plaetorius Cestianus",
+      "career": "Q. 42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "509",
+      "babelon": "Cornuficia 1-4",
+      "inscription": "Q.CORNVFICI.AVGVR.IMP",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "Q. Cornuficius",
+      "career": "Augur 47-42",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "510",
+      "babelon": "Statia 1",
+      "inscription": "MVRCVS IMP",
+      "start_year_bc": 42,
+      "end_year_bc": 42,
+      "moneyer": "L. Staius Murcus",
+      "career": "Pr. 45,",
+      "period": "44-42 a.C. (dalle idi di marzo a Filippi)"
+    },
+    {
+      "rrc": "511",
+      "babelon": "Pompeia 21-27",
+      "inscription": "MAG.PIVS IMP.ITER.PRAEF.CLAS.ET ORAE MARIT",
+      "start_year_bc": 42,
+      "end_year_bc": 40,
+      "moneyer": "Sex. Pompeius Cn.f. Cn.n. Magnus Pius",
+      "career": "Imp 46-45, Cos. Desig 35",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "512",
+      "babelon": "Clodia 12-13",
+      "inscription": "C.CLODIVS C.F. VESTALIS",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "C. Clodius C.f. Vestalis",
+      "career": "Procos?",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "513",
+      "babelon": "Arria 1-3",
+      "inscription": "M.ARRIVS SECVNDVS",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "M. Arrius Q.f. Secundus",
+      "career": "",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "514",
+      "babelon": "Numonia 1-2",
+      "inscription": "C. NVMONIVS VAALA",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "C. Numonius Vaala",
+      "career": "",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "515",
+      "babelon": "Sulpicia 9-10",
+      "inscription": "L.SERVIVS RVFVS",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "L. Servius Rufus",
+      "career": "",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "516",
+      "babelon": "Antonia 434-6",
+      "inscription": "ANT.AVG.IMP.III V.R.P.C.",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "517",
+      "babelon": "Barbatius 1",
+      "inscription": "M.BARBAT Q.P",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "M. Barbatius Pollio",
+      "career": "Q. 41",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "517",
+      "babelon": "Cocceius 13",
+      "inscription": "M.NERVA PROQ.P",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "M. Cocceius Nerva",
+      "career": "Cos. 36",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "517",
+      "babelon": "Gellius 18",
+      "inscription": "L.GELL.Q.P",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "L. Gellius L.f. L.n. Poplicola",
+      "career": "Cos. 36",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "517",
+      "babelon": "Antonia 30",
+      "inscription": "ANT.AVG.IMP.III V.R.P.C.",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "518",
+      "babelon": "Julia 91,97",
+      "inscription": "C.CAESAR III VIR R.P.C.",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "518",
+      "babelon": "Cornelia 78",
+      "inscription": "BALBUS PRO.PR",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "L. Cornelius L.f. Balbus",
+      "career": "Cos. Suff. 40",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "519",
+      "babelon": "Domitia 20-21",
+      "inscription": "CN.DOMITIVS L.F. IMP.AHENOBAR",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "Cn. Domitius L.f. Cn.n. Ahenobarbus",
+      "career": "Cos. 32",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "520",
+      "babelon": "Antonia 35",
+      "inscription": "M.ANT.IMP.IIIVIR R.P.C.",
+      "start_year_bc": 40,
+      "end_year_bc": 40,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "521",
+      "babelon": "Domitia 22-23",
+      "inscription": "CN.DOMITIVS IMP.AHENOBARBVS IMP",
+      "start_year_bc": 41,
+      "end_year_bc": 41,
+      "moneyer": "Cn. Domitius L.f. Cn.n. Ahenobarbus",
+      "career": "Cos. 32",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "521",
+      "babelon": "Antonia 55-56",
+      "inscription": "M.ANTON IMP.III VIR R.P.C.",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "522",
+      "babelon": "Antonia 57-59",
+      "inscription": "M.ANTON IMP.AVG.III VIR R.P.C.",
+      "start_year_bc": 40,
+      "end_year_bc": 40,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "522",
+      "babelon": "Munatia 4-6",
+      "inscription": "L.PLANCVS",
+      "start_year_bc": 40,
+      "end_year_bc": 40,
+      "moneyer": "L. Plancius",
+      "career": "Procos 40.",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "523",
+      "babelon": "Julia 92-93",
+      "inscription": "C.CAESAR III VIR R.P.C.",
+      "start_year_bc": 40,
+      "end_year_bc": 40,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "523",
+      "babelon": "Salvia 1-2",
+      "inscription": "Q.SALVIVS IMP.COS.DESIG",
+      "start_year_bc": 40,
+      "end_year_bc": 40,
+      "moneyer": "Q. Salvidienus Rufus Salvius",
+      "career": "Cos.Desig. 40",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "524",
+      "babelon": "Atia 2-3",
+      "inscription": "Q.LABIENVS PARTHICVS IMP",
+      "start_year_bc": 40,
+      "end_year_bc": 40,
+      "moneyer": "Q. Labienus Parthicus",
+      "career": "??????",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "525",
+      "babelon": "Sempronia 10-13",
+      "inscription": "TI.SEMPRONIVS GRACCVS IIIIVIR Q.DESIG",
+      "start_year_bc": 40,
+      "end_year_bc": "",
+      "moneyer": "Ti. Sempronius Gracchus",
+      "career": "Q. Desig.?40",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "525",
+      "babelon": "Julia 125-128",
+      "inscription": "DIVI IVLI.F",
+      "start_year_bc": 40,
+      "end_year_bc": "",
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "526",
+      "babelon": "Julia 121-124",
+      "inscription": "DIVI IVLI.F",
+      "start_year_bc": 40,
+      "end_year_bc": "",
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "526",
+      "babelon": "Voconia 1-4",
+      "inscription": "Q.VOCONIVS VITVLVS Q.DESIGN",
+      "start_year_bc": 40,
+      "end_year_bc": "",
+      "moneyer": "Q. Voconius Vitulus",
+      "career": "",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "527",
+      "babelon": "Antonia 33",
+      "inscription": "M.ANT.IMP.IIIVIR R.P.C.",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "528",
+      "babelon": "Antonia 37-38, 40",
+      "inscription": "M.ANT.IMP.IIIVIR R.P.C.AVG",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "528",
+      "babelon": "Julia 72-74, 76",
+      "inscription": "CAESAR.IMP.IIIVIR R.P.C.AVG",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "529",
+      "babelon": "Julia 59-62, 68",
+      "inscription": "C.CAESAR IMP",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "529",
+      "babelon": "Antonia 14-18, 68",
+      "inscription": "M.ANTONIVS IMP",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "530",
+      "babelon": "Antonia 65",
+      "inscription": "ANTONIVS IMP",
+      "start_year_bc": "",
+      "end_year_bc": 39,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "530",
+      "babelon": "Sempronia 14",
+      "inscription": "L.ATRATINVS AVGVR",
+      "start_year_bc": "",
+      "end_year_bc": 39,
+      "moneyer": "L. Sempronius Atratinus",
+      "career": "Cos.Suff. 34",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "531",
+      "babelon": "Antonia 63",
+      "inscription": "M.ANT.IMP.IIIVIR R.P.C.",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "531",
+      "babelon": "Ventidia 1",
+      "inscription": "P.VENTIDI.PONT.IMP",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "P. Ventidius P.f. Bassus",
+      "career": "Cos. Suff 43",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "532",
+      "babelon": "",
+      "inscription": "DOM.COS.ITER. IMP",
+      "start_year_bc": 39,
+      "end_year_bc": 39,
+      "moneyer": "Cn. Domitius M.f. M.n. Calvinus",
+      "career": "Cos. I:53, II:40, Pont. 45-20",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "533",
+      "babelon": "Antonia 68-70, 80",
+      "inscription": "M.ANTONIVS M.F M.N AVGVR IMP.TERT.III VIR R.P.C.COS.DESIG.ITER.ET TERT.",
+      "start_year_bc": 38,
+      "end_year_bc": 38,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "534",
+      "babelon": "Vipsania 1-3",
+      "inscription": "M.AGRIPPA COS.DESIG",
+      "start_year_bc": 38,
+      "end_year_bc": 38,
+      "moneyer": "M. (Vipsanius) Agrippa L.f.",
+      "career": "Cos. I:37, II:28, II:27",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "534",
+      "babelon": "Julia 129-131",
+      "inscription": "IMP DIVI IVLI F.TER.IIVIR R.P.C.",
+      "start_year_bc": 38,
+      "end_year_bc": 38,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "534",
+      "babelon": "Julia 129-131",
+      "inscription": "IMP CAESAR DIVI IVLI F.",
+      "start_year_bc": 38,
+      "end_year_bc": 38,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "535",
+      "babelon": "Julia 98-99",
+      "inscription": "CAESAR DIVI F DIVOS IVLVS",
+      "start_year_bc": 38,
+      "end_year_bc": 38,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "536",
+      "babelon": "Antonia 76-78",
+      "inscription": "M.ANT.AVG III VIR R.P.C.IMP TER",
+      "start_year_bc": 37,
+      "end_year_bc": 37,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "537",
+      "babelon": "Julia 135-136",
+      "inscription": "IMP.CAESAR DIVI F III VIR ITER.R.P.C.COS.ITER.ET TER.DESIG",
+      "start_year_bc": 37,
+      "end_year_bc": 37,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "538",
+      "babelon": "Julia 140, 137",
+      "inscription": "IMP.CAESAR DIVI F III VIR ITER.R.P.C.COS.ITER.ET TER.DESIG",
+      "start_year_bc": 37,
+      "end_year_bc": 37,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "539",
+      "babelon": "Antonia 94",
+      "inscription": "ANTONIVS AVGVR COS.DES.ITER.ET.TERT.IMP.TERTIO IIIVIR R.P.C.",
+      "start_year_bc": 36,
+      "end_year_bc": 36,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "540",
+      "babelon": "Julia 138-139",
+      "inscription": "IMP.CAESAR DIVI F III VIR ITER.R.P.C.COS.ITER.ET TER.DESIG",
+      "start_year_bc": 36,
+      "end_year_bc": 36,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "541",
+      "babelon": "Antonia 91-92",
+      "inscription": "M.ANTONI M.F.M.N.AVG.IMP.ITER.DESIGN.IIIVIR R.P.C.",
+      "start_year_bc": 34,
+      "end_year_bc": 34,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "542",
+      "babelon": "Antonia 96-97",
+      "inscription": "ANTON AVG.IMP.III COS.DES.III III V.R.P.C.",
+      "start_year_bc": 33,
+      "end_year_bc": 33,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "542",
+      "babelon": "Junia 172",
+      "inscription": "M.SILANUS AUG.Q.PRO.COS",
+      "start_year_bc": 33,
+      "end_year_bc": 33,
+      "moneyer": "M. Junius Silanus",
+      "career": "Cos. 25",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "543",
+      "babelon": "Antonia 95",
+      "inscription": "ANTONI.ARMENIA.DEVICTA CLEOPATRAE.REGINAE.REGVM.FILIORVM.REGVM",
+      "start_year_bc": 32,
+      "end_year_bc": 32,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "544",
+      "babelon": "Antonia 101-130, 132-138",
+      "inscription": "ANT.AVG.IMP.IIIVIR R.P.C.",
+      "start_year_bc": 32,
+      "end_year_bc": 32,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "545",
+      "babelon": "Antonia 146-147",
+      "inscription": "M.ANTONIVS AVG.IMP.IIII.COS.TERT.IIIVIR R.P.C.",
+      "start_year_bc": 31,
+      "end_year_bc": 31,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "545",
+      "babelon": "Turullia 5",
+      "inscription": "D.TVR",
+      "start_year_bc": 31,
+      "end_year_bc": 31,
+      "moneyer": "D, Turullius",
+      "career": "Q.44",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "546",
+      "babelon": "Pinaria 9-14",
+      "inscription": "SCARPVS IMP",
+      "start_year_bc": 31,
+      "end_year_bc": 31,
+      "moneyer": "L. Pinarius Scarpus",
+      "career": "",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "546",
+      "babelon": "Antonia 98-100",
+      "inscription": "M.ANTO.COS.III IMP.III AVG",
+      "start_year_bc": 31,
+      "end_year_bc": 31,
+      "moneyer": "M. Antonius M.f. M.n.",
+      "career": "Cos. I:44, II:34, Cos. Desig. 31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "546",
+      "babelon": "Julia 141-144",
+      "inscription": "CAESARI DIVI F",
+      "start_year_bc": 31,
+      "end_year_bc": 31,
+      "moneyer": "C. Julius C.f. C.n. Caesar (Octavian, Augustus)",
+      "career": "Cos.Suff 43, Cos. II:33, III:31",
+      "period": "42-31 a.C. (da Filippi ad Azio)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 31,
+      "end_year_bc": 31,
+      "moneyer": "Lucius Pinarius Scarpus",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 31,
+      "end_year_bc": 31,
+      "moneyer": "(Marcus Antonius)",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 19,
+      "end_year_bc": 19,
+      "moneyer": "Quintus Rustias",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 18,
+      "end_year_bc": 18,
+      "moneyer": "Publio Petronio Turpiliano",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 18,
+      "end_year_bc": 18,
+      "moneyer": "Lucius Aquilius Florus",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 18,
+      "end_year_bc": 18,
+      "moneyer": "Marcus Durmius",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 18,
+      "end_year_bc": 18,
+      "moneyer": "Tito Quinzio Crispino Sulpiciano",
+      "career": "Cos. 9 a.C.",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 17,
+      "end_year_bc": 17,
+      "moneyer": "Publius Licinius Stolo",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 17,
+      "end_year_bc": 17,
+      "moneyer": "Marcus Sanquinius",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 17,
+      "end_year_bc": 17,
+      "moneyer": "Tiberius Sempronius Graccus",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 16,
+      "end_year_bc": 16,
+      "moneyer": "Gaio Antistio Vetere",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    },
+    {
+      "rrc": "",
+      "babelon": "",
+      "inscription": "",
+      "start_year_bc": 16,
+      "end_year_bc": 16,
+      "moneyer": "Lucio Vinicio",
+      "career": "",
+      "period": "31-1 a.C. (da Azio alla fine del I secolo a.C.)"
+    }
+  ],
+  "meta": {
+    "title": "Tresviri monetales (magistrati monetari) della Repubblica romana - Free Download",
+    "description": "Elenco dei magistrati monetari (tresviri monetales) della Repubblica romana con numero di catalogo RRC (Crawford) e Babelon, iscrizione sulle monete, anni di emissione (a.C.), nome del magistrato e carriera politica successiva. Dati dalla Wikipedia in italiano. Contains 503 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tresviri monetales (magistrati monetari) della Repubblica romana | ListBase",
+    "seo_description": "Download Tresviri monetales (magistrati monetari) della Repubblica romana — 503 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 503 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Lista_di_tresviri_monetales_in_età_repubblicana"
+    ]
+  }
+}
