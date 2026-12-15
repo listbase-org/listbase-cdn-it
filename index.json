@@ -1,12 +1,12 @@
 {
   "lang": "it",
-  "generated": "2026-12-14T02:26:42.616Z",
-  "total_datasets": 626,
-  "total_records": 154611,
+  "generated": "2026-12-15T02:16:27.144Z",
+  "total_datasets": 627,
+  "total_records": 154637,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -125,6 +125,33 @@
         "xlsx": {
           "name": "it-agricoltura-biologica-superficie-per-anno_IT.xlsx",
           "size": 7276
+        }
+      }
+    },
+    {
+      "id": "it-consistenza-bestiame-per-anno",
+      "name": "Consistenza del bestiame in Italia per anno (2000–2025)",
+      "category": "agriculture",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "cattle_thousand_heads",
+        "dairy_cows_thousand_heads",
+        "pigs_thousand_heads",
+        "sheep_thousand_heads",
+        "goats_thousand_heads"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lscatl/default/table",
+      "updated": "2026-12",
+      "size": 8029,
+      "files": {
+        "csv": {
+          "name": "it-consistenza-bestiame-per-anno_IT.csv",
+          "size": 1470
+        },
+        "xlsx": {
+          "name": "it-consistenza-bestiame-per-anno_IT.xlsx",
+          "size": 7903
         }
       }
     },

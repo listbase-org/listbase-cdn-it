@@ -1,0 +1,264 @@
+{
+  "id": "it-consistenza-bestiame-per-anno",
+  "name": "Consistenza del bestiame in Italia per anno (2000–2025)",
+  "title": "Consistenza del bestiame in Italia per anno (2000–2025)",
+  "description": "Numero di bovini, vacche da latte, suini, ovini e caprini in Italia (migliaia di capi, rilevazione di novembre/dicembre) per anno. Dati Eurostat (apro_mt_ls*).",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lscatl/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lscatl/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cattle_thousand_heads",
+      "label": "Cattle Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "dairy_cows_thousand_heads",
+      "label": "Dairy Cows Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "pigs_thousand_heads",
+      "label": "Pigs Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "sheep_thousand_heads",
+      "label": "Sheep Thousand Heads",
+      "type": "number"
+    },
+    {
+      "key": "goats_thousand_heads",
+      "label": "Goats Thousand Heads",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "cattle_thousand_heads": 6231.95,
+      "dairy_cows_thousand_heads": 1772,
+      "pigs_thousand_heads": 8645.54,
+      "sheep_thousand_heads": 6809,
+      "goats_thousand_heads": 923
+    },
+    {
+      "year": 2001,
+      "cattle_thousand_heads": 6932.66,
+      "dairy_cows_thousand_heads": 2077.62,
+      "pigs_thousand_heads": 8766.26,
+      "sheep_thousand_heads": 8311.38,
+      "goats_thousand_heads": 1024.77
+    },
+    {
+      "year": 2002,
+      "cattle_thousand_heads": 6695,
+      "dairy_cows_thousand_heads": 1911,
+      "pigs_thousand_heads": 9166,
+      "sheep_thousand_heads": 8138,
+      "goats_thousand_heads": 988
+    },
+    {
+      "year": 2003,
+      "cattle_thousand_heads": 6727.16,
+      "dairy_cows_thousand_heads": 1913,
+      "pigs_thousand_heads": 9157,
+      "sheep_thousand_heads": 7951.64,
+      "goats_thousand_heads": 961.03
+    },
+    {
+      "year": 2004,
+      "cattle_thousand_heads": 6515,
+      "dairy_cows_thousand_heads": 1838,
+      "pigs_thousand_heads": 8971.76,
+      "sheep_thousand_heads": 8106,
+      "goats_thousand_heads": 978
+    },
+    {
+      "year": 2005,
+      "cattle_thousand_heads": 6459.9,
+      "dairy_cows_thousand_heads": 1842,
+      "pigs_thousand_heads": 9200,
+      "sheep_thousand_heads": 7954,
+      "goats_thousand_heads": 945
+    },
+    {
+      "year": 2006,
+      "cattle_thousand_heads": 6340.16,
+      "dairy_cows_thousand_heads": 1813.74,
+      "pigs_thousand_heads": 9281.08,
+      "sheep_thousand_heads": 8227.18,
+      "goats_thousand_heads": 955.31
+    },
+    {
+      "year": 2007,
+      "cattle_thousand_heads": 6577,
+      "dairy_cows_thousand_heads": 1839,
+      "pigs_thousand_heads": 9273,
+      "sheep_thousand_heads": 8237,
+      "goats_thousand_heads": 920
+    },
+    {
+      "year": 2008,
+      "cattle_thousand_heads": 6486.27,
+      "dairy_cows_thousand_heads": 1830.75,
+      "pigs_thousand_heads": 9252.44,
+      "sheep_thousand_heads": 8175.16,
+      "goats_thousand_heads": 957.25
+    },
+    {
+      "year": 2009,
+      "cattle_thousand_heads": 6446.74,
+      "dairy_cows_thousand_heads": 1878.36,
+      "pigs_thousand_heads": 9157.07,
+      "sheep_thousand_heads": 8012.59,
+      "goats_thousand_heads": 960.96
+    },
+    {
+      "year": 2010,
+      "cattle_thousand_heads": 5832.46,
+      "dairy_cows_thousand_heads": 1746.14,
+      "pigs_thousand_heads": 739.09,
+      "sheep_thousand_heads": 7900.02,
+      "goats_thousand_heads": 982.92
+    },
+    {
+      "year": 2011,
+      "cattle_thousand_heads": 6251.93,
+      "dairy_cows_thousand_heads": 1754.98,
+      "pigs_thousand_heads": 9350.78,
+      "sheep_thousand_heads": 7942.64,
+      "goats_thousand_heads": 959.92
+    },
+    {
+      "year": 2012,
+      "cattle_thousand_heads": 6251.93,
+      "dairy_cows_thousand_heads": 2009.07,
+      "pigs_thousand_heads": 8661.53,
+      "sheep_thousand_heads": 7015.73,
+      "goats_thousand_heads": 891.64
+    },
+    {
+      "year": 2013,
+      "cattle_thousand_heads": 6249.29,
+      "dairy_cows_thousand_heads": 2074.54,
+      "pigs_thousand_heads": 8561.28,
+      "sheep_thousand_heads": 7181.83,
+      "goats_thousand_heads": 975.86
+    },
+    {
+      "year": 2014,
+      "cattle_thousand_heads": 6125.42,
+      "dairy_cows_thousand_heads": 2069.39,
+      "pigs_thousand_heads": 8676.1,
+      "sheep_thousand_heads": 7166.02,
+      "goats_thousand_heads": 937.03
+    },
+    {
+      "year": 2015,
+      "cattle_thousand_heads": 6155.81,
+      "dairy_cows_thousand_heads": 2056.81,
+      "pigs_thousand_heads": 8674.79,
+      "sheep_thousand_heads": 7148.53,
+      "goats_thousand_heads": 961.68
+    },
+    {
+      "year": 2016,
+      "cattle_thousand_heads": 6314.89,
+      "dairy_cows_thousand_heads": 2060.47,
+      "pigs_thousand_heads": 8477.93,
+      "sheep_thousand_heads": 7284.87,
+      "goats_thousand_heads": 1026.26
+    },
+    {
+      "year": 2017,
+      "cattle_thousand_heads": 6349.81,
+      "dairy_cows_thousand_heads": 2040.11,
+      "pigs_thousand_heads": 8570.75,
+      "sheep_thousand_heads": 7215.4,
+      "goats_thousand_heads": 992.08
+    },
+    {
+      "year": 2018,
+      "cattle_thousand_heads": 6311.16,
+      "dairy_cows_thousand_heads": 1939.48,
+      "pigs_thousand_heads": 8492.23,
+      "sheep_thousand_heads": 7179.15,
+      "goats_thousand_heads": 986.26
+    },
+    {
+      "year": 2019,
+      "cattle_thousand_heads": 6377.23,
+      "dairy_cows_thousand_heads": 1875.72,
+      "pigs_thousand_heads": 8510.27,
+      "sheep_thousand_heads": 7000.88,
+      "goats_thousand_heads": 1058.72
+    },
+    {
+      "year": 2020,
+      "cattle_thousand_heads": 6400.04,
+      "dairy_cows_thousand_heads": 1871.27,
+      "pigs_thousand_heads": 8543.03,
+      "sheep_thousand_heads": 7034.16,
+      "goats_thousand_heads": 1065.71
+    },
+    {
+      "year": 2021,
+      "cattle_thousand_heads": 6280.28,
+      "dairy_cows_thousand_heads": 1844.37,
+      "pigs_thousand_heads": 8407.97,
+      "sheep_thousand_heads": 6728.35,
+      "goats_thousand_heads": 1060.75
+    },
+    {
+      "year": 2022,
+      "cattle_thousand_heads": 6049,
+      "dairy_cows_thousand_heads": 1865,
+      "pigs_thousand_heads": 8739,
+      "sheep_thousand_heads": 6568,
+      "goats_thousand_heads": 1010
+    },
+    {
+      "year": 2023,
+      "cattle_thousand_heads": 5999,
+      "dairy_cows_thousand_heads": 1808,
+      "pigs_thousand_heads": 9171,
+      "sheep_thousand_heads": 6497,
+      "goats_thousand_heads": 980
+    },
+    {
+      "year": 2024,
+      "cattle_thousand_heads": 5765,
+      "dairy_cows_thousand_heads": 1764,
+      "pigs_thousand_heads": 7820.49,
+      "sheep_thousand_heads": 5390.35,
+      "goats_thousand_heads": 911
+    },
+    {
+      "year": 2025,
+      "cattle_thousand_heads": 5814.53,
+      "dairy_cows_thousand_heads": 1701.78,
+      "pigs_thousand_heads": 7837,
+      "sheep_thousand_heads": 5913,
+      "goats_thousand_heads": 987
+    }
+  ],
+  "meta": {
+    "title": "Consistenza del bestiame in Italia per anno (2000–2025) - Free Download",
+    "description": "Numero di bovini, vacche da latte, suini, ovini e caprini in Italia (migliaia di capi, rilevazione di novembre/dicembre) per anno. Dati Eurostat (apro_mt_ls*). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Consistenza del bestiame in Italia per anno (2000–2025) | ListBase",
+    "seo_description": "Download Consistenza del bestiame in Italia per anno (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mt_lscatl/default/table"
+    ]
+  }
+}
