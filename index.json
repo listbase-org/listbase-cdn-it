@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-16T02:15:59.348Z",
-  "total_datasets": 628,
-  "total_records": 154663,
+  "generated": "2026-12-16T02:29:42.297Z",
+  "total_datasets": 629,
+  "total_records": 154743,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -3970,6 +3970,33 @@
         "xlsx": {
           "name": "it-elezioni-politiche-2022-camera_IT.xlsx",
           "size": 8228
+        }
+      }
+    },
+    {
+      "id": "it-indici-di-democrazia-v-dem-per-anno",
+      "name": "Indici di democrazia V-Dem per l'Italia per anno (1946–2025)",
+      "category": "politics",
+      "record_count": 80,
+      "columns": [
+        "year",
+        "electoral_democracy",
+        "liberal_democracy",
+        "freedom_of_expression",
+        "rule_of_law",
+        "political_corruption"
+      ],
+      "source": "https://ourworldindata.org/grapher/electoral-democracy-index",
+      "updated": "2026-12",
+      "size": 18525,
+      "files": {
+        "csv": {
+          "name": "it-indici-di-democrazia-v-dem-per-anno_IT.csv",
+          "size": 3832
+        },
+        "xlsx": {
+          "name": "it-indici-di-democrazia-v-dem-per-anno_IT.xlsx",
+          "size": 9153
         }
       }
     },
