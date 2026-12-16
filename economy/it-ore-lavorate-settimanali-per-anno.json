@@ -1,0 +1,326 @@
+{
+  "id": "it-ore-lavorate-settimanali-per-anno",
+  "name": "Ore lavorate settimanali in Italia per anno (2000–2025)",
+  "title": "Ore lavorate settimanali in Italia per anno (2000–2025)",
+  "description": "Numero medio di ore abitualmente lavorate a settimana dagli occupati di 15–64 anni in Italia: totale, uomini, donne, tempo pieno, part-time, dipendenti e autonomi. Dati Eurostat (lfsa_ewhuis).",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "all_employed",
+      "label": "All Employed",
+      "type": "number"
+    },
+    {
+      "key": "men",
+      "label": "Men",
+      "type": "number"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "type": "number"
+    },
+    {
+      "key": "full_time",
+      "label": "Full Time",
+      "type": "number"
+    },
+    {
+      "key": "part_time",
+      "label": "Part Time",
+      "type": "number"
+    },
+    {
+      "key": "employees",
+      "label": "Employees",
+      "type": "number"
+    },
+    {
+      "key": "self_employed",
+      "label": "Self Employed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "all_employed": 39.1,
+      "men": 41.3,
+      "women": 35.4,
+      "full_time": 40.6,
+      "part_time": 24.1,
+      "employees": 37.2,
+      "self_employed": 44.5
+    },
+    {
+      "year": 2001,
+      "all_employed": 39,
+      "men": 41.3,
+      "women": 35.2,
+      "full_time": 40.5,
+      "part_time": 23.9,
+      "employees": 37.1,
+      "self_employed": 44.8
+    },
+    {
+      "year": 2002,
+      "all_employed": 39.1,
+      "men": 41.4,
+      "women": 35.3,
+      "full_time": 40.5,
+      "part_time": 24,
+      "employees": 37.2,
+      "self_employed": 44.7
+    },
+    {
+      "year": 2003,
+      "all_employed": 39,
+      "men": 41.4,
+      "women": 35.2,
+      "full_time": 40.5,
+      "part_time": 23.4,
+      "employees": 37.2,
+      "self_employed": 44.6
+    },
+    {
+      "year": 2004,
+      "all_employed": 38.8,
+      "men": 41.9,
+      "women": 34.2,
+      "full_time": 41.3,
+      "part_time": 20.8,
+      "employees": 37,
+      "self_employed": 44.4
+    },
+    {
+      "year": 2005,
+      "all_employed": 38.6,
+      "men": 41.7,
+      "women": 34.1,
+      "full_time": 41.1,
+      "part_time": 21.2,
+      "employees": 37,
+      "self_employed": 44.2
+    },
+    {
+      "year": 2006,
+      "all_employed": 38.5,
+      "men": 41.6,
+      "women": 34,
+      "full_time": 41.1,
+      "part_time": 21.5,
+      "employees": 37,
+      "self_employed": 43.8
+    },
+    {
+      "year": 2007,
+      "all_employed": 38.4,
+      "men": 41.6,
+      "women": 33.8,
+      "full_time": 41.1,
+      "part_time": 21.6,
+      "employees": 36.8,
+      "self_employed": 44.1
+    },
+    {
+      "year": 2008,
+      "all_employed": 38.3,
+      "men": 41.4,
+      "women": 33.6,
+      "full_time": 41,
+      "part_time": 21.5,
+      "employees": 36.7,
+      "self_employed": 43.5
+    },
+    {
+      "year": 2009,
+      "all_employed": 38,
+      "men": 41.1,
+      "women": 33.5,
+      "full_time": 40.7,
+      "part_time": 21.6,
+      "employees": 36.4,
+      "self_employed": 43.3
+    },
+    {
+      "year": 2010,
+      "all_employed": 37.8,
+      "men": 40.9,
+      "women": 33.3,
+      "full_time": 40.6,
+      "part_time": 21.7,
+      "employees": 36.3,
+      "self_employed": 42.9
+    },
+    {
+      "year": 2011,
+      "all_employed": 37.5,
+      "men": 40.6,
+      "women": 33.1,
+      "full_time": 40.4,
+      "part_time": 21.7,
+      "employees": 36,
+      "self_employed": 42.5
+    },
+    {
+      "year": 2012,
+      "all_employed": 37.1,
+      "men": 40.2,
+      "women": 32.8,
+      "full_time": 40.2,
+      "part_time": 21.5,
+      "employees": 35.7,
+      "self_employed": 41.8
+    },
+    {
+      "year": 2013,
+      "all_employed": 37,
+      "men": 40.1,
+      "women": 32.7,
+      "full_time": 40.3,
+      "part_time": 21.2,
+      "employees": 35.5,
+      "self_employed": 41.9
+    },
+    {
+      "year": 2014,
+      "all_employed": 37,
+      "men": 40.1,
+      "women": 32.7,
+      "full_time": 40.4,
+      "part_time": 21.2,
+      "employees": 35.5,
+      "self_employed": 42.1
+    },
+    {
+      "year": 2015,
+      "all_employed": 37.1,
+      "men": 40.2,
+      "women": 32.8,
+      "full_time": 40.5,
+      "part_time": 21.4,
+      "employees": 35.5,
+      "self_employed": 42.4
+    },
+    {
+      "year": 2016,
+      "all_employed": 37,
+      "men": 40.1,
+      "women": 32.8,
+      "full_time": 40.5,
+      "part_time": 21.6,
+      "employees": 35.5,
+      "self_employed": 42.5
+    },
+    {
+      "year": 2017,
+      "all_employed": 37.2,
+      "men": 40.3,
+      "women": 32.9,
+      "full_time": 40.7,
+      "part_time": 21.8,
+      "employees": 35.6,
+      "self_employed": 43
+    },
+    {
+      "year": 2018,
+      "all_employed": 37.3,
+      "men": 40.4,
+      "women": 33,
+      "full_time": 40.7,
+      "part_time": 22,
+      "employees": 35.7,
+      "self_employed": 43.1
+    },
+    {
+      "year": 2019,
+      "all_employed": 37.2,
+      "men": 40.3,
+      "women": 33,
+      "full_time": 40.7,
+      "part_time": 22.1,
+      "employees": 35.6,
+      "self_employed": 43.1
+    },
+    {
+      "year": 2020,
+      "all_employed": 37,
+      "men": 40,
+      "women": 32.9,
+      "full_time": 40.3,
+      "part_time": 22.1,
+      "employees": 35.6,
+      "self_employed": 42.3
+    },
+    {
+      "year": 2021,
+      "all_employed": 37.3,
+      "men": 40.2,
+      "women": 33.4,
+      "full_time": 40.6,
+      "part_time": 22.3,
+      "employees": 36,
+      "self_employed": 42.7
+    },
+    {
+      "year": 2022,
+      "all_employed": 37.3,
+      "men": 40.3,
+      "women": 33.4,
+      "full_time": 40.5,
+      "part_time": 22.7,
+      "employees": 36,
+      "self_employed": 42.8
+    },
+    {
+      "year": 2023,
+      "all_employed": 37.4,
+      "men": 40.3,
+      "women": 33.4,
+      "full_time": 40.5,
+      "part_time": 22.7,
+      "employees": 36.1,
+      "self_employed": 42.4
+    },
+    {
+      "year": 2024,
+      "all_employed": 37.2,
+      "men": 39.9,
+      "women": 33.6,
+      "full_time": 40,
+      "part_time": 23,
+      "employees": 36.2,
+      "self_employed": 41.5
+    },
+    {
+      "year": 2025,
+      "all_employed": 37.2,
+      "men": 39.8,
+      "women": 33.9,
+      "full_time": 39.8,
+      "part_time": 23,
+      "employees": 36.3,
+      "self_employed": 41.1
+    }
+  ],
+  "meta": {
+    "title": "Ore lavorate settimanali in Italia per anno (2000–2025) - Free Download",
+    "description": "Numero medio di ore abitualmente lavorate a settimana dagli occupati di 15–64 anni in Italia: totale, uomini, donne, tempo pieno, part-time, dipendenti e autonomi. Dati Eurostat (lfsa_ewhuis). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ore lavorate settimanali in Italia per anno (2000–2025) | ListBase",
+    "seo_description": "Download Ore lavorate settimanali in Italia per anno (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table"
+    ]
+  }
+}

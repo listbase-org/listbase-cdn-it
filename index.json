@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-15T02:16:27.144Z",
-  "total_datasets": 627,
-  "total_records": 154637,
+  "generated": "2026-12-16T02:15:59.348Z",
+  "total_datasets": 628,
+  "total_records": 154663,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -797,6 +797,35 @@
         "xlsx": {
           "name": "it-maggiori-aziende-fatturato-2022_IT.xlsx",
           "size": 7622
+        }
+      }
+    },
+    {
+      "id": "it-ore-lavorate-settimanali-per-anno",
+      "name": "Ore lavorate settimanali in Italia per anno (2000–2025)",
+      "category": "economy",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "all_employed",
+        "men",
+        "women",
+        "full_time",
+        "part_time",
+        "employees",
+        "self_employed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+      "updated": "2026-12",
+      "size": 7509,
+      "files": {
+        "csv": {
+          "name": "it-ore-lavorate-settimanali-per-anno_IT.csv",
+          "size": 1498
+        },
+        "xlsx": {
+          "name": "it-ore-lavorate-settimanali-per-anno_IT.xlsx",
+          "size": 7823
         }
       }
     },
