@@ -1,0 +1,304 @@
+{
+  "id": "it-tasso-standardizzato-di-mortalita-per-causa",
+  "name": "Tasso standardizzato di mortalità per principali cause di morte in Italia (2011–2023)",
+  "title": "Tasso standardizzato di mortalità per principali cause di morte in Italia (2011–2023)",
+  "description": "Tasso standardizzato di mortalità (decessi per 100.000 abitanti) in Italia per principali cause: totale, malattie del sistema circolatorio, tumori maligni, malattie respiratorie e digestive, diabete, disturbi psichici, cause esterne, cardiopatie ischemiche, malattie cerebrovascolari, polmonite, suicidi e incidenti di trasporto. Dati Eurostat (hlth_cd_asdr2).",
+  "category": "health",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_asdr2/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_asdr2/default/table",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "all_causes",
+      "label": "All Causes",
+      "type": "number"
+    },
+    {
+      "key": "circulatory_diseases",
+      "label": "Circulatory Diseases",
+      "type": "number"
+    },
+    {
+      "key": "malignant_neoplasms",
+      "label": "Malignant Neoplasms",
+      "type": "number"
+    },
+    {
+      "key": "respiratory_diseases",
+      "label": "Respiratory Diseases",
+      "type": "number"
+    },
+    {
+      "key": "digestive_diseases",
+      "label": "Digestive Diseases",
+      "type": "number"
+    },
+    {
+      "key": "diabetes",
+      "label": "Diabetes",
+      "type": "number"
+    },
+    {
+      "key": "mental_behavioural",
+      "label": "Mental Behavioural",
+      "type": "number"
+    },
+    {
+      "key": "external_causes",
+      "label": "External Causes",
+      "type": "number"
+    },
+    {
+      "key": "ischaemic_heart_diseases",
+      "label": "Ischaemic Heart Diseases",
+      "type": "number"
+    },
+    {
+      "key": "cerebrovascular_diseases",
+      "label": "Cerebrovascular Diseases",
+      "type": "number"
+    },
+    {
+      "key": "pneumonia",
+      "label": "Pneumonia",
+      "type": "number"
+    },
+    {
+      "key": "intentional_self_harm",
+      "label": "Intentional Self Harm",
+      "type": "number"
+    },
+    {
+      "key": "transport_accidents",
+      "label": "Transport Accidents",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2011,
+      "all_causes": 921.5,
+      "circulatory_diseases": 346.04,
+      "malignant_neoplasms": 260.92,
+      "respiratory_diseases": 62.56,
+      "digestive_diseases": 35.32,
+      "diabetes": 32.42,
+      "mental_behavioural": 25.07,
+      "external_causes": 36.76,
+      "ischaemic_heart_diseases": 115.66,
+      "cerebrovascular_diseases": 93.37,
+      "pneumonia": 13.12,
+      "intentional_self_harm": 6.51,
+      "transport_accidents": 7.06
+    },
+    {
+      "year": 2012,
+      "all_causes": 926.94,
+      "circulatory_diseases": 345.93,
+      "malignant_neoplasms": 258.39,
+      "respiratory_diseases": 65.01,
+      "digestive_diseases": 35.22,
+      "diabetes": 32.15,
+      "mental_behavioural": 26.17,
+      "external_causes": 36.12,
+      "ischaemic_heart_diseases": 112.91,
+      "cerebrovascular_diseases": 91.52,
+      "pneumonia": 14.04,
+      "intentional_self_harm": 6.68,
+      "transport_accidents": 6.46
+    },
+    {
+      "year": 2013,
+      "all_causes": 878.29,
+      "circulatory_diseases": 322.8,
+      "malignant_neoplasms": 250.63,
+      "respiratory_diseases": 60.29,
+      "digestive_diseases": 33.13,
+      "diabetes": 30.3,
+      "mental_behavioural": 25.18,
+      "external_causes": 34.28,
+      "ischaemic_heart_diseases": 104.16,
+      "cerebrovascular_diseases": 84.12,
+      "pneumonia": 13.24,
+      "intentional_self_harm": 6.64,
+      "transport_accidents": 5.77
+    },
+    {
+      "year": 2014,
+      "all_causes": 854.08,
+      "circulatory_diseases": 310.15,
+      "malignant_neoplasms": 246.55,
+      "respiratory_diseases": 58.33,
+      "digestive_diseases": 32.13,
+      "diabetes": 28.45,
+      "mental_behavioural": 24.66,
+      "external_causes": 33.02,
+      "ischaemic_heart_diseases": 98.29,
+      "cerebrovascular_diseases": 79.91,
+      "pneumonia": 12.89,
+      "intentional_self_harm": 6.32,
+      "transport_accidents": 5.63
+    },
+    {
+      "year": 2015,
+      "all_causes": 901.26,
+      "circulatory_diseases": 328.87,
+      "malignant_neoplasms": 244.64,
+      "respiratory_diseases": 66.42,
+      "digestive_diseases": 32.51,
+      "diabetes": 30.73,
+      "mental_behavioural": 29.07,
+      "external_causes": 34.02,
+      "ischaemic_heart_diseases": 100.86,
+      "cerebrovascular_diseases": 84.15,
+      "pneumonia": 15.98,
+      "intentional_self_harm": 6.07,
+      "transport_accidents": 5.73
+    },
+    {
+      "year": 2016,
+      "all_causes": 843.15,
+      "circulatory_diseases": 296.22,
+      "malignant_neoplasms": 241.03,
+      "respiratory_diseases": 62.01,
+      "digestive_diseases": 31.03,
+      "diabetes": 28.76,
+      "mental_behavioural": 28.34,
+      "external_causes": 33.97,
+      "ischaemic_heart_diseases": 89.96,
+      "cerebrovascular_diseases": 75.39,
+      "pneumonia": 14.35,
+      "intentional_self_harm": 5.85,
+      "transport_accidents": 5.57
+    },
+    {
+      "year": 2017,
+      "all_causes": 868.14,
+      "circulatory_diseases": 303.39,
+      "malignant_neoplasms": 237.86,
+      "respiratory_diseases": 69.34,
+      "digestive_diseases": 31.22,
+      "diabetes": 29.65,
+      "mental_behavioural": 31.23,
+      "external_causes": 34.82,
+      "ischaemic_heart_diseases": 89.05,
+      "cerebrovascular_diseases": 77.78,
+      "pneumonia": 17.44,
+      "intentional_self_harm": 5.95,
+      "transport_accidents": 5.67
+    },
+    {
+      "year": 2018,
+      "all_causes": 833.48,
+      "circulatory_diseases": 282.29,
+      "malignant_neoplasms": 235.54,
+      "respiratory_diseases": 66.3,
+      "digestive_diseases": 30.68,
+      "diabetes": 27.89,
+      "mental_behavioural": 30.89,
+      "external_causes": 33.52,
+      "ischaemic_heart_diseases": 80.77,
+      "cerebrovascular_diseases": 70.49,
+      "pneumonia": 17.26,
+      "intentional_self_harm": 5.71,
+      "transport_accidents": 5.5
+    },
+    {
+      "year": 2019,
+      "all_causes": 829.37,
+      "circulatory_diseases": 270.74,
+      "malignant_neoplasms": 230.93,
+      "respiratory_diseases": 67.29,
+      "digestive_diseases": 30.3,
+      "diabetes": 27.72,
+      "mental_behavioural": 31.98,
+      "external_causes": 32.9,
+      "ischaemic_heart_diseases": 78.7,
+      "cerebrovascular_diseases": 68.7,
+      "pneumonia": 18.14,
+      "intentional_self_harm": 5.62,
+      "transport_accidents": 5.27
+    },
+    {
+      "year": 2020,
+      "all_causes": 953.42,
+      "circulatory_diseases": 281.14,
+      "malignant_neoplasms": 227.01,
+      "respiratory_diseases": 70.98,
+      "digestive_diseases": 29.76,
+      "diabetes": 32.47,
+      "mental_behavioural": 32.59,
+      "external_causes": 32.57,
+      "ischaemic_heart_diseases": 80.27,
+      "cerebrovascular_diseases": 71.03,
+      "pneumonia": 18.8,
+      "intentional_self_harm": 5.61,
+      "transport_accidents": 4.02
+    },
+    {
+      "year": 2021,
+      "all_causes": 899.26,
+      "circulatory_diseases": 266.89,
+      "malignant_neoplasms": 221.53,
+      "respiratory_diseases": 55.77,
+      "digestive_diseases": 30.43,
+      "diabetes": 30.98,
+      "mental_behavioural": 30.22,
+      "external_causes": 34.32,
+      "ischaemic_heart_diseases": 74.02,
+      "cerebrovascular_diseases": 65.72,
+      "pneumonia": 13.14,
+      "intentional_self_harm": 5.89,
+      "transport_accidents": 4.99
+    },
+    {
+      "year": 2022,
+      "all_causes": 905.1,
+      "circulatory_diseases": 270.3,
+      "malignant_neoplasms": 218.66,
+      "respiratory_diseases": 61.79,
+      "digestive_diseases": 30.87,
+      "diabetes": 30.79,
+      "mental_behavioural": 33.32,
+      "external_causes": 36.31,
+      "ischaemic_heart_diseases": 72.75,
+      "cerebrovascular_diseases": 66.24,
+      "pneumonia": 16.02,
+      "intentional_self_harm": 5.93,
+      "transport_accidents": 5.39
+    },
+    {
+      "year": 2023,
+      "all_causes": 826.71,
+      "circulatory_diseases": 247.39,
+      "malignant_neoplasms": 216.73,
+      "respiratory_diseases": 63.72,
+      "digestive_diseases": 30.22,
+      "diabetes": 28.29,
+      "mental_behavioural": 31.32,
+      "external_causes": 34.01,
+      "ischaemic_heart_diseases": 64.48,
+      "cerebrovascular_diseases": 59.96,
+      "pneumonia": 18.36,
+      "intentional_self_harm": 5.78,
+      "transport_accidents": 5.05
+    }
+  ],
+  "meta": {
+    "title": "Tasso standardizzato di mortalità per principali cause di morte in Italia (2011–2023) - Free Download",
+    "description": "Tasso standardizzato di mortalità (decessi per 100.000 abitanti) in Italia per principali cause: totale, malattie del sistema circolatorio, tumori maligni, malattie respiratorie e digestive, diabete, disturbi psichici, cause esterne, cardiopatie ischemiche, malattie cerebrovascolari, polmonite, suicidi e incidenti di trasporto. Dati Eurostat (hlth_cd_asdr2). Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Tasso standardizzato di mortalità per principali cause di morte in Italia (2011–2023) | ListBase",
+    "seo_description": "Download Tasso standardizzato di mortalità per principali cause di morte in Italia (2011–2023) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 14 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_asdr2/default/table"
+    ]
+  }
+}

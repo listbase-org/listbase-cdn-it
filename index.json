@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-17T02:14:56.895Z",
-  "total_datasets": 630,
-  "total_records": 154764,
+  "generated": "2026-12-17T02:15:08.592Z",
+  "total_datasets": 631,
+  "total_records": 154777,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -2978,6 +2978,41 @@
         "xlsx": {
           "name": "it-speranza-di-vita-per-sesso-serie-storica_IT.xlsx",
           "size": 8097
+        }
+      }
+    },
+    {
+      "id": "it-tasso-standardizzato-di-mortalita-per-causa",
+      "name": "Tasso standardizzato di mortalità per principali cause di morte in Italia (2011–2023)",
+      "category": "health",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "all_causes",
+        "circulatory_diseases",
+        "malignant_neoplasms",
+        "respiratory_diseases",
+        "digestive_diseases",
+        "diabetes",
+        "mental_behavioural",
+        "external_causes",
+        "ischaemic_heart_diseases",
+        "cerebrovascular_diseases",
+        "pneumonia",
+        "intentional_self_harm",
+        "transport_accidents"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_asdr2/default/table",
+      "updated": "2026-12",
+      "size": 9739,
+      "files": {
+        "csv": {
+          "name": "it-tasso-standardizzato-di-mortalita-per-causa_IT.csv",
+          "size": 1721
+        },
+        "xlsx": {
+          "name": "it-tasso-standardizzato-di-mortalita-per-causa_IT.xlsx",
+          "size": 8125
         }
       }
     },
