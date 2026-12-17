@@ -1,0 +1,250 @@
+{
+  "id": "it-produzione-lattiero-casearia-per-anno",
+  "name": "Produzione di latte e prodotti lattiero-caseari nei caseifici in Italia (2005–2025)",
+  "title": "Produzione di latte e prodotti lattiero-caseari nei caseifici in Italia (2005–2025)",
+  "description": "Latte vaccino consegnato ai caseifici e produzione annua di latte alimentare, panna, yogurt e latti acidificati, burro e formaggi in Italia, in migliaia di tonnellate. Dati Eurostat (apro_mk_pobta).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cows_milk_delivered_to_dairies_kt",
+      "label": "Cows Milk Delivered To Dairies Kt",
+      "type": "number"
+    },
+    {
+      "key": "drinking_milk_kt",
+      "label": "Drinking Milk Kt",
+      "type": "number"
+    },
+    {
+      "key": "cream_kt",
+      "label": "Cream Kt",
+      "type": "number"
+    },
+    {
+      "key": "yoghurts_acidified_milk_kt",
+      "label": "Yoghurts Acidified Milk Kt",
+      "type": "number"
+    },
+    {
+      "key": "butter_kt",
+      "label": "Butter Kt",
+      "type": "number"
+    },
+    {
+      "key": "cheese_kt",
+      "label": "Cheese Kt",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "cows_milk_delivered_to_dairies_kt": 10216.43,
+      "drinking_milk_kt": 2940.58,
+      "cream_kt": 121.86,
+      "yoghurts_acidified_milk_kt": 292.49,
+      "butter_kt": 123.48,
+      "cheese_kt": 1155.58
+    },
+    {
+      "year": 2006,
+      "cows_milk_delivered_to_dairies_kt": 10192.58,
+      "drinking_milk_kt": 2884.04,
+      "cream_kt": 130.11,
+      "yoghurts_acidified_milk_kt": 301.45,
+      "butter_kt": 118.79,
+      "cheese_kt": 1154.04
+    },
+    {
+      "year": 2007,
+      "cows_milk_delivered_to_dairies_kt": 10265.23,
+      "drinking_milk_kt": 2851.51,
+      "cream_kt": 132.92,
+      "yoghurts_acidified_milk_kt": 304.39,
+      "butter_kt": 114.63,
+      "cheese_kt": 1149.41
+    },
+    {
+      "year": 2008,
+      "cows_milk_delivered_to_dairies_kt": 10489.38,
+      "drinking_milk_kt": 2760.4,
+      "cream_kt": 146.65,
+      "yoghurts_acidified_milk_kt": 306.08,
+      "butter_kt": 105.97,
+      "cheese_kt": 1161.49
+    },
+    {
+      "year": 2009,
+      "cows_milk_delivered_to_dairies_kt": 10560.29,
+      "drinking_milk_kt": 2689.88,
+      "cream_kt": 129.53,
+      "yoghurts_acidified_milk_kt": 295.06,
+      "butter_kt": 106.69,
+      "cheese_kt": 1177.52
+    },
+    {
+      "year": 2010,
+      "cows_milk_delivered_to_dairies_kt": 10573.18,
+      "drinking_milk_kt": 2660.79,
+      "cream_kt": 128.35,
+      "yoghurts_acidified_milk_kt": 310.89,
+      "butter_kt": 106.89,
+      "cheese_kt": 1177.16
+    },
+    {
+      "year": 2011,
+      "cows_milk_delivered_to_dairies_kt": 10479.65,
+      "drinking_milk_kt": 2653.07,
+      "cream_kt": 120.51,
+      "yoghurts_acidified_milk_kt": 323.71,
+      "butter_kt": 101.63,
+      "cheese_kt": 1171.04
+    },
+    {
+      "year": 2012,
+      "cows_milk_delivered_to_dairies_kt": 10597.57,
+      "drinking_milk_kt": 2620.4,
+      "cream_kt": 117.59,
+      "yoghurts_acidified_milk_kt": 328.98,
+      "butter_kt": 100.18,
+      "cheese_kt": 1203.76
+    },
+    {
+      "year": 2013,
+      "cows_milk_delivered_to_dairies_kt": 10397.47,
+      "drinking_milk_kt": 2563.06,
+      "cream_kt": 118.23,
+      "yoghurts_acidified_milk_kt": 317.91,
+      "butter_kt": 97.41,
+      "cheese_kt": 1157.74
+    },
+    {
+      "year": 2014,
+      "cows_milk_delivered_to_dairies_kt": 11044.11,
+      "drinking_milk_kt": 2547.71,
+      "cream_kt": 130.59,
+      "yoghurts_acidified_milk_kt": 315.08,
+      "butter_kt": 99.68,
+      "cheese_kt": 1176.02
+    },
+    {
+      "year": 2015,
+      "cows_milk_delivered_to_dairies_kt": 11159.2,
+      "drinking_milk_kt": 2511.01,
+      "cream_kt": 123.5,
+      "yoghurts_acidified_milk_kt": 323.45,
+      "butter_kt": 95.21,
+      "cheese_kt": 1206.67
+    },
+    {
+      "year": 2016,
+      "cows_milk_delivered_to_dairies_kt": 11490.24,
+      "drinking_milk_kt": 2427.95,
+      "cream_kt": 131.3,
+      "yoghurts_acidified_milk_kt": 315.9,
+      "butter_kt": 93.82,
+      "cheese_kt": 1232.23
+    },
+    {
+      "year": 2017,
+      "cows_milk_delivered_to_dairies_kt": 11902.24,
+      "drinking_milk_kt": 2459.03,
+      "cream_kt": 132.12,
+      "yoghurts_acidified_milk_kt": 325.01,
+      "butter_kt": 90.42,
+      "cheese_kt": 1261.13
+    },
+    {
+      "year": 2018,
+      "cows_milk_delivered_to_dairies_kt": 12070.75,
+      "drinking_milk_kt": 2469.56,
+      "cream_kt": 141.48,
+      "yoghurts_acidified_milk_kt": 275.98,
+      "butter_kt": 96.49,
+      "cheese_kt": 1308.03
+    },
+    {
+      "year": 2019,
+      "cows_milk_delivered_to_dairies_kt": 12086.47,
+      "drinking_milk_kt": 2479.07,
+      "cream_kt": 146.46,
+      "yoghurts_acidified_milk_kt": 252.8,
+      "butter_kt": 93.12,
+      "cheese_kt": 1327.3
+    },
+    {
+      "year": 2020,
+      "cows_milk_delivered_to_dairies_kt": 12556.46,
+      "drinking_milk_kt": 2448.89,
+      "cream_kt": 145.49,
+      "yoghurts_acidified_milk_kt": 278.76,
+      "butter_kt": 91.24,
+      "cheese_kt": 1344.69
+    },
+    {
+      "year": 2021,
+      "cows_milk_delivered_to_dairies_kt": 13042.03,
+      "drinking_milk_kt": 2488.31,
+      "cream_kt": 148.34,
+      "yoghurts_acidified_milk_kt": 280.41,
+      "butter_kt": 92.98,
+      "cheese_kt": 1374.23
+    },
+    {
+      "year": 2022,
+      "cows_milk_delivered_to_dairies_kt": 12992.2,
+      "drinking_milk_kt": 2486.92,
+      "cream_kt": 150.55,
+      "yoghurts_acidified_milk_kt": 282.26,
+      "butter_kt": 93.22,
+      "cheese_kt": 1359.08
+    },
+    {
+      "year": 2023,
+      "cows_milk_delivered_to_dairies_kt": 12885.66,
+      "drinking_milk_kt": 2468.47,
+      "cream_kt": 152.79,
+      "yoghurts_acidified_milk_kt": 274.24,
+      "butter_kt": 93.46,
+      "cheese_kt": 1344.11
+    },
+    {
+      "year": 2024,
+      "cows_milk_delivered_to_dairies_kt": 13106.7,
+      "drinking_milk_kt": 2473.61,
+      "cream_kt": 153.52,
+      "yoghurts_acidified_milk_kt": 266.34,
+      "butter_kt": 94.12,
+      "cheese_kt": 1358.59
+    },
+    {
+      "year": 2025,
+      "cows_milk_delivered_to_dairies_kt": 13383,
+      "drinking_milk_kt": 2639.32,
+      "cream_kt": 160.16,
+      "yoghurts_acidified_milk_kt": 258.67,
+      "butter_kt": 95.06,
+      "cheese_kt": 1372.25
+    }
+  ],
+  "meta": {
+    "title": "Produzione di latte e prodotti lattiero-caseari nei caseifici in Italia (2005–2025) - Free Download",
+    "description": "Latte vaccino consegnato ai caseifici e produzione annua di latte alimentare, panna, yogurt e latti acidificati, burro e formaggi in Italia, in migliaia di tonnellate. Dati Eurostat (apro_mk_pobta). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Produzione di latte e prodotti lattiero-caseari nei caseifici in Italia (2005–2025) | ListBase",
+    "seo_description": "Download Produzione di latte e prodotti lattiero-caseari nei caseifici in Italia (2005–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table"
+    ]
+  }
+}

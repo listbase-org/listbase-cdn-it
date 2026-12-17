@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-16T02:29:42.297Z",
-  "total_datasets": 629,
-  "total_records": 154743,
+  "generated": "2026-12-17T02:14:56.895Z",
+  "total_datasets": 630,
+  "total_records": 154764,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -2297,6 +2297,34 @@
         "xlsx": {
           "name": "it-produzione-di-carne-per-specie_IT.xlsx",
           "size": 7654
+        }
+      }
+    },
+    {
+      "id": "it-produzione-lattiero-casearia-per-anno",
+      "name": "Produzione di latte e prodotti lattiero-caseari nei caseifici in Italia (2005–2025)",
+      "category": "food",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "cows_milk_delivered_to_dairies_kt",
+        "drinking_milk_kt",
+        "cream_kt",
+        "yoghurts_acidified_milk_kt",
+        "butter_kt",
+        "cheese_kt"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mk_pobta/default/table",
+      "updated": "2026-12",
+      "size": 7537,
+      "files": {
+        "csv": {
+          "name": "it-produzione-lattiero-casearia-per-anno_IT.csv",
+          "size": 1467
+        },
+        "xlsx": {
+          "name": "it-produzione-lattiero-casearia-per-anno_IT.xlsx",
+          "size": 7871
         }
       }
     },
