@@ -1,0 +1,303 @@
+{
+  "id": "it-sovrani-di-toscana",
+  "name": "Sovrani di Toscana",
+  "title": "Sovrani di Toscana",
+  "description": "Elenco cronologico dei marchesi, duchi e granduchi di Toscana con le date di governo e note dinastiche.",
+  "category": "history",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 36,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "reign_start",
+      "label": "Reign Start",
+      "type": "string"
+    },
+    {
+      "key": "reign_end",
+      "label": "Reign End",
+      "type": "string"
+    },
+    {
+      "key": "marriages",
+      "label": "Marriages",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Cosimo il Vecchio (27 settembre 1389 – 1º agosto 1464)",
+      "reign_start": "6 ottobre 1434",
+      "reign_end": "1º agosto 1464",
+      "marriages": "Contessina de' Bardi due figli",
+      "notes": "figlio di Giovanni di Bicci de' Medici , signore de facto"
+    },
+    {
+      "name": "Piero il Gottoso (14 giugno 1416 – 2 dicembre 1469)",
+      "reign_start": "1º agosto 1464",
+      "reign_end": "2 dicembre 1469",
+      "marriages": "Lucrezia Tornabuoni due figli e tre figlie",
+      "notes": "figlio di Cosimo"
+    },
+    {
+      "name": "Lorenzo il Magnifico (1º gennaio 1449 – 9 aprile 1492)",
+      "reign_start": "2 dicembre 1469",
+      "reign_end": "9 aprile 1492",
+      "marriages": "Clarice Orsini tre figli e cinque figlie",
+      "notes": "figlio di Piero"
+    },
+    {
+      "name": "Giuliano de' Medici (28 ottobre 1453 – 26 aprile 1478)",
+      "reign_start": "2 dicembre 1469",
+      "reign_end": "26 aprile 1478",
+      "marriages": "-",
+      "notes": "figlio di Piero, governò assieme a Lorenzo. Assassinato nella congiura dei Pazzi"
+    },
+    {
+      "name": "Piero il Fatuo (15 febbraio 1472 – 28 dicembre 1503)",
+      "reign_start": "9 aprile 1492",
+      "reign_end": "9 novembre 1494 (deposto)",
+      "marriages": "Alfonsina Orsini tre figli e una figlia",
+      "notes": "figlio di Lorenzo, esiliato"
+    },
+    {
+      "name": "Girolamo Savonarola (21 settembre 1452 – 23 maggio 1498)",
+      "reign_start": "novembre 1494",
+      "reign_end": "23 maggio 1498",
+      "marriages": "–",
+      "notes": "ispiratore della nuova riforma teocratica; dichiarato eretico, impiccato e dato al rogo"
+    },
+    {
+      "name": "Pier Soderini (18 maggio 1450 – 13 giugno 1522)",
+      "reign_start": "1502",
+      "reign_end": "31 agosto 1512 (fuga)",
+      "marriages": "Argentina Malaspina",
+      "notes": "gonfaloniere a vita ; fuggito a seguito dell'invasione spagnola"
+    },
+    {
+      "name": "Cardinale Giovanni de' Medici (11 dicembre 1475 – 1º dicembre 1521)",
+      "reign_start": "1º settembre 1512",
+      "reign_end": "9 marzo 1513 (eletto Papa)",
+      "marriages": "–",
+      "notes": "figlio di Lorenzo il Magnifico; Papa con il nome di Leone X"
+    },
+    {
+      "name": "Giuliano de' Medici , duca di Nemours (12 marzo 1479 – 17 marzo 1516)",
+      "reign_start": "9 marzo 1513",
+      "reign_end": "17 marzo 1516",
+      "marriages": "Filiberta di Savoia nessun figlio",
+      "notes": "figlio di Lorenzo il Magnifico"
+    },
+    {
+      "name": "Lorenzo de' Medici , duca di Urbino (4 settembre 1493 – 4 maggio 1519)",
+      "reign_start": "17 marzo 1516",
+      "reign_end": "4 maggio 1519",
+      "marriages": "Madeleine de la Tour d'Auvergne una figlia",
+      "notes": "figlio di Piero il Fatuo"
+    },
+    {
+      "name": "Cardinale Giulio de' Medici (26 maggio 1478 – 25 settembre 1534)",
+      "reign_start": "4 maggio 1519",
+      "reign_end": "19 novembre 1523 (eletto Papa)",
+      "marriages": "–",
+      "notes": "figlio naturale, poi legittimato, di Giuliano di Piero de' Medici ; arcivescovo di Firenze; Papa con il nome di Clemente VII"
+    },
+    {
+      "name": "Ippolito de' Medici (1511 – 10 agosto 1535)",
+      "reign_start": "19 novembre 1523",
+      "reign_end": "16 maggio 1527 (deposto)",
+      "marriages": "–",
+      "notes": "figlio illegittimo di Giuliano duca di Nemours"
+    },
+    {
+      "name": "Ippolito de' Medici (1511 – 10 agosto 1535)",
+      "reign_start": "19 novembre 1523",
+      "reign_end": "16 maggio 1527 (deposto)",
+      "marriages": "–",
+      "notes": "il cardinale Silvio Passerini governò in loro vece; furono cacciati dal popolo dopo la notizia del Sacco di Roma"
+    },
+    {
+      "name": "Alessandro de' Medici (22 luglio 1510 – 6 gennaio 1537)",
+      "reign_start": "19 novembre 1523",
+      "reign_end": "16 maggio 1527 (deposto)",
+      "marriages": "Margherita d'Austria nessun figlio",
+      "notes": "il cardinale Silvio Passerini governò in loro vece; furono cacciati dal popolo dopo la notizia del Sacco di Roma"
+    },
+    {
+      "name": "Alessandro de' Medici (22 luglio 1510 – 6 gennaio 1537)",
+      "reign_start": "19 novembre 1523",
+      "reign_end": "16 maggio 1527 (deposto)",
+      "marriages": "Margherita d'Austria nessun figlio",
+      "notes": "figlio illegittimo di Lorenzo II o del cardinale Giulio"
+    },
+    {
+      "name": "Niccolò Capponi (10 settembre 1472 – 18 ottobre 1529)",
+      "reign_start": "31 maggio 1527",
+      "reign_end": "17 aprile 1529 (deposto)",
+      "marriages": "Alessandra Strozzi",
+      "notes": "Gonfaloniere di Giustizia durante la restaurazione e l' assedio di Firenze"
+    },
+    {
+      "name": "Alessandro de' Medici (22 luglio 1510 – 6 gennaio 1537)",
+      "reign_start": "12 agosto 1530",
+      "reign_end": "aprile 1532 (diventa Duca)",
+      "marriages": "Margherita d'Austria nessun figlio",
+      "notes": "ritornato al potere dopo l' Assedio di Firenze"
+    },
+    {
+      "name": "Alessandro (22 luglio 1510 – 6 gennaio 1537)",
+      "reign_start": "aprile 1532",
+      "reign_end": "6 gennaio 1537",
+      "marriages": "Margherita d'Austria nessun figlio",
+      "notes": "assassinato"
+    },
+    {
+      "name": "Cosimo I (12 giugno 1519 – 21 aprile 1574)",
+      "reign_start": "6 gennaio 1537",
+      "reign_end": "27 agosto 1569 (diventa Granduca)",
+      "marriages": "Eleonora di Toledo sette figli e quattro figlie",
+      "notes": "figlio di Giovanni dalle Bande Nere e di Maria Salviati"
+    },
+    {
+      "name": "Cosimo I (12 giugno 1519 – 21 aprile 1574)",
+      "reign_start": "27 agosto 1569",
+      "reign_end": "1574 (abdica)",
+      "marriages": "Eleonora di Toledo sette figli e quattro figlie",
+      "notes": ""
+    },
+    {
+      "name": "Francesco I (25 marzo 1541 – 19 ottobre 1587)",
+      "reign_start": "1574",
+      "reign_end": "19 ottobre 1587",
+      "marriages": "(1) Giovanna d'Austria due figli e sei figlie (2) Bianca Cappello un figlio",
+      "notes": "figlio di Cosimo I; deceduto in circostanze non pienamente accertate"
+    },
+    {
+      "name": "Ferdinando I (30 luglio 1549 – 7 febbraio 1609)",
+      "reign_start": "19 ottobre 1587",
+      "reign_end": "7 febbraio 1609",
+      "marriages": "Cristina di Lorena cinque figli e quattro figlie",
+      "notes": "figlio di Cosimo I; cardinale, lasciò la porpora per sposarsi"
+    },
+    {
+      "name": "Cosimo II (12 maggio 1590 – 28 febbraio 1621)",
+      "reign_start": "7 febbraio 1609",
+      "reign_end": "28 febbraio 1621",
+      "marriages": "Maria Maddalena d'Austria cinque figli e tre figlie",
+      "notes": "figlio di Ferdinando I"
+    },
+    {
+      "name": "Ferdinando II (14 luglio 1610 – 23 maggio 1670)",
+      "reign_start": "28 febbraio 1621",
+      "reign_end": "23 maggio 1670",
+      "marriages": "Vittoria della Rovere due figli",
+      "notes": "figlio di Cosimo II"
+    },
+    {
+      "name": "Cosimo III (14 agosto 1642 – 31 ottobre 1723)",
+      "reign_start": "23 maggio 1670",
+      "reign_end": "31 ottobre 1723",
+      "marriages": "Margherita Luisa d'Orléans due figli e una figlia",
+      "notes": "figlio di Ferdinando II"
+    },
+    {
+      "name": "Gian Gastone (24 maggio 1671 – 9 luglio 1737)",
+      "reign_start": "31 ottobre 1723",
+      "reign_end": "9 luglio 1737",
+      "marriages": "Anna Maria Francesca di Sassonia-Lauenburg nessun figlio",
+      "notes": "figlio di Cosimo III; Fu il penultimo della dinastia granducale de' Medici; l'ultima fu sua sorella Anna Maria Luisa de' Medici"
+    },
+    {
+      "name": "Francesco II (8 dicembre 1708 – 18 agosto 1765)",
+      "reign_start": "9 luglio 1737",
+      "reign_end": "18 agosto 1765",
+      "marriages": "Maria Teresa d'Austria cinque figli e undici figlie",
+      "notes": "discendeva per parte materna da Enrico IV di Francia e Maria de' Medici ; Imperatore col nome di Francesco I dal 1745 alla morte"
+    },
+    {
+      "name": "Pietro Leopoldo I (5 maggio 1747 – 1º marzo 1792)",
+      "reign_start": "18 agosto 1765",
+      "reign_end": "21 luglio 1790 (abdica)",
+      "marriages": "Maria Luisa di Spagna dodici figli e quattro figlie",
+      "notes": "secondo figlio maschio vivente di Francesco Stefano; diventato imperatore alla morte del fratello Giuseppe II"
+    },
+    {
+      "name": "Ferdinando III (6 maggio 1769 – 18 giugno 1824)",
+      "reign_start": "21 luglio 1790",
+      "reign_end": "9 febbraio 1801 (deposto)",
+      "marriages": "(1) Luisa Maria di Napoli e Sicilia tre figli e tre figlie (2) Maria Ferdinanda di Sassonia nessun figlio",
+      "notes": "secondo figlio maschio di Pietro Leopoldo; cacciato dall'invasione napoleonica"
+    },
+    {
+      "name": "Ludovico I (5 luglio 1773 – 27 maggio 1803)",
+      "reign_start": "28 marzo 1801",
+      "reign_end": "27 maggio 1803",
+      "marriages": "Maria Luisa di Spagna un figlio e tre figlie",
+      "notes": "Ricevette da Napoleone la Toscana come compensazione per le disposizioni del Trattato di San Ildefonso circa la cessione della Louisiana e la sua futura rinuncia al Ducato di Parma"
+    },
+    {
+      "name": "Ludovico II (22 dicembre 1799 – 16 aprile 1883)",
+      "reign_start": "27 maggio 1803",
+      "reign_end": "23 ottobre 1807 (deposto)",
+      "marriages": "Maria Teresa di Savoia un figlio e una figlia",
+      "notes": "figlio di Ludovico; regnò sotto la reggenza della madre Maria Luisa di Borbone-Spagna ; il suo principato, pur creato da Napoleone, fu abolito dagli stessi francesi in favore dell'annessione diretta."
+    },
+    {
+      "name": "Elisa (3 gennaio 1777 – 7 agosto 1820)",
+      "reign_start": "3 marzo 1809",
+      "reign_end": "1º febbraio 1814 (deposta)",
+      "marriages": "Felice Baciocchi tre figli e una figlia",
+      "notes": "Principessa di Lucca e Piombino ; il fratello le affidò il governo dei tre dipartimenti toscani annessi all'Impero con il titolo formale di Granduchessa"
+    },
+    {
+      "name": "Ferdinando III (6 maggio 1769 – 18 giugno 1824)",
+      "reign_start": "settembre 1814",
+      "reign_end": "18 giugno 1824",
+      "marriages": "(1) Luisa Maria di Napoli e Sicilia tre figli e tre figlie (2) Maria Ferdinanda di Sassonia nessun figlio",
+      "notes": "restaurato dal Congresso di Vienna"
+    },
+    {
+      "name": "Leopoldo II (3 ottobre 1797 – 28 gennaio 1870)",
+      "reign_start": "18 giugno 1824",
+      "reign_end": "9 febbraio 1849 (fuga)",
+      "marriages": "(1) Maria Anna Carolina di Sassonia tre figlie (2) Maria Antonietta delle Due Sicilie cinque figli e cinque figlie",
+      "notes": "figlio di Ferdinando III; fuggito a seguito del precipitare degli eventi nel corso della Prima guerra d'indipendenza italiana"
+    },
+    {
+      "name": "Leopoldo II (3 ottobre 1797 – 28 gennaio 1870)",
+      "reign_start": "28 luglio 1849",
+      "reign_end": "21 luglio 1859 (abdica)",
+      "marriages": "(1) Maria Anna Carolina di Sassonia tre figlie (2) Maria Antonietta delle Due Sicilie cinque figli e cinque figlie",
+      "notes": ""
+    },
+    {
+      "name": "Ferdinando IV (10 giugno 1835 – 17 gennaio 1908)",
+      "reign_start": "21 luglio 1859",
+      "reign_end": "15 marzo 1860 (deposto)",
+      "marriages": "(1) Anna Maria di Sassonia una figlia (2) Alice di Parma cinque figli e cinque figlie",
+      "notes": "figlio di Leopoldo II; regnò solo nominalmente"
+    }
+  ],
+  "meta": {
+    "title": "Sovrani di Toscana - Free Download",
+    "description": "Elenco cronologico dei marchesi, duchi e granduchi di Toscana con le date di governo e note dinastiche. Contains 36 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sovrani di Toscana | ListBase",
+    "seo_description": "Download Sovrani di Toscana — 36 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 36 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

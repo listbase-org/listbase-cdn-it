@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-17T02:15:08.592Z",
-  "total_datasets": 631,
-  "total_records": 154777,
+  "generated": "2026-12-18T02:18:49.771Z",
+  "total_datasets": 632,
+  "total_records": 154813,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -3233,6 +3233,32 @@
         "xlsx": {
           "name": "it-sovrani-di-milano_IT.xlsx",
           "size": 9129
+        }
+      }
+    },
+    {
+      "id": "it-sovrani-di-toscana",
+      "name": "Sovrani di Toscana",
+      "category": "history",
+      "record_count": 36,
+      "columns": [
+        "name",
+        "reign_start",
+        "reign_end",
+        "marriages",
+        "notes"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 12823,
+      "files": {
+        "csv": {
+          "name": "it-sovrani-di-toscana_IT.csv",
+          "size": 7712
+        },
+        "xlsx": {
+          "name": "it-sovrani-di-toscana_IT.xlsx",
+          "size": 10168
         }
       }
     },
