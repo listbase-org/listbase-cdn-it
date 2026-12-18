@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-18T02:18:49.771Z",
-  "total_datasets": 632,
-  "total_records": 154813,
+  "generated": "2026-12-18T02:19:01.124Z",
+  "total_datasets": 633,
+  "total_records": 154858,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -3233,6 +3233,32 @@
         "xlsx": {
           "name": "it-sovrani-di-milano_IT.xlsx",
           "size": 9129
+        }
+      }
+    },
+    {
+      "id": "it-sovrani-di-sicilia",
+      "name": "Sovrani di Sicilia",
+      "category": "history",
+      "record_count": 45,
+      "columns": [
+        "name",
+        "birth",
+        "death",
+        "reign_start",
+        "reign_end"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9948,
+      "files": {
+        "csv": {
+          "name": "it-sovrani-di-sicilia_IT.csv",
+          "size": 4026
+        },
+        "xlsx": {
+          "name": "it-sovrani-di-sicilia_IT.xlsx",
+          "size": 8942
         }
       }
     },

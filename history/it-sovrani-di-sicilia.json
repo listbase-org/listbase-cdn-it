@@ -1,0 +1,366 @@
+{
+  "id": "it-sovrani-di-sicilia",
+  "name": "Sovrani di Sicilia",
+  "title": "Sovrani di Sicilia",
+  "description": "Elenco cronologico dei conti e re di Sicilia dall'epoca normanna al Regno delle Due Sicilie, con date di nascita, morte e regno.",
+  "category": "history",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 45,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "birth",
+      "label": "Birth",
+      "type": "string"
+    },
+    {
+      "key": "death",
+      "label": "Death",
+      "type": "string"
+    },
+    {
+      "key": "reign_start",
+      "label": "Reign Start",
+      "type": "string"
+    },
+    {
+      "key": "reign_end",
+      "label": "Reign End",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Roberto il Guiscardo",
+      "birth": "1015 circa",
+      "death": "17 luglio 1085",
+      "reign_start": "23 agosto 1059",
+      "reign_end": "1071"
+    },
+    {
+      "name": "Ruggero I",
+      "birth": "1031 circa",
+      "death": "22 giugno 1101",
+      "reign_start": "1071",
+      "reign_end": "22 giugno 1101"
+    },
+    {
+      "name": "Simone",
+      "birth": "1093",
+      "death": "28 settembre 1105",
+      "reign_start": "22 giugno 1101",
+      "reign_end": "28 settembre 1105"
+    },
+    {
+      "name": "Ruggero II",
+      "birth": "22 dicembre 1095",
+      "death": "26 febbraio 1154",
+      "reign_start": "28 settembre 1105",
+      "reign_end": "27 settembre 1130 (diventa re)"
+    },
+    {
+      "name": "Ruggero II",
+      "birth": "22 dicembre 1095",
+      "death": "26 febbraio 1154",
+      "reign_start": "27 settembre 1130",
+      "reign_end": "26 febbraio 1154"
+    },
+    {
+      "name": "Guglielmo I il Malo",
+      "birth": "1131",
+      "death": "7 maggio 1166",
+      "reign_start": "26 febbraio 1154",
+      "reign_end": "7 maggio 1166"
+    },
+    {
+      "name": "Guglielmo II il Buono",
+      "birth": "dicembre 1153",
+      "death": "18 novembre 1189",
+      "reign_start": "7 maggio 1166",
+      "reign_end": "18 novembre 1189"
+    },
+    {
+      "name": "Tancredi",
+      "birth": "1138",
+      "death": "20 febbraio 1194",
+      "reign_start": "18 novembre 1189",
+      "reign_end": "20 febbraio 1194"
+    },
+    {
+      "name": "Ruggero III",
+      "birth": "1175",
+      "death": "24 dicembre 1193",
+      "reign_start": "1193 (associato al trono)",
+      "reign_end": "24 dicembre 1193"
+    },
+    {
+      "name": "Guglielmo III",
+      "birth": "1185",
+      "death": "1198",
+      "reign_start": "20 febbraio 1194",
+      "reign_end": "25 dicembre 1194 (deposizione)"
+    },
+    {
+      "name": "Costanza I",
+      "birth": "2 novembre 1154",
+      "death": "27 novembre 1198",
+      "reign_start": "25 dicembre 1194",
+      "reign_end": "27 novembre 1198"
+    },
+    {
+      "name": "Enrico I",
+      "birth": "novembre 1165",
+      "death": "28 settembre 1197",
+      "reign_start": "25 dicembre 1194",
+      "reign_end": "28 settembre 1197"
+    },
+    {
+      "name": "Federico I",
+      "birth": "26 dicembre 1194",
+      "death": "13 dicembre 1250",
+      "reign_start": "27 novembre 1198",
+      "reign_end": "13 dicembre 1250"
+    },
+    {
+      "name": "Enrico II",
+      "birth": "1211 – 12 febbraio",
+      "death": "10 febbraio 1242",
+      "reign_start": "1212 (associato al trono)",
+      "reign_end": "1217 (deposizione)"
+    },
+    {
+      "name": "Corrado I",
+      "birth": "25 aprile 1228",
+      "death": "21 maggio 1254",
+      "reign_start": "13 dicembre 1250",
+      "reign_end": "21 maggio 1254"
+    },
+    {
+      "name": "Corrado II Corradino",
+      "birth": "25 marzo 1252",
+      "death": "29 ottobre 1268",
+      "reign_start": "21 maggio 1254",
+      "reign_end": "11 agosto 1258 (deposizione)"
+    },
+    {
+      "name": "Manfredi",
+      "birth": "1232",
+      "death": "26 febbraio 1266",
+      "reign_start": "11 agosto 1258",
+      "reign_end": "26 febbraio 1266"
+    },
+    {
+      "name": "Edmondo il Gobbo (contestato)",
+      "birth": "16 gennaio 1245",
+      "death": "5 giugno 1296",
+      "reign_start": "1254",
+      "reign_end": "1263"
+    },
+    {
+      "name": "Carlo I",
+      "birth": "21 marzo 1226",
+      "death": "7 gennaio 1285",
+      "reign_start": "6 gennaio 1266",
+      "reign_end": "26 settembre 1282"
+    },
+    {
+      "name": "Pietro I",
+      "birth": "1239",
+      "death": "11 novembre 1285",
+      "reign_start": "26 settembre 1282",
+      "reign_end": "11 novembre 1285"
+    },
+    {
+      "name": "Costanza II",
+      "birth": "1249",
+      "death": "9 aprile 1302",
+      "reign_start": "26 settembre 1282",
+      "reign_end": "11 novembre 1285"
+    },
+    {
+      "name": "Giacomo",
+      "birth": "10 agosto 1267",
+      "death": "2 novembre 1327",
+      "reign_start": "11 novembre 1285",
+      "reign_end": "11 dicembre 1295 (deposizione)"
+    },
+    {
+      "name": "Federico III (II)",
+      "birth": "13 dicembre 1272",
+      "death": "25 giugno 1337",
+      "reign_start": "11 dicembre 1295",
+      "reign_end": "25 giugno 1337"
+    },
+    {
+      "name": "Pietro II",
+      "birth": "luglio 1305",
+      "death": "15 agosto 1342",
+      "reign_start": "25 giugno 1337",
+      "reign_end": "15 agosto 1342"
+    },
+    {
+      "name": "Ludovico il Fanciullo",
+      "birth": "1337",
+      "death": "16 ottobre 1355",
+      "reign_start": "15 agosto 1342",
+      "reign_end": "16 ottobre 1355"
+    },
+    {
+      "name": "Federico IV (III) il Semplice",
+      "birth": "1º settembre 1341",
+      "death": "27 luglio 1377",
+      "reign_start": "16 ottobre 1355",
+      "reign_end": "27 luglio 1377"
+    },
+    {
+      "name": "Maria",
+      "birth": "2 luglio 1363",
+      "death": "25 marzo 1401",
+      "reign_start": "27 luglio 1377",
+      "reign_end": "25 marzo 1401"
+    },
+    {
+      "name": "Martino I il Giovane",
+      "birth": "1374",
+      "death": "25 luglio 1409",
+      "reign_start": "25 marzo 1401",
+      "reign_end": "25 luglio 1409"
+    },
+    {
+      "name": "Martino II il Vecchio",
+      "birth": "29 luglio 1356",
+      "death": "31 maggio 1410",
+      "reign_start": "25 luglio 1409",
+      "reign_end": "31 maggio 1410"
+    },
+    {
+      "name": "Ferdinando I il Giusto",
+      "birth": "27 novembre 1380",
+      "death": "2 aprile 1416",
+      "reign_start": "28 giugno 1412",
+      "reign_end": "2 aprile 1416"
+    },
+    {
+      "name": "Alfonso il Magnanimo o il Saggio o il Giusto",
+      "birth": "1396",
+      "death": "27 giugno 1458",
+      "reign_start": "2 aprile 1416",
+      "reign_end": "27 giugno 1458"
+    },
+    {
+      "name": "Giovanni il Giusto",
+      "birth": "29 giugno 1397",
+      "death": "20 gennaio 1479",
+      "reign_start": "27 giugno 1458",
+      "reign_end": "20 gennaio 1479"
+    },
+    {
+      "name": "Ferdinando II il Cattolico",
+      "birth": "10 marzo 1452",
+      "death": "23 gennaio 1516",
+      "reign_start": "20 gennaio 1479",
+      "reign_end": "23 gennaio 1516"
+    },
+    {
+      "name": "Giovanna la Pazza",
+      "birth": "6 novembre 1479",
+      "death": "12 aprile 1555",
+      "reign_start": "23 gennaio 1516",
+      "reign_end": "12 aprile 1555"
+    },
+    {
+      "name": "Carlo I (II)",
+      "birth": "24 febbraio 1500",
+      "death": "21 settembre 1558",
+      "reign_start": "23 gennaio 1516",
+      "reign_end": "16 gennaio 1556 (abdicazione)"
+    },
+    {
+      "name": "Filippo I",
+      "birth": "21 maggio 1527",
+      "death": "13 settembre 1598",
+      "reign_start": "16 gennaio 1556",
+      "reign_end": "13 settembre 1598"
+    },
+    {
+      "name": "Filippo II",
+      "birth": "14 aprile 1578",
+      "death": "31 marzo 1621",
+      "reign_start": "13 settembre 1598",
+      "reign_end": "31 marzo 1621"
+    },
+    {
+      "name": "Filippo III",
+      "birth": "8 aprile 1605",
+      "death": "17 settembre 1665",
+      "reign_start": "31 marzo 1621",
+      "reign_end": "17 settembre 1665"
+    },
+    {
+      "name": "Carlo II (III)",
+      "birth": "6 novembre 1661",
+      "death": "1 novembre 1700",
+      "reign_start": "17 settembre 1665",
+      "reign_end": "1º novembre 1700"
+    },
+    {
+      "name": "Filippo IV",
+      "birth": "19 dicembre 1683",
+      "death": "9 luglio 1746",
+      "reign_start": "16 novembre 1700",
+      "reign_end": "10 giugno 1713 (deposizione)"
+    },
+    {
+      "name": "Vittorio Amedeo",
+      "birth": "14 maggio 1666",
+      "death": "31 ottobre 1732",
+      "reign_start": "10 giugno 1713",
+      "reign_end": "20 febbraio 1720 (abdicazione)"
+    },
+    {
+      "name": "Carlo III (IV)",
+      "birth": "1º ottobre 1685",
+      "death": "20 ottobre 1740",
+      "reign_start": "20 febbraio 1720",
+      "reign_end": "2 luglio 1735 (deposizione)"
+    },
+    {
+      "name": "Carlo III (V)",
+      "birth": "20 gennaio 1716",
+      "death": "14 dicembre 1788",
+      "reign_start": "3 luglio 1735",
+      "reign_end": "10 agosto 1759 (abdicazione)"
+    },
+    {
+      "name": "Ferdinando III",
+      "birth": "12 gennaio 1751",
+      "death": "4 gennaio 1825",
+      "reign_start": "6 ottobre 1759",
+      "reign_end": "12 dicembre 1816"
+    },
+    {
+      "name": "Alberto Amedeo",
+      "birth": "15 novembre 1822",
+      "death": "10 febbraio 1855",
+      "reign_start": "10 luglio 1848",
+      "reign_end": "6 agosto 1848"
+    }
+  ],
+  "meta": {
+    "title": "Sovrani di Sicilia - Free Download",
+    "description": "Elenco cronologico dei conti e re di Sicilia dall'epoca normanna al Regno delle Due Sicilie, con date di nascita, morte e regno. Contains 45 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Sovrani di Sicilia | ListBase",
+    "seo_description": "Download Sovrani di Sicilia — 45 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 45 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
