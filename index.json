@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-19T02:14:48.576Z",
-  "total_datasets": 634,
-  "total_records": 154998,
+  "generated": "2026-12-19T02:14:59.722Z",
+  "total_datasets": 635,
+  "total_records": 155015,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 9
+      "dataset_count": 10
     }
   ],
   "datasets": [
@@ -20857,6 +20857,30 @@
         "xlsx": {
           "name": "it-antiche-unita-misura-venezia_IT.xlsx",
           "size": 8384
+        }
+      }
+    },
+    {
+      "id": "it-unita-misura-basilicata",
+      "name": "Unità di misura tradizionali della Basilicata",
+      "category": "units",
+      "record_count": 17,
+      "columns": [
+        "measure_type",
+        "unit_or_locality",
+        "subdivision_or_equivalent"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Unit%C3%A0_di_misura_della_Basilicata",
+      "updated": "2026-12",
+      "size": 4319,
+      "files": {
+        "csv": {
+          "name": "it-unita-misura-basilicata_IT.csv",
+          "size": 960
+        },
+        "xlsx": {
+          "name": "it-unita-misura-basilicata_IT.xlsx",
+          "size": 7225
         }
       }
     }

@@ -1,0 +1,126 @@
+{
+  "id": "it-unita-misura-basilicata",
+  "name": "Unità di misura tradizionali della Basilicata",
+  "title": "Unità di misura tradizionali della Basilicata",
+  "description": "Le unità di misura tradizionali usate in Basilicata: capacità delle misure per le olive nelle diverse località e suddivisioni delle misure di superficie fondiaria e lunghezza.",
+  "category": "units",
+  "source": "https://it.wikipedia.org/wiki/Unit%C3%A0_di_misura_della_Basilicata",
+  "source_url": "https://it.wikipedia.org/wiki/Unit%C3%A0_di_misura_della_Basilicata",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "measure_type",
+      "label": "Measure Type",
+      "type": "string"
+    },
+    {
+      "key": "unit_or_locality",
+      "label": "Unit Or Locality",
+      "type": "string"
+    },
+    {
+      "key": "subdivision_or_equivalent",
+      "label": "Subdivision Or Equivalent",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Aliano",
+      "subdivision_or_equivalent": "40,00 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Genzano di Lucania",
+      "subdivision_or_equivalent": "55,55 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Nova Siri",
+      "subdivision_or_equivalent": "29,00 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Palazzo San Gervasio",
+      "subdivision_or_equivalent": "55,00 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Pisticci",
+      "subdivision_or_equivalent": "64,00 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Tricarico",
+      "subdivision_or_equivalent": "56,56 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Craco",
+      "subdivision_or_equivalent": "56,00 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Garuso",
+      "subdivision_or_equivalent": "56,00 litri"
+    },
+    {
+      "measure_type": "capacità (olive)",
+      "unit_or_locality": "Rotondella",
+      "subdivision_or_equivalent": "56,00 litri"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 carro",
+      "subdivision_or_equivalent": "20 versure"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 versura",
+      "subdivision_or_equivalent": "3 tomoli"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 tomolo",
+      "subdivision_or_equivalent": "2 mezzetti"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 mezzetto",
+      "subdivision_or_equivalent": "2 quarti"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 quarto",
+      "subdivision_or_equivalent": "2 stoppelli"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 stoppello",
+      "subdivision_or_equivalent": "3 misure"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 canna lineare",
+      "subdivision_or_equivalent": "8 palmi"
+    },
+    {
+      "measure_type": "superficie fondiaria / lunghezza",
+      "unit_or_locality": "1 palmo",
+      "subdivision_or_equivalent": "26,5 cm"
+    }
+  ],
+  "meta": {
+    "title": "Unità di misura tradizionali della Basilicata - Free Download",
+    "description": "Le unità di misura tradizionali usate in Basilicata: capacità delle misure per le olive nelle diverse località e suddivisioni delle misure di superficie fondiaria e lunghezza. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Unità di misura tradizionali della Basilicata | ListBase",
+    "seo_description": "Download Unità di misura tradizionali della Basilicata — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Unit%C3%A0_di_misura_della_Basilicata"
+    ]
+  }
+}
