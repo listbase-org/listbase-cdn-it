@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-19T02:14:59.722Z",
-  "total_datasets": 635,
-  "total_records": 155015,
+  "generated": "2026-12-19T02:15:09.557Z",
+  "total_datasets": 636,
+  "total_records": 155898,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -3311,6 +3311,30 @@
         "xlsx": {
           "name": "it-sovrani-longobardi_IT.xlsx",
           "size": 9419
+        }
+      }
+    },
+    {
+      "id": "it-abbreviazioni-latine",
+      "name": "Abbreviazioni latine e loro scioglimento",
+      "category": "language",
+      "record_count": 883,
+      "columns": [
+        "abbreviation",
+        "meaning",
+        "letter"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Abbreviazioni_latine",
+      "updated": "2026-12",
+      "size": 96223,
+      "files": {
+        "csv": {
+          "name": "it-abbreviazioni-latine_IT.csv",
+          "size": 32933
+        },
+        "xlsx": {
+          "name": "it-abbreviazioni-latine_IT.xlsx",
+          "size": 31304
         }
       }
     },
