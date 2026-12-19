@@ -1,0 +1,741 @@
+{
+  "id": "it-procure-della-repubblica",
+  "name": "Procure della Repubblica in Italia per regione",
+  "title": "Procure della Repubblica in Italia per regione",
+  "description": "Le Procure della Repubblica presso i tribunali ordinari italiani, elencate per regione, con le note sugli uffici in chiusura.",
+  "category": "law",
+  "source": "https://it.wikipedia.org/wiki/Procure_della_Repubblica",
+  "source_url": "https://it.wikipedia.org/wiki/Procure_della_Repubblica",
+  "updated": "2026-12",
+  "record_count": 140,
+  "columns": [
+    {
+      "key": "procura",
+      "label": "Procura",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "procura": "Chieti",
+      "region": "Abruzzo",
+      "notes": ""
+    },
+    {
+      "procura": "Lanciano",
+      "region": "Abruzzo",
+      "notes": "La chiusura decorre dal 1º gennaio 2027. L’ufficio è competente fino a tale data"
+    },
+    {
+      "procura": "Vasto",
+      "region": "Abruzzo",
+      "notes": "La chiusura decorre dal 1º gennaio 2027. L’ufficio è competente fino a tale data"
+    },
+    {
+      "procura": "L'Aquila",
+      "region": "Abruzzo",
+      "notes": ""
+    },
+    {
+      "procura": "Avezzano",
+      "region": "Abruzzo",
+      "notes": "La chiusura decorre dal 1º gennaio 2027. L’ufficio è competente fino a tale data"
+    },
+    {
+      "procura": "Sulmona",
+      "region": "Abruzzo",
+      "notes": "La chiusura decorre dal 1º gennaio 2027. L’ufficio è competente fino a tale data"
+    },
+    {
+      "procura": "Pescara",
+      "region": "Abruzzo",
+      "notes": ""
+    },
+    {
+      "procura": "Teramo",
+      "region": "Abruzzo",
+      "notes": ""
+    },
+    {
+      "procura": "Matera",
+      "region": "Basilicata",
+      "notes": ""
+    },
+    {
+      "procura": "Lagonegro",
+      "region": "Basilicata",
+      "notes": ""
+    },
+    {
+      "procura": "Potenza",
+      "region": "Basilicata",
+      "notes": ""
+    },
+    {
+      "procura": "Catanzaro",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Lamezia Terme",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Castrovillari",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Cosenza",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Paola",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Crotone",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Locri",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Palmi",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Reggio Calabria",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Vibo Valentia",
+      "region": "Calabria",
+      "notes": ""
+    },
+    {
+      "procura": "Avellino",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Benevento",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Santa Maria Capua Vetere",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Aversa",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Napoli",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Nola",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Torre Annunziata",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Nocera Inferiore",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Salerno",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Vallo della Lucania",
+      "region": "Campania",
+      "notes": ""
+    },
+    {
+      "procura": "Bologna",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Ferrara",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Forlì",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Modena",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Parma",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Piacenza",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Ravenna",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Reggio Emilia",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Rimini",
+      "region": "Emilia-Romagna",
+      "notes": ""
+    },
+    {
+      "procura": "Gorizia",
+      "region": "Friuli-Venezia Giulia",
+      "notes": ""
+    },
+    {
+      "procura": "Pordenone",
+      "region": "Friuli-Venezia Giulia",
+      "notes": ""
+    },
+    {
+      "procura": "Trieste",
+      "region": "Friuli-Venezia Giulia",
+      "notes": ""
+    },
+    {
+      "procura": "Udine",
+      "region": "Friuli-Venezia Giulia",
+      "notes": ""
+    },
+    {
+      "procura": "Cassino",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Frosinone",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Latina",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Rieti",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Civitavecchia",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Roma",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Tivoli",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Velletri",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Viterbo",
+      "region": "Lazio",
+      "notes": ""
+    },
+    {
+      "procura": "Genova",
+      "region": "Liguria",
+      "notes": ""
+    },
+    {
+      "procura": "Imperia",
+      "region": "Liguria",
+      "notes": ""
+    },
+    {
+      "procura": "La Spezia",
+      "region": "Liguria",
+      "notes": ""
+    },
+    {
+      "procura": "Savona",
+      "region": "Liguria",
+      "notes": ""
+    },
+    {
+      "procura": "Bergamo",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Brescia",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Como",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Cremona",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Lecco",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Lodi",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Mantova",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Milano",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Monza",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Pavia",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Sondrio",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Busto Arsizio",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Varese",
+      "region": "Lombardia",
+      "notes": ""
+    },
+    {
+      "procura": "Ancona",
+      "region": "Marche",
+      "notes": ""
+    },
+    {
+      "procura": "Ascoli Piceno",
+      "region": "Marche",
+      "notes": ""
+    },
+    {
+      "procura": "Fermo",
+      "region": "Marche",
+      "notes": ""
+    },
+    {
+      "procura": "Macerata",
+      "region": "Marche",
+      "notes": ""
+    },
+    {
+      "procura": "Pesaro",
+      "region": "Marche",
+      "notes": ""
+    },
+    {
+      "procura": "Urbino",
+      "region": "Marche",
+      "notes": ""
+    },
+    {
+      "procura": "Campobasso",
+      "region": "Molise",
+      "notes": ""
+    },
+    {
+      "procura": "Larino",
+      "region": "Molise",
+      "notes": ""
+    },
+    {
+      "procura": "Isernia",
+      "region": "Molise",
+      "notes": ""
+    },
+    {
+      "procura": "Alessandria",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Asti",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Biella",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Cuneo",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Novara",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Ivrea",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Torino",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Verbania",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Vercelli",
+      "region": "Piemonte",
+      "notes": ""
+    },
+    {
+      "procura": "Bari",
+      "region": "Puglia",
+      "notes": ""
+    },
+    {
+      "procura": "Trani",
+      "region": "Puglia",
+      "notes": ""
+    },
+    {
+      "procura": "Brindisi",
+      "region": "Puglia",
+      "notes": ""
+    },
+    {
+      "procura": "Foggia",
+      "region": "Puglia",
+      "notes": ""
+    },
+    {
+      "procura": "Lecce",
+      "region": "Puglia",
+      "notes": ""
+    },
+    {
+      "procura": "Taranto",
+      "region": "Puglia",
+      "notes": ""
+    },
+    {
+      "procura": "Cagliari",
+      "region": "Sardegna",
+      "notes": ""
+    },
+    {
+      "procura": "Nuoro",
+      "region": "Sardegna",
+      "notes": ""
+    },
+    {
+      "procura": "Lanusei",
+      "region": "Sardegna",
+      "notes": ""
+    },
+    {
+      "procura": "Oristano",
+      "region": "Sardegna",
+      "notes": ""
+    },
+    {
+      "procura": "Tempio Pausania",
+      "region": "Sardegna",
+      "notes": ""
+    },
+    {
+      "procura": "Sassari",
+      "region": "Sardegna",
+      "notes": ""
+    },
+    {
+      "procura": "Agrigento",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Sciacca",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Caltanissetta",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Gela",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Catania",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Caltagirone",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Enna",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Messina",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Barcellona Pozzo di Gotto",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Patti",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Palermo",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Termini Imerese",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Ragusa",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Siracusa",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Trapani",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Marsala",
+      "region": "Sicilia",
+      "notes": ""
+    },
+    {
+      "procura": "Arezzo",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Firenze",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Grosseto",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Livorno",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Lucca",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Massa",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Pisa",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Pistoia",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Prato",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Siena",
+      "region": "Toscana",
+      "notes": ""
+    },
+    {
+      "procura": "Bolzano",
+      "region": "Trentino-Alto Adige",
+      "notes": ""
+    },
+    {
+      "procura": "Rovereto",
+      "region": "Trentino-Alto Adige",
+      "notes": ""
+    },
+    {
+      "procura": "Trento",
+      "region": "Trentino-Alto Adige",
+      "notes": ""
+    },
+    {
+      "procura": "Perugia",
+      "region": "Umbria",
+      "notes": ""
+    },
+    {
+      "procura": "Spoleto",
+      "region": "Umbria",
+      "notes": ""
+    },
+    {
+      "procura": "Terni",
+      "region": "Umbria",
+      "notes": ""
+    },
+    {
+      "procura": "Aosta",
+      "region": "Valle d'Aosta",
+      "notes": ""
+    },
+    {
+      "procura": "Belluno",
+      "region": "Veneto",
+      "notes": ""
+    },
+    {
+      "procura": "Padova",
+      "region": "Veneto",
+      "notes": ""
+    },
+    {
+      "procura": "Rovigo",
+      "region": "Veneto",
+      "notes": ""
+    },
+    {
+      "procura": "Treviso",
+      "region": "Veneto",
+      "notes": ""
+    },
+    {
+      "procura": "Venezia",
+      "region": "Veneto",
+      "notes": ""
+    },
+    {
+      "procura": "Verona",
+      "region": "Veneto",
+      "notes": ""
+    },
+    {
+      "procura": "Vicenza",
+      "region": "Veneto",
+      "notes": ""
+    }
+  ],
+  "meta": {
+    "title": "Procure della Repubblica in Italia per regione - Free Download",
+    "description": "Le Procure della Repubblica presso i tribunali ordinari italiani, elencate per regione, con le note sugli uffici in chiusura. Contains 140 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Procure della Repubblica in Italia per regione | ListBase",
+    "seo_description": "Download Procure della Repubblica in Italia per regione — 140 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 140 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Procure_della_Repubblica"
+    ]
+  }
+}

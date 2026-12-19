@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-18T02:19:01.124Z",
-  "total_datasets": 633,
-  "total_records": 154858,
+  "generated": "2026-12-19T02:14:48.576Z",
+  "total_datasets": 634,
+  "total_records": 154998,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -3712,6 +3712,30 @@
         "xlsx": {
           "name": "it-primi-presidenti-corte-di-cassazione_IT.xlsx",
           "size": 8253
+        }
+      }
+    },
+    {
+      "id": "it-procure-della-repubblica",
+      "name": "Procure della Repubblica in Italia per regione",
+      "category": "law",
+      "record_count": 140,
+      "columns": [
+        "procura",
+        "region",
+        "notes"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Procure_della_Repubblica",
+      "updated": "2026-12",
+      "size": 14185,
+      "files": {
+        "csv": {
+          "name": "it-procure-della-repubblica_IT.csv",
+          "size": 3849
+        },
+        "xlsx": {
+          "name": "it-procure-della-repubblica_IT.xlsx",
+          "size": 9717
         }
       }
     },
