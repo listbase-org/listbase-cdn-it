@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-19T02:15:09.557Z",
-  "total_datasets": 636,
-  "total_records": 155898,
+  "generated": "2026-12-20T02:16:44.594Z",
+  "total_datasets": 637,
+  "total_records": 156309,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -19439,6 +19439,31 @@
         "xlsx": {
           "name": "it-comuni-dolomiti-unesco_IT.xlsx",
           "size": 10570
+        }
+      }
+    },
+    {
+      "id": "it-feste-patronali-san-rocco",
+      "name": "Feste patronali italiane dedicate a san Rocco",
+      "category": "tourism",
+      "record_count": 411,
+      "columns": [
+        "comune",
+        "detail",
+        "province",
+        "region"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Feste_patronali_italiane_dedicate_a_san_Rocco",
+      "updated": "2026-12",
+      "size": 52815,
+      "files": {
+        "csv": {
+          "name": "it-feste-patronali-san-rocco_IT.csv",
+          "size": 17465
+        },
+        "xlsx": {
+          "name": "it-feste-patronali-san-rocco_IT.xlsx",
+          "size": 17924
         }
       }
     },
