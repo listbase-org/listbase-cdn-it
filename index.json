@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-20T02:16:44.594Z",
-  "total_datasets": 637,
-  "total_records": 156309,
+  "generated": "2026-12-20T02:16:56.684Z",
+  "total_datasets": 638,
+  "total_records": 156349,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -18899,6 +18899,29 @@
         "xlsx": {
           "name": "it-biblioteche_IT.xlsx",
           "size": 79491
+        }
+      }
+    },
+    {
+      "id": "it-glossario-videoconferenza",
+      "name": "Glossario di videoconferenza e tecnologie correlate",
+      "category": "tech",
+      "record_count": 40,
+      "columns": [
+        "term",
+        "definition_it"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Glossario_di_videoconferenza_e_tecnologie_correlate",
+      "updated": "2026-12",
+      "size": 10829,
+      "files": {
+        "csv": {
+          "name": "it-glossario-videoconferenza_IT.csv",
+          "size": 7211
+        },
+        "xlsx": {
+          "name": "it-glossario-videoconferenza_IT.xlsx",
+          "size": 10117
         }
       }
     },

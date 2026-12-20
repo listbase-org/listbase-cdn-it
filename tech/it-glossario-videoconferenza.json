@@ -1,0 +1,196 @@
+{
+  "id": "it-glossario-videoconferenza",
+  "name": "Glossario di videoconferenza e tecnologie correlate",
+  "title": "Glossario di videoconferenza e tecnologie correlate",
+  "description": "Glossario in italiano dei termini, degli standard e delle sigle relativi alla videoconferenza e alle tecnologie di comunicazione correlate.",
+  "category": "tech",
+  "source": "https://it.wikipedia.org/wiki/Glossario_di_videoconferenza_e_tecnologie_correlate",
+  "source_url": "https://it.wikipedia.org/wiki/Glossario_di_videoconferenza_e_tecnologie_correlate",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "term",
+      "label": "Term",
+      "type": "string"
+    },
+    {
+      "key": "definition_it",
+      "label": "Definition It",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "term": "ATM ( Asynchronous Transfer Mode )",
+      "definition_it": "Tecnologia di trasporto su rete ad alta velocità e basso delay (ritardo) per audio, video e dati. ITU ha scelto ATM come base per le future reti integrate telefoniche/informatiche a larga banda."
+    },
+    {
+      "term": "B-ISDN ( Broadband ISDN )",
+      "definition_it": "Lo standard B-ISDN incorpora gli attuali standard ISDN di trasmissione, switching, segnalazione e multiplexing in un'architettura ad alta velocità in grado di soddisfare i requisiti relativi al trasferimento di diversi tipi di dati sulla rete pubblica commutata."
+    },
+    {
+      "term": "Broadcast",
+      "definition_it": "Nelle reti a commutazione di pacchetto significa inviare un pacchetto a tutti gli utenti connessi ad una specifica rete."
+    },
+    {
+      "term": "CCITT ( Consultative Committee for International Telegraphy and Telephony )",
+      "definition_it": "noto dal 1994 come Unione Internazionale delle Telecomunicazioni ."
+    },
+    {
+      "term": "CIF ( Common Intermediate Format )",
+      "definition_it": "Formato di immagine per H.263 . Rappresenta 352 pixel /linea per 288 linee/immagine, con velocità di trasmissione di 7,5, 10, 15 o 30 frame al secondo . Utilizzando il CIF, il numero di bit risultante non può eccedere 256K."
+    },
+    {
+      "term": "Codec (Code/Decode)",
+      "definition_it": "Unità di digital signal-processing che riceve un segnale analogico in ingresso e lo converte in digitale in uscita. In ricezione un altro Codec effettua l'operazione inversa. Esso può essere realizzato in hardware, software o con una combinazione dei due."
+    },
+    {
+      "term": "E.164",
+      "definition_it": "Formato di indirizzi per reti ISDN . Specificato nella raccomandazione ITU E.164 ( 1991 )."
+    },
+    {
+      "term": "Endpoint",
+      "definition_it": "Un terminale , gateway o MCU dell'architettura H.32X ."
+    },
+    {
+      "term": "G.711",
+      "definition_it": "la raccomandazione ITU -T intitolata Pulse Code Modulation (PCM) of Voice Frequencies ; specifica come codificare un segnale audio (3,1 kHz) a 64 kbps utilizzando la Pulse Code Modulation (PCM) e la mu-law (negli USA e in Giappone ) o la A-law (in Europa )."
+    },
+    {
+      "term": "G.721",
+      "definition_it": "la raccomandazione ITU -T che specifica come codificare un segnale audio (3,1 kHz) a 32 kbps utilizzando la Adaptive Differential Pulse Code Modulation (ADPCM)."
+    },
+    {
+      "term": "G.722",
+      "definition_it": "la raccomandazione ITU -T che specifica come codificare un segnale audio (7,5 kHz) a 64 kbps."
+    },
+    {
+      "term": "G.723",
+      "definition_it": "la raccomandazione ITU -T intitolata Dual Rate Speech Coder for Multimedia Communication Transmitting at 5.3 and 6.4 kbps ."
+    },
+    {
+      "term": "G.728",
+      "definition_it": "la raccomandazione ITU -T per la codifica audio mediante Low Delay Code Excited Linear Prediction (CELP). La banda del segnale audio analogico è 3,4 kHz mentre, in seguito alla codifica ed alla compressione, il segnale digitalizzato richiede una banda di 16 kbps."
+    },
+    {
+      "term": "Gatekeeper (GK)",
+      "definition_it": "l'entità H.323 che fornisce traduzione di indirizzi, controllo di accesso e talvolta gestione della banda ai terminali, gateway o MCU H.323 ."
+    },
+    {
+      "term": "Gateway (GW)",
+      "definition_it": "l'entità H.323 che fornisce comunicazioni bidirezionali real-time tra terminali H.323 presenti sulla LAN , altri terminali ITU su una WAN o altri gateway H.323."
+    },
+    {
+      "term": "H.221",
+      "definition_it": "Una sezione della raccomandazione ITU -T H.320 nota formalmente come Frame Structure for a 64 to 1920 kbps Channel in Audiovisual Teleservices . La raccomandazione riguarda gli aspetti di sincronizzazione tra codificatore e decodificatore nelle comunicazioni sincrone."
+    },
+    {
+      "term": "H.222",
+      "definition_it": "Raccomandazione ITU -T che specifica la codifica generica di immagini in movimento e delle informazioni audio associate."
+    },
+    {
+      "term": "H.223",
+      "definition_it": "Sezione dello standard ITU -T H.324 che specifica un protocollo di controllo/multiplexing chiamato formalmente Multiplexing protocol for low bit rate multimedia communication ."
+    },
+    {
+      "term": "H.231",
+      "definition_it": "la raccomandazione aggiunta alla famiglia ITU -T H.320 che definisce una multipoint unit utilizzata per raggruppare tre o più codec H.320 in una conferenza multipunto."
+    },
+    {
+      "term": "H.233",
+      "definition_it": "Componente della famiglia di raccomandazioni ITU -T sulla interoperabilità video; specifica come singoli frame di informazione audiovisiva debbano essere multiplexati su un canale digitale."
+    },
+    {
+      "term": "H.242",
+      "definition_it": "Componente della famiglia di raccomandazioni ITU -T H.320 per l'interoperabilità video; specifica il protocollo per l'instaurazione e la chiusura di una sessione audio."
+    },
+    {
+      "term": "H.245",
+      "definition_it": "Componente delle famiglie ITU -T H.323 e H.324 ; definisce le modalità di controllo delle comunicazioni tra terminali multimediali."
+    },
+    {
+      "term": "H.261",
+      "definition_it": "La raccomandazione ITU -T che consente a codec video dissimili di interpretare le modalità di compressione e codifica di un segnale per poterlo riprodurre. Definisce inoltre due formati video: CIF e QCIF ."
+    },
+    {
+      "term": "IP ( Internet Protocol )",
+      "definition_it": "Il protocollo di rete più popolare nelle reti pubbliche e private. Può essere utilizzato dagli endopoint H.323 per il trasferimento di pacchetti audio, video e dati."
+    },
+    {
+      "term": "ITU ( International Telecommunication Union )",
+      "definition_it": "Una delle agenzie specializzate delle Nazioni Unite , costituita dalle amministrazioni delle telecomunicazioni di 113 nazioni partecipanti. Fondata nel 1865 , prima dell'invenzione del telefono, come gruppo per la standardizzazione dell'uso del telegrafo, attualmente sviluppa standard internazionali per l'interconnessione di dispositivi di telecomunicazione tra reti."
+    },
+    {
+      "term": "LAN (Local Area Network)",
+      "definition_it": "Rete di computer o altri dispositivi di comunicazione all'interno di un'area geografica ristretta, quale un edificio o un campus."
+    },
+    {
+      "term": "MC ( Multipoint Controller )",
+      "definition_it": "Entità che provvede al controllo di tre o più terminali in una conferenza multipunto."
+    },
+    {
+      "term": "MCU ( Multipoint Control Unit )",
+      "definition_it": "Un endpoint sulla LAN che abilita tre o più terminali e i gateway a partecipare ad una conferenza multipunto. La MCU comprende un Multipoint Controller obbligatorio e Multipoint Processor opzionali."
+    },
+    {
+      "term": "MP ( Multipoint Processor )",
+      "definition_it": "Entità che provvede all'elaborazione dei flussi audio, video e/o dati in una conferenza multipunto, realizzandone il mixing, lo switching ed altre elaborazioni sotto il controllo del MC."
+    },
+    {
+      "term": "Multicast",
+      "definition_it": "Un procedimento per trasmissioni da una sorgente a molte destinazioni. L'effettivo meccanismo implementato dipende dalla tecnologia LAN adottata."
+    },
+    {
+      "term": "Q.931",
+      "definition_it": "Protocollo di call signaling per l'instaurazione ed il rilascio di connessioni."
+    },
+    {
+      "term": "QoS (Quality of Service)",
+      "definition_it": "Garantisce larghezza di banda e disponibilità di risorse per applicazioni su rete."
+    },
+    {
+      "term": "RSVP ( Resource Reservation Protocol )",
+      "definition_it": "Specificazione dell' IETF per consentire alle applicazioni la richiesta di banda dedicata."
+    },
+    {
+      "term": "RTP/RTCP ( Real-Time Protocol / Real-Time Control Protocol )",
+      "definition_it": "Specificazione dell' IETF per la gestione di informazioni audio e video."
+    },
+    {
+      "term": "SCN ( Switched Circuit Network )",
+      "definition_it": "Rete di telecomunicazioni commutata pubblica o privata, tipo PSTN o ISDN ."
+    },
+    {
+      "term": "TCP (Transmission Control Protocol)",
+      "definition_it": "Protocollo per il networking affidabile su IP ."
+    },
+    {
+      "term": "Terminale H.32X",
+      "definition_it": "Un endpoint che realizza comunicazioni bidirezionali in real-time con un altro terminale, gateway o MCU. Un terminale deve obbligatoriamente supportare comunicazioni audio ed opzionalmente video e/o dati."
+    },
+    {
+      "term": "UDP (User Datagram Protocol)",
+      "definition_it": "Protocollo per il networking non affidabile su IP."
+    },
+    {
+      "term": "WAN ( Wide Area Network )",
+      "definition_it": "Una rete per telecomunicazioni che copre un'area geografica più ampia di quella servita da una rete locale o metropolitana."
+    },
+    {
+      "term": "Zona",
+      "definition_it": "Una collezione di terminali, gateway e MCU gestiti da un singolo gatekeeper. Una zona deve includere almeno un terminale e può essere costituita da segmenti LAN connessi tramite router."
+    }
+  ],
+  "meta": {
+    "title": "Glossario di videoconferenza e tecnologie correlate - Free Download",
+    "description": "Glossario in italiano dei termini, degli standard e delle sigle relativi alla videoconferenza e alle tecnologie di comunicazione correlate. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Glossario di videoconferenza e tecnologie correlate | ListBase",
+    "seo_description": "Download Glossario di videoconferenza e tecnologie correlate — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Glossario_di_videoconferenza_e_tecnologie_correlate"
+    ]
+  }
+}
