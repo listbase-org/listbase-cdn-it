@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-21T02:20:10.324Z",
-  "total_datasets": 640,
-  "total_records": 156466,
+  "generated": "2026-12-21T02:19:59.150Z",
+  "total_datasets": 639,
+  "total_records": 156450,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 10
     },
     {
       "id": "entertainment",
@@ -1128,33 +1128,6 @@
         "xlsx": {
           "name": "it-olimpiadi-matematica-vincitori_IT.xlsx",
           "size": 8401
-        }
-      }
-    },
-    {
-      "id": "it-scuole-per-sordi",
-      "name": "Scuole e istituti per sordi in Italia",
-      "category": "education",
-      "record_count": 16,
-      "columns": [
-        "school",
-        "founded",
-        "closed",
-        "province",
-        "city",
-        "status"
-      ],
-      "source": "https://it.wikipedia.org/wiki/Lista_di_scuole_per_sordi_in_Italia",
-      "updated": "2026-12",
-      "size": 5160,
-      "files": {
-        "csv": {
-          "name": "it-scuole-per-sordi_IT.csv",
-          "size": 1622
-        },
-        "xlsx": {
-          "name": "it-scuole-per-sordi_IT.xlsx",
-          "size": 7639
         }
       }
     },
