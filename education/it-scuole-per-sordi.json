@@ -1,0 +1,184 @@
+{
+  "id": "it-scuole-per-sordi",
+  "name": "Scuole e istituti per sordi in Italia",
+  "title": "Scuole e istituti per sordi in Italia",
+  "description": "Scuole e istituti specializzati per sordi in Italia, attivi, inattivi o soppressi, con anno di fondazione, provincia e città.",
+  "category": "education",
+  "source": "https://it.wikipedia.org/wiki/Lista_di_scuole_per_sordi_in_Italia",
+  "source_url": "https://it.wikipedia.org/wiki/Lista_di_scuole_per_sordi_in_Italia",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "school",
+      "label": "School",
+      "type": "string"
+    },
+    {
+      "key": "founded",
+      "label": "Founded",
+      "type": "number"
+    },
+    {
+      "key": "closed",
+      "label": "Closed",
+      "type": "number"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "school": "Istituto Statale Specializzata per Sordi di Roma",
+      "founded": 1784,
+      "closed": "",
+      "province": "Roma Capitale",
+      "city": "Roma",
+      "status": "attiva"
+    },
+    {
+      "school": "Istituto dei sordi di Torino",
+      "founded": 1814,
+      "closed": "",
+      "province": "Città metropolitana di Torino",
+      "city": "Pianezza",
+      "status": "attiva"
+    },
+    {
+      "school": "Scuola Figlie della Provvidenza",
+      "founded": 1828,
+      "closed": "",
+      "province": "Modena",
+      "city": "Modena",
+      "status": "attiva"
+    },
+    {
+      "school": "Istituto Filippo Smaldone Salerno",
+      "founded": "",
+      "closed": "",
+      "province": "Salerno",
+      "city": "Salerno",
+      "status": "attiva"
+    },
+    {
+      "school": "Scuola Filippo Smaldone Foggia",
+      "founded": "",
+      "closed": "",
+      "province": "Foggia",
+      "city": "Foggia",
+      "status": "attiva"
+    },
+    {
+      "school": "Scuola Filippo Smaldone Lecce",
+      "founded": 1885,
+      "closed": "",
+      "province": "Lecce",
+      "city": "Lecce",
+      "status": "attiva"
+    },
+    {
+      "school": "Scuola Filippo Smaldone Roma",
+      "founded": 1898,
+      "closed": "",
+      "province": "Roma Capitale",
+      "city": "Roma",
+      "status": "attiva"
+    },
+    {
+      "school": "Scuola Media Statale Severino Fabriani",
+      "founded": "",
+      "closed": "",
+      "province": "Roma Capitale",
+      "city": "Roma",
+      "status": "attiva"
+    },
+    {
+      "school": "Convitto Nazionale per Sordi di Marsala",
+      "founded": 1968,
+      "closed": "",
+      "province": "Marsala",
+      "city": "Trapani",
+      "status": "attiva"
+    },
+    {
+      "school": "Istituto Statale di Istruzione Specializzata per Sordi \"Antonio Magarotto\" di Torino",
+      "founded": "",
+      "closed": "",
+      "province": "Torino",
+      "city": "Torino (presso Stazione Ferroviaria Lingotto)",
+      "status": "inattiva"
+    },
+    {
+      "school": "Istituto Statale di Istruzione Specializzata per Sordi \"Antonio Magarotto\"",
+      "founded": "",
+      "closed": "",
+      "province": "Padova",
+      "city": "Padova",
+      "status": "inattiva"
+    },
+    {
+      "school": "Istituto Suore Salesiane dei Sacri Cuori",
+      "founded": "",
+      "closed": "",
+      "province": "Barletta-Andria-Trani",
+      "city": "Barletta",
+      "status": "inattiva"
+    },
+    {
+      "school": "Scuola per sordomuti di Palermo",
+      "founded": 1836,
+      "closed": 2005,
+      "province": "Città metropolitana di Palermo",
+      "city": "Palermo",
+      "status": "soppressa"
+    },
+    {
+      "school": "Istituto Gualandi per Sordi di Catania",
+      "founded": 1873,
+      "closed": 1998,
+      "province": "Città metropolitana di Catania",
+      "city": "Catania",
+      "status": "soppressa"
+    },
+    {
+      "school": "Centro audiofonologico delle suore della piccola missione per i sordomuti di Giulianova",
+      "founded": 1903,
+      "closed": 2010,
+      "province": "Provincia di Teramo",
+      "city": "Giulianova",
+      "status": "soppressa"
+    },
+    {
+      "school": "Istituto Annibale Maria Di Francia per sordomuti di Messina",
+      "founded": 1951,
+      "closed": 2014,
+      "province": "Città metropolitana di Messina",
+      "city": "Messina",
+      "status": "soppressa"
+    }
+  ],
+  "meta": {
+    "title": "Scuole e istituti per sordi in Italia - Free Download",
+    "description": "Scuole e istituti specializzati per sordi in Italia, attivi, inattivi o soppressi, con anno di fondazione, provincia e città. Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Scuole e istituti per sordi in Italia | ListBase",
+    "seo_description": "Download Scuole e istituti per sordi in Italia — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Lista_di_scuole_per_sordi_in_Italia"
+    ]
+  }
+}
