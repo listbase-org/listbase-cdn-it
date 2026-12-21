@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-20T02:16:56.684Z",
-  "total_datasets": 638,
-  "total_records": 156349,
+  "generated": "2026-12-21T02:19:59.150Z",
+  "total_datasets": 639,
+  "total_records": 156450,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -19147,6 +19147,30 @@
         "xlsx": {
           "name": "it-calendario-scolastico-2026-2027-regioni_IT.xlsx",
           "size": 7552
+        }
+      }
+    },
+    {
+      "id": "it-festivita-romane-calendario",
+      "name": "Festività romane: elenco cronologico del calendario religioso",
+      "category": "time",
+      "record_count": 101,
+      "columns": [
+        "month",
+        "date",
+        "festival"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Festivit%C3%A0_romane",
+      "updated": "2026-12",
+      "size": 14620,
+      "files": {
+        "csv": {
+          "name": "it-festivita-romane-calendario_IT.csv",
+          "size": 6764
+        },
+        "xlsx": {
+          "name": "it-festivita-romane-calendario_IT.xlsx",
+          "size": 10341
         }
       }
     },
