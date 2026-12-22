@@ -1,0 +1,1600 @@
+{
+  "id": "it-canali-tv-digitale-terrestre-nazionali",
+  "name": "Canali TV del digitale terrestre nazionale in Italia",
+  "title": "Canali TV del digitale terrestre nazionale in Italia",
+  "description": "Elenco dei canali televisivi nazionali del digitale terrestre in Italia con numero LCN, multiplex, contenuti, qualità video ed editore.",
+  "category": "entertainment",
+  "source": "https://it.wikipedia.org/wiki/Servizi_televisivi_digitali_terrestri_nazionali_in_Italia",
+  "source_url": "https://it.wikipedia.org/wiki/Servizi_televisivi_digitali_terrestri_nazionali_in_Italia",
+  "updated": "2026-12",
+  "record_count": 193,
+  "columns": [
+    {
+      "key": "lcn",
+      "label": "Lcn",
+      "type": "number"
+    },
+    {
+      "key": "channel",
+      "label": "Channel",
+      "type": "string"
+    },
+    {
+      "key": "multiplex",
+      "label": "Multiplex",
+      "type": "string"
+    },
+    {
+      "key": "content",
+      "label": "Content",
+      "type": "string"
+    },
+    {
+      "key": "video_quality",
+      "label": "Video Quality",
+      "type": "string"
+    },
+    {
+      "key": "publisher",
+      "label": "Publisher",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "lcn": "1",
+      "channel": "Rai 1",
+      "multiplex": "Rai Mux MR",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "2",
+      "channel": "Rai 2",
+      "multiplex": "Rai Mux MR",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "3",
+      "channel": "Rai 3 TGR (nome della regione)",
+      "multiplex": "Rai Mux MR",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "4",
+      "channel": "Rete4 HD",
+      "multiplex": "Mediaset 3",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "5",
+      "channel": "Canale5 HD",
+      "multiplex": "Mediaset 3",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "6",
+      "channel": "Italia1 HD",
+      "multiplex": "Mediaset 3",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "7",
+      "channel": "LA7 HD",
+      "multiplex": "Cairo Due",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "La7 S.p.A. ( Cairo Communication )"
+    },
+    {
+      "lcn": "8",
+      "channel": "TV8 HD",
+      "multiplex": "Persidera 2",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Sky Italia S.r.l."
+    },
+    {
+      "lcn": "9",
+      "channel": "NOVE",
+      "multiplex": "Persidera 1",
+      "content": "generalista",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "20",
+      "channel": "20Mediaset HD",
+      "multiplex": "Mediaset 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "21",
+      "channel": "Rai 4",
+      "multiplex": "Rai Mux A",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "22",
+      "channel": "Iris HD",
+      "multiplex": "Mediaset 1",
+      "content": "cinema",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "23",
+      "channel": "Rai 5",
+      "multiplex": "Rai Mux A",
+      "content": "doc e cultura",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "24",
+      "channel": "Rai Movie",
+      "multiplex": "Rai Mux A",
+      "content": "cinema",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "25",
+      "channel": "Rai Premium",
+      "multiplex": "Rai Mux A",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "26",
+      "channel": "Cielo",
+      "multiplex": "Persidera 2",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Sky Italia S.r.l."
+    },
+    {
+      "lcn": "27",
+      "channel": "27Twentyseven HD",
+      "multiplex": "Mediaset 1",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "28",
+      "channel": "TV2000",
+      "multiplex": "Persidera 2",
+      "content": "intrattenimento e religione",
+      "video_quality": "HDTV",
+      "publisher": "Rete Blu S.p.A. ( CEI )"
+    },
+    {
+      "lcn": "29",
+      "channel": "LA7CINEMA",
+      "multiplex": "Cairo Due",
+      "content": "cinema",
+      "video_quality": "HDTV",
+      "publisher": "La7 S.p.A. ( Cairo Communication )"
+    },
+    {
+      "lcn": "30",
+      "channel": "La5 HD",
+      "multiplex": "Mediaset 1",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "31",
+      "channel": "Real Time",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "32",
+      "channel": "QVC HD",
+      "multiplex": "Mediaset 2",
+      "content": "televendite",
+      "video_quality": "HDTV",
+      "publisher": "QVC Italia S.r.l."
+    },
+    {
+      "lcn": "33",
+      "channel": "Food Network",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "34",
+      "channel": "Cine34 HD",
+      "multiplex": "Mediaset 2",
+      "content": "cinema",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "35",
+      "channel": "Focus HD",
+      "multiplex": "Mediaset 2",
+      "content": "doc e cultura",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "36",
+      "channel": "RTL 102.5",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "37",
+      "channel": "Discovery",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "38",
+      "channel": "GIALLO",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "39",
+      "channel": "TOPcrime HD",
+      "multiplex": "Mediaset 2",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "40",
+      "channel": "Boing HD",
+      "multiplex": "Mediaset 2",
+      "content": "bambini e ragazzi",
+      "video_quality": "HDTV",
+      "publisher": "Boing S.p.A."
+    },
+    {
+      "lcn": "41",
+      "channel": "K2",
+      "multiplex": "Persidera 2",
+      "content": "bambini e ragazzi",
+      "video_quality": "HDTV",
+      "publisher": "Boing S.p.A."
+    },
+    {
+      "lcn": "42",
+      "channel": "Rai Gulp",
+      "multiplex": "Rai Mux A",
+      "content": "bambini e ragazzi",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "43",
+      "channel": "Rai YoYo",
+      "multiplex": "Rai Mux A",
+      "content": "bambini e ragazzi",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "44",
+      "channel": "frisbee",
+      "multiplex": "Persidera 2",
+      "content": "bambini e ragazzi",
+      "video_quality": "HDTV",
+      "publisher": "Boing S.p.A."
+    },
+    {
+      "lcn": "45",
+      "channel": "Boing Plus",
+      "multiplex": "Mediaset 2",
+      "content": "bambini e ragazzi",
+      "video_quality": "SDTV",
+      "publisher": "Boing S.p.A."
+    },
+    {
+      "lcn": "46",
+      "channel": "Cartoonito HD",
+      "multiplex": "Mediaset 2",
+      "content": "bambini e ragazzi",
+      "video_quality": "HDTV",
+      "publisher": "Boing S.p.A."
+    },
+    {
+      "lcn": "47",
+      "channel": "Super!",
+      "multiplex": "Persidera 2",
+      "content": "bambini e ragazzi",
+      "video_quality": "HDTV",
+      "publisher": "DeAgostini S.p.A."
+    },
+    {
+      "lcn": "48",
+      "channel": "Rai News 24",
+      "multiplex": "Rai Mux MR",
+      "content": "news e approfondimento",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "49",
+      "channel": "Mediaset Italia2 HD",
+      "multiplex": "Mediaset 1",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "50",
+      "channel": "Sky TG24",
+      "multiplex": "Persidera 2",
+      "content": "news e approfondimento",
+      "video_quality": "HDTV",
+      "publisher": "Sky Italia S.r.l."
+    },
+    {
+      "lcn": "51",
+      "channel": "TGCOM24 HD",
+      "multiplex": "Mediaset 1",
+      "content": "news e approfondimento",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "52",
+      "channel": "DMAX",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "53",
+      "channel": "Italia 53",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "54",
+      "channel": "Rai Storia",
+      "multiplex": "Rai Mux B",
+      "content": "doc e cultura",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "55",
+      "channel": "Mediaset Extra HD",
+      "multiplex": "Mediaset 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "56",
+      "channel": "HGTV - Home&Garden",
+      "multiplex": "Persidera 1",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "57",
+      "channel": "Italiana",
+      "multiplex": "Rai Mux B",
+      "content": "doc e cultura",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "58",
+      "channel": "Rai Sport",
+      "multiplex": "Rai Mux A",
+      "content": "sport",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "59",
+      "channel": "Discovery Turbo",
+      "multiplex": "Persidera 1",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Warner Bros. Discovery Italia"
+    },
+    {
+      "lcn": "60",
+      "channel": "SPORTITALIA HD",
+      "multiplex": "Persidera 1",
+      "content": "sport",
+      "video_quality": "HDTV",
+      "publisher": "Italia Sport Communication S.r.l."
+    },
+    {
+      "lcn": "61",
+      "channel": "CLUB TV",
+      "multiplex": "Persidera 1",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Publirose S.p.A."
+    },
+    {
+      "lcn": "62",
+      "channel": "DONNA SPORT TV",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Gmh S.p.A."
+    },
+    {
+      "lcn": "63",
+      "channel": "IlSole24ORE TV",
+      "multiplex": "Persidera 2",
+      "content": "news e approfondimento",
+      "video_quality": "HDTV",
+      "publisher": "Il Sole 24 Ore S.p.A."
+    },
+    {
+      "lcn": "64",
+      "channel": "SUPERTENNIS",
+      "multiplex": "Persidera 2",
+      "content": "sport",
+      "video_quality": "HDTV",
+      "publisher": "Sportcast S.r.l."
+    },
+    {
+      "lcn": "65",
+      "channel": "ALMA TV",
+      "multiplex": "Persidera 1",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Gmh S.p.A."
+    },
+    {
+      "lcn": "66",
+      "channel": "RADIO 105",
+      "multiplex": "Mediaset 1",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "Radio Studio 105 S.p.A. ( RadioMediaset )"
+    },
+    {
+      "lcn": "67",
+      "channel": "R101 TV",
+      "multiplex": "Mediaset 1",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "Monradio S.r.l. ( RadioMediaset )"
+    },
+    {
+      "lcn": "68",
+      "channel": "BOM CHANNEL",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "DTT 68 S.r.l."
+    },
+    {
+      "lcn": "69",
+      "channel": "Deejay TV HD",
+      "multiplex": "Persidera 1",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "Elemedia S.p.A. ( GEDI Gruppo Editoriale )"
+    },
+    {
+      "lcn": "70",
+      "channel": "RadioItaliaTV",
+      "multiplex": "Persidera 2",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "Radio Italia S.p.a."
+    },
+    {
+      "lcn": "101",
+      "channel": "Rai 4K",
+      "multiplex": "Rai Mux B",
+      "content": "generalista",
+      "video_quality": "4K - HDR HLG",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "103",
+      "channel": "Rai 3",
+      "multiplex": "Rai Mux MR",
+      "content": "duplicato - generalista",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "121",
+      "channel": "ITALIA 121",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "122",
+      "channel": "CANALE 122",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Radio Massolina S.r.l."
+    },
+    {
+      "lcn": "123",
+      "channel": "ITALIA CHANNEL",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Mediatext S.r.l."
+    },
+    {
+      "lcn": "124",
+      "channel": "ARTE ITALIA 124",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "125",
+      "channel": "ARTE ITALIA 125",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "126",
+      "channel": "ITALIA 126",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "127",
+      "channel": "ITALIA 127",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "128",
+      "channel": "GOLD TV ITALIA",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "129",
+      "channel": "LA 4 ITALIA",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "130",
+      "channel": "GOLD INVEST TV",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "131",
+      "channel": "RETE ITALIA",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "132",
+      "channel": "Lineagem",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Lineagem S.p.A."
+    },
+    {
+      "lcn": "133",
+      "channel": "ArteIN",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "HDTV",
+      "publisher": "Napoleon S.r.l."
+    },
+    {
+      "lcn": "134",
+      "channel": "ITALIA 134",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "135",
+      "channel": "ITALIA 135",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "136",
+      "channel": "ITALIA 136",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "137",
+      "channel": "CANALE 137",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Gmh S.p.A."
+    },
+    {
+      "lcn": "138",
+      "channel": "TELECAMPIONE",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Publirose S.p.A."
+    },
+    {
+      "lcn": "139",
+      "channel": "DELUXE 139",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Pier Style S.r.l."
+    },
+    {
+      "lcn": "140",
+      "channel": "STARMARKET",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "141",
+      "channel": "Italia 141",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "142",
+      "channel": "ITALIA 142",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l"
+    },
+    {
+      "lcn": "143",
+      "channel": "ITALIA 143",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Davide S.r.l."
+    },
+    {
+      "lcn": "144",
+      "channel": "CANALE 144",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Gmh S.p.A."
+    },
+    {
+      "lcn": "145",
+      "channel": "PADRE PIO TV",
+      "multiplex": "Dfree",
+      "content": "religione",
+      "video_quality": "SDTV",
+      "publisher": "Fmc Media S.r.l. Unipersonale"
+    },
+    {
+      "lcn": "147",
+      "channel": "FASCINO 147",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Fascino S.r.l.s"
+    },
+    {
+      "lcn": "148",
+      "channel": "ITALIA 148",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "149",
+      "channel": "PRIMASET",
+      "multiplex": "Dfree",
+      "content": "news e approfondimento",
+      "video_quality": "SDTV",
+      "publisher": "Primaset S.r.l."
+    },
+    {
+      "lcn": "150",
+      "channel": "Italia 150",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Davide S.r.l."
+    },
+    {
+      "lcn": "151",
+      "channel": "EQUtv",
+      "multiplex": "Dfree",
+      "content": "sport",
+      "video_quality": "HDTV",
+      "publisher": "Epiqa S.r.l. Unipersonale"
+    },
+    {
+      "lcn": "152",
+      "channel": "Tesory Channel",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Pronto Gold Television S.r.l."
+    },
+    {
+      "lcn": "153",
+      "channel": "TV 153",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "154",
+      "channel": "ITALIA 154",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Davide S.r.l."
+    },
+    {
+      "lcn": "155",
+      "channel": "ITALIA 155",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "156",
+      "channel": "ITALIA 156",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "157",
+      "channel": "FASCINO TV",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "HDTV",
+      "publisher": "Fascino S.r.l.s"
+    },
+    {
+      "lcn": "158",
+      "channel": "RADIO KISS KISS TV",
+      "multiplex": "Cairo Due",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "Cn Media S.r.l."
+    },
+    {
+      "lcn": "159",
+      "channel": "ITALIA 159",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "160",
+      "channel": "ITALIA 160",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "161",
+      "channel": "ITALIA 161",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "162",
+      "channel": "CANALE 162",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "163",
+      "channel": "CANALE 163",
+      "multiplex": "Persidera 3",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "164",
+      "channel": "ITALIA 164",
+      "multiplex": "Cairo Due",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Elda S.r.l."
+    },
+    {
+      "lcn": "165",
+      "channel": "Canale 165",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Fascino S.r.l.s"
+    },
+    {
+      "lcn": "166",
+      "channel": "ORLERTV",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Mediatext Plus S.r.l."
+    },
+    {
+      "lcn": "167",
+      "channel": "VH1",
+      "multiplex": "Persidera 2",
+      "content": "inattivo",
+      "video_quality": "SDTV",
+      "publisher": "Paramount Global Italia S.r.l."
+    },
+    {
+      "lcn": "168",
+      "channel": "CANALE168",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Prima Free S.r.l."
+    },
+    {
+      "lcn": "169",
+      "channel": "CANALE169",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Prima Free S.r.l."
+    },
+    {
+      "lcn": "170",
+      "channel": "PRIMAFREE170",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Prima Free S.r.l."
+    },
+    {
+      "lcn": "200",
+      "channel": "Test HEVC Main10",
+      "multiplex": "Mediaset 3",
+      "content": "test",
+      "video_quality": "HDTV , HEVC",
+      "publisher": "Mediaset"
+    },
+    {
+      "lcn": "201",
+      "channel": "RaiPlay",
+      "multiplex": "Rai Mux B",
+      "content": "TV app",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "202",
+      "channel": "Rai Radio 2 Visual",
+      "multiplex": "Rai Mux B",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "203",
+      "channel": "RaiPlay Sound",
+      "multiplex": "Rai Mux B",
+      "content": "TV app",
+      "video_quality": "SDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "204",
+      "channel": "PROMO FOOD",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Promo S.r.l."
+    },
+    {
+      "lcn": "205",
+      "channel": "PROMO TRAVEL",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Promo S.r.l."
+    },
+    {
+      "lcn": "206",
+      "channel": "PROMO HOME",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Promo S.r.l."
+    },
+    {
+      "lcn": "207",
+      "channel": "PROMO LIVING",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Promo S.r.l."
+    },
+    {
+      "lcn": "208",
+      "channel": "PROMO LIFE",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Promo S.r.l."
+    },
+    {
+      "lcn": "209",
+      "channel": "PROMO SHOPPING",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Promo S.r.l."
+    },
+    {
+      "lcn": "220",
+      "channel": "AP Channel",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Ap Editore S.r.l."
+    },
+    {
+      "lcn": "221",
+      "channel": "IT CHANNEL",
+      "multiplex": "Dfree",
+      "content": "contenitore multicanale",
+      "video_quality": "SDTV",
+      "publisher": "Ed Media Plus S.r.l."
+    },
+    {
+      "lcn": "222",
+      "channel": "RADIO ROMA NETWORK",
+      "multiplex": "Dfree",
+      "content": "locale news e approfondimento",
+      "video_quality": "HDTV",
+      "publisher": "Social Network S.r.l."
+    },
+    {
+      "lcn": "223",
+      "channel": "Italia Sera",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Social Network S.r.l."
+    },
+    {
+      "lcn": "224",
+      "channel": "Amici Network",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Social Network S.r.l."
+    },
+    {
+      "lcn": "225",
+      "channel": "Teleshopping",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Enterprise Working Italia S.r.l."
+    },
+    {
+      "lcn": "226",
+      "channel": "WELCOME IN",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "New Media S.r.l."
+    },
+    {
+      "lcn": "227",
+      "channel": "Canale 227",
+      "multiplex": "Persidera 3",
+      "content": "contenitore multicanale",
+      "video_quality": "SDTV",
+      "publisher": "Momento Tv S.r.l.s."
+    },
+    {
+      "lcn": "230",
+      "channel": "CANALE 230",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "231",
+      "channel": "PRIMAFREE231",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "HDTV",
+      "publisher": "Prima Free S.r.l."
+    },
+    {
+      "lcn": "232",
+      "channel": "MATCH MUSIC",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "Heddy Media S.r.l."
+    },
+    {
+      "lcn": "233",
+      "channel": "RTL 102.5 CALIENTE",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "236",
+      "channel": "Man-ga",
+      "multiplex": "Persidera 3",
+      "content": "anime",
+      "video_quality": "SDTV",
+      "publisher": "Yamato S.r.l."
+    },
+    {
+      "lcn": "237",
+      "channel": "CANALE 237",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Gmh S.p.A."
+    },
+    {
+      "lcn": "238",
+      "channel": "PROMO KIDS",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "240",
+      "channel": "GENIUS 240",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Genius S.r.l."
+    },
+    {
+      "lcn": "241",
+      "channel": "FRANCE 24",
+      "multiplex": "Cairo Due",
+      "content": "straniero news e approfondimento",
+      "video_quality": "HDTV",
+      "publisher": "France Medias Monde"
+    },
+    {
+      "lcn": "242",
+      "channel": "SICILIA 242",
+      "multiplex": "Dfree",
+      "content": "locale intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Comunicazione Efficace S.r.l.s."
+    },
+    {
+      "lcn": "243",
+      "channel": "CANALE 243",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "244",
+      "channel": "244",
+      "multiplex": "Dfree",
+      "content": "contenitore multicanale",
+      "video_quality": "SDTV",
+      "publisher": "Associazione Culturale Babel Tv"
+    },
+    {
+      "lcn": "245",
+      "channel": "Parole di Vita",
+      "multiplex": "Dfree",
+      "content": "religione",
+      "video_quality": "SDTV",
+      "publisher": "Associazione Parole di Vita"
+    },
+    {
+      "lcn": "246",
+      "channel": "RADIO24TV",
+      "multiplex": "Persidera 2",
+      "content": "duplicato - news e approfondimento",
+      "video_quality": "HDTV",
+      "publisher": "Il Sole 24 Ore S.p.A."
+    },
+    {
+      "lcn": "247",
+      "channel": "BeJoy.kids",
+      "multiplex": "Dfree",
+      "content": "bambini e ragazzi e religione",
+      "video_quality": "SDTV",
+      "publisher": "Associazione Parole di Vita"
+    },
+    {
+      "lcn": "248",
+      "channel": "248 TV",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Nti Italia S.r.l."
+    },
+    {
+      "lcn": "249",
+      "channel": "MATRIX TV ITALIA",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Gruppo Adn Italia S.r.l. Unipersonale"
+    },
+    {
+      "lcn": "250",
+      "channel": "PROMO SPORT",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "251",
+      "channel": "MOMENTO TV",
+      "multiplex": "Dfree",
+      "content": "contenitore multicanale",
+      "video_quality": "SDTV",
+      "publisher": "Momento Tv S.r.l.s."
+    },
+    {
+      "lcn": "253",
+      "channel": "Radio Radio TV",
+      "multiplex": "Dfree",
+      "content": "news e approfondimento",
+      "video_quality": "SDTV",
+      "publisher": "Tringooo S.r.l."
+    },
+    {
+      "lcn": "254",
+      "channel": "ADNPLAY",
+      "multiplex": "Dfree",
+      "content": "contenitore multicanale",
+      "video_quality": "HDTV",
+      "publisher": "Dmf S.r.l."
+    },
+    {
+      "lcn": "255",
+      "channel": "Maria Vision",
+      "multiplex": "Dfree",
+      "content": "religione",
+      "video_quality": "HDTV",
+      "publisher": "Nti Italia S.r.l."
+    },
+    {
+      "lcn": "256",
+      "channel": "Onair Italia",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Nti Italia S.r.l."
+    },
+    {
+      "lcn": "257",
+      "channel": "GAMBERO ROSSO",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Gambero Rosso S.p.A."
+    },
+    {
+      "lcn": "258",
+      "channel": "RADIOFRECCIA",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "259",
+      "channel": "Bike Channel",
+      "multiplex": "Persidera 3",
+      "content": "ciclismo",
+      "video_quality": "SDTV",
+      "publisher": "Tiscali Italia S.p.A."
+    },
+    {
+      "lcn": "260",
+      "channel": "URANIA",
+      "multiplex": "Persidera 3",
+      "content": "news e approfondimento",
+      "video_quality": "SDTV",
+      "publisher": "Urania Media S.r.l."
+    },
+    {
+      "lcn": "261",
+      "channel": "DR PALMAS TV",
+      "multiplex": "Persidera 3",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "In Aria! Italia S.r.l."
+    },
+    {
+      "lcn": "263",
+      "channel": "CANALE 263",
+      "multiplex": "Persidera 1",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Italia Tv S.r.l."
+    },
+    {
+      "lcn": "264",
+      "channel": "NTR RADIO 264 MUSIC TV",
+      "multiplex": "Dfree",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "Primaset S.r.l."
+    },
+    {
+      "lcn": "265",
+      "channel": "RDS Social TV",
+      "multiplex": "Persidera 1",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "Radio Dimensione Suono S.p.A."
+    },
+    {
+      "lcn": "266",
+      "channel": "RADIO ZETA",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "HDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "267",
+      "channel": "ARTEORA TV",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Arteoratv S.r.l.s."
+    },
+    {
+      "lcn": "268",
+      "channel": "CANALE 268",
+      "multiplex": "Persidera 3",
+      "content": "contenitore multicanale",
+      "video_quality": "SDTV",
+      "publisher": "Momento Tv S.r.l.s."
+    },
+    {
+      "lcn": "269",
+      "channel": "269ITALIA",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Ct.18 S.r.l."
+    },
+    {
+      "lcn": "270",
+      "channel": "2Settanta Tv",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Nti Italia S.r.l."
+    },
+    {
+      "lcn": "401",
+      "channel": "FANTASFERA",
+      "multiplex": "Dfree",
+      "content": "televendite",
+      "video_quality": "SDTV",
+      "publisher": "Gmh S.p.A."
+    },
+    {
+      "lcn": "402",
+      "channel": "My Plus Tv",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "HDTV",
+      "publisher": "Brs Media S.r.l."
+    },
+    {
+      "lcn": "403",
+      "channel": "Nexum Channel",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Dfree S.r.l."
+    },
+    {
+      "lcn": "410",
+      "channel": "MALPENSA 24 HD",
+      "multiplex": "Persidera 3",
+      "content": "locale news e approfondimento",
+      "video_quality": "SDTV",
+      "publisher": "Gruppo Iseni Editori S.r.l."
+    },
+    {
+      "lcn": "441",
+      "channel": "ITALIAN FISHING TV",
+      "multiplex": "Persidera 3",
+      "content": "pesca",
+      "video_quality": "SDTV",
+      "publisher": "Italian Fishing Tv S.r.l."
+    },
+    {
+      "lcn": "455",
+      "channel": "NOKEP TV HD",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "F2F S.r.l."
+    },
+    {
+      "lcn": "500",
+      "channel": "tivú la guida",
+      "multiplex": "Mediaset 1",
+      "content": "TV app",
+      "video_quality": "HDTV",
+      "publisher": "Tivu’ S.r.l."
+    },
+    {
+      "lcn": "501",
+      "channel": "Rai 1 (provvisorio)",
+      "multiplex": "Rai Mux B",
+      "content": "duplicato - generalista",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "502",
+      "channel": "Rai 2 (provvisorio)",
+      "multiplex": "Rai Mux B",
+      "content": "duplicato - generalista",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "503",
+      "channel": "Rai 3 (provvisorio)",
+      "multiplex": "Rai Mux B",
+      "content": "duplicato - generalista",
+      "video_quality": "HDTV",
+      "publisher": "Rai"
+    },
+    {
+      "lcn": "510",
+      "channel": "AutoMoto",
+      "multiplex": "Persidera 3",
+      "content": "sport",
+      "video_quality": "SDTV",
+      "publisher": "Deva Connection S.r.l."
+    },
+    {
+      "lcn": "550",
+      "channel": "RTV San Marino",
+      "multiplex": "Rai Mux B",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "San Marino Rtv S.p.A."
+    },
+    {
+      "lcn": "739",
+      "channel": "RTL 102.5 TRAFFIC",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "740",
+      "channel": "RTL 102.5 BEST",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "741",
+      "channel": "RTL 102.5 NAPULE'",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "742",
+      "channel": "RTL 102.5 DISCO",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "744",
+      "channel": "RTL 102.5 BRO&SIS",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "RTL 102.5 Hit Radio S.r.l."
+    },
+    {
+      "lcn": "824",
+      "channel": "RADIO CLASSICA TV",
+      "multiplex": "Persidera 3",
+      "content": "musica",
+      "video_quality": "SDTV",
+      "publisher": "Class Editori S.p.A."
+    },
+    {
+      "lcn": "828",
+      "channel": "CLASS CNBC",
+      "multiplex": "Persidera 3",
+      "content": "news e approfondimento",
+      "video_quality": "SDTV",
+      "publisher": "Class Editori S.p.A."
+    },
+    {
+      "lcn": "829",
+      "channel": "LA7 Test",
+      "multiplex": "Cairo Due",
+      "content": "test",
+      "video_quality": "SDTV",
+      "publisher": "La7 S.p.A. ( Cairo Communication )"
+    },
+    {
+      "lcn": "833",
+      "channel": "SUPERSIX TV",
+      "multiplex": "Dfree",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Kalympos S.r.l."
+    },
+    {
+      "lcn": "883",
+      "channel": "CLASS TV MODA",
+      "multiplex": "Persidera 3",
+      "content": "intrattenimento e lifestyle",
+      "video_quality": "SDTV",
+      "publisher": "Class Editori S.p.A."
+    },
+    {
+      "lcn": "888",
+      "channel": "Caccia e Pesca",
+      "multiplex": "Cairo Due",
+      "content": "TV app",
+      "video_quality": "SDTV",
+      "publisher": "Rcs Mediagroup S.p.A."
+    },
+    {
+      "lcn": "907",
+      "channel": "LA7 TEST",
+      "multiplex": "Cairo Due",
+      "content": "test",
+      "video_quality": "SDTV",
+      "publisher": "La7 S.p.A. ( Cairo Communication )"
+    },
+    {
+      "lcn": "908",
+      "channel": "TV8 News On Demand",
+      "multiplex": "Persidera 2",
+      "content": "test",
+      "video_quality": "SDTV",
+      "publisher": "Sky Italia S.r.l."
+    },
+    {
+      "lcn": "929",
+      "channel": "LA7 Servizi on demand",
+      "multiplex": "Cairo Due",
+      "content": "test",
+      "video_quality": "SDTV",
+      "publisher": "La7 S.p.A. ( Cairo Communication )"
+    },
+    {
+      "lcn": "997",
+      "channel": "LA7 on demand",
+      "multiplex": "Cairo Due",
+      "content": "test",
+      "video_quality": "HDTV",
+      "publisher": "La7 S.p.A. ( Cairo Communication )"
+    },
+    {
+      "lcn": "999",
+      "channel": "LA7CINEMA TEST",
+      "multiplex": "Cairo Due",
+      "content": "test",
+      "video_quality": "HDTV",
+      "publisher": "La7 S.p.A. ( Cairo Communication )"
+    }
+  ],
+  "meta": {
+    "title": "Canali TV del digitale terrestre nazionale in Italia - Free Download",
+    "description": "Elenco dei canali televisivi nazionali del digitale terrestre in Italia con numero LCN, multiplex, contenuti, qualità video ed editore. Contains 193 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Canali TV del digitale terrestre nazionale in Italia | ListBase",
+    "seo_description": "Download Canali TV del digitale terrestre nazionale in Italia — 193 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 193 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Servizi_televisivi_digitali_terrestri_nazionali_in_Italia"
+    ]
+  }
+}
