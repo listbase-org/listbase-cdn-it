@@ -1,0 +1,1864 @@
+{
+  "id": "it-diocesi-italiane",
+  "name": "Diocesi italiane",
+  "title": "Diocesi italiane",
+  "description": "Diocesi e arcidiocesi della Chiesa cattolica in Italia, con rango, sede, provincia e regione ecclesiastica e vescovo diocesano.",
+  "category": "society",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 226,
+  "columns": [
+    {
+      "key": "diocesi",
+      "label": "Diocesi",
+      "type": "string"
+    },
+    {
+      "key": "rango",
+      "label": "Rango",
+      "type": "string"
+    },
+    {
+      "key": "sede",
+      "label": "Sede",
+      "type": "string"
+    },
+    {
+      "key": "provincia_ecclesiastica",
+      "label": "Provincia Ecclesiastica",
+      "type": "string"
+    },
+    {
+      "key": "regione_ecclesiastica",
+      "label": "Regione Ecclesiastica",
+      "type": "string"
+    },
+    {
+      "key": "vescovo_diocesano",
+      "label": "Vescovo Diocesano",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "diocesi": "Acerenza",
+      "rango": "arcidiocesi",
+      "sede": "Acerenza",
+      "provincia_ecclesiastica": "Arcidiocesi di Potenza-Muro Lucano-Marsico Nuovo",
+      "regione_ecclesiastica": "Basilicata",
+      "vescovo_diocesano": "Francesco Sirufo"
+    },
+    {
+      "diocesi": "Acerra",
+      "rango": "diocesi",
+      "sede": "Acerra",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Antonio Di Donna"
+    },
+    {
+      "diocesi": "Acireale",
+      "rango": "diocesi",
+      "sede": "Acireale",
+      "provincia_ecclesiastica": "Arcidiocesi di Catania",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Antonino Raspanti"
+    },
+    {
+      "diocesi": "Acqui",
+      "rango": "diocesi",
+      "sede": "Acqui Terme",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Luigi Testore"
+    },
+    {
+      "diocesi": "Adria-Rovigo",
+      "rango": "diocesi",
+      "sede": "Adria , Rovigo",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Pierantonio Pavanello"
+    },
+    {
+      "diocesi": "Agrigento",
+      "rango": "arcidiocesi",
+      "sede": "Agrigento",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Alessandro Damiano"
+    },
+    {
+      "diocesi": "Alba",
+      "rango": "diocesi",
+      "sede": "Alba",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Marco Brunetti"
+    },
+    {
+      "diocesi": "Albano",
+      "rango": "sede suburbicaria",
+      "sede": "Albano Laziale",
+      "provincia_ecclesiastica": "Diocesi di Roma",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Vincenzo Viva"
+    },
+    {
+      "diocesi": "Albenga-Imperia",
+      "rango": "diocesi",
+      "sede": "Albenga , Imperia",
+      "provincia_ecclesiastica": "Arcidiocesi di Genova",
+      "regione_ecclesiastica": "Liguria",
+      "vescovo_diocesano": "Guglielmo Borghetti"
+    },
+    {
+      "diocesi": "Ales-Terralba",
+      "rango": "diocesi",
+      "sede": "Ales , Terralba",
+      "provincia_ecclesiastica": "Arcidiocesi di Oristano",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Roberto Carboni"
+    },
+    {
+      "diocesi": "Alessandria",
+      "rango": "diocesi",
+      "sede": "Alessandria",
+      "provincia_ecclesiastica": "Arcidiocesi di Vercelli",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "sede vacante"
+    },
+    {
+      "diocesi": "Alghero-Bosa",
+      "rango": "diocesi",
+      "sede": "Alghero , Bosa",
+      "provincia_ecclesiastica": "Arcidiocesi di Sassari",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Mauro Maria Morfino"
+    },
+    {
+      "diocesi": "Alife-Caiazzo",
+      "rango": "diocesi",
+      "sede": "Alife , Caiazzo",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Giacomo Cirulli"
+    },
+    {
+      "diocesi": "Altamura-Gravina-Acquaviva delle Fonti",
+      "rango": "diocesi",
+      "sede": "Altamura , Gravina , Acquaviva delle Fonti",
+      "provincia_ecclesiastica": "Arcidiocesi di Bari-Bitonto",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Giuseppe Russo"
+    },
+    {
+      "diocesi": "Amalfi-Cava de' Tirreni",
+      "rango": "arcidiocesi",
+      "sede": "Amalfi , Cava de' Tirreni",
+      "provincia_ecclesiastica": "Arcidiocesi di Salerno-Campagna-Acerno",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Orazio Soricelli"
+    },
+    {
+      "diocesi": "Anagni-Alatri",
+      "rango": "diocesi",
+      "sede": "Anagni , Alatri",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Santo Marcianò"
+    },
+    {
+      "diocesi": "Ancona-Osimo",
+      "rango": "arcidiocesi",
+      "sede": "Ancona , Osimo",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Angelo Spina"
+    },
+    {
+      "diocesi": "Andria",
+      "rango": "diocesi",
+      "sede": "Andria",
+      "provincia_ecclesiastica": "Arcidiocesi di Bari-Bitonto",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Luigi Mansi"
+    },
+    {
+      "diocesi": "Aosta",
+      "rango": "diocesi",
+      "sede": "Aosta",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Franco Lovignana"
+    },
+    {
+      "diocesi": "Arezzo-Cortona-Sansepolcro",
+      "rango": "diocesi",
+      "sede": "Arezzo , Cortona , Sansepolcro",
+      "provincia_ecclesiastica": "Arcidiocesi di Firenze",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Andrea Migliavacca"
+    },
+    {
+      "diocesi": "Ariano Irpino-Lacedonia",
+      "rango": "diocesi",
+      "sede": "Ariano Irpino , Lacedonia",
+      "provincia_ecclesiastica": "Arcidiocesi di Benevento",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Sergio Melillo"
+    },
+    {
+      "diocesi": "Ascoli Piceno",
+      "rango": "diocesi",
+      "sede": "Ascoli Piceno",
+      "provincia_ecclesiastica": "Arcidiocesi di Fermo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Gianpiero Palmieri"
+    },
+    {
+      "diocesi": "Assisi-Nocera Umbra-Gualdo Tadino",
+      "rango": "diocesi",
+      "sede": "Assisi , Nocera Umbra , Gualdo Tadino",
+      "provincia_ecclesiastica": "Arcidiocesi di Perugia-Città della Pieve",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Felice Accrocca"
+    },
+    {
+      "diocesi": "Asti",
+      "rango": "diocesi",
+      "sede": "Asti",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Marco Prastaro"
+    },
+    {
+      "diocesi": "Avellino",
+      "rango": "diocesi",
+      "sede": "Avellino",
+      "provincia_ecclesiastica": "Arcidiocesi di Benevento",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Arturo Aiello"
+    },
+    {
+      "diocesi": "Aversa",
+      "rango": "diocesi",
+      "sede": "Aversa",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Rocco Pennacchio (eletto)"
+    },
+    {
+      "diocesi": "Avezzano",
+      "rango": "diocesi",
+      "sede": "Avezzano",
+      "provincia_ecclesiastica": "Arcidiocesi dell'Aquila",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Giovanni Massaro"
+    },
+    {
+      "diocesi": "Bari-Bitonto",
+      "rango": "arcidiocesi",
+      "sede": "Bari , Bitonto",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Giuseppe Satriano"
+    },
+    {
+      "diocesi": "Belluno-Feltre",
+      "rango": "diocesi",
+      "sede": "Belluno , Feltre",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Renato Marangoni"
+    },
+    {
+      "diocesi": "Benevento",
+      "rango": "arcidiocesi",
+      "sede": "Benevento",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Michele Autuoro"
+    },
+    {
+      "diocesi": "Bergamo",
+      "rango": "diocesi",
+      "sede": "Bergamo",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Francesco Beschi"
+    },
+    {
+      "diocesi": "Biella",
+      "rango": "diocesi",
+      "sede": "Biella",
+      "provincia_ecclesiastica": "Arcidiocesi di Vercelli",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Roberto Farinella"
+    },
+    {
+      "diocesi": "Bologna",
+      "rango": "arcidiocesi",
+      "sede": "Bologna",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Matteo Maria Zuppi - cardinale"
+    },
+    {
+      "diocesi": "Bolzano-Bressanone",
+      "rango": "diocesi",
+      "sede": "Bolzano , Bressanone",
+      "provincia_ecclesiastica": "Arcidiocesi di Trento",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Ivo Muser"
+    },
+    {
+      "diocesi": "Brescia",
+      "rango": "diocesi",
+      "sede": "Brescia",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Pierantonio Tremolada"
+    },
+    {
+      "diocesi": "Brindisi-Ostuni",
+      "rango": "arcidiocesi",
+      "sede": "Brindisi , Ostuni",
+      "provincia_ecclesiastica": "Arcidiocesi di Lecce",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Giovanni Intini"
+    },
+    {
+      "diocesi": "Cagliari",
+      "rango": "arcidiocesi",
+      "sede": "Cagliari",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Giuseppe Baturi"
+    },
+    {
+      "diocesi": "Caltagirone",
+      "rango": "diocesi",
+      "sede": "Caltagirone",
+      "provincia_ecclesiastica": "Arcidiocesi di Catania",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Calogero Peri"
+    },
+    {
+      "diocesi": "Caltanissetta",
+      "rango": "diocesi",
+      "sede": "Caltanissetta",
+      "provincia_ecclesiastica": "Arcidiocesi di Agrigento",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Mario Russotto"
+    },
+    {
+      "diocesi": "Camerino-San Severino Marche-Matelica",
+      "rango": "arcidiocesi",
+      "sede": "Camerino , San Severino Marche , Matelica",
+      "provincia_ecclesiastica": "Arcidiocesi di Fermo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Francesco Massara"
+    },
+    {
+      "diocesi": "Campobasso-Boiano",
+      "rango": "arcidiocesi",
+      "sede": "Campobasso , Bojano",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Biagio Colaianni"
+    },
+    {
+      "diocesi": "Capua",
+      "rango": "arcidiocesi",
+      "sede": "Capua",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Pietro Lagnese"
+    },
+    {
+      "diocesi": "Carpi",
+      "rango": "diocesi",
+      "sede": "Carpi",
+      "provincia_ecclesiastica": "Arcidiocesi di Modena-Nonantola",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Erio Castellucci"
+    },
+    {
+      "diocesi": "Casale Monferrato",
+      "rango": "diocesi",
+      "sede": "Casale Monferrato",
+      "provincia_ecclesiastica": "Arcidiocesi di Vercelli",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Gianni Sacchi"
+    },
+    {
+      "diocesi": "Caserta",
+      "rango": "diocesi",
+      "sede": "Caserta",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Pietro Lagnese"
+    },
+    {
+      "diocesi": "Cassano all'Jonio",
+      "rango": "diocesi",
+      "sede": "Cassano all'Ionio",
+      "provincia_ecclesiastica": "Arcidiocesi di Cosenza-Bisignano",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Francesco Savino"
+    },
+    {
+      "diocesi": "Castellaneta",
+      "rango": "diocesi",
+      "sede": "Castellaneta",
+      "provincia_ecclesiastica": "Arcidiocesi di Taranto",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Sabino Iannuzzi"
+    },
+    {
+      "diocesi": "Catania",
+      "rango": "arcidiocesi",
+      "sede": "Catania",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Luigi Renna"
+    },
+    {
+      "diocesi": "Catanzaro-Squillace",
+      "rango": "arcidiocesi",
+      "sede": "Catanzaro",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Claudio Maniago"
+    },
+    {
+      "diocesi": "Cefalù",
+      "rango": "diocesi",
+      "sede": "Cefalù",
+      "provincia_ecclesiastica": "Arcidiocesi di Palermo",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Giuseppe Marciante"
+    },
+    {
+      "diocesi": "Cerignola-Ascoli Satriano",
+      "rango": "diocesi",
+      "sede": "Cerignola , Ascoli Satriano",
+      "provincia_ecclesiastica": "Arcidiocesi di Foggia-Bovino",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Fabio Ciollaro"
+    },
+    {
+      "diocesi": "Cerreto Sannita-Telese-Sant'Agata de' Goti",
+      "rango": "diocesi",
+      "sede": "Cerreto Sannita , Telese , Sant'Agata de' Goti",
+      "provincia_ecclesiastica": "Arcidiocesi di Benevento",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Giuseppe Mazzafaro"
+    },
+    {
+      "diocesi": "Cesena-Sarsina",
+      "rango": "diocesi",
+      "sede": "Cesena , Sarsina",
+      "provincia_ecclesiastica": "Arcidiocesi di Ravenna-Cervia",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Antonio Giuseppe Caiazzo"
+    },
+    {
+      "diocesi": "Chiavari",
+      "rango": "diocesi",
+      "sede": "Chiavari",
+      "provincia_ecclesiastica": "Arcidiocesi di Genova",
+      "regione_ecclesiastica": "Liguria",
+      "vescovo_diocesano": "Giampio Luigi Devasini"
+    },
+    {
+      "diocesi": "Chieti-Vasto",
+      "rango": "arcidiocesi",
+      "sede": "Chieti , Vasto",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Mauro Gambetti - cardinale"
+    },
+    {
+      "diocesi": "Chioggia",
+      "rango": "diocesi",
+      "sede": "Chioggia",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Michele Di Tolve"
+    },
+    {
+      "diocesi": "Città di Castello",
+      "rango": "diocesi",
+      "sede": "Città di Castello",
+      "provincia_ecclesiastica": "Arcidiocesi di Perugia-Città della Pieve",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Luciano Paolucci Bedini"
+    },
+    {
+      "diocesi": "Civita Castellana",
+      "rango": "diocesi",
+      "sede": "Civita Castellana",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Marco Salvi"
+    },
+    {
+      "diocesi": "Civitavecchia-Tarquinia",
+      "rango": "diocesi",
+      "sede": "Civitavecchia , Tarquinia",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Gianrico Ruzza"
+    },
+    {
+      "diocesi": "Como",
+      "rango": "diocesi",
+      "sede": "Como",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Oscar Cantoni - cardinale"
+    },
+    {
+      "diocesi": "Concordia-Pordenone",
+      "rango": "diocesi",
+      "sede": "Concordia Sagittaria , Pordenone",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Giuseppe Pellegrini"
+    },
+    {
+      "diocesi": "Conversano-Monopoli",
+      "rango": "diocesi",
+      "sede": "Conversano , Monopoli",
+      "provincia_ecclesiastica": "Arcidiocesi di Bari-Bitonto",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Giuseppe Favale"
+    },
+    {
+      "diocesi": "Cosenza-Bisignano",
+      "rango": "arcidiocesi",
+      "sede": "Cosenza , Bisignano",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Giovanni Checchinato"
+    },
+    {
+      "diocesi": "Crema",
+      "rango": "diocesi",
+      "sede": "Crema",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Daniele Gianotti"
+    },
+    {
+      "diocesi": "Cremona",
+      "rango": "diocesi",
+      "sede": "Cremona",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Antonio Napolioni"
+    },
+    {
+      "diocesi": "Crotone-Santa Severina",
+      "rango": "arcidiocesi",
+      "sede": "Crotone , Santa Severina",
+      "provincia_ecclesiastica": "Arcidiocesi di Catanzaro-Squillace",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Alberto Torriani"
+    },
+    {
+      "diocesi": "Cuneo-Fossano",
+      "rango": "diocesi",
+      "sede": "Cuneo , Fossano",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Piero Delbosco"
+    },
+    {
+      "diocesi": "Fabriano",
+      "rango": "diocesi",
+      "sede": "Fabriano",
+      "provincia_ecclesiastica": "Arcidiocesi di Ancona-Osimo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Paolo Ricciardi (eletto)"
+    },
+    {
+      "diocesi": "Faenza-Modigliana",
+      "rango": "diocesi",
+      "sede": "Faenza , Modigliana",
+      "provincia_ecclesiastica": "Arcidiocesi di Bologna",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Michele Morandi"
+    },
+    {
+      "diocesi": "Fano-Fossombrone-Cagli-Pergola",
+      "rango": "diocesi",
+      "sede": "Fano , Fossombrone , Cagli , Pergola",
+      "provincia_ecclesiastica": "Arcidiocesi di Pesaro",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Andrea Andreozzi"
+    },
+    {
+      "diocesi": "Fermo",
+      "rango": "arcidiocesi",
+      "sede": "Fermo",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "sede vacante"
+    },
+    {
+      "diocesi": "Ferrara-Comacchio",
+      "rango": "arcidiocesi",
+      "sede": "Ferrara , Comacchio",
+      "provincia_ecclesiastica": "Arcidiocesi di Bologna",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Gian Carlo Perego"
+    },
+    {
+      "diocesi": "Fidenza",
+      "rango": "diocesi",
+      "sede": "Fidenza",
+      "provincia_ecclesiastica": "Arcidiocesi di Modena-Nonantola",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Ovidio Vezzoli"
+    },
+    {
+      "diocesi": "Fiesole",
+      "rango": "diocesi",
+      "sede": "Fiesole",
+      "provincia_ecclesiastica": "Arcidiocesi di Firenze",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Stefano Manetti"
+    },
+    {
+      "diocesi": "Firenze",
+      "rango": "arcidiocesi",
+      "sede": "Firenze",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Gherardo Gambelli"
+    },
+    {
+      "diocesi": "Foggia-Bovino",
+      "rango": "arcidiocesi",
+      "sede": "Foggia , Bovino",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Giorgio Ferretti"
+    },
+    {
+      "diocesi": "Foligno",
+      "rango": "diocesi",
+      "sede": "Foligno",
+      "provincia_ecclesiastica": "Arcidiocesi di Perugia-Città della Pieve",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Felice Accrocca"
+    },
+    {
+      "diocesi": "Forlì-Bertinoro",
+      "rango": "diocesi",
+      "sede": "Forlì , Bertinoro",
+      "provincia_ecclesiastica": "Arcidiocesi di Ravenna-Cervia",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Livio Corazza"
+    },
+    {
+      "diocesi": "Frascati",
+      "rango": "sede suburbicaria",
+      "sede": "Frascati",
+      "provincia_ecclesiastica": "Diocesi di Roma",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Stefano Russo"
+    },
+    {
+      "diocesi": "Frosinone-Veroli-Ferentino",
+      "rango": "diocesi",
+      "sede": "Frosinone , Veroli , Ferentino",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Santo Marcianò"
+    },
+    {
+      "diocesi": "Gaeta",
+      "rango": "arcidiocesi",
+      "sede": "Gaeta",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Luigi Vari"
+    },
+    {
+      "diocesi": "Genova",
+      "rango": "arcidiocesi",
+      "sede": "Genova",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Liguria",
+      "vescovo_diocesano": "Marco Tasca"
+    },
+    {
+      "diocesi": "Gorizia",
+      "rango": "arcidiocesi",
+      "sede": "Gorizia",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Giampaolo Dianin"
+    },
+    {
+      "diocesi": "Grosseto",
+      "rango": "diocesi",
+      "sede": "Grosseto",
+      "provincia_ecclesiastica": "Arcidiocesi di Siena-Colle di Val d'Elsa-Montalcino",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Bernardino Giordano"
+    },
+    {
+      "diocesi": "Gubbio",
+      "rango": "diocesi",
+      "sede": "Gubbio",
+      "provincia_ecclesiastica": "Arcidiocesi di Perugia-Città della Pieve",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Luciano Paolucci Bedini"
+    },
+    {
+      "diocesi": "Iglesias",
+      "rango": "diocesi",
+      "sede": "Iglesias",
+      "provincia_ecclesiastica": "Arcidiocesi di Cagliari",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Mario Farci"
+    },
+    {
+      "diocesi": "Imola",
+      "rango": "diocesi",
+      "sede": "Imola",
+      "provincia_ecclesiastica": "Arcidiocesi di Bologna",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Giovanni Mosciatti"
+    },
+    {
+      "diocesi": "Ischia",
+      "rango": "diocesi",
+      "sede": "Ischia",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Carlo Villano"
+    },
+    {
+      "diocesi": "Isernia-Venafro",
+      "rango": "diocesi",
+      "sede": "Isernia , Venafro",
+      "provincia_ecclesiastica": "Arcidiocesi di Campobasso-Boiano",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Camillo Cibotti"
+    },
+    {
+      "diocesi": "Esarcato apostolico d'Italia",
+      "rango": "esarcato apostolico",
+      "sede": "Roma",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "",
+      "vescovo_diocesano": "sede vacante"
+    },
+    {
+      "diocesi": "Ordinariato militare per l'Italia",
+      "rango": "ordinariato militare",
+      "sede": "Roma",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "",
+      "vescovo_diocesano": "Gian Franco Saba"
+    },
+    {
+      "diocesi": "Ivrea",
+      "rango": "diocesi",
+      "sede": "Ivrea",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Daniele Salera"
+    },
+    {
+      "diocesi": "Jesi",
+      "rango": "diocesi",
+      "sede": "Jesi",
+      "provincia_ecclesiastica": "Arcidiocesi di Ancona-Osimo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Paolo Ricciardi"
+    },
+    {
+      "diocesi": "La Spezia-Sarzana-Brugnato",
+      "rango": "diocesi",
+      "sede": "La Spezia , Sarzana , Brugnato",
+      "provincia_ecclesiastica": "Arcidiocesi di Genova",
+      "regione_ecclesiastica": "Liguria",
+      "vescovo_diocesano": "Luigi Ernesto Palletti"
+    },
+    {
+      "diocesi": "Lamezia Terme",
+      "rango": "diocesi",
+      "sede": "Lamezia Terme",
+      "provincia_ecclesiastica": "Arcidiocesi di Catanzaro-Squillace",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Serafino Parisi"
+    },
+    {
+      "diocesi": "Lanciano-Ortona",
+      "rango": "arcidiocesi",
+      "sede": "Lanciano , Ortona",
+      "provincia_ecclesiastica": "Arcidiocesi di Chieti-Vasto",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Emidio Cipollone"
+    },
+    {
+      "diocesi": "Lanusei",
+      "rango": "diocesi",
+      "sede": "Lanusei",
+      "provincia_ecclesiastica": "Arcidiocesi di Cagliari",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Giovanni Caliandro (eletto)"
+    },
+    {
+      "diocesi": "L'Aquila",
+      "rango": "arcidiocesi",
+      "sede": "L'Aquila",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Antonio D'Angelo"
+    },
+    {
+      "diocesi": "Latina-Terracina-Sezze-Priverno",
+      "rango": "diocesi",
+      "sede": "Latina , Terracina , Sezze , Priverno",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Mariano Crociata"
+    },
+    {
+      "diocesi": "Lecce",
+      "rango": "arcidiocesi",
+      "sede": "Lecce",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Angelo Raffaele Panzetta"
+    },
+    {
+      "diocesi": "Livorno",
+      "rango": "diocesi",
+      "sede": "Livorno",
+      "provincia_ecclesiastica": "Arcidiocesi di Pisa",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Simone Giusti"
+    },
+    {
+      "diocesi": "Locri-Gerace",
+      "rango": "diocesi",
+      "sede": "Locri , Gerace",
+      "provincia_ecclesiastica": "Arcidiocesi di Reggio Calabria-Bova",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Cesare Di Pietro"
+    },
+    {
+      "diocesi": "Lodi",
+      "rango": "diocesi",
+      "sede": "Lodi",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Maurizio Malvestiti"
+    },
+    {
+      "diocesi": "Loreto",
+      "rango": "prelatura territoriale",
+      "sede": "Loreto",
+      "provincia_ecclesiastica": "Arcidiocesi di Ancona-Osimo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Fabio Dal Cin"
+    },
+    {
+      "diocesi": "Lucca",
+      "rango": "arcidiocesi",
+      "sede": "Lucca",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Paolo Giulietti"
+    },
+    {
+      "diocesi": "Lucera-Troia",
+      "rango": "diocesi",
+      "sede": "Lucera , Troia",
+      "provincia_ecclesiastica": "Arcidiocesi di Foggia-Bovino",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Giorgio Ferretti"
+    },
+    {
+      "diocesi": "Lungro",
+      "rango": "eparchia",
+      "sede": "Lungro",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Donato Oliverio"
+    },
+    {
+      "diocesi": "Macerata",
+      "rango": "diocesi",
+      "sede": "Macerata",
+      "provincia_ecclesiastica": "Arcidiocesi di Fermo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Nazzareno Marconi"
+    },
+    {
+      "diocesi": "Manfredonia-Vieste-San Giovanni Rotondo",
+      "rango": "arcidiocesi",
+      "sede": "Manfredonia , Vieste",
+      "provincia_ecclesiastica": "Arcidiocesi di Foggia-Bovino",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Franco Moscone"
+    },
+    {
+      "diocesi": "Mantova",
+      "rango": "diocesi",
+      "sede": "Mantova",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Gianmarco Busca"
+    },
+    {
+      "diocesi": "Massa Carrara-Pontremoli",
+      "rango": "diocesi",
+      "sede": "Massa , Carrara , Pontremoli",
+      "provincia_ecclesiastica": "Arcidiocesi di Pisa",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Mario Vaccari"
+    },
+    {
+      "diocesi": "Massa Marittima-Piombino",
+      "rango": "diocesi",
+      "sede": "Massa Marittima , Piombino",
+      "provincia_ecclesiastica": "Arcidiocesi di Siena-Colle di Val d'Elsa-Montalcino",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Carlo Ciattini"
+    },
+    {
+      "diocesi": "Matera-Irsina",
+      "rango": "arcidiocesi",
+      "sede": "Matera , Irsina",
+      "provincia_ecclesiastica": "Arcidiocesi di Potenza-Muro Lucano-Marsico Nuovo",
+      "regione_ecclesiastica": "Basilicata",
+      "vescovo_diocesano": "Benoni Ambăruş"
+    },
+    {
+      "diocesi": "Mazara del Vallo",
+      "rango": "diocesi",
+      "sede": "Mazara del Vallo",
+      "provincia_ecclesiastica": "Arcidiocesi di Palermo",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Angelo Giurdanella"
+    },
+    {
+      "diocesi": "Melfi-Rapolla-Venosa",
+      "rango": "diocesi",
+      "sede": "Melfi , Rapolla , Venosa",
+      "provincia_ecclesiastica": "Arcidiocesi di Potenza-Muro Lucano-Marsico Nuovo",
+      "regione_ecclesiastica": "Basilicata",
+      "vescovo_diocesano": "Ciro Fanelli"
+    },
+    {
+      "diocesi": "Messina-Lipari-Santa Lucia del Mela",
+      "rango": "arcidiocesi",
+      "sede": "Messina , Lipari , Santa Lucia del Mela",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Giovanni Accolla"
+    },
+    {
+      "diocesi": "Milano",
+      "rango": "arcidiocesi",
+      "sede": "Milano",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Mario Delpini"
+    },
+    {
+      "diocesi": "Mileto-Nicotera-Tropea",
+      "rango": "diocesi",
+      "sede": "Mileto , Nicotera , Tropea",
+      "provincia_ecclesiastica": "Arcidiocesi di Reggio Calabria-Bova",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Attilio Nostro"
+    },
+    {
+      "diocesi": "Modena-Nonantola",
+      "rango": "arcidiocesi",
+      "sede": "Modena , Nonantola",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Erio Castellucci"
+    },
+    {
+      "diocesi": "Molfetta-Ruvo-Giovinazzo-Terlizzi",
+      "rango": "diocesi",
+      "sede": "Molfetta , Ruvo , Giovinazzo , Terlizzi",
+      "provincia_ecclesiastica": "Arcidiocesi di Bari-Bitonto",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Domenico Basile"
+    },
+    {
+      "diocesi": "Mondovì",
+      "rango": "diocesi",
+      "sede": "Mondovì",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Egidio Miragoli"
+    },
+    {
+      "diocesi": "Monreale",
+      "rango": "arcidiocesi",
+      "sede": "Monreale",
+      "provincia_ecclesiastica": "Arcidiocesi di Palermo",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Gualtiero Isacchi"
+    },
+    {
+      "diocesi": "Montecassino",
+      "rango": "abbazia territoriale",
+      "sede": "Montecassino",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Antonio Luca Fallica"
+    },
+    {
+      "diocesi": "Monte Oliveto Maggiore",
+      "rango": "abbazia territoriale",
+      "sede": "Chiusure",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Antonio Bran Tecun"
+    },
+    {
+      "diocesi": "Montepulciano-Chiusi-Pienza",
+      "rango": "diocesi",
+      "sede": "Montepulciano , Chiusi , Pienza",
+      "provincia_ecclesiastica": "Arcidiocesi di Siena-Colle di Val d'Elsa-Montalcino",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Augusto Paolo Lojudice - cardinale"
+    },
+    {
+      "diocesi": "Montevergine",
+      "rango": "abbazia territoriale",
+      "sede": "Mercogliano",
+      "provincia_ecclesiastica": "Arcidiocesi di Benevento",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Riccardo Luca Guariglia"
+    },
+    {
+      "diocesi": "Napoli",
+      "rango": "arcidiocesi",
+      "sede": "Napoli",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Domenico Battaglia - cardinale"
+    },
+    {
+      "diocesi": "Nardò-Gallipoli",
+      "rango": "diocesi",
+      "sede": "Nardò , Gallipoli",
+      "provincia_ecclesiastica": "Arcidiocesi di Lecce",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Fernando Filograna"
+    },
+    {
+      "diocesi": "Nicosia",
+      "rango": "diocesi",
+      "sede": "Nicosia",
+      "provincia_ecclesiastica": "Arcidiocesi di Messina-Lipari-Santa Lucia del Mela",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Giuseppe Schillaci"
+    },
+    {
+      "diocesi": "Nocera Inferiore-Sarno",
+      "rango": "diocesi",
+      "sede": "Nocera Inferiore , Sarno",
+      "provincia_ecclesiastica": "Arcidiocesi di Salerno-Campagna-Acerno",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Giuseppe Giudice"
+    },
+    {
+      "diocesi": "Nola",
+      "rango": "diocesi",
+      "sede": "Nola",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Francesco Marino"
+    },
+    {
+      "diocesi": "Noto",
+      "rango": "diocesi",
+      "sede": "Noto",
+      "provincia_ecclesiastica": "Arcidiocesi di Siracusa",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Salvatore Rumeo"
+    },
+    {
+      "diocesi": "Novara",
+      "rango": "diocesi",
+      "sede": "Novara",
+      "provincia_ecclesiastica": "Arcidiocesi di Vercelli",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Franco Giulio Brambilla"
+    },
+    {
+      "diocesi": "Nuoro",
+      "rango": "diocesi",
+      "sede": "Nuoro",
+      "provincia_ecclesiastica": "Arcidiocesi di Cagliari",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Giovanni Caliandro (eletto)"
+    },
+    {
+      "diocesi": "Oppido Mamertina-Palmi",
+      "rango": "diocesi",
+      "sede": "Oppido Mamertina , Palmi",
+      "provincia_ecclesiastica": "Arcidiocesi di Reggio Calabria-Bova",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Giuseppe Alberti"
+    },
+    {
+      "diocesi": "Oria",
+      "rango": "diocesi",
+      "sede": "Oria",
+      "provincia_ecclesiastica": "Arcidiocesi di Taranto",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Vincenzo Pisanello"
+    },
+    {
+      "diocesi": "Oristano",
+      "rango": "arcidiocesi",
+      "sede": "Oristano",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Roberto Carboni"
+    },
+    {
+      "diocesi": "Orvieto-Todi",
+      "rango": "diocesi",
+      "sede": "Orvieto , Todi",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Gualtiero Sigismondi"
+    },
+    {
+      "diocesi": "Ostia",
+      "rango": "sede suburbicaria",
+      "sede": "Ostia",
+      "provincia_ecclesiastica": "Diocesi di Roma",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Baldassare Reina - cardinale (amministratore apostolico)"
+    },
+    {
+      "diocesi": "Otranto",
+      "rango": "arcidiocesi",
+      "sede": "Otranto",
+      "provincia_ecclesiastica": "Arcidiocesi di Lecce",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Francesco Neri"
+    },
+    {
+      "diocesi": "Ozieri",
+      "rango": "diocesi",
+      "sede": "Ozieri",
+      "provincia_ecclesiastica": "Arcidiocesi di Sassari",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Corrado Melis"
+    },
+    {
+      "diocesi": "Padova",
+      "rango": "diocesi",
+      "sede": "Padova",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Claudio Cipolla"
+    },
+    {
+      "diocesi": "Palermo",
+      "rango": "arcidiocesi",
+      "sede": "Palermo",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Corrado Lorefice"
+    },
+    {
+      "diocesi": "Palestrina",
+      "rango": "sede suburbicaria",
+      "sede": "Palestrina",
+      "provincia_ecclesiastica": "Diocesi di Roma",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Mauro Parmeggiani"
+    },
+    {
+      "diocesi": "Parma",
+      "rango": "diocesi",
+      "sede": "Parma",
+      "provincia_ecclesiastica": "Arcidiocesi di Modena-Nonantola",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Enrico Solmi"
+    },
+    {
+      "diocesi": "Patti",
+      "rango": "diocesi",
+      "sede": "Patti",
+      "provincia_ecclesiastica": "Arcidiocesi di Messina-Lipari-Santa Lucia del Mela",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Guglielmo Giombanco"
+    },
+    {
+      "diocesi": "Pavia",
+      "rango": "diocesi",
+      "sede": "Pavia",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Corrado Sanguineti"
+    },
+    {
+      "diocesi": "Perugia-Città della Pieve",
+      "rango": "arcidiocesi",
+      "sede": "Perugia , Città della Pieve",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Ivan Maffeis"
+    },
+    {
+      "diocesi": "Pesaro",
+      "rango": "arcidiocesi",
+      "sede": "Pesaro",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Sandro Salvucci"
+    },
+    {
+      "diocesi": "Pescara-Penne",
+      "rango": "arcidiocesi",
+      "sede": "Pescara , Penne",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Tommaso Valentinetti"
+    },
+    {
+      "diocesi": "Pescia",
+      "rango": "diocesi",
+      "sede": "Pescia",
+      "provincia_ecclesiastica": "Arcidiocesi di Pisa",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Augusto Mascagna"
+    },
+    {
+      "diocesi": "Piacenza-Bobbio",
+      "rango": "diocesi",
+      "sede": "Piacenza , Bobbio",
+      "provincia_ecclesiastica": "Arcidiocesi di Modena-Nonantola",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Adriano Cevolotto"
+    },
+    {
+      "diocesi": "Piana degli Albanesi",
+      "rango": "eparchia",
+      "sede": "Piana degli Albanesi - rito bizantino",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Raffaele De Angelis"
+    },
+    {
+      "diocesi": "Piazza Armerina",
+      "rango": "diocesi",
+      "sede": "Piazza Armerina",
+      "provincia_ecclesiastica": "Arcidiocesi di Agrigento",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Rosario Gisana"
+    },
+    {
+      "diocesi": "Pinerolo",
+      "rango": "diocesi",
+      "sede": "Pinerolo",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Derio Olivero"
+    },
+    {
+      "diocesi": "Pisa",
+      "rango": "arcidiocesi",
+      "sede": "Pisa",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Saverio Cannistrà"
+    },
+    {
+      "diocesi": "Pistoia",
+      "rango": "diocesi",
+      "sede": "Pistoia",
+      "provincia_ecclesiastica": "Arcidiocesi di Firenze",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Augusto Mascagna"
+    },
+    {
+      "diocesi": "Pitigliano-Sovana-Orbetello",
+      "rango": "diocesi",
+      "sede": "Pitigliano , Sovana , Orbetello",
+      "provincia_ecclesiastica": "Arcidiocesi di Siena-Colle di Val d'Elsa-Montalcino",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Bernardino Giordano"
+    },
+    {
+      "diocesi": "Pompei",
+      "rango": "prelatura territoriale",
+      "sede": "Pompei",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Tommaso Caputo"
+    },
+    {
+      "diocesi": "Porto-Santa Rufina",
+      "rango": "sede suburbicaria",
+      "sede": "Roma",
+      "provincia_ecclesiastica": "Diocesi di Roma",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Gianrico Ruzza"
+    },
+    {
+      "diocesi": "Potenza-Muro Lucano-Marsico Nuovo",
+      "rango": "arcidiocesi",
+      "sede": "Potenza , Muro Lucano , Marsico Nuovo",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Basilicata",
+      "vescovo_diocesano": "Davide Carbonaro"
+    },
+    {
+      "diocesi": "Pozzuoli",
+      "rango": "diocesi",
+      "sede": "Pozzuoli",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Carlo Villano"
+    },
+    {
+      "diocesi": "Prato",
+      "rango": "diocesi",
+      "sede": "Prato",
+      "provincia_ecclesiastica": "Arcidiocesi di Firenze",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Giovanni Nerbini"
+    },
+    {
+      "diocesi": "Ragusa",
+      "rango": "diocesi",
+      "sede": "Ragusa",
+      "provincia_ecclesiastica": "Arcidiocesi di Siracusa",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Giuseppe La Placa"
+    },
+    {
+      "diocesi": "Ravenna-Cervia",
+      "rango": "arcidiocesi",
+      "sede": "Ravenna , Cervia",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Lorenzo Ghizzoni"
+    },
+    {
+      "diocesi": "Reggio Calabria-Bova",
+      "rango": "arcidiocesi",
+      "sede": "Reggio Calabria , Bova",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Fortunato Morrone"
+    },
+    {
+      "diocesi": "Reggio Emilia-Guastalla",
+      "rango": "diocesi",
+      "sede": "Reggio Emilia , Guastalla",
+      "provincia_ecclesiastica": "Arcidiocesi di Modena-Nonantola",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Giacomo Morandi"
+    },
+    {
+      "diocesi": "Rieti",
+      "rango": "diocesi",
+      "sede": "Rieti",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Vito Piccinonna"
+    },
+    {
+      "diocesi": "Rimini",
+      "rango": "diocesi",
+      "sede": "Rimini",
+      "provincia_ecclesiastica": "Arcidiocesi di Ravenna-Cervia",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Nicolò Anselmi"
+    },
+    {
+      "diocesi": "Roma",
+      "rango": "sede apostolica",
+      "sede": "Roma",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Papa Leone XIV"
+    },
+    {
+      "diocesi": "Rossano-Cariati",
+      "rango": "arcidiocesi",
+      "sede": "Rossano , Cariati",
+      "provincia_ecclesiastica": "Arcidiocesi di Cosenza-Bisignano",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Maurizio Aloise"
+    },
+    {
+      "diocesi": "Sabina-Poggio Mirteto",
+      "rango": "sede suburbicaria",
+      "sede": "Sabina , Poggio Mirteto",
+      "provincia_ecclesiastica": "Diocesi di Roma",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Ernesto Mandara"
+    },
+    {
+      "diocesi": "Salerno-Campagna-Acerno",
+      "rango": "arcidiocesi",
+      "sede": "Salerno , Campagna , Acerno",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Andrea Bellandi"
+    },
+    {
+      "diocesi": "Saluzzo",
+      "rango": "diocesi",
+      "sede": "Saluzzo",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Cristiano Bodo"
+    },
+    {
+      "diocesi": "San Benedetto del Tronto-Ripatransone-Montalto",
+      "rango": "diocesi",
+      "sede": "San Benedetto del Tronto , Ripatransone , Montalto",
+      "provincia_ecclesiastica": "Arcidiocesi di Fermo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Gianpiero Palmieri"
+    },
+    {
+      "diocesi": "San Marco Argentano-Scalea",
+      "rango": "diocesi",
+      "sede": "San Marco Argentano , Scalea",
+      "provincia_ecclesiastica": "Arcidiocesi di Cosenza-Bisignano",
+      "regione_ecclesiastica": "Calabria",
+      "vescovo_diocesano": "Stefano Rega"
+    },
+    {
+      "diocesi": "San Marino-Montefeltro",
+      "rango": "diocesi",
+      "sede": "Pennabilli",
+      "provincia_ecclesiastica": "Arcidiocesi di Ravenna-Cervia",
+      "regione_ecclesiastica": "Emilia-Romagna",
+      "vescovo_diocesano": "Domenico Beneventi"
+    },
+    {
+      "diocesi": "San Miniato",
+      "rango": "diocesi",
+      "sede": "San Miniato",
+      "provincia_ecclesiastica": "Arcidiocesi di Firenze",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Giovanni Paccosi"
+    },
+    {
+      "diocesi": "San Severo",
+      "rango": "diocesi",
+      "sede": "San Severo",
+      "provincia_ecclesiastica": "Arcidiocesi di Foggia-Bovino",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Giuseppe Mengoli"
+    },
+    {
+      "diocesi": "Santa Maria di Grottaferrata",
+      "rango": "abbazia territoriale",
+      "sede": "Grottaferrata",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Manuel Nin"
+    },
+    {
+      "diocesi": "Sant'Angelo dei Lombardi-Conza-Nusco-Bisaccia",
+      "rango": "arcidiocesi",
+      "sede": "Sant'Angelo dei Lombardi , Conza , Nusco , Bisaccia",
+      "provincia_ecclesiastica": "Arcidiocesi di Benevento",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Pasquale Cascio"
+    },
+    {
+      "diocesi": "Santissima Trinità di Cava de' Tirreni",
+      "rango": "abbazia territoriale",
+      "sede": "Cava de' Tirreni",
+      "provincia_ecclesiastica": "Arcidiocesi di Salerno-Campagna-Acerno",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Michele Petruzzelli"
+    },
+    {
+      "diocesi": "Sassari",
+      "rango": "arcidiocesi",
+      "sede": "Sassari",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Francesco Antonio Soddu"
+    },
+    {
+      "diocesi": "Savona-Noli",
+      "rango": "diocesi",
+      "sede": "Savona , Noli",
+      "provincia_ecclesiastica": "Arcidiocesi di Genova",
+      "regione_ecclesiastica": "Liguria",
+      "vescovo_diocesano": "Calogero Marino"
+    },
+    {
+      "diocesi": "Senigallia",
+      "rango": "diocesi",
+      "sede": "Senigallia",
+      "provincia_ecclesiastica": "Arcidiocesi di Ancona-Osimo",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Francesco Manenti"
+    },
+    {
+      "diocesi": "Sessa Aurunca",
+      "rango": "diocesi",
+      "sede": "Sessa Aurunca",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Giacomo Cirulli"
+    },
+    {
+      "diocesi": "Siena-Colle di Val d'Elsa-Montalcino",
+      "rango": "arcidiocesi",
+      "sede": "Siena , Colle di Val d'Elsa , Montalcino",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Augusto Paolo Lojudice - cardinale"
+    },
+    {
+      "diocesi": "Siracusa",
+      "rango": "arcidiocesi",
+      "sede": "Siracusa",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Francesco Lomanto"
+    },
+    {
+      "diocesi": "Sora-Cassino-Aquino-Pontecorvo",
+      "rango": "diocesi",
+      "sede": "Sora , Cassino , Aquino , Pontecorvo",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Gerardo Antonazzo"
+    },
+    {
+      "diocesi": "Sorrento-Castellammare di Stabia",
+      "rango": "arcidiocesi",
+      "sede": "Sorrento , Castellammare di Stabia",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Francesco Alfano"
+    },
+    {
+      "diocesi": "Spoleto-Norcia",
+      "rango": "arcidiocesi",
+      "sede": "Spoleto , Norcia",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Renato Boccardo"
+    },
+    {
+      "diocesi": "Subiaco",
+      "rango": "abbazia territoriale",
+      "sede": "Subiaco",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Mauro Meacci"
+    },
+    {
+      "diocesi": "Sulmona-Valva",
+      "rango": "diocesi",
+      "sede": "Sulmona , Corfinio",
+      "provincia_ecclesiastica": "Arcidiocesi dell'Aquila",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Michele Fusco"
+    },
+    {
+      "diocesi": "Susa",
+      "rango": "diocesi",
+      "sede": "Susa",
+      "provincia_ecclesiastica": "Arcidiocesi di Torino",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Roberto Repole - cardinale"
+    },
+    {
+      "diocesi": "Taranto",
+      "rango": "arcidiocesi",
+      "sede": "Taranto",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Ciro Miniero"
+    },
+    {
+      "diocesi": "Teano-Calvi",
+      "rango": "diocesi",
+      "sede": "Teano , Calvi",
+      "provincia_ecclesiastica": "Arcidiocesi di Napoli",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Giacomo Cirulli"
+    },
+    {
+      "diocesi": "Teggiano-Policastro",
+      "rango": "diocesi",
+      "sede": "Teggiano , Santa Marina",
+      "provincia_ecclesiastica": "Arcidiocesi di Salerno-Campagna-Acerno",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Antonio De Luca"
+    },
+    {
+      "diocesi": "Tempio-Ampurias",
+      "rango": "diocesi",
+      "sede": "Tempio Pausania , Castelsardo",
+      "provincia_ecclesiastica": "Arcidiocesi di Sassari",
+      "regione_ecclesiastica": "Sardegna",
+      "vescovo_diocesano": "Roberto Fornaciari"
+    },
+    {
+      "diocesi": "Teramo-Atri",
+      "rango": "diocesi",
+      "sede": "Teramo , Atri",
+      "provincia_ecclesiastica": "Arcidiocesi di Pescara-Penne",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Lorenzo Leuzzi"
+    },
+    {
+      "diocesi": "Termoli-Larino",
+      "rango": "diocesi",
+      "sede": "Termoli , Larino",
+      "provincia_ecclesiastica": "Arcidiocesi di Campobasso-Boiano",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Claudio Palumbo"
+    },
+    {
+      "diocesi": "Terni-Narni-Amelia",
+      "rango": "diocesi",
+      "sede": "Terni , Narni , Amelia",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Umbria",
+      "vescovo_diocesano": "Alfonso Raimo"
+    },
+    {
+      "diocesi": "Tivoli",
+      "rango": "diocesi",
+      "sede": "Tivoli",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Mauro Parmeggiani"
+    },
+    {
+      "diocesi": "Torino",
+      "rango": "arcidiocesi",
+      "sede": "Torino",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Roberto Repole - cardinale"
+    },
+    {
+      "diocesi": "Tortona",
+      "rango": "diocesi",
+      "sede": "Tortona",
+      "provincia_ecclesiastica": "Arcidiocesi di Genova",
+      "regione_ecclesiastica": "Liguria",
+      "vescovo_diocesano": "Guido Marini"
+    },
+    {
+      "diocesi": "Trani-Barletta-Bisceglie",
+      "rango": "arcidiocesi",
+      "sede": "Trani , Barletta , Bisceglie",
+      "provincia_ecclesiastica": "Arcidiocesi di Bari-Bitonto",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Leonardo D'Ascenzo"
+    },
+    {
+      "diocesi": "Trapani",
+      "rango": "diocesi",
+      "sede": "Trapani",
+      "provincia_ecclesiastica": "Arcidiocesi di Palermo",
+      "regione_ecclesiastica": "Sicilia",
+      "vescovo_diocesano": "Pietro Maria Fragnelli"
+    },
+    {
+      "diocesi": "Trento",
+      "rango": "arcidiocesi",
+      "sede": "Trento",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Lauro Tisi"
+    },
+    {
+      "diocesi": "Treviso",
+      "rango": "diocesi",
+      "sede": "Treviso",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Michele Tomasi"
+    },
+    {
+      "diocesi": "Tricarico",
+      "rango": "diocesi",
+      "sede": "Tricarico",
+      "provincia_ecclesiastica": "Arcidiocesi di Potenza-Muro Lucano-Marsico Nuovo",
+      "regione_ecclesiastica": "Basilicata",
+      "vescovo_diocesano": "Benoni Ambăruş"
+    },
+    {
+      "diocesi": "Trieste",
+      "rango": "diocesi",
+      "sede": "Trieste",
+      "provincia_ecclesiastica": "Arcidiocesi di Gorizia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Enrico Trevisi"
+    },
+    {
+      "diocesi": "Trivento",
+      "rango": "diocesi",
+      "sede": "Trivento",
+      "provincia_ecclesiastica": "Arcidiocesi di Campobasso-Boiano",
+      "regione_ecclesiastica": "Abruzzo-Molise",
+      "vescovo_diocesano": "Camillo Cibotti"
+    },
+    {
+      "diocesi": "Tursi-Lagonegro",
+      "rango": "diocesi",
+      "sede": "Tursi , Lagonegro",
+      "provincia_ecclesiastica": "Arcidiocesi di Potenza-Muro Lucano-Marsico Nuovo",
+      "regione_ecclesiastica": "Basilicata",
+      "vescovo_diocesano": "Vincenzo Carmine Orofino"
+    },
+    {
+      "diocesi": "Udine",
+      "rango": "arcidiocesi",
+      "sede": "Udine",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Riccardo Lamba"
+    },
+    {
+      "diocesi": "Ugento-Santa Maria di Leuca",
+      "rango": "diocesi",
+      "sede": "Ugento , Santa Maria di Leuca",
+      "provincia_ecclesiastica": "Arcidiocesi di Lecce",
+      "regione_ecclesiastica": "Puglia",
+      "vescovo_diocesano": "Vito Angiuli"
+    },
+    {
+      "diocesi": "Urbino-Urbania-Sant'Angelo in Vado",
+      "rango": "arcidiocesi",
+      "sede": "Urbino , Urbania , Sant'Angelo in Vado",
+      "provincia_ecclesiastica": "Arcidiocesi di Pesaro",
+      "regione_ecclesiastica": "Marche",
+      "vescovo_diocesano": "Sandro Salvucci"
+    },
+    {
+      "diocesi": "Vallo della Lucania",
+      "rango": "diocesi",
+      "sede": "Vallo della Lucania",
+      "provincia_ecclesiastica": "Arcidiocesi di Salerno-Campagna-Acerno",
+      "regione_ecclesiastica": "Campania",
+      "vescovo_diocesano": "Vincenzo Calvosa"
+    },
+    {
+      "diocesi": "Velletri-Segni",
+      "rango": "sede suburbicaria",
+      "sede": "Velletri , Segni",
+      "provincia_ecclesiastica": "Diocesi di Roma",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Stefano Russo"
+    },
+    {
+      "diocesi": "Venezia",
+      "rango": "patriarcato",
+      "sede": "Venezia",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Francesco Moraglia"
+    },
+    {
+      "diocesi": "Ventimiglia-San Remo",
+      "rango": "diocesi",
+      "sede": "Ventimiglia , Sanremo",
+      "provincia_ecclesiastica": "Arcidiocesi di Genova",
+      "regione_ecclesiastica": "Liguria",
+      "vescovo_diocesano": "Antonio Suetta"
+    },
+    {
+      "diocesi": "Vercelli",
+      "rango": "arcidiocesi",
+      "sede": "Vercelli",
+      "provincia_ecclesiastica": "sede metropolitana",
+      "regione_ecclesiastica": "Piemonte",
+      "vescovo_diocesano": "Marco Arnolfo"
+    },
+    {
+      "diocesi": "Verona",
+      "rango": "diocesi",
+      "sede": "Verona",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Domenico Pompili"
+    },
+    {
+      "diocesi": "Vicenza",
+      "rango": "diocesi",
+      "sede": "Vicenza",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Giuliano Brugnotto"
+    },
+    {
+      "diocesi": "Vigevano",
+      "rango": "diocesi",
+      "sede": "Vigevano",
+      "provincia_ecclesiastica": "Arcidiocesi di Milano",
+      "regione_ecclesiastica": "Lombardia",
+      "vescovo_diocesano": "Maurizio Gervasoni"
+    },
+    {
+      "diocesi": "Viterbo",
+      "rango": "diocesi",
+      "sede": "Viterbo",
+      "provincia_ecclesiastica": "",
+      "regione_ecclesiastica": "Lazio",
+      "vescovo_diocesano": "Orazio Francesco Piazza"
+    },
+    {
+      "diocesi": "Vittorio Veneto",
+      "rango": "diocesi",
+      "sede": "Vittorio Veneto",
+      "provincia_ecclesiastica": "Patriarcato di Venezia",
+      "regione_ecclesiastica": "Triveneto",
+      "vescovo_diocesano": "Riccardo Battocchio"
+    },
+    {
+      "diocesi": "Volterra",
+      "rango": "diocesi",
+      "sede": "Volterra",
+      "provincia_ecclesiastica": "Arcidiocesi di Pisa",
+      "regione_ecclesiastica": "Toscana",
+      "vescovo_diocesano": "Roberto Campiotti"
+    }
+  ],
+  "meta": {
+    "title": "Diocesi italiane - Free Download",
+    "description": "Diocesi e arcidiocesi della Chiesa cattolica in Italia, con rango, sede, provincia e regione ecclesiastica e vescovo diocesano. Contains 226 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Diocesi italiane | ListBase",
+    "seo_description": "Download Diocesi italiane — 226 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 226 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

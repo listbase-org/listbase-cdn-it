@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-22T02:12:50.448Z",
-  "total_datasets": 642,
-  "total_records": 156721,
+  "generated": "2026-12-23T02:38:07.522Z",
+  "total_datasets": 643,
+  "total_records": 156947,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -18094,6 +18094,33 @@
         "xlsx": {
           "name": "it-comuni-piu-popolosi_IT.xlsx",
           "size": 11523
+        }
+      }
+    },
+    {
+      "id": "it-diocesi-italiane",
+      "name": "Diocesi italiane",
+      "category": "society",
+      "record_count": 226,
+      "columns": [
+        "diocesi",
+        "rango",
+        "sede",
+        "provincia_ecclesiastica",
+        "regione_ecclesiastica",
+        "vescovo_diocesano"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 59410,
+      "files": {
+        "csv": {
+          "name": "it-diocesi-italiane_IT.csv",
+          "size": 22901
+        },
+        "xlsx": {
+          "name": "it-diocesi-italiane_IT.xlsx",
+          "size": 17872
         }
       }
     },
