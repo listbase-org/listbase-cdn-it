@@ -1,0 +1,600 @@
+{
+  "id": "it-governi-repubblica-per-durata",
+  "name": "Governi della Repubblica Italiana per durata",
+  "title": "Governi della Repubblica Italiana per durata",
+  "description": "Governi della Repubblica Italiana (dal 1946) ordinati per durata, con giorni in carica, giorni effettivi, periodo in carica e data di termine.",
+  "category": "politics",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 68,
+  "columns": [
+    {
+      "key": "n",
+      "label": "N",
+      "type": "number"
+    },
+    {
+      "key": "giorni_in_carica",
+      "label": "Giorni In Carica",
+      "type": "number"
+    },
+    {
+      "key": "giorni_effettivi",
+      "label": "Giorni Effettivi",
+      "type": "number"
+    },
+    {
+      "key": "governo",
+      "label": "Governo",
+      "type": "string"
+    },
+    {
+      "key": "periodo_in_carica",
+      "label": "Periodo In Carica",
+      "type": "string"
+    },
+    {
+      "key": "data_di_termine",
+      "label": "Data Di Termine",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "n": "1",
+      "giorni_in_carica": "1523",
+      "giorni_effettivi": "1523",
+      "governo": "Meloni",
+      "periodo_in_carica": "22 ottobre 2022 – in carica",
+      "data_di_termine": ""
+    },
+    {
+      "n": "2",
+      "giorni_in_carica": "1412",
+      "giorni_effettivi": "1409",
+      "governo": "Berlusconi II",
+      "periodo_in_carica": "11 giugno 2001 – 23 aprile 2005",
+      "data_di_termine": "20 aprile 2005"
+    },
+    {
+      "n": "3",
+      "giorni_in_carica": "1287",
+      "giorni_effettivi": "1283",
+      "governo": "Berlusconi IV",
+      "periodo_in_carica": "8 maggio 2008 – 16 novembre 2011",
+      "data_di_termine": "12 novembre 2011"
+    },
+    {
+      "n": "4",
+      "giorni_in_carica": "1093",
+      "giorni_effettivi": "1058",
+      "governo": "Craxi I",
+      "periodo_in_carica": "4 agosto 1983 – 1º agosto 1986",
+      "data_di_termine": "27 giugno 1986"
+    },
+    {
+      "n": "5",
+      "giorni_in_carica": "1024",
+      "giorni_effettivi": "1019",
+      "governo": "Renzi",
+      "periodo_in_carica": "22 febbraio 2014 – 12 dicembre 2016",
+      "data_di_termine": "7 dicembre 2016"
+    },
+    {
+      "n": "6",
+      "giorni_in_carica": "886",
+      "giorni_effettivi": "874",
+      "governo": "Prodi I",
+      "periodo_in_carica": "18 maggio 1996 – 21 ottobre 1998",
+      "data_di_termine": "9 ottobre 1998"
+    },
+    {
+      "n": "7",
+      "giorni_in_carica": "852",
+      "giorni_effettivi": "832",
+      "governo": "Moro III",
+      "periodo_in_carica": "24 febbraio 1966 – 25 giugno 1968",
+      "data_di_termine": "5 giugno 1968"
+    },
+    {
+      "n": "8",
+      "giorni_in_carica": "722",
+      "giorni_effettivi": "617",
+      "governo": "Prodi II",
+      "periodo_in_carica": "17 maggio 2006 – 8 maggio 2008",
+      "data_di_termine": "24 gennaio 2008"
+    },
+    {
+      "n": "9",
+      "giorni_in_carica": "721",
+      "giorni_effettivi": "704",
+      "governo": "De Gasperi VII",
+      "periodo_in_carica": "26 luglio 1951 – 16 luglio 1953",
+      "data_di_termine": "29 giugno 1953"
+    },
+    {
+      "n": "10",
+      "giorni_in_carica": "684",
+      "giorni_effettivi": "670",
+      "governo": "Segni I",
+      "periodo_in_carica": "6 luglio 1955 – 20 maggio 1957",
+      "data_di_termine": "6 maggio 1957"
+    },
+    {
+      "n": "11",
+      "giorni_in_carica": "629",
+      "giorni_effettivi": "614",
+      "governo": "Andreotti VI",
+      "periodo_in_carica": "23 luglio 1989 – 13 aprile 1991",
+      "data_di_termine": "29 marzo 1991"
+    },
+    {
+      "n": "12",
+      "giorni_in_carica": "616",
+      "giorni_effettivi": "523",
+      "governo": "Draghi",
+      "periodo_in_carica": "13 febbraio 2021 – 22 ottobre 2022",
+      "data_di_termine": "21 luglio 2022"
+    },
+    {
+      "n": "13",
+      "giorni_in_carica": "613",
+      "giorni_effettivi": "598",
+      "governo": "De Gasperi V",
+      "periodo_in_carica": "24 maggio 1948 – 27 gennaio 1950",
+      "data_di_termine": "12 gennaio 1950"
+    },
+    {
+      "n": "14",
+      "giorni_in_carica": "591",
+      "giorni_effettivi": "535",
+      "governo": "Andreotti III",
+      "periodo_in_carica": "30 luglio 1976 – 13 marzo 1978",
+      "data_di_termine": "16 gennaio 1978"
+    },
+    {
+      "n": "15",
+      "giorni_in_carica": "581",
+      "giorni_effettivi": "547",
+      "governo": "Moro II",
+      "periodo_in_carica": "23 luglio 1964 – 24 febbraio 1966",
+      "data_di_termine": "21 gennaio 1966"
+    },
+    {
+      "n": "16",
+      "giorni_in_carica": "575",
+      "giorni_effettivi": "555",
+      "governo": "Fanfani III",
+      "periodo_in_carica": "27 luglio 1960 – 22 febbraio 1962",
+      "data_di_termine": "2 febbraio 1962"
+    },
+    {
+      "n": "17",
+      "giorni_in_carica": "561",
+      "giorni_effettivi": "527",
+      "governo": "Colombo",
+      "periodo_in_carica": "6 agosto 1970 – 18 febbraio 1972",
+      "data_di_termine": "15 gennaio 1972"
+    },
+    {
+      "n": "18",
+      "giorni_in_carica": "545",
+      "giorni_effettivi": "535",
+      "governo": "De Gasperi VI",
+      "periodo_in_carica": "27 gennaio 1950 – 26 luglio 1951",
+      "data_di_termine": "16 luglio 1951"
+    },
+    {
+      "n": "19",
+      "giorni_in_carica": "536",
+      "giorni_effettivi": "467",
+      "governo": "Gentiloni",
+      "periodo_in_carica": "12 dicembre 2016 – 1º giugno 2018",
+      "data_di_termine": "24 marzo 2018"
+    },
+    {
+      "n": "20",
+      "giorni_in_carica": "529",
+      "giorni_effettivi": "401",
+      "governo": "Monti",
+      "periodo_in_carica": "16 novembre 2011 – 28 aprile 2013",
+      "data_di_termine": "21 dicembre 2012"
+    },
+    {
+      "n": "21",
+      "giorni_in_carica": "527",
+      "giorni_effettivi": "509",
+      "governo": "Conte II",
+      "periodo_in_carica": "5 settembre 2019 – 13 febbraio 2021",
+      "data_di_termine": "26 gennaio 2021"
+    },
+    {
+      "n": "22",
+      "giorni_in_carica": "511",
+      "giorni_effettivi": "497",
+      "governo": "Scelba",
+      "periodo_in_carica": "10 febbraio 1954 – 6 luglio 1955",
+      "data_di_termine": "22 giugno 1955"
+    },
+    {
+      "n": "23",
+      "giorni_in_carica": "487",
+      "giorni_effettivi": "359",
+      "governo": "Dini",
+      "periodo_in_carica": "17 gennaio 1995 – 18 maggio 1996",
+      "data_di_termine": "11 gennaio 1996"
+    },
+    {
+      "n": "24",
+      "giorni_in_carica": "485",
+      "giorni_effettivi": "448",
+      "governo": "Fanfani IV",
+      "periodo_in_carica": "22 febbraio 1962 – 22 giugno 1963",
+      "data_di_termine": "16 maggio 1963"
+    },
+    {
+      "n": "25",
+      "giorni_in_carica": "466",
+      "giorni_effettivi": "401",
+      "governo": "De Mita",
+      "periodo_in_carica": "13 aprile 1988 – 23 luglio 1989",
+      "data_di_termine": "19 maggio 1989"
+    },
+    {
+      "n": "26",
+      "giorni_in_carica": "461",
+      "giorni_effettivi": "445",
+      "governo": "Conte I",
+      "periodo_in_carica": "1º giugno 2018 – 5 settembre 2019",
+      "data_di_termine": "20 agosto 2019"
+    },
+    {
+      "n": "27",
+      "giorni_in_carica": "446",
+      "giorni_effettivi": "410",
+      "governo": "Moro IV",
+      "periodo_in_carica": "23 novembre 1974 – 12 febbraio 1976",
+      "data_di_termine": "7 gennaio 1976"
+    },
+    {
+      "n": "28",
+      "giorni_in_carica": "442",
+      "giorni_effettivi": "377",
+      "governo": "Andreotti VII",
+      "periodo_in_carica": "13 aprile 1991 – 28 giugno 1992",
+      "data_di_termine": "24 aprile 1992"
+    },
+    {
+      "n": "29",
+      "giorni_in_carica": "427",
+      "giorni_effettivi": "423",
+      "governo": "D'Alema I",
+      "periodo_in_carica": "21 ottobre 1998 – 22 dicembre 1999",
+      "data_di_termine": "18 dicembre 1999"
+    },
+    {
+      "n": "30",
+      "giorni_in_carica": "421",
+      "giorni_effettivi": "405",
+      "governo": "Spadolini I",
+      "periodo_in_carica": "28 giugno 1981 – 23 agosto 1982",
+      "data_di_termine": "7 agosto 1982"
+    },
+    {
+      "n": "31",
+      "giorni_in_carica": "411",
+      "giorni_effettivi": "400",
+      "governo": "Amato II",
+      "periodo_in_carica": "26 aprile 2000 – 11 giugno 2001",
+      "data_di_termine": "31 maggio 2001"
+    },
+    {
+      "n": "32",
+      "giorni_in_carica": "408",
+      "giorni_effettivi": "395",
+      "governo": "Zoli",
+      "periodo_in_carica": "20 maggio 1957 – 2 luglio 1958",
+      "data_di_termine": "19 giugno 1958"
+    },
+    {
+      "n": "33",
+      "giorni_in_carica": "404",
+      "giorni_effettivi": "373",
+      "governo": "Segni II",
+      "periodo_in_carica": "16 febbraio 1959 – 26 marzo 1960",
+      "data_di_termine": "24 febbraio 1960"
+    },
+    {
+      "n": "34",
+      "giorni_in_carica": "389",
+      "giorni_effettivi": "374",
+      "governo": "Berlusconi III",
+      "periodo_in_carica": "23 aprile 2005 – 17 maggio 2006",
+      "data_di_termine": "2 maggio 2006"
+    },
+    {
+      "n": "35",
+      "giorni_in_carica": "377",
+      "giorni_effettivi": "351",
+      "governo": "Andreotti II",
+      "periodo_in_carica": "26 giugno 1972 – 8 luglio 1973",
+      "data_di_termine": "12 giugno 1973"
+    },
+    {
+      "n": "36",
+      "giorni_in_carica": "377",
+      "giorni_effettivi": "259",
+      "governo": "Ciampi",
+      "periodo_in_carica": "29 aprile 1993 – 11 maggio 1994",
+      "data_di_termine": "13 gennaio 1994"
+    },
+    {
+      "n": "37",
+      "giorni_in_carica": "373",
+      "giorni_effettivi": "324",
+      "governo": "Andreotti IV",
+      "periodo_in_carica": "13 marzo 1978 – 21 marzo 1979",
+      "data_di_termine": "31 gennaio 1979"
+    },
+    {
+      "n": "38",
+      "giorni_in_carica": "358",
+      "giorni_effettivi": "346",
+      "governo": "De Gasperi IV",
+      "periodo_in_carica": "1º giugno 1947 – 24 maggio 1948",
+      "data_di_termine": "12 maggio 1948"
+    },
+    {
+      "n": "39",
+      "giorni_in_carica": "305",
+      "giorni_effettivi": "298",
+      "governo": "Amato I",
+      "periodo_in_carica": "28 giugno 1992 – 29 aprile 1993",
+      "data_di_termine": "22 aprile 1993"
+    },
+    {
+      "n": "40",
+      "giorni_in_carica": "300",
+      "giorni_effettivi": "292",
+      "governo": "Letta",
+      "periodo_in_carica": "28 aprile 2013 – 22 febbraio 2014",
+      "data_di_termine": "14 febbraio 2014"
+    },
+    {
+      "n": "41",
+      "giorni_in_carica": "260",
+      "giorni_effettivi": "214",
+      "governo": "Craxi II",
+      "periodo_in_carica": "1º agosto 1986 – 18 aprile 1987",
+      "data_di_termine": "3 marzo 1987"
+    },
+    {
+      "n": "42",
+      "giorni_in_carica": "259",
+      "giorni_effettivi": "226",
+      "governo": "Goria",
+      "periodo_in_carica": "29 luglio 1987 – 13 aprile 1988",
+      "data_di_termine": "11 marzo 1988"
+    },
+    {
+      "n": "43",
+      "giorni_in_carica": "253",
+      "giorni_effettivi": "220",
+      "governo": "Forlani",
+      "periodo_in_carica": "18 ottobre 1980 – 28 giugno 1981",
+      "data_di_termine": "26 maggio 1981"
+    },
+    {
+      "n": "44",
+      "giorni_in_carica": "253",
+      "giorni_effettivi": "202",
+      "governo": "Rumor V",
+      "periodo_in_carica": "15 marzo 1974 – 23 novembre 1974",
+      "data_di_termine": "3 ottobre 1974"
+    },
+    {
+      "n": "45",
+      "giorni_in_carica": "251",
+      "giorni_effettivi": "225",
+      "governo": "Berlusconi I",
+      "periodo_in_carica": "11 maggio 1994 – 17 gennaio 1995",
+      "data_di_termine": "22 dicembre 1994"
+    },
+    {
+      "n": "46",
+      "giorni_in_carica": "250",
+      "giorni_effettivi": "237",
+      "governo": "Rumor IV",
+      "periodo_in_carica": "8 luglio 1973 – 15 marzo 1974",
+      "data_di_termine": "2 marzo 1974"
+    },
+    {
+      "n": "47",
+      "giorni_in_carica": "246",
+      "giorni_effettivi": "149",
+      "governo": "Fanfani V",
+      "periodo_in_carica": "1º dicembre 1982 – 4 agosto 1983",
+      "data_di_termine": "29 aprile 1983"
+    },
+    {
+      "n": "48",
+      "giorni_in_carica": "243",
+      "giorni_effettivi": "227",
+      "governo": "Cossiga I",
+      "periodo_in_carica": "5 agosto 1979 – 4 aprile 1980",
+      "data_di_termine": "19 marzo 1980"
+    },
+    {
+      "n": "49",
+      "giorni_in_carica": "236",
+      "giorni_effettivi": "204",
+      "governo": "Rumor I",
+      "periodo_in_carica": "13 dicembre 1968 – 6 agosto 1969",
+      "data_di_termine": "5 luglio 1969"
+    },
+    {
+      "n": "50",
+      "giorni_in_carica": "234",
+      "giorni_effettivi": "185",
+      "governo": "Rumor II",
+      "periodo_in_carica": "6 agosto 1969 – 28 marzo 1970",
+      "data_di_termine": "7 febbraio 1970"
+    },
+    {
+      "n": "51",
+      "giorni_in_carica": "231",
+      "giorni_effettivi": "204",
+      "governo": "Moro I",
+      "periodo_in_carica": "5 dicembre 1963 – 23 luglio 1964",
+      "data_di_termine": "26 giugno 1964"
+    },
+    {
+      "n": "52",
+      "giorni_in_carica": "229",
+      "giorni_effettivi": "208",
+      "governo": "Fanfani II",
+      "periodo_in_carica": "2 luglio 1958 – 16 febbraio 1959",
+      "data_di_termine": "26 gennaio 1959"
+    },
+    {
+      "n": "53",
+      "giorni_in_carica": "203",
+      "giorni_effettivi": "190",
+      "governo": "De Gasperi II",
+      "periodo_in_carica": "14 luglio 1946 – 2 febbraio 1947",
+      "data_di_termine": "20 gennaio 1947"
+    },
+    {
+      "n": "54",
+      "giorni_in_carica": "197",
+      "giorni_effettivi": "177",
+      "governo": "Cossiga II",
+      "periodo_in_carica": "4 aprile 1980 – 18 ottobre 1980",
+      "data_di_termine": "28 settembre 1980"
+    },
+    {
+      "n": "55",
+      "giorni_in_carica": "171",
+      "giorni_effettivi": "147",
+      "governo": "Leone II",
+      "periodo_in_carica": "25 giugno 1968 – 13 dicembre 1968",
+      "data_di_termine": "19 novembre 1968"
+    },
+    {
+      "n": "56",
+      "giorni_in_carica": "169",
+      "giorni_effettivi": "78",
+      "governo": "Moro V",
+      "periodo_in_carica": "12 febbraio 1976 – 30 luglio 1976",
+      "data_di_termine": "30 aprile 1976"
+    },
+    {
+      "n": "57",
+      "giorni_in_carica": "166",
+      "giorni_effettivi": "136",
+      "governo": "Leone I",
+      "periodo_in_carica": "22 giugno 1963 – 5 dicembre 1963",
+      "data_di_termine": "5 novembre 1963"
+    },
+    {
+      "n": "58",
+      "giorni_in_carica": "155",
+      "giorni_effettivi": "141",
+      "governo": "Pella",
+      "periodo_in_carica": "17 agosto 1953 – 19 gennaio 1954",
+      "data_di_termine": "5 gennaio 1954"
+    },
+    {
+      "n": "59",
+      "giorni_in_carica": "137",
+      "giorni_effettivi": "10",
+      "governo": "Andreotti V",
+      "periodo_in_carica": "21 marzo 1979 – 5 agosto 1979",
+      "data_di_termine": "31 marzo 1979"
+    },
+    {
+      "n": "60",
+      "giorni_in_carica": "131",
+      "giorni_effettivi": "100",
+      "governo": "Rumor III",
+      "periodo_in_carica": "28 marzo 1970 – 6 agosto 1970",
+      "data_di_termine": "6 luglio 1970"
+    },
+    {
+      "n": "61",
+      "giorni_in_carica": "129",
+      "giorni_effettivi": "8",
+      "governo": "Andreotti I",
+      "periodo_in_carica": "18 febbraio 1972 – 26 giugno 1972",
+      "data_di_termine": "26 febbraio 1972"
+    },
+    {
+      "n": "62",
+      "giorni_in_carica": "126",
+      "giorni_effettivi": "119",
+      "governo": "D'Alema II",
+      "periodo_in_carica": "22 dicembre 1999 – 26 aprile 2000",
+      "data_di_termine": "19 aprile 2000"
+    },
+    {
+      "n": "63",
+      "giorni_in_carica": "123",
+      "giorni_effettivi": "115",
+      "governo": "Tambroni",
+      "periodo_in_carica": "26 marzo 1960 – 27 luglio 1960",
+      "data_di_termine": "19 luglio 1960"
+    },
+    {
+      "n": "64",
+      "giorni_in_carica": "119",
+      "giorni_effettivi": "100",
+      "governo": "De Gasperi III",
+      "periodo_in_carica": "2 febbraio 1947 – 1º giugno 1947",
+      "data_di_termine": "13 maggio 1947"
+    },
+    {
+      "n": "65",
+      "giorni_in_carica": "102",
+      "giorni_effettivi": "10",
+      "governo": "Fanfani VI",
+      "periodo_in_carica": "18 aprile 1987 – 29 luglio 1987",
+      "data_di_termine": "28 aprile 1987"
+    },
+    {
+      "n": "66",
+      "giorni_in_carica": "100",
+      "giorni_effettivi": "82",
+      "governo": "Spadolini II",
+      "periodo_in_carica": "23 agosto 1982 – 1º dicembre 1982",
+      "data_di_termine": "13 novembre 1982"
+    },
+    {
+      "n": "67",
+      "giorni_in_carica": "32",
+      "giorni_effettivi": "12",
+      "governo": "De Gasperi VIII",
+      "periodo_in_carica": "16 luglio 1953 – 17 agosto 1953",
+      "data_di_termine": "28 luglio 1953"
+    },
+    {
+      "n": "68",
+      "giorni_in_carica": "22",
+      "giorni_effettivi": "11",
+      "governo": "Fanfani I",
+      "periodo_in_carica": "19 gennaio 1954 – 10 febbraio 1954",
+      "data_di_termine": "30 gennaio 1954"
+    }
+  ],
+  "meta": {
+    "title": "Governi della Repubblica Italiana per durata - Free Download",
+    "description": "Governi della Repubblica Italiana (dal 1946) ordinati per durata, con giorni in carica, giorni effettivi, periodo in carica e data di termine. Contains 68 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Governi della Repubblica Italiana per durata | ListBase",
+    "seo_description": "Download Governi della Repubblica Italiana per durata — 68 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 68 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

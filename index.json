@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-23T02:38:07.522Z",
-  "total_datasets": 643,
-  "total_records": 156947,
+  "generated": "2026-12-23T02:38:17.501Z",
+  "total_datasets": 644,
+  "total_records": 157015,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -4210,6 +4210,33 @@
         "xlsx": {
           "name": "it-elezioni-politiche-2022-camera_IT.xlsx",
           "size": 8228
+        }
+      }
+    },
+    {
+      "id": "it-governi-repubblica-per-durata",
+      "name": "Governi della Repubblica Italiana per durata",
+      "category": "politics",
+      "record_count": 68,
+      "columns": [
+        "n",
+        "giorni_in_carica",
+        "giorni_effettivi",
+        "governo",
+        "periodo_in_carica",
+        "data_di_termine"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 17568,
+      "files": {
+        "csv": {
+          "name": "it-governi-repubblica-per-durata_IT.csv",
+          "size": 5714
+        },
+        "xlsx": {
+          "name": "it-governi-repubblica-per-durata_IT.xlsx",
+          "size": 10539
         }
       }
     },
