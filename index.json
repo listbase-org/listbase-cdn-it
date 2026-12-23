@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-23T02:38:17.501Z",
-  "total_datasets": 644,
-  "total_records": 157015,
+  "generated": "2026-12-23T02:38:26.749Z",
+  "total_datasets": 645,
+  "total_records": 157106,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -826,6 +826,32 @@
         "xlsx": {
           "name": "it-ore-lavorate-settimanali-per-anno_IT.xlsx",
           "size": 7823
+        }
+      }
+    },
+    {
+      "id": "it-persone-piu-ricche-forbes-2026",
+      "name": "Persone più ricche d'Italia secondo Forbes (2026)",
+      "category": "economy",
+      "record_count": 91,
+      "columns": [
+        "posizione",
+        "nome",
+        "patrimonio_miliardi_dollari",
+        "posizione_mondiale",
+        "azienda"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 18391,
+      "files": {
+        "csv": {
+          "name": "it-persone-piu-ricche-forbes-2026_IT.csv",
+          "size": 4801
+        },
+        "xlsx": {
+          "name": "it-persone-piu-ricche-forbes-2026_IT.xlsx",
+          "size": 10344
         }
       }
     },
