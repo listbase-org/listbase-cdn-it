@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-24T02:16:27.256Z",
-  "total_datasets": 646,
-  "total_records": 157138,
+  "generated": "2026-12-24T02:16:36.185Z",
+  "total_datasets": 647,
+  "total_records": 157264,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -526,6 +526,30 @@
         "xlsx": {
           "name": "it-patrimonio-mondiale-unesco_IT.xlsx",
           "size": 24377
+        }
+      }
+    },
+    {
+      "id": "it-premi-letterari-italiani",
+      "name": "Premi letterari italiani",
+      "category": "culture",
+      "record_count": 126,
+      "columns": [
+        "premio",
+        "disambiguazione",
+        "pagina_wikipedia"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Categoria:Premi_letterari_italiani",
+      "updated": "2026-12",
+      "size": 19422,
+      "files": {
+        "csv": {
+          "name": "it-premi-letterari-italiani_IT.csv",
+          "size": 7637
+        },
+        "xlsx": {
+          "name": "it-premi-letterari-italiani_IT.xlsx",
+          "size": 9991
         }
       }
     },

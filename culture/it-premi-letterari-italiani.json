@@ -1,0 +1,671 @@
+{
+  "id": "it-premi-letterari-italiani",
+  "name": "Premi letterari italiani",
+  "title": "Premi letterari italiani",
+  "description": "Elenco dei premi letterari italiani secondo le voci della categoria «Premi letterari italiani» di Wikipedia in italiano.",
+  "category": "culture",
+  "source": "https://it.wikipedia.org/wiki/Categoria:Premi_letterari_italiani",
+  "source_url": "https://it.wikipedia.org/wiki/Categoria:Premi_letterari_italiani",
+  "updated": "2026-12",
+  "record_count": 126,
+  "columns": [
+    {
+      "key": "premio",
+      "label": "Premio",
+      "type": "string"
+    },
+    {
+      "key": "disambiguazione",
+      "label": "Disambiguazione",
+      "type": "string"
+    },
+    {
+      "key": "pagina_wikipedia",
+      "label": "Pagina Wikipedia",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "premio": "Alabarda d'oro",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Alabarda d'oro"
+    },
+    {
+      "premio": "Premio Alessandro Tassoni",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Alessandro Tassoni"
+    },
+    {
+      "premio": "Premio Alghero Donna",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Alghero Donna"
+    },
+    {
+      "premio": "Premio ANCI-Storia",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio ANCI-Storia"
+    },
+    {
+      "premio": "Premio Andersen",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Andersen"
+    },
+    {
+      "premio": "Archivio Diaristico Nazionale",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Archivio Diaristico Nazionale"
+    },
+    {
+      "premio": "Premio Autori da scoprire",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Autori da scoprire"
+    },
+    {
+      "premio": "Premio Bancarella della Cucina",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Bancarella della Cucina"
+    },
+    {
+      "premio": "Premio Bancarella Sport",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Bancarella Sport"
+    },
+    {
+      "premio": "Premio Bancarellino",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Bancarellino"
+    },
+    {
+      "premio": "Premio letterario Basilicata",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Basilicata"
+    },
+    {
+      "premio": "Premio letterario Boccaccio",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Boccaccio"
+    },
+    {
+      "premio": "Premio Laudomia Bonanni",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Laudomia Bonanni"
+    },
+    {
+      "premio": "Premio Brancati",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Brancati"
+    },
+    {
+      "premio": "Premio Letterario Camaiore - Francesco Belluomini",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Letterario Camaiore - Francesco Belluomini"
+    },
+    {
+      "premio": "Premio letterario Casentino",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Casentino"
+    },
+    {
+      "premio": "Premio letterario Castelfiorentino",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Castelfiorentino"
+    },
+    {
+      "premio": "Premio letterario Castiglioncello-Costa degli Etruschi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Castiglioncello-Costa degli Etruschi"
+    },
+    {
+      "premio": "Premio La Cèa d'Oro",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio La Cèa d'Oro"
+    },
+    {
+      "premio": "Premio Ceppo Pistoia",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Ceppo Pistoia"
+    },
+    {
+      "premio": "Premio Raymond Chandler",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Raymond Chandler"
+    },
+    {
+      "premio": "Premio Chiara",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Chiara"
+    },
+    {
+      "premio": "Premio Cimitile",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Cimitile"
+    },
+    {
+      "premio": "Premio Internazionale di Letteratura Città di Como",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Internazionale di Letteratura Città di Como"
+    },
+    {
+      "premio": "Premio internazionale Città di Ostia",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio internazionale Città di Ostia"
+    },
+    {
+      "premio": "Praemium Classicum Clavarense",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Praemium Classicum Clavarense"
+    },
+    {
+      "premio": "Premio letterario Giovanni Comisso",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Giovanni Comisso"
+    },
+    {
+      "premio": "Concorso Letterario CONI",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Concorso Letterario CONI"
+    },
+    {
+      "premio": "Premio Stephen Dedalus",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Stephen Dedalus"
+    },
+    {
+      "premio": "Premio Dessì",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Dessì"
+    },
+    {
+      "premio": "Premio letterario Elba",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Elba"
+    },
+    {
+      "premio": "Premio Estense",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Estense"
+    },
+    {
+      "premio": "Premio Fedeli",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Fedeli"
+    },
+    {
+      "premio": "Fenice-Europa",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Fenice-Europa"
+    },
+    {
+      "premio": "Premio Feronia-Città di Fiano",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Feronia-Città di Fiano"
+    },
+    {
+      "premio": "Premio Fiesole Narrativa Under 40",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Fiesole Narrativa Under 40"
+    },
+    {
+      "premio": "Premio Il Fiore",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Il Fiore"
+    },
+    {
+      "premio": "Premio Frignano",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Frignano"
+    },
+    {
+      "premio": "Premio letterario Galileo per la divulgazione scientifica",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Galileo per la divulgazione scientifica"
+    },
+    {
+      "premio": "Premio \"La Giara\"",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio \"La Giara\""
+    },
+    {
+      "premio": "Premio Giovane Promessa della Letteratura Nazionale",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Giovane Promessa della Letteratura Nazionale"
+    },
+    {
+      "premio": "Premio del Giovedì Marisa Rusconi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio del Giovedì Marisa Rusconi"
+    },
+    {
+      "premio": "Premio Gran Giallo Città di Cattolica",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Gran Giallo Città di Cattolica"
+    },
+    {
+      "premio": "Premio Grinzane Cavour",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Grinzane Cavour"
+    },
+    {
+      "premio": "Premio Italia",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Italia"
+    },
+    {
+      "premio": "Premio Italo Calvino",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Italo Calvino"
+    },
+    {
+      "premio": "Premio ITAS del Libro di Montagna",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio ITAS del Libro di Montagna"
+    },
+    {
+      "premio": "Premio LericiPea Golfo dei Poeti",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio LericiPea Golfo dei Poeti"
+    },
+    {
+      "premio": "Premio Letteraria",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Letteraria"
+    },
+    {
+      "premio": "Premio Carlo Levi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Carlo Levi"
+    },
+    {
+      "premio": "Premio Lovecraft",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Lovecraft"
+    },
+    {
+      "premio": "Premio internazionale Mario Luzi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio internazionale Mario Luzi"
+    },
+    {
+      "premio": "Premio Malaparte",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Malaparte"
+    },
+    {
+      "premio": "Premio nazionale di poesia Biagio Marin",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio nazionale di poesia Biagio Marin"
+    },
+    {
+      "premio": "Premio letterario internazionale Nino Martoglio",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario internazionale Nino Martoglio"
+    },
+    {
+      "premio": "Premio letterario Merck Serono",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Merck Serono"
+    },
+    {
+      "premio": "Premio Mignosi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Mignosi"
+    },
+    {
+      "premio": "Premio Monselice",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Monselice"
+    },
+    {
+      "premio": "Premio Librex Montale",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Librex Montale"
+    },
+    {
+      "premio": "Premio di poesia Lorenzo Montano",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio di poesia Lorenzo Montano"
+    },
+    {
+      "premio": "Premio Murat",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Murat"
+    },
+    {
+      "premio": "Premi nazionali per la traduzione",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premi nazionali per la traduzione"
+    },
+    {
+      "premio": "Premio Nonino",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Nonino"
+    },
+    {
+      "premio": "Premio Bergamo",
+      "disambiguazione": "letteratura",
+      "pagina_wikipedia": "Premio Bergamo (letteratura)"
+    },
+    {
+      "premio": "Premio Sandro Onofri",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Sandro Onofri"
+    },
+    {
+      "premio": "Premio letterario Orient-Express",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Orient-Express"
+    },
+    {
+      "premio": "Premio Palmi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Palmi"
+    },
+    {
+      "premio": "Parole per strada",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Parole per strada"
+    },
+    {
+      "premio": "Premio letterario Giorgio Calcagno",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Giorgio Calcagno"
+    },
+    {
+      "premio": "Premio nazionale letterario Pisa",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio nazionale letterario Pisa"
+    },
+    {
+      "premio": "Premio Pozzale Luigi Russo",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Pozzale Luigi Russo"
+    },
+    {
+      "premio": "Premio Alassio Centolibri - Un autore per l'Europa",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Alassio Centolibri - Un autore per l'Europa"
+    },
+    {
+      "premio": "Premio Cattolica - Il Calendario del Popolo",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Cattolica - Il Calendario del Popolo"
+    },
+    {
+      "premio": "Premio Cortina d'Ampezzo",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Cortina d'Ampezzo"
+    },
+    {
+      "premio": "Premio DeA Planeta",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio DeA Planeta"
+    },
+    {
+      "premio": "Premio dei Lettori",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio dei Lettori"
+    },
+    {
+      "premio": "Premio Fernanda Pivano",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Fernanda Pivano"
+    },
+    {
+      "premio": "Premio Fregene",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Fregene"
+    },
+    {
+      "premio": "Premio Friuli Storia",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Friuli Storia"
+    },
+    {
+      "premio": "Premio Giuseppe Berto",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Giuseppe Berto"
+    },
+    {
+      "premio": "Premio Gregor von Rezzori",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Gregor von Rezzori"
+    },
+    {
+      "premio": "Premio Internazionale Bottari Lattes Grinzane",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Internazionale Bottari Lattes Grinzane"
+    },
+    {
+      "premio": "Premio Internazionale Eugenio Montale",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Internazionale Eugenio Montale"
+    },
+    {
+      "premio": "Premio John Fante Opera Prima",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio John Fante Opera Prima"
+    },
+    {
+      "premio": "Premio Laura Nobile",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Laura Nobile"
+    },
+    {
+      "premio": "Premio letterario Asti d'Appello",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Asti d'Appello"
+    },
+    {
+      "premio": "Premio Letterario Chianti",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Letterario Chianti"
+    },
+    {
+      "premio": "Premio letterario Città di Arcore",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Città di Arcore"
+    },
+    {
+      "premio": "Premio Letterario Internazionale San Domenichino",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Letterario Internazionale San Domenichino"
+    },
+    {
+      "premio": "Premio letterario Racalmare Leonardo Sciascia",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Racalmare Leonardo Sciascia"
+    },
+    {
+      "premio": "Premio Mariano Romiti",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Mariano Romiti"
+    },
+    {
+      "premio": "Premio Mario Rigoni Stern",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Mario Rigoni Stern"
+    },
+    {
+      "premio": "Premio Mussolini",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Mussolini"
+    },
+    {
+      "premio": "Premio nazionale di cultura Benedetto Croce",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio nazionale di cultura Benedetto Croce"
+    },
+    {
+      "premio": "Premio Odissea",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Odissea"
+    },
+    {
+      "premio": "Premio Ostana - Scritture in Lingua Madre",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Ostana - Scritture in Lingua Madre"
+    },
+    {
+      "premio": "Premio Riviera dei marmi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Riviera dei marmi"
+    },
+    {
+      "premio": "Premio San Babila",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio San Babila"
+    },
+    {
+      "premio": "Premio Settembrini",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Settembrini"
+    },
+    {
+      "premio": "Premio Sila",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Sila"
+    },
+    {
+      "premio": "Premio Volponi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Volponi"
+    },
+    {
+      "premio": "Premio Procida-Isola di Arturo-Elsa Morante",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Procida-Isola di Arturo-Elsa Morante"
+    },
+    {
+      "premio": "Premio letterario di prosa latina",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario di prosa latina"
+    },
+    {
+      "premio": "Premio Robot",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Robot"
+    },
+    {
+      "premio": "Premio Emilio Salgari",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Emilio Salgari"
+    },
+    {
+      "premio": "Premio Salone Internazionale del Libro",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Salone Internazionale del Libro"
+    },
+    {
+      "premio": "Premio San Gerolamo",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio San Gerolamo"
+    },
+    {
+      "premio": "Premio San Pellegrino",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio San Pellegrino"
+    },
+    {
+      "premio": "Premio letterario internazionale Santa Barbara",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario internazionale Santa Barbara"
+    },
+    {
+      "premio": "Premio Scerbanenco",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Scerbanenco"
+    },
+    {
+      "premio": "Premio Giancarlo Siani",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Giancarlo Siani"
+    },
+    {
+      "premio": "Premio Ignazio Silone per la cultura",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Ignazio Silone per la cultura"
+    },
+    {
+      "premio": "Premio SISSCO",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio SISSCO"
+    },
+    {
+      "premio": "Premio Lo Straniero",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Lo Straniero"
+    },
+    {
+      "premio": "Premio Stresa",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Stresa"
+    },
+    {
+      "premio": "Subway-Letteratura",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Subway-Letteratura"
+    },
+    {
+      "premio": "Targa Jean Giono",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Targa Jean Giono"
+    },
+    {
+      "premio": "Premio Tedeschi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Tedeschi"
+    },
+    {
+      "premio": "Premio Teramo per un racconto inedito",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Teramo per un racconto inedito"
+    },
+    {
+      "premio": "Premio letterario The Bridge",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario The Bridge"
+    },
+    {
+      "premio": "Premio letterario Giuseppe Tomasi di Lampedusa",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio letterario Giuseppe Tomasi di Lampedusa"
+    },
+    {
+      "premio": "Premio internazionale Torino in Sintesi",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio internazionale Torino in Sintesi"
+    },
+    {
+      "premio": "Trofeo Cassiopea",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Trofeo Cassiopea"
+    },
+    {
+      "premio": "Trofeo Cittadella",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Trofeo Cittadella"
+    },
+    {
+      "premio": "Trofeo RiLL",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Trofeo RiLL"
+    },
+    {
+      "premio": "Premio Urania",
+      "disambiguazione": "",
+      "pagina_wikipedia": "Premio Urania"
+    }
+  ],
+  "meta": {
+    "title": "Premi letterari italiani - Free Download",
+    "description": "Elenco dei premi letterari italiani secondo le voci della categoria «Premi letterari italiani» di Wikipedia in italiano. Contains 126 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premi letterari italiani | ListBase",
+    "seo_description": "Download Premi letterari italiani — 126 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 126 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Categoria:Premi_letterari_italiani"
+    ]
+  }
+}
