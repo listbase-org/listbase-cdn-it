@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-24T02:16:36.185Z",
-  "total_datasets": 647,
-  "total_records": 157264,
+  "generated": "2026-12-24T02:16:44.486Z",
+  "total_datasets": 648,
+  "total_records": 157441,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -4122,6 +4122,31 @@
         "xlsx": {
           "name": "it-conservatori-di-musica_IT.xlsx",
           "size": 9671
+        }
+      }
+    },
+    {
+      "id": "it-festival-musicali-per-regione",
+      "name": "Festival musicali italiani per regione",
+      "category": "music",
+      "record_count": 177,
+      "columns": [
+        "festival",
+        "disambiguazione",
+        "regione",
+        "pagina_wikipedia"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Categoria:Festival_musicali_italiani_per_regione",
+      "updated": "2026-12",
+      "size": 31258,
+      "files": {
+        "csv": {
+          "name": "it-festival-musicali-per-regione_IT.csv",
+          "size": 11444
+        },
+        "xlsx": {
+          "name": "it-festival-musicali-per-regione_IT.xlsx",
+          "size": 12117
         }
       }
     },
