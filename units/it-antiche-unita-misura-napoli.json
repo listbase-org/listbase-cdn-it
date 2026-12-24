@@ -1,0 +1,349 @@
+{
+  "id": "it-antiche-unita-misura-napoli",
+  "name": "Antiche unità di misura del circondario di Napoli",
+  "title": "Antiche unità di misura del circondario di Napoli",
+  "description": "Antiche unità di misura in uso nella zona di Napoli prima dell'unificazione d'Italia (prima e dopo il decreto del 1840): denominazione, suddivisioni e corrispondenza con il sistema metrico.",
+  "category": "units",
+  "source": "https://it.wikipedia.org/wiki/Antiche_unità_di_misura_del_circondario_di_Napoli",
+  "source_url": "https://it.wikipedia.org/wiki/Antiche_unità_di_misura_del_circondario_di_Napoli",
+  "updated": "2026-12",
+  "record_count": 32,
+  "columns": [
+    {
+      "key": "grandezza",
+      "label": "Grandezza",
+      "type": "string"
+    },
+    {
+      "key": "periodo_vigenza",
+      "label": "Periodo Vigenza",
+      "type": "string"
+    },
+    {
+      "key": "denominazione",
+      "label": "Denominazione",
+      "type": "string"
+    },
+    {
+      "key": "suddivisioni",
+      "label": "Suddivisioni",
+      "type": "string"
+    },
+    {
+      "key": "corrispondenza",
+      "label": "Corrispondenza",
+      "type": "string"
+    },
+    {
+      "key": "valore",
+      "label": "Valore",
+      "type": "string"
+    },
+    {
+      "key": "unita",
+      "label": "Unita",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "miglio (da 60 al grado)",
+      "suddivisioni": "100 catene",
+      "corrispondenza": "1845,69 m",
+      "valore": "1845,69",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "catena",
+      "suddivisioni": "10 passi itinerari",
+      "corrispondenza": "18,4569 m",
+      "valore": "18,4569",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "pertica",
+      "suddivisioni": "10 palmi",
+      "corrispondenza": "2,63670 m",
+      "valore": "2,63670",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "canna",
+      "suddivisioni": "8 palmi",
+      "corrispondenza": "2,10936 m",
+      "valore": "2,10936",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "pertica agrimensoria o passo da terra",
+      "suddivisioni": "7 palmi 1/3",
+      "corrispondenza": "1,85448 m",
+      "valore": "1,85448",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "passo itinerario",
+      "suddivisioni": "7 palmi",
+      "corrispondenza": "1,84569 m",
+      "valore": "1,84569",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "palmo",
+      "suddivisioni": "12 once",
+      "corrispondenza": "0,263670 m",
+      "valore": "0,263670",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "oncia",
+      "suddivisioni": "5 minuti",
+      "corrispondenza": "0,021972 m",
+      "valore": "0,021972",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore prima del 1840, con decreto del 1480, ossia prima della scoperta dell'America",
+      "denominazione": "minuto",
+      "suddivisioni": "",
+      "corrispondenza": "0,004394 m",
+      "valore": "0,004394",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore con decreto del 1840",
+      "denominazione": "miglio (da 60 al grado)",
+      "suddivisioni": "700 canne",
+      "corrispondenza": "1851,8519 m",
+      "valore": "1851,8519",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore con decreto del 1840",
+      "denominazione": "canna",
+      "suddivisioni": "10 palmi",
+      "corrispondenza": "2,645503 m",
+      "valore": "2,645503",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di lunghezza",
+      "periodo_vigenza": "In vigore con decreto del 1840",
+      "denominazione": "palmo",
+      "suddivisioni": "(decimali)",
+      "corrispondenza": "0,264550 m",
+      "valore": "0,264550",
+      "unita": "m"
+    },
+    {
+      "grandezza": "Misure di superficie",
+      "periodo_vigenza": "In vigore prima del 1840",
+      "denominazione": "moggio",
+      "suddivisioni": "10 quarte",
+      "corrispondenza": "3364,860000 m²",
+      "valore": "3364,860000",
+      "unita": "m²"
+    },
+    {
+      "grandezza": "Misure di superficie",
+      "periodo_vigenza": "In vigore prima del 1840",
+      "denominazione": "quarta",
+      "suddivisioni": "9 none",
+      "corrispondenza": "336,486000 m²",
+      "valore": "336,486000",
+      "unita": "m²"
+    },
+    {
+      "grandezza": "Misure di superficie",
+      "periodo_vigenza": "In vigore prima del 1840",
+      "denominazione": "nona",
+      "suddivisioni": "",
+      "corrispondenza": "37,38733 m²",
+      "valore": "37,38733",
+      "unita": "m²"
+    },
+    {
+      "grandezza": "Misure di superficie",
+      "periodo_vigenza": "In vigore a partire dal 1840",
+      "denominazione": "moggio legale",
+      "suddivisioni": "10 decime",
+      "corrispondenza": "699,8684 m²",
+      "valore": "699,8684",
+      "unita": "m²"
+    },
+    {
+      "grandezza": "Misure di superficie",
+      "periodo_vigenza": "In vigore a partire dal 1840",
+      "denominazione": "decima",
+      "suddivisioni": "10 canne quadre",
+      "corrispondenza": "69,98684 m²",
+      "valore": "69,98684",
+      "unita": "m²"
+    },
+    {
+      "grandezza": "Misure di superficie",
+      "periodo_vigenza": "In vigore a partire dal 1840",
+      "denominazione": "canna quadra",
+      "suddivisioni": "100 palmi quadri",
+      "corrispondenza": "6,998684 m²",
+      "valore": "6,998684",
+      "unita": "m²"
+    },
+    {
+      "grandezza": "Misure di superficie",
+      "periodo_vigenza": "In vigore a partire dal 1840",
+      "denominazione": "palmo quadrato",
+      "suddivisioni": "(decimali)",
+      "corrispondenza": "0,069987 m²",
+      "valore": "0,069987",
+      "unita": "m²"
+    },
+    {
+      "grandezza": "Misure di volume",
+      "periodo_vigenza": "",
+      "denominazione": "canna cuba",
+      "suddivisioni": "1000 palmi cubi",
+      "corrispondenza": "18,515 m³",
+      "valore": "18,515",
+      "unita": "m³"
+    },
+    {
+      "grandezza": "Misure di volume",
+      "periodo_vigenza": "",
+      "denominazione": "palmo cubo",
+      "suddivisioni": "",
+      "corrispondenza": "0,018515 m³",
+      "valore": "0,018515",
+      "unita": "m³"
+    },
+    {
+      "grandezza": "Misure di capacità per i solidi",
+      "periodo_vigenza": "In vigore prima del 1840",
+      "denominazione": "tomolo",
+      "suddivisioni": "3 palmi cubi",
+      "corrispondenza": "55,3189 L",
+      "valore": "55,3189",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i solidi",
+      "periodo_vigenza": "In vigore prima del 1840",
+      "denominazione": "palmo cubo",
+      "suddivisioni": "",
+      "corrispondenza": "18,4396 L",
+      "valore": "18,4396",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i solidi",
+      "periodo_vigenza": "In vigore a partire dal 1840",
+      "denominazione": "tomolo",
+      "suddivisioni": "2 mezzette",
+      "corrispondenza": "55,545113 L",
+      "valore": "55,545113",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i solidi",
+      "periodo_vigenza": "In vigore a partire dal 1840",
+      "denominazione": "mezzetta",
+      "suddivisioni": "2 quarte",
+      "corrispondenza": "27,772557 L",
+      "valore": "27,772557",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i solidi",
+      "periodo_vigenza": "In vigore a partire dal 1840",
+      "denominazione": "quarta",
+      "suddivisioni": "6 misure",
+      "corrispondenza": "4,628759 L",
+      "valore": "4,628759",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i liquidi",
+      "periodo_vigenza": "",
+      "denominazione": "botte",
+      "suddivisioni": "12 barili",
+      "corrispondenza": "523,50036 L",
+      "valore": "523,50036",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i liquidi",
+      "periodo_vigenza": "",
+      "denominazione": "barile",
+      "suddivisioni": "60 caraffe",
+      "corrispondenza": "43,625030 L",
+      "valore": "43,625030",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i liquidi",
+      "periodo_vigenza": "",
+      "denominazione": "caraffa d'once 23,143",
+      "suddivisioni": "",
+      "corrispondenza": "0,727084 L",
+      "valore": "0,727084",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i liquidi",
+      "periodo_vigenza": "Misura per l'olio abolita nel 1840",
+      "denominazione": "stajo di rotoli 10 1/3",
+      "suddivisioni": "16 quarti",
+      "corrispondenza": "10,081100 L",
+      "valore": "10,081100",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i liquidi",
+      "periodo_vigenza": "Misura per l'olio abolita nel 1840",
+      "denominazione": "quarto",
+      "suddivisioni": "6 misurelle",
+      "corrispondenza": "0,630069 L",
+      "valore": "0,630069",
+      "unita": "L"
+    },
+    {
+      "grandezza": "Misure di capacità per i liquidi",
+      "periodo_vigenza": "Misura per l'olio abolita nel 1840",
+      "denominazione": "misurella",
+      "suddivisioni": "",
+      "corrispondenza": "0,105011 L",
+      "valore": "0,105011",
+      "unita": "L"
+    }
+  ],
+  "meta": {
+    "title": "Antiche unità di misura del circondario di Napoli - Free Download",
+    "description": "Antiche unità di misura in uso nella zona di Napoli prima dell'unificazione d'Italia (prima e dopo il decreto del 1840): denominazione, suddivisioni e corrispondenza con il sistema metrico. Contains 32 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Antiche unità di misura del circondario di Napoli | ListBase",
+    "seo_description": "Download Antiche unità di misura del circondario di Napoli — 32 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 32 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Antiche_unità_di_misura_del_circondario_di_Napoli"
+    ]
+  }
+}

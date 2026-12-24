@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-23T02:38:26.749Z",
-  "total_datasets": 645,
-  "total_records": 157106,
+  "generated": "2026-12-24T02:16:27.256Z",
+  "total_datasets": 646,
+  "total_records": 157138,
   "categories": [
     {
       "id": "agriculture",
@@ -98,7 +98,7 @@
     },
     {
       "id": "units",
-      "dataset_count": 10
+      "dataset_count": 11
     }
   ],
   "datasets": [
@@ -20980,6 +20980,34 @@
         "xlsx": {
           "name": "it-antiche-unita-misura-milano_IT.xlsx",
           "size": 10000
+        }
+      }
+    },
+    {
+      "id": "it-antiche-unita-misura-napoli",
+      "name": "Antiche unità di misura del circondario di Napoli",
+      "category": "units",
+      "record_count": 32,
+      "columns": [
+        "grandezza",
+        "periodo_vigenza",
+        "denominazione",
+        "suddivisioni",
+        "corrispondenza",
+        "valore",
+        "unita"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Antiche_unità_di_misura_del_circondario_di_Napoli",
+      "updated": "2026-12",
+      "size": 11346,
+      "files": {
+        "csv": {
+          "name": "it-antiche-unita-misura-napoli_IT.csv",
+          "size": 4053
+        },
+        "xlsx": {
+          "name": "it-antiche-unita-misura-napoli_IT.xlsx",
+          "size": 8595
         }
       }
     },
