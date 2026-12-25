@@ -1,0 +1,586 @@
+{
+  "id": "it-nomi-regionali-dei-venti",
+  "name": "Nomi regionali italiani dei venti",
+  "title": "Nomi regionali italiani dei venti",
+  "description": "Denominazioni regionali e lacustri dei venti in Italia, con direzione quando indicata nella fonte.",
+  "category": "language",
+  "source": "https://it.wikipedia.org/wiki/Nomi_regionali_italiani_dei_venti",
+  "source_url": "https://it.wikipedia.org/wiki/Nomi_regionali_italiani_dei_venti",
+  "updated": "2026-12",
+  "record_count": 90,
+  "columns": [
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "area_type",
+      "label": "Area Type",
+      "type": "string"
+    },
+    {
+      "key": "direction",
+      "label": "Direction",
+      "type": "string"
+    },
+    {
+      "key": "name_and_description",
+      "label": "Name And Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "area": "Abruzzo",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Strina (nell' aquilano è il vento gelido proveniente dal Gran Sasso d'Italia)"
+    },
+    {
+      "area": "Abruzzo",
+      "area_type": "regione",
+      "direction": "",
+      "name_and_description": "Vuojere nel Chietino (per indicare la Bora)"
+    },
+    {
+      "area": "Abruzzo",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Garbino (caldo e secco per effetto foehn nel superamento degli Appennini, raffiche molto forti e turbolente)"
+    },
+    {
+      "area": "Abruzzo",
+      "area_type": "regione",
+      "direction": "Ovest",
+      "name_and_description": "Popolino o Aria di Popoli (vento tipicamente estivo)"
+    },
+    {
+      "area": "Basilicata",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Viendo 're terra"
+    },
+    {
+      "area": "Basilicata",
+      "area_type": "regione",
+      "direction": "Est",
+      "name_and_description": "Scorcia crape"
+    },
+    {
+      "area": "Basilicata",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Viendo 're acqua"
+    },
+    {
+      "area": "Campania",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Voria o Salbora"
+    },
+    {
+      "area": "Emilia-Romagna",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Veint parvein (in dialetto piacentino), Tramuntena (in lingua romagnola)"
+    },
+    {
+      "area": "Emilia-Romagna",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Bura (in romagnolo, it.: Bora)"
+    },
+    {
+      "area": "Emilia-Romagna",
+      "area_type": "regione",
+      "direction": "Est",
+      "name_and_description": "Vét de so (in romagnolo, it.: Vento del sole), Grec"
+    },
+    {
+      "area": "Emilia-Romagna",
+      "area_type": "regione",
+      "direction": "Sud-Est",
+      "name_and_description": "Veint marein (in dialetto piacentino, it.: Vento marino) o Vent maren (in dialetto parmigiano), Sroc (in romagnolo)"
+    },
+    {
+      "area": "Emilia-Romagna",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Garbein o Curén, Curéna\" romagnolo)"
+    },
+    {
+      "area": "Emilia-Romagna",
+      "area_type": "regione",
+      "direction": "Ovest",
+      "name_and_description": "Sarnér (in romagnolo)"
+    },
+    {
+      "area": "Emilia-Romagna",
+      "area_type": "regione",
+      "direction": "Nord-Ovest",
+      "name_and_description": "Föhn"
+    },
+    {
+      "area": "Friuli-Venezia Giulia",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Bora"
+    },
+    {
+      "area": "Lazio",
+      "area_type": "regione",
+      "direction": "Ovest",
+      "name_and_description": "Ponentino"
+    },
+    {
+      "area": "Lazio",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Gianna"
+    },
+    {
+      "area": "Liguria",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Tramontàña"
+    },
+    {
+      "area": "Liguria",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Gregâ"
+    },
+    {
+      "area": "Liguria",
+      "area_type": "regione",
+      "direction": "Nord-Ovest",
+      "name_and_description": "Meistrâ"
+    },
+    {
+      "area": "Liguria",
+      "area_type": "regione",
+      "direction": "Sud-Est",
+      "name_and_description": "Sciöco, o Mainàsso"
+    },
+    {
+      "area": "Liguria",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Lebéccio"
+    },
+    {
+      "area": "Lombardia",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Favonio o Föhn: vento di ricaduta tiepido"
+    },
+    {
+      "area": "Marche",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Bora"
+    },
+    {
+      "area": "Marche",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Garbino [Curina]"
+    },
+    {
+      "area": "Molise",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Tramuntana (in dialetto molisano, it.: Bora pugliese)"
+    },
+    {
+      "area": "Molise",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Voria, Appuglies (it.: Bora pugliese) o Grec' levant (it.: Greco levante)"
+    },
+    {
+      "area": "Molise",
+      "area_type": "regione",
+      "direction": "Est",
+      "name_and_description": "Levante"
+    },
+    {
+      "area": "Molise",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Garbijne (it.: Garbino)"
+    },
+    {
+      "area": "Molise",
+      "area_type": "regione",
+      "direction": "Nord-Ovest",
+      "name_and_description": "Maillesa (it.: Vento dalla Majella)"
+    },
+    {
+      "area": "Puglia",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Scorciacrape"
+    },
+    {
+      "area": "Puglia",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Favonio"
+    },
+    {
+      "area": "Puglia",
+      "area_type": "regione",
+      "direction": "Ovest",
+      "name_and_description": "Buriana"
+    },
+    {
+      "area": "Puglia",
+      "area_type": "regione",
+      "direction": "Nord-Ovest",
+      "name_and_description": "Vorije"
+    },
+    {
+      "area": "Puglia",
+      "area_type": "regione",
+      "direction": "Sud",
+      "name_and_description": "Murgese"
+    },
+    {
+      "area": "Puglia",
+      "area_type": "regione",
+      "direction": "Est",
+      "name_and_description": "Al'tein"
+    },
+    {
+      "area": "Puglia",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "La test du mont"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Bentu 'e susu (in sardo, it.: Vento del Nord) o Tramuntana"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Aregu (it.: Greco), Solópu o Traessàle"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Est",
+      "name_and_description": "Levanti"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Sud-Est",
+      "name_and_description": "Bentu 'e Soli (it.: Vento del Sole) o Bentu 'e Crabonaxa (it.: Vento di Villasimius, dal nome in sardo Crabonaxa, da cui deriva anche il nome italianizzato di Capo Carbonara)"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Sud",
+      "name_and_description": "Bentu 'e Africa (it.: Vento dell'Africa)"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Bentu 'e Mari (it.: Vento del mare) o Libeciu"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Ovest",
+      "name_and_description": "Bentu 'e Luna (it.: Vento della Luna)"
+    },
+    {
+      "area": "Sardegna",
+      "area_type": "regione",
+      "direction": "Nord-Ovest",
+      "name_and_description": "Bentu Estu (it.: Vento maestro) o Maistali"
+    },
+    {
+      "area": "Valle d'Aosta",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Phoén (in lingua italiana: Favonio)"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Nord",
+      "name_and_description": "Baliverna"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Nord-Est",
+      "name_and_description": "Borìn o Grieco"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Est",
+      "name_and_description": "Levantera"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Sud-Est",
+      "name_and_description": "Furiàn"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Sud",
+      "name_and_description": "Ostro"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Sud-Ovest",
+      "name_and_description": "Garbìn"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Ovest",
+      "name_and_description": "Buriana"
+    },
+    {
+      "area": "Veneto",
+      "area_type": "regione",
+      "direction": "Nord-Ovest",
+      "name_and_description": "Maistràl"
+    },
+    {
+      "area": "Lago Maggiore",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Moscendrino: spira dalla pianura alla montagna"
+    },
+    {
+      "area": "Lago Maggiore",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Tramontana: vento costante da nord (vento termico). Spira al mattino."
+    },
+    {
+      "area": "Lago Maggiore",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Inverna: vento costante da sud (vento termico). Spira al pomeriggio."
+    },
+    {
+      "area": "Lago Maggiore",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Invernone: da sud-ovest. Porta tempesta dalla pianura alla montagna"
+    },
+    {
+      "area": "Lago Maggiore",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Valmaggino: leggero dalle valli sopra Locarno"
+    },
+    {
+      "area": "Lago Maggiore",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Mergozzo: da nord ovest. Spira di notte."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Tivano (o Tivan): vento periodico da nord - est (vento termico). Costante tutto l'anno, dalle prime ore del mattino e fin verso metà giornata (solitamente spira tra le h. 6:00 e le 10:00), con velocità media di 18 km/h (5 m/s). Proviene dalla Valtellina. Cala all'alzarsi della Breva. La sua totale assenza indica l'avvicinarsi del cattivo tempo (Ventone)."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Breva: vento periodico da sud (vento termico) tutto l'anno a partire dalle h. 10:00 fin verso le h. 18:00, con velocità di 25–28 km/h (7–8 m/s). Si alza quando cala il Tivano."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Argegnino: proviene da ovest attraverso la Val d’Intelvi. Raggiunge lo specchio d'acqua (ramo di Como) ad Argegno, con raffiche violente che si incanalano principalmente risalendo il ramo verso nord-est. Interessa il lago tra Nesso (a sud) e Bellagio (a nord)."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Bellanasco: proviene dalla Val Maggiasca sopra Bellano."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Bergamasca: vento del ramo di Lecco che da sud risale sino al centro-lago (Varenna, Menaggio) e vi perde intensità."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Borgognone: spira da est. Proviene dalla Valtellina e giunge sul lago all'altezza di Colico."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Breva dei Laghetti: spira da sud-ovest e si incanala nel lago prendendo direzione nord. Il nome deriva dalla zona dei laghi briantei (Annone, Pusiano, Alserio, Segrino) dalla quale si origina. Si manifesta nel ramo di Lecco nelle località di Malgrate (scende da Valmadrera incanalandosi tra il Monte Cornizzolo, Corno Birone, Corni di Canzo a settentrione e Monte Barro a meridione) e di Bellagio in frazione San Vito (scende da Chevrio)."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Favonio (o Föhn, detto anche vento marino: è un vento di caduta che scende dalle pendici delle montagne scaldandosi. Lo si trova in periodi invernali e primaverili."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Garzeno (o Garzenasc): proviene dalla valle sovrastante Dongo (per questo viene anche detto Vent da Dong). Si presenta solitamente nelle ore pomeridiane e serali. La sua intensità investe Domàso e Colico."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Liscione o Traversone: spira da sud-ovest scendendo da Valbrona e giunge sul lago a Ceppo Palazzolo, aprendosi a ventaglio tra Mandello Lario e Abbadia Lariana."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Menaggino: proviene violento dalla Val Menaggio, in accompagnamento alle perturbazioni temporalesche. Di breve durata ma con raffiche che raggiungono i 100 km/h, colpisce con potenza le rive opposte."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Molinaccio: spira da sud-est. Scende da due vallate che si congiungono sul lago a Faggeto Lario. Giunto sullo specchio d'acqua si apre a ventaglio tra Carate e Urio, perdendo intensità tra Moltrasio (a sud) e Laglio (a nord)."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Sant'Anna: spira da nord-ovest. Scende dal Monte Motto, tra Menaggio e Acquaseria. Si esaurisce nello specchio antistante il suo ingresso nel lago."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Tivan d'acqua (o Tivanell): spira dopo una debole pioggia o temporale in montagna."
+    },
+    {
+      "area": "Lago di Como",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Ventone (o Vento, chiamato anche San Vincenzo, Nord, Tramontana): da nord (Valchiavenna), giunge improvviso sul lago attraverso il Piano di Spagna. Violento (raffiche con velocità di 40–80 km/h), dura 3-7 giorni. Frequente in primavera dopo maltempo in zona alpina."
+    },
+    {
+      "area": "Lago di Garlate",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Tivano (o Tivan): vento periodico regolare da nord (vento termico). Costante tutto l'anno, dalle prime ore del mattino e fin verso metà giornata (solitamente spira tra le h. 6:00 e le 10:00), con velocità media di 5 m/s. La sua assenza indica l'avvicinarsi di cattivo tempo (Ventone)."
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Suer o Sovar: da nord di primo mattino - dalla valle del Sarca"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Vinessa: porta tempo di Scirocco"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Ander: molto impetuoso"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Peler: costante da nord fino a mezzogiorno"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Ora: costante da sud, dopo le 10 del mattino"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Ponal: vento estivo dalla valle di Ledro lungo il torrente Ponale."
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Bali o Balinot o anche Spisoca: da nord, tipicamente invernale"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Boaren: brezza di terra proveniente da Vobarno (da cui il nome) in Val Sabbia"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Gardesana: spira da Garda in direzione di Sirmione."
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Visentina: originato dal maltempo che scende da San Vigilio interessando il basso Garda."
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Fasanella: vento costante, del primo pomeriggio ad ovest di Fasano (fraz. Gardone Riviera)"
+    },
+    {
+      "area": "Lago di Garda",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Sancarlino: vento da differenza termica tra monte e lago, serale e notturno, scende dall'area di Valvestino verso Gargnano"
+    },
+    {
+      "area": "Lago di Bolsena",
+      "area_type": "lago",
+      "direction": "",
+      "name_and_description": "Tramontana vento da nord invernale che agita il lago"
+    }
+  ],
+  "meta": {
+    "title": "Nomi regionali italiani dei venti - Free Download",
+    "description": "Denominazioni regionali e lacustri dei venti in Italia, con direzione quando indicata nella fonte. Contains 90 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nomi regionali italiani dei venti | ListBase",
+    "seo_description": "Download Nomi regionali italiani dei venti — 90 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 90 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Nomi_regionali_italiani_dei_venti"
+    ]
+  }
+}

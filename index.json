@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-25T02:33:14.262Z",
-  "total_datasets": 649,
-  "total_records": 157498,
+  "generated": "2026-12-25T02:33:24.220Z",
+  "total_datasets": 650,
+  "total_records": 157588,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -3593,6 +3593,31 @@
         "xlsx": {
           "name": "it-lingue-d-italia_IT.xlsx",
           "size": 8748
+        }
+      }
+    },
+    {
+      "id": "it-nomi-regionali-dei-venti",
+      "name": "Nomi regionali italiani dei venti",
+      "category": "language",
+      "record_count": 90,
+      "columns": [
+        "area",
+        "area_type",
+        "direction",
+        "name_and_description"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Nomi_regionali_italiani_dei_venti",
+      "updated": "2026-12",
+      "size": 19234,
+      "files": {
+        "csv": {
+          "name": "it-nomi-regionali-dei-venti_IT.csv",
+          "size": 8896
+        },
+        "xlsx": {
+          "name": "it-nomi-regionali-dei-venti_IT.xlsx",
+          "size": 11162
         }
       }
     },
