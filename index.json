@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-25T02:33:24.220Z",
-  "total_datasets": 650,
-  "total_records": 157588,
+  "generated": "2026-12-25T02:33:32.290Z",
+  "total_datasets": 651,
+  "total_records": 158676,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -19158,6 +19158,32 @@
         "xlsx": {
           "name": "it-biblioteche_IT.xlsx",
           "size": 79491
+        }
+      }
+    },
+    {
+      "id": "it-case-motociclistiche-storiche",
+      "name": "Case motociclistiche italiane storiche",
+      "category": "tech",
+      "record_count": 1088,
+      "columns": [
+        "company",
+        "production_start",
+        "production_end",
+        "headquarters",
+        "notes"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Case_motociclistiche_italiane",
+      "updated": "2026-12",
+      "size": 294506,
+      "files": {
+        "csv": {
+          "name": "it-case-motociclistiche-storiche_IT.csv",
+          "size": 161223
+        },
+        "xlsx": {
+          "name": "it-case-motociclistiche-storiche_IT.xlsx",
+          "size": 83133
         }
       }
     },
