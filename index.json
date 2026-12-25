@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-24T02:16:44.486Z",
-  "total_datasets": 648,
-  "total_records": 157441,
+  "generated": "2026-12-25T02:33:14.262Z",
+  "total_datasets": 649,
+  "total_records": 157498,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -18091,6 +18091,34 @@
         "xlsx": {
           "name": "it-premi-nobel-italiani_IT.xlsx",
           "size": 7466
+        }
+      }
+    },
+    {
+      "id": "it-rettili-in-italia",
+      "name": "Rettili in Italia",
+      "category": "science",
+      "record_count": 57,
+      "columns": [
+        "group",
+        "family",
+        "common_name",
+        "scientific_name",
+        "dialect_names",
+        "range",
+        "length"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Rettili_in_Italia",
+      "updated": "2026-12",
+      "size": 16543,
+      "files": {
+        "csv": {
+          "name": "it-rettili-in-italia_IT.csv",
+          "size": 6335
+        },
+        "xlsx": {
+          "name": "it-rettili-in-italia_IT.xlsx",
+          "size": 10502
         }
       }
     },

@@ -1,0 +1,574 @@
+{
+  "id": "it-rettili-in-italia",
+  "name": "Rettili in Italia",
+  "title": "Rettili in Italia",
+  "description": "Specie di rettili presenti in Italia: gruppo, famiglia, nome comune, nome scientifico, nomi dialettali, areale e lunghezza.",
+  "category": "science",
+  "source": "https://it.wikipedia.org/wiki/Rettili_in_Italia",
+  "source_url": "https://it.wikipedia.org/wiki/Rettili_in_Italia",
+  "updated": "2026-12",
+  "record_count": 57,
+  "columns": [
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    },
+    {
+      "key": "family",
+      "label": "Family",
+      "type": "string"
+    },
+    {
+      "key": "common_name",
+      "label": "Common Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "dialect_names",
+      "label": "Dialect Names",
+      "type": "string"
+    },
+    {
+      "key": "range",
+      "label": "Range",
+      "type": "string"
+    },
+    {
+      "key": "length",
+      "label": "Length",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Algiroide di Fitzinger (endemico)",
+      "scientific_name": "Algyroides fitzingeri",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Algiroide magnifico",
+      "scientific_name": "Algyroides nigropunctatus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola di Bedriaga",
+      "scientific_name": "Archaeolacerta bedriagae",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola di Horvath (endemico)",
+      "scientific_name": "Iberolacerta horvathi",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola agile",
+      "scientific_name": "Lacerta agilis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Ramarro occidentale",
+      "scientific_name": "Lacerta bilineata",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Ramarro orientale",
+      "scientific_name": "Lacerta viridis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola di Malta",
+      "scientific_name": "Podarcis filfolensis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola adriatica",
+      "scientific_name": "Podarcis melisellensis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola muraiola",
+      "scientific_name": "Podarcis muralis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola delle Eolie (endemica)",
+      "scientific_name": "Podarcis raffonei",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola campestre",
+      "scientific_name": "Podarcis siculus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola siciliana (endemica)",
+      "scientific_name": "Podarcis waglerianus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola tirrenica (endemica)",
+      "scientific_name": "Podarcis tiliguerta",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola striata comune",
+      "scientific_name": "Psammodromus algirus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola ocellata",
+      "scientific_name": "Timon lepidus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Lacertidi",
+      "common_name": "Lucertola vivipara",
+      "scientific_name": "Zootoca vivipara",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Geconidi",
+      "common_name": "Geco di Kotschy",
+      "scientific_name": "Mediodactylus kotschyi",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Geconidi",
+      "common_name": "Geco verrucoso",
+      "scientific_name": "Hemidactylus turcicus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Fillodattilidi",
+      "common_name": "Geco comune",
+      "scientific_name": "Tarentola mauritanica",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Sferodattilidi",
+      "common_name": "Tarantolino",
+      "scientific_name": "Euleptes europaea",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Camaleonti",
+      "common_name": "Camaleonte mediterraneo",
+      "scientific_name": "Chamaeleo chamaeleon",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Scincidi",
+      "common_name": "Gongilo",
+      "scientific_name": "Chalcides ocellatus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Scincidi",
+      "common_name": "Luscengola",
+      "scientific_name": "Chalcides chalcides",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Scincidi",
+      "common_name": "Luscengola striata",
+      "scientific_name": "Chalcides striatus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Anguidi",
+      "common_name": "Orbettino italiano",
+      "scientific_name": "Anguis veronensis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "sauri",
+      "family": "Anguidi",
+      "common_name": "Orbettino",
+      "scientific_name": "Anguis fragilis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "serpenti",
+      "family": "Boidae",
+      "common_name": "Boa delle sabbie",
+      "scientific_name": "Eryx jaculus",
+      "dialect_names": "",
+      "range": "",
+      "length": "40-80 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Colubro liscio",
+      "scientific_name": "Coronella austriaca",
+      "dialect_names": "Àspes; Biscétto; Bìssa; Ciferétte; Scursúni d'à lucerta; Scursúni d'è zazzamíte; Spártimatrimóniu; Vìpera; Vìpereta",
+      "range": "",
+      "length": "50-90 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Colubro di Riccioli; Colubro della Gironda",
+      "scientific_name": "Coronella girondica",
+      "dialect_names": "Seréna; Sèrpe acquáre",
+      "range": "",
+      "length": "40-60 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Cervone; Capitone; Pasturavacche; Serpe lattara",
+      "scientific_name": "Elaphe quatuorlineata",
+      "dialect_names": "Ànza; Bóa; Capitóne; Cerviótto; Frustóne; Lucía; Pasturavácche; Pitóne",
+      "range": "",
+      "length": "130-220 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Colubro ferro di cavallo; Colubro sardo",
+      "scientific_name": "Hemorrhois hippocrepis",
+      "dialect_names": "Pìbera de sìccu; Pìvera; Pìvera de soli",
+      "range": "",
+      "length": "140-180 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Colubro dei Balcani; Biacco minore",
+      "scientific_name": "Hierophis gemonensis",
+      "dialect_names": "",
+      "range": "",
+      "length": "80-120 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Biacco; Biacco maggiore; Colubro verde e giallo; Milordo maggiore",
+      "scientific_name": "Hierophis viridiflavus",
+      "dialect_names": "Ànda, Ànza, Àspide; Bês bastonér, Bês scöriadêr, Bêssa, Bia a mácce, Bis a ríghe, Bis verd, Bìscia ôxelinha, Carbonáz, Colora niédda, Colóvra, Coloru pillonárgiu, Coloru pizonínu, Coloru pizzináglia, Coloru a coa de azzárgiu, Cudára; Frustacchióne, Frustóne; Lurzi; Milò, Milòrdo, Miluzz des màgnis; Oxelaia; Rattaioa, Ratèra; Saettóne, Salpì, Scorzón, Sèrpe da màcchia, Sèrpe uccellatore, Sérpi niura, Smilórd, Súbbio; Vìpera; Zérpi, Zorrómpi",
+      "range": "",
+      "length": "120-180 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Colubro dal cappuccio",
+      "scientific_name": "Macroprotodon cucullatus",
+      "dialect_names": "",
+      "range": "",
+      "length": "40-60 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Serpente gatto europeo",
+      "scientific_name": "Telescopus fallax",
+      "dialect_names": "",
+      "range": "",
+      "length": "60-100 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Saettone occhirossi (endemico)",
+      "scientific_name": "Zamenis lineatus",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Colubro di Esculapio; Saettone",
+      "scientific_name": "Zamenis longissimus",
+      "dialect_names": "Ànda, Angiò, Ànza; Bastoniére, Bìscia oxelêa, Bìssa; Frustóne; Oxelaia; Pastúra-vacche; Saettóne, Saetùn, Scorzón, Sèrpe",
+      "range": "",
+      "length": "130-200 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Colubridi",
+      "common_name": "Colubro leopardino",
+      "scientific_name": "Zamenis situla",
+      "dialect_names": "Àsparu; Bèghio; Culòvria scacchiáta; Scurzúni pàrdu; Vìpera",
+      "range": "",
+      "length": "70-100 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Lamprofidi",
+      "common_name": "Colubro lacertino",
+      "scientific_name": "Malpolon monspessulanus & M. insignitus",
+      "dialect_names": "Bìscia oxelêa; Oxelaia",
+      "range": "",
+      "length": "120-200 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Natricidi",
+      "common_name": "Biscia viperina; Natrice viperina",
+      "scientific_name": "Natrix maura",
+      "dialect_names": "Aspisurdu; Biscia d'ëgua; Lùrzi; Pìbera d'àbba",
+      "range": "",
+      "length": "60-100 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Natricidi",
+      "common_name": "Biscia dal collare; Natrice dal collare",
+      "scientific_name": "Natrix helvetica",
+      "dialect_names": "Anguilla di siépe, Aspisurdu; Bastoniére, Biscia d'ëgua, Bìssa bòa, Bìssa rospéra, Bìssa usèla, Bissóna; Lùrzi; Màngia-bòtte, Màngia-ròspi, Marásso; Pìbera, Pìpera; Rèsia; Sbafàra, Scacchiéra, Sèrpe acquare, Sèrpe bòtraie, Sèrpe d'àcqua, Sèrpe ottávo; Tetavách; Zèrpi",
+      "range": "",
+      "length": "60-160 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Natricidi",
+      "common_name": "Biscia tassellata; Natrice tassellata",
+      "scientific_name": "Natrix tessellata",
+      "dialect_names": "Aspisurdu; Biscia d'ëgua",
+      "range": "",
+      "length": "60-130 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Viperidi",
+      "common_name": "Vipera comune; Aspide",
+      "scientific_name": "Vipera aspis",
+      "dialect_names": "Aspisùrdu; Àspre; Bìfera; Vìpera; Vìpere; Vìpre",
+      "range": "",
+      "length": "60-85 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Viperidi",
+      "common_name": "Vipera dal corno",
+      "scientific_name": "Vipera ammodytes",
+      "dialect_names": "Lìpare dal cuar; Lìpare rizzul; Lìpra; Madràs; Modràs; Poskok; Vìpare; Vìpera; Vìpra dal nas",
+      "range": "",
+      "length": "60-100 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Viperidi",
+      "common_name": "Marasso; Marasso palustre; Vipera d'acqua; Vipera nera; Vipera rossa",
+      "scientific_name": "Vipera berus",
+      "dialect_names": "Ipera; Madras; Marassetto; Marasso de palù; Vipera fiamà",
+      "range": "",
+      "length": "50-85 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Viperidi",
+      "common_name": "Vipera dell'Orsini",
+      "scientific_name": "Vipera ursinii",
+      "dialect_names": "",
+      "range": "",
+      "length": "30-50 cm"
+    },
+    {
+      "group": "serpenti",
+      "family": "Viperidi",
+      "common_name": "Vipera dei Walser",
+      "scientific_name": "Vipera walser",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Testudinidi",
+      "common_name": "Testuggine comune o di Hermann",
+      "scientific_name": "Testudo hermanni",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Testudinidi",
+      "common_name": "Testuggine greca o moresca (introdotta)",
+      "scientific_name": "Testudo graeca",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Testudinidi",
+      "common_name": "Testuggine marginata (introdotta)",
+      "scientific_name": "Testudo marginata",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Emididi",
+      "common_name": "Testuggine palustre europea",
+      "scientific_name": "Emys orbicularis",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Emididi",
+      "common_name": "Testuggine palustre siciliana",
+      "scientific_name": "Emys trinacris",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Emididi",
+      "common_name": "Tartaruga palustre americana (introdotta)",
+      "scientific_name": "Trachemys scripta",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Chelonidi",
+      "common_name": "Tartaruga marina comune o Caretta",
+      "scientific_name": "Caretta caretta",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Chelonidi",
+      "common_name": "Tartaruga verde",
+      "scientific_name": "Chelonia mydas",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    },
+    {
+      "group": "cheloni",
+      "family": "Dermochelidi",
+      "common_name": "Tartaruga liuto",
+      "scientific_name": "Dermochelys coriacea",
+      "dialect_names": "",
+      "range": "",
+      "length": ""
+    }
+  ],
+  "meta": {
+    "title": "Rettili in Italia - Free Download",
+    "description": "Specie di rettili presenti in Italia: gruppo, famiglia, nome comune, nome scientifico, nomi dialettali, areale e lunghezza. Contains 57 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Rettili in Italia | ListBase",
+    "seo_description": "Download Rettili in Italia — 57 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 57 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Rettili_in_Italia"
+    ]
+  }
+}
