@@ -1,0 +1,376 @@
+{
+  "id": "it-ftse-mib-migliori-peggiori-sedute",
+  "name": "FTSE MIB: le migliori e le peggiori sedute",
+  "title": "FTSE MIB: le migliori e le peggiori sedute",
+  "description": "Le venti migliori e le venti peggiori sedute dell'indice FTSE MIB della Borsa Italiana per variazione percentuale, con data, punti di chiusura e variazione in punti.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 40,
+  "columns": [
+    {
+      "key": "tipo_seduta",
+      "label": "Tipo Seduta",
+      "type": "string"
+    },
+    {
+      "key": "posizione",
+      "label": "Posizione",
+      "type": "number"
+    },
+    {
+      "key": "giorno",
+      "label": "Giorno",
+      "type": "string"
+    },
+    {
+      "key": "punti",
+      "label": "Punti",
+      "type": "number"
+    },
+    {
+      "key": "variazione_punti",
+      "label": "Variazione Punti",
+      "type": "number"
+    },
+    {
+      "key": "variazione_percentuale",
+      "label": "Variazione Percentuale",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 1,
+      "giorno": "13 ottobre 2008",
+      "punti": 22642,
+      "variazione_punti": 2333,
+      "variazione_percentuale": 11.49
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 2,
+      "giorno": "10 maggio 2010",
+      "punti": 20971.21,
+      "variazione_punti": 2125.03,
+      "variazione_percentuale": 11.28
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 3,
+      "giorno": "29 ottobre 2008",
+      "punti": 20466,
+      "variazione_punti": 1838,
+      "variazione_percentuale": 9.87
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 4,
+      "giorno": "24 marzo 2020",
+      "punti": 16948.6,
+      "variazione_punti": 1388.8,
+      "variazione_percentuale": 8.93
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 5,
+      "giorno": "19 settembre 2008",
+      "punti": 27877,
+      "variazione_punti": 2213,
+      "variazione_percentuale": 8.62
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 6,
+      "giorno": "24 settembre 2001",
+      "punti": 26193,
+      "variazione_punti": 1959,
+      "variazione_percentuale": 8.08
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 7,
+      "giorno": "8 dicembre 2008",
+      "punti": 19314,
+      "variazione_punti": 1346,
+      "variazione_percentuale": 7.49
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 8,
+      "giorno": "24 novembre 2008",
+      "punti": 19899,
+      "variazione_punti": 1366,
+      "variazione_percentuale": 7.37
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 9,
+      "giorno": "12 ottobre 1998",
+      "punti": 26645,
+      "variazione_punti": 1794,
+      "variazione_percentuale": 7.22
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 10,
+      "giorno": "13 marzo 2020",
+      "punti": 15954.29,
+      "variazione_punti": 1059.85,
+      "variazione_percentuale": 7.12
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 11,
+      "giorno": "10 marzo 2009",
+      "punti": 13503,
+      "variazione_punti": 882,
+      "variazione_percentuale": 6.99
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 12,
+      "giorno": "9 marzo 2022",
+      "punti": 23889,
+      "variazione_punti": 1657.9,
+      "variazione_percentuale": 6.94
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 13,
+      "giorno": "4 novembre 2008",
+      "punti": 23090,
+      "variazione_punti": 1466,
+      "variazione_percentuale": 6.78
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 14,
+      "giorno": "29 giugno 2012",
+      "punti": 14274.37,
+      "variazione_punti": 883.07,
+      "variazione_percentuale": 6.59
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 15,
+      "giorno": "4 gennaio 1999",
+      "punti": 37417,
+      "variazione_punti": 2265,
+      "variazione_percentuale": 6.44
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 16,
+      "giorno": "3 agosto 2012",
+      "punti": 14124.89,
+      "variazione_punti": 842.34,
+      "variazione_percentuale": 6.34
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 17,
+      "giorno": "15 ottobre 2002",
+      "punti": 23342,
+      "variazione_punti": 1389,
+      "variazione_percentuale": 6.33
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 18,
+      "giorno": "25 agosto 2015",
+      "punti": 21649.69,
+      "variazione_punti": 1199.26,
+      "variazione_percentuale": 5.86
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 19,
+      "giorno": "23 marzo 2009",
+      "punti": 15811,
+      "variazione_punti": 863,
+      "variazione_percentuale": 5.77
+    },
+    {
+      "tipo_seduta": "migliore",
+      "posizione": 20,
+      "giorno": "26 luglio 2012",
+      "punti": 13210.04,
+      "variazione_punti": 703.3,
+      "variazione_percentuale": 5.62
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 1,
+      "giorno": "12 marzo 2020",
+      "punti": 15257.91,
+      "variazione_punti": -3034.2,
+      "variazione_percentuale": -16.92
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 2,
+      "giorno": "24 giugno 2016",
+      "punti": 15723.81,
+      "variazione_punti": -2242.36,
+      "variazione_percentuale": -12.48
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 3,
+      "giorno": "9 marzo 2020",
+      "punti": 18475.91,
+      "variazione_punti": -2323.98,
+      "variazione_percentuale": -11.17
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 4,
+      "giorno": "6 ottobre 2008",
+      "punti": 23776,
+      "variazione_punti": -2135,
+      "variazione_percentuale": -8.24
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 5,
+      "giorno": "11 settembre 2001",
+      "punti": 29106,
+      "variazione_punti": -2458,
+      "variazione_percentuale": -7.79
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 6,
+      "giorno": "10 ottobre 2008",
+      "punti": 20309,
+      "variazione_punti": -1562,
+      "variazione_percentuale": -7.14
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 7,
+      "giorno": "1º novembre 2011",
+      "punti": 14928.24,
+      "variazione_punti": -1089.49,
+      "variazione_percentuale": -6.8
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 8,
+      "giorno": "16 ottobre 2008",
+      "punti": 20714,
+      "variazione_punti": -1507,
+      "variazione_percentuale": -6.78
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 9,
+      "giorno": "14 settembre 2001",
+      "punti": 27757,
+      "variazione_punti": -1986,
+      "variazione_percentuale": -6.68
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 10,
+      "giorno": "10 agosto 2011",
+      "punti": 14676.04,
+      "variazione_punti": -1045.41,
+      "variazione_percentuale": -6.65
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 11,
+      "giorno": "30 marzo 2009",
+      "punti": 15269,
+      "variazione_punti": -1074,
+      "variazione_percentuale": -6.57
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 12,
+      "giorno": "4 aprile 2025",
+      "punti": 34650,
+      "variazione_punti": -2420.83,
+      "variazione_percentuale": -6.53
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 13,
+      "giorno": "1º dicembre 2008",
+      "punti": 18736,
+      "variazione_punti": -1251,
+      "variazione_percentuale": -6.26
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 14,
+      "giorno": "4 marzo 2022",
+      "punti": 22464.86,
+      "variazione_punti": -1493.97,
+      "variazione_percentuale": -6.24
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 15,
+      "giorno": "11 novembre 2008",
+      "punti": 20709,
+      "variazione_punti": -1368,
+      "variazione_percentuale": -6.2
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 16,
+      "giorno": "18 agosto 2011",
+      "punti": 14970.42,
+      "variazione_punti": -980.33,
+      "variazione_percentuale": -6.15
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 17,
+      "giorno": "16 marzo 2020",
+      "punti": 14980.34,
+      "variazione_punti": -973.95,
+      "variazione_percentuale": -6.1
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 18,
+      "giorno": "2 marzo 2009",
+      "punti": 14362,
+      "variazione_punti": -920,
+      "variazione_percentuale": -6.02
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 19,
+      "giorno": "27 aprile 1998",
+      "punti": 31669,
+      "variazione_punti": -2013,
+      "variazione_percentuale": -5.98
+    },
+    {
+      "tipo_seduta": "peggiore",
+      "posizione": 20,
+      "giorno": "17 settembre 1998",
+      "punti": 28550,
+      "variazione_punti": -1810,
+      "variazione_percentuale": -5.96
+    }
+  ],
+  "meta": {
+    "title": "FTSE MIB: le migliori e le peggiori sedute - Free Download",
+    "description": "Le venti migliori e le venti peggiori sedute dell'indice FTSE MIB della Borsa Italiana per variazione percentuale, con data, punti di chiusura e variazione in punti. Contains 40 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "FTSE MIB: le migliori e le peggiori sedute | ListBase",
+    "seo_description": "Download FTSE MIB: le migliori e le peggiori sedute — 40 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 40 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

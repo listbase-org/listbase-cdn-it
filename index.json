@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-26T02:45:20.076Z",
-  "total_datasets": 652,
-  "total_records": 158706,
+  "generated": "2026-12-26T02:45:31.546Z",
+  "total_datasets": 653,
+  "total_records": 158746,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "food",
@@ -1990,6 +1990,33 @@
         "xlsx": {
           "name": "it-deficit-e-debito-pubblico_IT.xlsx",
           "size": 7820
+        }
+      }
+    },
+    {
+      "id": "it-ftse-mib-migliori-peggiori-sedute",
+      "name": "FTSE MIB: le migliori e le peggiori sedute",
+      "category": "finance",
+      "record_count": 40,
+      "columns": [
+        "tipo_seduta",
+        "posizione",
+        "giorno",
+        "punti",
+        "variazione_punti",
+        "variazione_percentuale"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 9662,
+      "files": {
+        "csv": {
+          "name": "it-ftse-mib-migliori-peggiori-sedute_IT.csv",
+          "size": 2412
+        },
+        "xlsx": {
+          "name": "it-ftse-mib-migliori-peggiori-sedute_IT.xlsx",
+          "size": 8411
         }
       }
     },
