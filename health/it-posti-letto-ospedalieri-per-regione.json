@@ -1,0 +1,379 @@
+{
+  "id": "it-posti-letto-ospedalieri-per-regione",
+  "name": "Posti letto ospedalieri per 1 000 abitanti per regione e ripartizione",
+  "title": "Posti letto ospedalieri per 1 000 abitanti per regione e ripartizione",
+  "description": "Posti letto per 1 000 abitanti negli istituti di cura pubblici e privati in Italia, per regione, provincia autonoma e ripartizione geografica, negli anni 1999–2005 e 2022.",
+  "category": "health",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 28,
+  "columns": [
+    {
+      "key": "territorio",
+      "label": "Territorio",
+      "type": "string"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_1999",
+      "label": "Posti Letto Per 1000 Ab 1999",
+      "type": "number"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_2000",
+      "label": "Posti Letto Per 1000 Ab 2000",
+      "type": "number"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_2001",
+      "label": "Posti Letto Per 1000 Ab 2001",
+      "type": "number"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_2002",
+      "label": "Posti Letto Per 1000 Ab 2002",
+      "type": "number"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_2003",
+      "label": "Posti Letto Per 1000 Ab 2003",
+      "type": "number"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_2004",
+      "label": "Posti Letto Per 1000 Ab 2004",
+      "type": "number"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_2005",
+      "label": "Posti Letto Per 1000 Ab 2005",
+      "type": "number"
+    },
+    {
+      "key": "posti_letto_per_1000_ab_2022",
+      "label": "Posti Letto Per 1000 Ab 2022",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "territorio": "Trento",
+      "posti_letto_per_1000_ab_1999": 4.51,
+      "posti_letto_per_1000_ab_2000": 4.97,
+      "posti_letto_per_1000_ab_2001": 4.9,
+      "posti_letto_per_1000_ab_2002": "",
+      "posti_letto_per_1000_ab_2003": 3.72,
+      "posti_letto_per_1000_ab_2004": "",
+      "posti_letto_per_1000_ab_2005": 4.59,
+      "posti_letto_per_1000_ab_2022": 3.6
+    },
+    {
+      "territorio": "Emilia-Romagna",
+      "posti_letto_per_1000_ab_1999": 5.12,
+      "posti_letto_per_1000_ab_2000": 4.85,
+      "posti_letto_per_1000_ab_2001": 4.85,
+      "posti_letto_per_1000_ab_2002": 4.77,
+      "posti_letto_per_1000_ab_2003": 4.67,
+      "posti_letto_per_1000_ab_2004": 4.39,
+      "posti_letto_per_1000_ab_2005": 4.46,
+      "posti_letto_per_1000_ab_2022": 3.5
+    },
+    {
+      "territorio": "Trentino-Alto Adige",
+      "posti_letto_per_1000_ab_1999": 5.34,
+      "posti_letto_per_1000_ab_2000": 5.38,
+      "posti_letto_per_1000_ab_2001": 5.18,
+      "posti_letto_per_1000_ab_2002": 4.78,
+      "posti_letto_per_1000_ab_2003": 4.37,
+      "posti_letto_per_1000_ab_2004": 4.16,
+      "posti_letto_per_1000_ab_2005": 4.55,
+      "posti_letto_per_1000_ab_2022": 3.4
+    },
+    {
+      "territorio": "Nord-Ovest",
+      "posti_letto_per_1000_ab_1999": 5.21,
+      "posti_letto_per_1000_ab_2000": 5.04,
+      "posti_letto_per_1000_ab_2001": 4.88,
+      "posti_letto_per_1000_ab_2002": 4.56,
+      "posti_letto_per_1000_ab_2003": 4.24,
+      "posti_letto_per_1000_ab_2004": 4.12,
+      "posti_letto_per_1000_ab_2005": 4.16,
+      "posti_letto_per_1000_ab_2022": 3.3
+    },
+    {
+      "territorio": "Piemonte",
+      "posti_letto_per_1000_ab_1999": 5.32,
+      "posti_letto_per_1000_ab_2000": 5.04,
+      "posti_letto_per_1000_ab_2001": 4.95,
+      "posti_letto_per_1000_ab_2002": 4.47,
+      "posti_letto_per_1000_ab_2003": 4.38,
+      "posti_letto_per_1000_ab_2004": 4.21,
+      "posti_letto_per_1000_ab_2005": 4.11,
+      "posti_letto_per_1000_ab_2022": 3.3
+    },
+    {
+      "territorio": "Bolzano - Bozen",
+      "posti_letto_per_1000_ab_1999": 6.18,
+      "posti_letto_per_1000_ab_2000": 5.79,
+      "posti_letto_per_1000_ab_2001": 5.47,
+      "posti_letto_per_1000_ab_2002": 5.22,
+      "posti_letto_per_1000_ab_2003": 5.05,
+      "posti_letto_per_1000_ab_2004": 4.77,
+      "posti_letto_per_1000_ab_2005": 4.5,
+      "posti_letto_per_1000_ab_2022": 3.2
+    },
+    {
+      "territorio": "Lazio",
+      "posti_letto_per_1000_ab_1999": 6.44,
+      "posti_letto_per_1000_ab_2000": 6.06,
+      "posti_letto_per_1000_ab_2001": 5.87,
+      "posti_letto_per_1000_ab_2002": 5.65,
+      "posti_letto_per_1000_ab_2003": 5.37,
+      "posti_letto_per_1000_ab_2004": 5.19,
+      "posti_letto_per_1000_ab_2005": 5.16,
+      "posti_letto_per_1000_ab_2022": 3.2
+    },
+    {
+      "territorio": "Liguria",
+      "posti_letto_per_1000_ab_1999": 5.34,
+      "posti_letto_per_1000_ab_2000": 5.32,
+      "posti_letto_per_1000_ab_2001": 5.15,
+      "posti_letto_per_1000_ab_2002": 5.05,
+      "posti_letto_per_1000_ab_2003": 3.64,
+      "posti_letto_per_1000_ab_2004": 3.65,
+      "posti_letto_per_1000_ab_2005": 4.47,
+      "posti_letto_per_1000_ab_2022": 3.2
+    },
+    {
+      "territorio": "Lombardia",
+      "posti_letto_per_1000_ab_1999": 5.15,
+      "posti_letto_per_1000_ab_2000": 5,
+      "posti_letto_per_1000_ab_2001": 4.82,
+      "posti_letto_per_1000_ab_2002": 4.53,
+      "posti_letto_per_1000_ab_2003": 4.28,
+      "posti_letto_per_1000_ab_2004": 4.16,
+      "posti_letto_per_1000_ab_2005": 4.13,
+      "posti_letto_per_1000_ab_2022": 3.2
+    },
+    {
+      "territorio": "Molise",
+      "posti_letto_per_1000_ab_1999": 4.97,
+      "posti_letto_per_1000_ab_2000": 4.58,
+      "posti_letto_per_1000_ab_2001": 4.65,
+      "posti_letto_per_1000_ab_2002": 4.77,
+      "posti_letto_per_1000_ab_2003": 5.03,
+      "posti_letto_per_1000_ab_2004": 4.99,
+      "posti_letto_per_1000_ab_2005": 5.22,
+      "posti_letto_per_1000_ab_2022": 3.2
+    },
+    {
+      "territorio": "Nord-Est",
+      "posti_letto_per_1000_ab_1999": 5.18,
+      "posti_letto_per_1000_ab_2000": 4.92,
+      "posti_letto_per_1000_ab_2001": 4.81,
+      "posti_letto_per_1000_ab_2002": 4.64,
+      "posti_letto_per_1000_ab_2003": 4.4,
+      "posti_letto_per_1000_ab_2004": 4.13,
+      "posti_letto_per_1000_ab_2005": 4.11,
+      "posti_letto_per_1000_ab_2022": 3.2
+    },
+    {
+      "territorio": "Abruzzo",
+      "posti_letto_per_1000_ab_1999": 5.23,
+      "posti_letto_per_1000_ab_2000": 4.32,
+      "posti_letto_per_1000_ab_2001": 4.15,
+      "posti_letto_per_1000_ab_2002": 4.6,
+      "posti_letto_per_1000_ab_2003": 4.05,
+      "posti_letto_per_1000_ab_2004": 3.52,
+      "posti_letto_per_1000_ab_2005": 4.2,
+      "posti_letto_per_1000_ab_2022": 3.1
+    },
+    {
+      "territorio": "Friuli Venezia Giulia",
+      "posti_letto_per_1000_ab_1999": 5.61,
+      "posti_letto_per_1000_ab_2000": 5.13,
+      "posti_letto_per_1000_ab_2001": 4.99,
+      "posti_letto_per_1000_ab_2002": 4.76,
+      "posti_letto_per_1000_ab_2003": 4.35,
+      "posti_letto_per_1000_ab_2004": 3.88,
+      "posti_letto_per_1000_ab_2005": 3.68,
+      "posti_letto_per_1000_ab_2022": 3.1
+    },
+    {
+      "territorio": "Valle D'Aosta",
+      "posti_letto_per_1000_ab_1999": 3.85,
+      "posti_letto_per_1000_ab_2000": 3.75,
+      "posti_letto_per_1000_ab_2001": 3.83,
+      "posti_letto_per_1000_ab_2002": 3.61,
+      "posti_letto_per_1000_ab_2003": 3.5,
+      "posti_letto_per_1000_ab_2004": 3.44,
+      "posti_letto_per_1000_ab_2005": 3.37,
+      "posti_letto_per_1000_ab_2022": 3.1
+    },
+    {
+      "territorio": "Basilicata",
+      "posti_letto_per_1000_ab_1999": 4.08,
+      "posti_letto_per_1000_ab_2000": 4.1,
+      "posti_letto_per_1000_ab_2001": 4.09,
+      "posti_letto_per_1000_ab_2002": 4.03,
+      "posti_letto_per_1000_ab_2003": 3.18,
+      "posti_letto_per_1000_ab_2004": 3.2,
+      "posti_letto_per_1000_ab_2005": 3.14,
+      "posti_letto_per_1000_ab_2022": 3
+    },
+    {
+      "territorio": "Centro",
+      "posti_letto_per_1000_ab_1999": 5.51,
+      "posti_letto_per_1000_ab_2000": 5.26,
+      "posti_letto_per_1000_ab_2001": 5.09,
+      "posti_letto_per_1000_ab_2002": 4.98,
+      "posti_letto_per_1000_ab_2003": 4.52,
+      "posti_letto_per_1000_ab_2004": 4.45,
+      "posti_letto_per_1000_ab_2005": 4.41,
+      "posti_letto_per_1000_ab_2022": 3
+    },
+    {
+      "territorio": "Italia",
+      "posti_letto_per_1000_ab_1999": 4.93,
+      "posti_letto_per_1000_ab_2000": 4.72,
+      "posti_letto_per_1000_ab_2001": 4.62,
+      "posti_letto_per_1000_ab_2002": 4.44,
+      "posti_letto_per_1000_ab_2003": 4.16,
+      "posti_letto_per_1000_ab_2004": 3.99,
+      "posti_letto_per_1000_ab_2005": 4.01,
+      "posti_letto_per_1000_ab_2022": 3
+    },
+    {
+      "territorio": "Umbria",
+      "posti_letto_per_1000_ab_1999": 4.26,
+      "posti_letto_per_1000_ab_2000": 3.97,
+      "posti_letto_per_1000_ab_2001": 3.79,
+      "posti_letto_per_1000_ab_2002": 3.67,
+      "posti_letto_per_1000_ab_2003": 3.32,
+      "posti_letto_per_1000_ab_2004": 3.3,
+      "posti_letto_per_1000_ab_2005": 3.09,
+      "posti_letto_per_1000_ab_2022": 3
+    },
+    {
+      "territorio": "Veneto",
+      "posti_letto_per_1000_ab_1999": 5.09,
+      "posti_letto_per_1000_ab_2000": 4.83,
+      "posti_letto_per_1000_ab_2001": 4.65,
+      "posti_letto_per_1000_ab_2002": 4.47,
+      "posti_letto_per_1000_ab_2003": 4.19,
+      "posti_letto_per_1000_ab_2004": 3.96,
+      "posti_letto_per_1000_ab_2005": 3.83,
+      "posti_letto_per_1000_ab_2022": 3
+    },
+    {
+      "territorio": "Marche",
+      "posti_letto_per_1000_ab_1999": 4.99,
+      "posti_letto_per_1000_ab_2000": 4.88,
+      "posti_letto_per_1000_ab_2001": 4.7,
+      "posti_letto_per_1000_ab_2002": 4.57,
+      "posti_letto_per_1000_ab_2003": 3.76,
+      "posti_letto_per_1000_ab_2004": 4.03,
+      "posti_letto_per_1000_ab_2005": 3.98,
+      "posti_letto_per_1000_ab_2022": 2.9
+    },
+    {
+      "territorio": "Puglia",
+      "posti_letto_per_1000_ab_1999": 4.72,
+      "posti_letto_per_1000_ab_2000": 4.41,
+      "posti_letto_per_1000_ab_2001": 4.26,
+      "posti_letto_per_1000_ab_2002": 4.02,
+      "posti_letto_per_1000_ab_2003": 3.97,
+      "posti_letto_per_1000_ab_2004": 3.67,
+      "posti_letto_per_1000_ab_2005": 3.78,
+      "posti_letto_per_1000_ab_2022": 2.9
+    },
+    {
+      "territorio": "Sardegna",
+      "posti_letto_per_1000_ab_1999": 4.94,
+      "posti_letto_per_1000_ab_2000": 5.08,
+      "posti_letto_per_1000_ab_2001": 4.66,
+      "posti_letto_per_1000_ab_2002": 4.66,
+      "posti_letto_per_1000_ab_2003": 4.47,
+      "posti_letto_per_1000_ab_2004": 4.34,
+      "posti_letto_per_1000_ab_2005": 4.31,
+      "posti_letto_per_1000_ab_2022": 2.9
+    },
+    {
+      "territorio": "Isole",
+      "posti_letto_per_1000_ab_1999": 4.24,
+      "posti_letto_per_1000_ab_2000": 4.15,
+      "posti_letto_per_1000_ab_2001": 4.04,
+      "posti_letto_per_1000_ab_2002": 4.12,
+      "posti_letto_per_1000_ab_2003": 3.93,
+      "posti_letto_per_1000_ab_2004": 3.71,
+      "posti_letto_per_1000_ab_2005": 3.67,
+      "posti_letto_per_1000_ab_2022": 2.8
+    },
+    {
+      "territorio": "Sicilia",
+      "posti_letto_per_1000_ab_1999": 4.01,
+      "posti_letto_per_1000_ab_2000": 3.84,
+      "posti_letto_per_1000_ab_2001": 3.84,
+      "posti_letto_per_1000_ab_2002": 3.94,
+      "posti_letto_per_1000_ab_2003": 3.75,
+      "posti_letto_per_1000_ab_2004": 3.5,
+      "posti_letto_per_1000_ab_2005": 3.45,
+      "posti_letto_per_1000_ab_2022": 2.8
+    },
+    {
+      "territorio": "Sud",
+      "posti_letto_per_1000_ab_1999": 4.31,
+      "posti_letto_per_1000_ab_2000": 4.06,
+      "posti_letto_per_1000_ab_2001": 4.09,
+      "posti_letto_per_1000_ab_2002": 3.89,
+      "posti_letto_per_1000_ab_2003": 3.73,
+      "posti_letto_per_1000_ab_2004": 3.51,
+      "posti_letto_per_1000_ab_2005": 3.61,
+      "posti_letto_per_1000_ab_2022": 2.7
+    },
+    {
+      "territorio": "Toscana",
+      "posti_letto_per_1000_ab_1999": 4.67,
+      "posti_letto_per_1000_ab_2000": 4.57,
+      "posti_letto_per_1000_ab_2001": 4.42,
+      "posti_letto_per_1000_ab_2002": 4.49,
+      "posti_letto_per_1000_ab_2003": 3.88,
+      "posti_letto_per_1000_ab_2004": 3.82,
+      "posti_letto_per_1000_ab_2005": 3.79,
+      "posti_letto_per_1000_ab_2022": 2.7
+    },
+    {
+      "territorio": "Calabria",
+      "posti_letto_per_1000_ab_1999": 4.45,
+      "posti_letto_per_1000_ab_2000": 4.5,
+      "posti_letto_per_1000_ab_2001": 5.05,
+      "posti_letto_per_1000_ab_2002": 4.16,
+      "posti_letto_per_1000_ab_2003": 5.01,
+      "posti_letto_per_1000_ab_2004": 4.24,
+      "posti_letto_per_1000_ab_2005": 3.87,
+      "posti_letto_per_1000_ab_2022": 2.6
+    },
+    {
+      "territorio": "Campania",
+      "posti_letto_per_1000_ab_1999": 3.76,
+      "posti_letto_per_1000_ab_2000": 3.56,
+      "posti_letto_per_1000_ab_2001": 3.58,
+      "posti_letto_per_1000_ab_2002": 3.47,
+      "posti_letto_per_1000_ab_2003": 3.03,
+      "posti_letto_per_1000_ab_2004": 3.1,
+      "posti_letto_per_1000_ab_2005": 3.23,
+      "posti_letto_per_1000_ab_2022": 2.5
+    }
+  ],
+  "meta": {
+    "title": "Posti letto ospedalieri per 1 000 abitanti per regione e ripartizione - Free Download",
+    "description": "Posti letto per 1 000 abitanti negli istituti di cura pubblici e privati in Italia, per regione, provincia autonoma e ripartizione geografica, negli anni 1999–2005 e 2022. Contains 28 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Posti letto ospedalieri per 1 000 abitanti per regione e ripartizione | ListBase",
+    "seo_description": "Download Posti letto ospedalieri per 1 000 abitanti per regione e ripartizione — 28 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 28 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

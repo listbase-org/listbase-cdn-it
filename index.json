@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-26T02:45:31.546Z",
-  "total_datasets": 653,
-  "total_records": 158746,
+  "generated": "2026-12-26T02:45:40.960Z",
+  "total_datasets": 654,
+  "total_records": 158774,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -3104,6 +3104,36 @@
         "xlsx": {
           "name": "it-ospedali-veneto_IT.xlsx",
           "size": 8946
+        }
+      }
+    },
+    {
+      "id": "it-posti-letto-ospedalieri-per-regione",
+      "name": "Posti letto ospedalieri per 1 000 abitanti per regione e ripartizione",
+      "category": "health",
+      "record_count": 28,
+      "columns": [
+        "territorio",
+        "posti_letto_per_1000_ab_1999",
+        "posti_letto_per_1000_ab_2000",
+        "posti_letto_per_1000_ab_2001",
+        "posti_letto_per_1000_ab_2002",
+        "posti_letto_per_1000_ab_2003",
+        "posti_letto_per_1000_ab_2004",
+        "posti_letto_per_1000_ab_2005",
+        "posti_letto_per_1000_ab_2022"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13523,
+      "files": {
+        "csv": {
+          "name": "it-posti-letto-ospedalieri-per-regione_IT.csv",
+          "size": 2093
+        },
+        "xlsx": {
+          "name": "it-posti-letto-ospedalieri-per-regione_IT.xlsx",
+          "size": 8267
         }
       }
     },
