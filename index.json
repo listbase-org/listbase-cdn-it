@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-25T02:33:32.290Z",
-  "total_datasets": 651,
-  "total_records": 158676,
+  "generated": "2026-12-26T02:45:20.076Z",
+  "total_datasets": 652,
+  "total_records": 158706,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -3757,6 +3757,31 @@
         "xlsx": {
           "name": "it-capienza-carceri-e-detenuti-per-anno_IT.xlsx",
           "size": 7328
+        }
+      }
+    },
+    {
+      "id": "it-codice-penale-struttura",
+      "name": "Codice penale italiano: struttura in libri e titoli",
+      "category": "law",
+      "record_count": 30,
+      "columns": [
+        "numero",
+        "titolo",
+        "articoli",
+        "libro"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 7352,
+      "files": {
+        "csv": {
+          "name": "it-codice-penale-struttura_IT.csv",
+          "size": 3415
+        },
+        "xlsx": {
+          "name": "it-codice-penale-struttura_IT.xlsx",
+          "size": 8089
         }
       }
     },

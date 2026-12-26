@@ -1,0 +1,226 @@
+{
+  "id": "it-codice-penale-struttura",
+  "name": "Codice penale italiano: struttura in libri e titoli",
+  "title": "Codice penale italiano: struttura in libri e titoli",
+  "description": "Struttura del codice penale italiano (Regio Decreto 19 ottobre 1930, n. 1398): libri e titoli con la relativa numerazione e l'intervallo di articoli.",
+  "category": "law",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 30,
+  "columns": [
+    {
+      "key": "numero",
+      "label": "Numero",
+      "type": "string"
+    },
+    {
+      "key": "titolo",
+      "label": "Titolo",
+      "type": "string"
+    },
+    {
+      "key": "articoli",
+      "label": "Articoli",
+      "type": "string"
+    },
+    {
+      "key": "libro",
+      "label": "Libro",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "numero": "Libro I",
+      "titolo": "Dei reati in generale",
+      "articoli": "1-240",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo I",
+      "titolo": "Della legge penale",
+      "articoli": "1-16",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo II",
+      "titolo": "Delle pene",
+      "articoli": "16-38",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo III",
+      "titolo": "Del reato",
+      "articoli": "39-84",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo IV",
+      "titolo": "Del reo e della persona offesa dal reato",
+      "articoli": "85-131",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo V",
+      "titolo": "Della non punibilità per particolare tenuità del fatto. Della modificazione, applicazione ed esecuzione della pena",
+      "articoli": "131- bis -149",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo VI",
+      "titolo": "Dell' estinzione del reato e della pena",
+      "articoli": "149-184",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo VII",
+      "titolo": "Delle sanzioni civili",
+      "articoli": "185-198",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Titolo VIII",
+      "titolo": "Delle misure amministrative di sicurezza",
+      "articoli": "199-240",
+      "libro": "Libro I – Dei reati in generale"
+    },
+    {
+      "numero": "Libro II",
+      "titolo": "Dei delitti in particolare",
+      "articoli": "241-649- bis",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo I",
+      "titolo": "Dei delitti contro la personalità dello Stato",
+      "articoli": "241-313",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo II",
+      "titolo": "Dei delitti contro la pubblica amministrazione",
+      "articoli": "314-360",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo III",
+      "titolo": "Dei delitti contro l'amministrazione della giustizia",
+      "articoli": "361-401",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo IV",
+      "titolo": "Dei delitti contro il sentimento religioso e contro la pietà dei defunti",
+      "articoli": "402-413",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo V",
+      "titolo": "Dei delitti contro l'ordine pubblico",
+      "articoli": "414-421",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo VI",
+      "titolo": "Dei delitti contro l'incolumità pubblica",
+      "articoli": "422-452",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo VI-bis",
+      "titolo": "Dei delitti contro l'ambiente",
+      "articoli": "452- bis -452- terdecies",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo VII",
+      "titolo": "Dei delitti contro la fede pubblica",
+      "articoli": "453-498",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo VIII",
+      "titolo": "Dei delitti contro l'economia pubblica, l'industria e il commercio",
+      "articoli": "499-518",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo VIII-bis",
+      "titolo": "Dei delitti contro il patrimonio culturale",
+      "articoli": "518- bis -518- undevicies",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo IX",
+      "titolo": "Dei delitti contro la moralità pubblica e il buon costume",
+      "articoli": "519-544",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo IX-bis",
+      "titolo": "Dei delitti contro il sentimento per gli animali",
+      "articoli": "544- bis -544- sexies",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo X",
+      "titolo": "Dei delitti contro l'integrità e la sanità della stirpe (abrogato)",
+      "articoli": "545-555",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo XI",
+      "titolo": "Dei delitti contro la famiglia",
+      "articoli": "556-574- ter",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo XII",
+      "titolo": "Dei delitti contro la persona",
+      "articoli": "575-623- ter",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Titolo XIII",
+      "titolo": "Dei delitti contro il patrimonio",
+      "articoli": "624-649- bis",
+      "libro": "Libro II – Dei delitti in particolare"
+    },
+    {
+      "numero": "Libro III",
+      "titolo": "Delle contravvenzioni in particolare",
+      "articoli": "650-734- bis",
+      "libro": "Libro III – Delle contravvenzioni in particolare"
+    },
+    {
+      "numero": "Titolo I",
+      "titolo": "Delle contravvenzioni di polizia",
+      "articoli": "650-730",
+      "libro": "Libro III – Delle contravvenzioni in particolare"
+    },
+    {
+      "numero": "Titolo II",
+      "titolo": "Delle contravvenzioni concernenti l'attività sociale della pubblica amministrazione",
+      "articoli": "731-734",
+      "libro": "Libro III – Delle contravvenzioni in particolare"
+    },
+    {
+      "numero": "Titolo II-bis",
+      "titolo": "Delle contravvenzioni concernenti la tutela della riservatezza",
+      "articoli": "734- bis",
+      "libro": "Libro III – Delle contravvenzioni in particolare"
+    }
+  ],
+  "meta": {
+    "title": "Codice penale italiano: struttura in libri e titoli - Free Download",
+    "description": "Struttura del codice penale italiano (Regio Decreto 19 ottobre 1930, n. 1398): libri e titoli con la relativa numerazione e l'intervallo di articoli. Contains 30 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Codice penale italiano: struttura in libri e titoli | ListBase",
+    "seo_description": "Download Codice penale italiano: struttura in libri e titoli — 30 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 30 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
