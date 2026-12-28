@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-26T02:45:40.960Z",
-  "total_datasets": 654,
-  "total_records": 158774,
+  "generated": "2026-12-28T02:21:07.034Z",
+  "total_datasets": 655,
+  "total_records": 158970,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -18173,6 +18173,30 @@
         "xlsx": {
           "name": "it-medaglie-dei-xl-vincitori_IT.xlsx",
           "size": 11031
+        }
+      }
+    },
+    {
+      "id": "it-musei-universitari",
+      "name": "Musei universitari italiani",
+      "category": "science",
+      "record_count": 196,
+      "columns": [
+        "city",
+        "museum",
+        "section"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 22664,
+      "files": {
+        "csv": {
+          "name": "it-musei-universitari_IT.csv",
+          "size": 9283
+        },
+        "xlsx": {
+          "name": "it-musei-universitari_IT.xlsx",
+          "size": 11632
         }
       }
     },
