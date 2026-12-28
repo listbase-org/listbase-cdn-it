@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-28T02:21:07.034Z",
-  "total_datasets": 655,
-  "total_records": 158970,
+  "generated": "2026-12-28T02:21:16.400Z",
+  "total_datasets": 656,
+  "total_records": 159146,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -20050,6 +20050,30 @@
         "xlsx": {
           "name": "it-veneto-comuni-dolomiti-unesco_IT.xlsx",
           "size": 8322
+        }
+      }
+    },
+    {
+      "id": "it-vie-ferrate",
+      "name": "Vie ferrate in Italia",
+      "category": "tourism",
+      "record_count": 176,
+      "columns": [
+        "via_ferrata",
+        "area",
+        "group"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 32819,
+      "files": {
+        "csv": {
+          "name": "it-vie-ferrate_IT.csv",
+          "size": 20226
+        },
+        "xlsx": {
+          "name": "it-vie-ferrate_IT.xlsx",
+          "size": 12827
         }
       }
     },

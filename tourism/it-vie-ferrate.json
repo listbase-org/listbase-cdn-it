@@ -1,0 +1,921 @@
+{
+  "id": "it-vie-ferrate",
+  "name": "Vie ferrate in Italia",
+  "title": "Vie ferrate in Italia",
+  "description": "Elenco delle vie ferrate in Italia, raggruppate per gruppo montuoso e area geografica.",
+  "category": "tourism",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 176,
+  "columns": [
+    {
+      "key": "via_ferrata",
+      "label": "Via Ferrata",
+      "type": "string"
+    },
+    {
+      "key": "area",
+      "label": "Area",
+      "type": "string"
+    },
+    {
+      "key": "group",
+      "label": "Group",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "via_ferrata": "Via ferrata Sass Rigais , sulle Odle di Funes",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Sentiero attrezzato Günther Messner , sulle Odle di Eores",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Sandro Pertini , sul Gruppo del Puez (chiusa definitivamente)",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Sass de Putia , al Passo delle Erbe",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Piccolo Cir e via ferrata Grande Cir nel Gruppo del Puez al Passo Gardena",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Maximilian , sui Denti di Terrarossa , gruppo dello Sciliar",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Passo Santner , sul gruppo del Catinaccio",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Passo delle Scalette , sul gruppo del Catinaccio",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata della Roda di Vaèl , sul gruppo del Catinaccio",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Masarè , sul gruppo del Catinaccio",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Catinaccio d'Antermoia , sul gruppo del Catinaccio",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Laurenzi al Molignon di Dentro , sul gruppo del Catinaccio",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata delle Torri del Latemar , sul gruppo del Latemar",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Oskar Schuster al Sassopiatto",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Col Rodella",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Tridentina sul Gruppo del Sella",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata delle Mèsules sul Gruppo del Sella",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Piazzetta al Piz Boè sul Gruppo del Sella",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Piz da Lec sul Gruppo del Sella",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Vallon , sul Gruppo del Sella",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Bolver-Lugli , sulle Pale di San Martino",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Stella Alpina , sulle Pale di San Martino",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Fiamme Gialle , sulle Pale di San Martino",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Dino Buzzati , sulle Pale di San Martino",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata dell'Orsa , sulle Pale di San Martino",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata del Canalone alla Punta Disperazione",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Gabitta d'Ignoti a Cima Vezzana",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata delle Trincee sulla Cima Mesola , Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata I magnifici 4 sui Maerins, nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata dei Finanzieri al Colac, nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Bepi Zac , nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Bruno Federspiel, nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Franco Gadotti al Sass Aut, nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Punta Penia , nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Paolin Piccolin a Cima Auta , nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Kaiserjager al Col Ombert, nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Eterna dedicata alla Brigata Cadore a Piz Serauta nel Gruppo della Marmolada",
+      "area": "Dolomiti occidentali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Strada degli Alpini sulle Dolomiti di Sesto",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Ascesa alla Torre di Toblin , nei pressi delle Tre Cime di Lavaredo sulle Dolomiti di Sesto",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Sentiero delle forcelle , sul Monte Paterno",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata De Luca-Innerkofler , sul Monte Paterno",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via Ferrata Severino Casara alla Croda dei Toni",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via Ferrata Zandonella alla Croda Rossa di Sesto",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Sentiero Bonacossa attraverso la catena dei Cadini di Misurina",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Merlone , nel Gruppo dei Cadini di Misurina",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Lipella alla Tofana di Rozes, sulle Tofane dedicata alla Medaglia d'oro Giovanni Lipella",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Olivieri a Punta Anna e Ferrata Aglio alla Tofana di Mezzo , sulle Tofane",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Formenton alla Tofana di Dentro, sulle Tofane",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Sentiero Astaldi sulla parete sud di Punta Anna, sulle Tofane",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Ferrata Maria e Andrea Ferrari alla Ra Bujela , sulle Tofane",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Michielli Strobel , verso la Punta Fiames del Pomagagnon",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Terza Cengia del Pomagagnon",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata alla cascata valle di Fanes , nel Gruppo di Fanes nei pressi di Cortina d'Ampezzo",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Tomaselli , nel Gruppo di Fanis",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Via della Pace , nel Gruppo di Fanis",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Marino Bianchi , nel Gruppo del Cristallo",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Ivano Dibona , nel Gruppo del Cristallo",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Francesco Berti , nel Gruppo del Sorapiss",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Alfonso Vandelli , nel Gruppo del Sorapiss",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata degli Alleghesi , sul Civetta",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Costantini , sulla Moiazza",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via Ferrata Fiamme Gialle, alla Palazza Alta",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via Ferrata Tissi, sul Civetta",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Ra Gusela al Nuvolau",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata dell' Averau",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Zacchi , sul Monte Schiara",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Sperti",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Berti",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Marmol",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Sentiero Attrezzato Guardiamo al Monte Pelf",
+      "area": "Dolomiti orientali",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via delle Bocchette (principalmente divisa in Bocchette Centrali e Bocchette Alte ) nelle Dolomiti di Brenta",
+      "area": "Dolomiti di Brenta",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Ettore Castiglioni nelle Dolomiti di Brenta",
+      "area": "Dolomiti di Brenta",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata Livio Brentari nelle Dolomiti di Brenta",
+      "area": "Dolomiti di Brenta",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via Ferrata Osvaldo Orsi",
+      "area": "Dolomiti di Brenta",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via Ferrata Felice Spellini",
+      "area": "Dolomiti di Brenta",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via Ferrata SOSAT",
+      "area": "Dolomiti di Brenta",
+      "group": "Vie ferrate nelle Dolomiti"
+    },
+    {
+      "via_ferrata": "Via ferrata di Caprie , in Val di Susa (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Orrido di Chianocco , in Val di Susa (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Orrido di Foresto , in Val di Susa (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Carlo Giorda , in Val di Susa comune di Sant'Ambrogio di Torino salita alla Sacra di San Michele sul monte Pirchiriano (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata delle Gorge , in Val di Susa comune di Giaglione (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Perona-Saglia alla Rocca Clarì in Val di Susa (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata del Bunker e via ferrata della Batteria Bassa in alta Val di Susa vicino a Claviere (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Nicola Ciardelli , nel vallone di Bourcet , in Val Chisone (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata di Pra Catinat, in Val Chisone nel comune di Fenestrelle (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata di San Lorenzo, in valle Orco ( vallone di Piantonetto ), comune di Locana (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata di Pont Canavese, in valle Orco , comune di Pont Canavese (TO).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata di Chiaronto, in Val Varaita comune di Frassino (CN).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata di Rocca Senghi , in Val Varaita comune di Bellino (CN).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata di Camoglieres, in Val Maira comune di Macra (CN).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata dei Funs, in Valle Gesso comune di Entracque (CN).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Rocca dei Corvi, in Val Mongia comune di Viola (CN).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Ciao Miki al Monte Marso nella frazione di Oropa (BI).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata del Limbo al Monte Mucrone nella frazione di Oropa (BI).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata Nito Staich al Monte Tovo nella frazione di Oropa sopra il Santuario di Oropa (BI).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata della Balma nel comune di San Paolo Cervo (BI).",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata dell'Infernone nel comune di Sordevolo (BI)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata Falconera nel comune di Varallo (VC)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata del Partusac nel comune di Varallo (VC)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata Montevecchio nel comune di Carcoforo (VC)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata Detomasi a Cimalegna nel comune di Alagna Valsesia (VC)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata del Lago al Sonningpass nei pressi del Pizzo d'Andolla ad Alpe Cheggio (VB)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata dei Picasass al Monte Camoscio nel comune di Baveno (VB)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "via ferrata Walserfall nel comune di Baceno (VB)",
+      "area": "Alpi occidentali (Piemonte)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata del Monte Emilius , sul monte Emilius ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata al Gran Paradiso tra il Ghiacciaio Laveciau e quello del Gran Paradiso ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata del Gorbeillon , in Valtournenche ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata delle Guide , in Val del Lys ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Jose Angster , in Val del Lys ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Bethaz-Bovard alla Becca d'Aouille in Valgrisenche ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Hans Marguerettaz nei pressi di Morgex ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Casimiro in Val Rhemes ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata delle Crete Seche a Punta Oyace ( Valle d'Aosta )",
+      "area": "Alpi occidentali (Valle d'Aosta)",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Maurizio al Monte Alben (Bergamo)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Madonnina del Coren (Bergamo)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata al Monte Ocone (Bergamo)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata al Pizzo del Becco (Bergamo)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata Guerino Rossi al Pizzo Strinato (Bergamo)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata del Passo della Porta al Monte Visolo nel Gruppo della Presolana (Bergamo)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata degli Alpini al Corno Medale (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata Gamma 1 al Pizzo d'Erna (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata Gamma 2 al Resegone (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata del Centenario al Resegone (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata Silvano de Franco al Resegone (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata della Galleria di Morcate (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata Contessi al Monte Due Mani (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata Minonzio allo Zucco Campelli (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata allo Zucco Pesciola (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata della Direttissima alla Grigna Meridionale (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata del CAI Mandello al Sasso dei Carbonari nella Grigna Settentrionale (Lecco)",
+      "area": "Alpi Orobie e Prealpi Bergamasche",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Terzulli all' Adamello (Brescia)",
+      "area": "Gruppo dell'Adamello / Ortles",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Sentiero dei Fiori dal Passo del Tonale (Brescia)",
+      "area": "Gruppo dell'Adamello / Ortles",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Corno del Grevo (Brescia)",
+      "area": "Gruppo dell'Adamello / Ortles",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata al Pizzo Badile Camuno (Brescia)",
+      "area": "Gruppo dell'Adamello / Ortles",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Tabaretta a Punta Tabaretta nel Gruppo dell' Ortles (Bolzano)",
+      "area": "Gruppo dell'Adamello / Ortles",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata del Monte Nero alla Presanella (Trento)",
+      "area": "Gruppo dell'Adamello / Ortles",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Caspai al Corno Caspai (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Nasego (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Fregio e Ginestre (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Crench (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Corno del Bene e Corno delle Capre al Monte Guglielmo (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Parco delle Fucine di Casto (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Spigolo della Bandiera al Monte Spino (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Ernesto Franco al Monte Spino (Brescia)",
+      "area": "Prealpi Bresciane",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Rosalba Grasselli , presso Picco di Carnizza del monte Canin ( Friuli-Venezia Giulia )",
+      "area": "Alpi Carniche e Alpi Giulie",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Julia , presso monte Canin ( Friuli-Venezia Giulia )",
+      "area": "Alpi Carniche e Alpi Giulie",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Cassiopea al Torrione Comici ( Friuli-Venezia Giulia )",
+      "area": "Alpi Carniche e Alpi Giulie",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Amalia al Jof di Montasio ( Friuli-Venezia Giulia )",
+      "area": "Alpi Carniche e Alpi Giulie",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata Anita Goitan al Jof Fuart ( Friuli-Venezia Giulia )",
+      "area": "Alpi Carniche e Alpi Giulie",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via ferrata dei 50 del Clap al Creton de Culzei ( Friuli-Venezia Giulia )",
+      "area": "Alpi Carniche e Alpi Giulie",
+      "group": "Vie ferrate nelle Alpi"
+    },
+    {
+      "via_ferrata": "Via Ferrata Tordini Galligani al Pizzo d'Uccello , Massa Carrara",
+      "area": "Alpi Apuane",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata al Monte Contrario , Massa Carrara",
+      "area": "Alpi Apuane",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata del Procinto , Lucca",
+      "area": "Alpi Apuane",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata Salvatori alla Pania Forata , Lucca",
+      "area": "Alpi Apuane",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata Malfatti al Monte Sumbra , Lucca",
+      "area": "Alpi Apuane",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata Deanna Orlandini , nell'entroterra di Genova",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata Mazzocchi al Groppo delle Ali, nell'entroterra di Chiavari (Genova)",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata degli Artisti al Bric dell'Agnellino , nell'entroterra di Finale Ligure ( Savona )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata Salemm , presso Castelmezzano ( Basilicata )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata Marcirosa , presso Pietrapertosa ( Basilicata )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata alla Pietra di Bismantova , presso la Pietra di Bismantova ( Emilia-Romagna )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata di Rocca Badolo al Contrafforte del Pliocenico vicino a Sasso Marconi ( Emilia-Romagna )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata al Monte Penna di Civago ( Emilia-Romagna )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata El Barranco del Dolo nei pressi di Civago ( Emilia-Romagna )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via Ferrata Le Balze del Malpasso nei pressi di Toano ( Emilia-Romagna )",
+      "area": "Appennino",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata Burrone Giovanelli anche conosciuto come Burrone di mezzacorona , a Mezzocorona , Trento",
+      "area": "Monti del Garda, Prealpi Gardesane e Giudicarie, Prealpi Bresciane e Monte Baldo",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata Ernesto Che Guevara , sul Monte Casale , a Pietramurata , Trento",
+      "area": "Monti del Garda, Prealpi Gardesane e Giudicarie, Prealpi Bresciane e Monte Baldo",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata Giulio Segata , sul Monte Bondone in Trentino",
+      "area": "Monti del Garda, Prealpi Gardesane e Giudicarie, Prealpi Bresciane e Monte Baldo",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata \"Dell'Amicizia\" , presso Riva del Garda ( Trentino )",
+      "area": "Monti del Garda, Prealpi Gardesane e Giudicarie, Prealpi Bresciane e Monte Baldo",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Sentiero attrezzato Giordano Bertotti , presso Trento",
+      "area": "Monti del Garda, Prealpi Gardesane e Giudicarie, Prealpi Bresciane e Monte Baldo",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata delle aquile , nel gruppo della Paganella",
+      "area": "Monti del Garda, Prealpi Gardesane e Giudicarie, Prealpi Bresciane e Monte Baldo",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata del Cabirol , a Capo Caccia , Alghero , Sardegna",
+      "area": "Sardegna",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata della Regina , presso Monteleone Rocca Doria",
+      "area": "Sardegna",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata dell'isola di Tavolara , nell'omonima isola",
+      "area": "Sardegna",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata Badde Pentumas , nella gola di Pentumas",
+      "area": "Sardegna",
+      "group": "Altre vie ferrate in Italia"
+    },
+    {
+      "via_ferrata": "Via ferrata di Giorrè a Cargeghe",
+      "area": "Sardegna",
+      "group": "Altre vie ferrate in Italia"
+    }
+  ],
+  "meta": {
+    "title": "Vie ferrate in Italia - Free Download",
+    "description": "Elenco delle vie ferrate in Italia, raggruppate per gruppo montuoso e area geografica. Contains 176 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vie ferrate in Italia | ListBase",
+    "seo_description": "Download Vie ferrate in Italia — 176 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 176 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
