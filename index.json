@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-28T02:21:16.400Z",
-  "total_datasets": 656,
-  "total_records": 159146,
+  "generated": "2026-12-28T02:21:24.910Z",
+  "total_datasets": 657,
+  "total_records": 159191,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -19877,6 +19877,30 @@
         "xlsx": {
           "name": "it-comuni-dolomiti-unesco_IT.xlsx",
           "size": 10570
+        }
+      }
+    },
+    {
+      "id": "it-diari-di-viaggio-in-italia",
+      "name": "Diari e resoconti di viaggio in Italia",
+      "category": "tourism",
+      "record_count": 45,
+      "columns": [
+        "entry",
+        "section",
+        "subsection"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8050,
+      "files": {
+        "csv": {
+          "name": "it-diari-di-viaggio-in-italia_IT.csv",
+          "size": 3652
+        },
+        "xlsx": {
+          "name": "it-diari-di-viaggio-in-italia_IT.xlsx",
+          "size": 8555
         }
       }
     },
