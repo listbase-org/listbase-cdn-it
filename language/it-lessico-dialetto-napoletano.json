@@ -1,0 +1,526 @@
+{
+  "id": "it-lessico-dialetto-napoletano",
+  "name": "Lessico del dialetto napoletano a confronto con l’italiano",
+  "title": "Lessico del dialetto napoletano a confronto con l’italiano",
+  "description": "Parole del dialetto napoletano con il corrispondente in italiano standard e termini simili in altre lingue.",
+  "category": "language",
+  "source": "https://it.wikipedia.org/wiki/Dialetto_napoletano",
+  "source_url": "https://it.wikipedia.org/wiki/Dialetto_napoletano",
+  "updated": "2026-12",
+  "record_count": 80,
+  "columns": [
+    {
+      "key": "neapolitan",
+      "label": "Neapolitan",
+      "type": "string"
+    },
+    {
+      "key": "italian",
+      "label": "Italian",
+      "type": "string"
+    },
+    {
+      "key": "similar_foreign_term",
+      "label": "Similar Foreign Term",
+      "type": "string"
+    },
+    {
+      "key": "reference_languages",
+      "label": "Reference Languages",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "neapolitan": "Abbàscio",
+      "italian": "giù / in basso / abbasso (prima persona dell'indicativo presente nel verbo abbassare)",
+      "similar_foreign_term": "ad + bassum / abajo / abaixo / en bas / a baix",
+      "reference_languages": "latino / spagnolo / portoghese / francese / catalano"
+    },
+    {
+      "neapolitan": "Abbuscà",
+      "italian": "buscare / guadagnarsi qualcosa / ottenere con sforzo",
+      "similar_foreign_term": "buscar (avente significato di cercare)",
+      "reference_languages": "spagnolo"
+    },
+    {
+      "neapolitan": "Accattà",
+      "italian": "comprare / accattare (variante letteraria in disuso)",
+      "similar_foreign_term": "accaptare / acheter",
+      "reference_languages": "latino / francese"
+    },
+    {
+      "neapolitan": "Addó / Aró",
+      "italian": "dove / donde (variante letteraria in disuso)",
+      "similar_foreign_term": "ad + de unde",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Ajére",
+      "italian": "ieri",
+      "similar_foreign_term": "ad + heri / ayer / hier",
+      "reference_languages": "latino / spagnolo / francese"
+    },
+    {
+      "neapolitan": "Alluccà",
+      "italian": "urlare / gridare / alzare la voce",
+      "similar_foreign_term": "adloquere",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Ammazzaruto",
+      "italian": "non lievitato / azzimo",
+      "similar_foreign_term": "μάζαρος",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Appriésso",
+      "italian": "appresso / dopo / seguente",
+      "similar_foreign_term": "ad pressum / après",
+      "reference_languages": "latino / francese"
+    },
+    {
+      "neapolitan": "Arrassusia",
+      "italian": "lontano sia! / non sia mai!",
+      "similar_foreign_term": "2* abrasum sit = sia cancellato (meno probabile)",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Ascià",
+      "italian": "trovare / cercare",
+      "similar_foreign_term": "hallar / achar",
+      "reference_languages": "spagnolo / portoghese"
+    },
+    {
+      "neapolitan": "Auciéllo",
+      "italian": "uccello",
+      "similar_foreign_term": "avicellum",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Avascià",
+      "italian": "abbassare",
+      "similar_foreign_term": "abaixar / abaisser / abaixar",
+      "reference_languages": "catalano / francese / portoghese"
+    },
+    {
+      "neapolitan": "Blé",
+      "italian": "blu",
+      "similar_foreign_term": "bleu",
+      "reference_languages": "francese"
+    },
+    {
+      "neapolitan": "Blecco",
+      "italian": "asfalto per isolamenti",
+      "similar_foreign_term": "black",
+      "reference_languages": "inglese"
+    },
+    {
+      "neapolitan": "Buàtta",
+      "italian": "barattolo",
+      "similar_foreign_term": "boîte",
+      "reference_languages": "francese"
+    },
+    {
+      "neapolitan": "Caccavella",
+      "italian": "pentola",
+      "similar_foreign_term": "caccabellum",
+      "reference_languages": "latino tardo"
+    },
+    {
+      "neapolitan": "Caiola (cajola)",
+      "italian": "gabbia",
+      "similar_foreign_term": "caveola (dim. di cavea)",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Càntero/cantaro",
+      "italian": "vaso da notte",
+      "similar_foreign_term": "κάνθαρος (kántharos)",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Canzo",
+      "italian": "tempo",
+      "similar_foreign_term": "chance",
+      "reference_languages": "francese (Per traslazione semantica: chance - possibilità, occasione; es. damme 'o canzo, dammi il tempo)"
+    },
+    {
+      "neapolitan": "Capa",
+      "italian": "testa",
+      "similar_foreign_term": "caput",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Cape 'e zì Viciénzo",
+      "italian": "nullatenente",
+      "similar_foreign_term": "caput sine censu",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Cerasa",
+      "italian": "ciliegia",
+      "similar_foreign_term": "cerasum",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Connola",
+      "italian": "culla",
+      "similar_foreign_term": "cunula",
+      "reference_languages": "latino tardo"
+    },
+    {
+      "neapolitan": "Crianza",
+      "italian": "educazione / creanza (variante letteraria in disuso)",
+      "similar_foreign_term": "crianza / criança / créance",
+      "reference_languages": "spagnolo / portoghese / francese"
+    },
+    {
+      "neapolitan": "Crisommola (cresommola)",
+      "italian": "albicocca",
+      "similar_foreign_term": "χρυσοῦν μῆλον (chrysoûn mêlon = frutto d'oro)",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Cucchiàra",
+      "italian": "cucchiaio",
+      "similar_foreign_term": "cochlearia / cuchara",
+      "reference_languages": "latino / spagnolo"
+    },
+    {
+      "neapolitan": "Drincà o trincà",
+      "italian": "bere alcolici / ubriacarsi",
+      "similar_foreign_term": "trinquer / trinkan",
+      "reference_languages": "francese / antico alto tedesco"
+    },
+    {
+      "neapolitan": "Femmena",
+      "italian": "donna / femmina",
+      "similar_foreign_term": "femina / femme",
+      "reference_languages": "latino / francese"
+    },
+    {
+      "neapolitan": "Fenèsta",
+      "italian": "finestra",
+      "similar_foreign_term": "fenestra / fenêtre (fenestre)",
+      "reference_languages": "latino / francese (antico francese)"
+    },
+    {
+      "neapolitan": "Folche",
+      "italian": "adattamento di \"folk\"",
+      "similar_foreign_term": "folk",
+      "reference_languages": "inglese"
+    },
+    {
+      "neapolitan": "Gengómma o cingómma",
+      "italian": "gomma da masticare",
+      "similar_foreign_term": "chewing-gum",
+      "reference_languages": "inglese"
+    },
+    {
+      "neapolitan": "Ginzo",
+      "italian": "adattamento di \"jeans\"",
+      "similar_foreign_term": "jeans",
+      "reference_languages": "inglese americano"
+    },
+    {
+      "neapolitan": "Gglì/ì'",
+      "italian": "andare",
+      "similar_foreign_term": "ire",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Guallara",
+      "italian": "ernia / sacca scrotale",
+      "similar_foreign_term": "wadara",
+      "reference_languages": "arabo"
+    },
+    {
+      "neapolitan": "Guappo",
+      "italian": "bullo / prepotente",
+      "similar_foreign_term": "guapo / vappa",
+      "reference_languages": "spagnolo / latino"
+    },
+    {
+      "neapolitan": "Intrasatta",
+      "italian": "improvviso",
+      "similar_foreign_term": "intras acta",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Lacerta",
+      "italian": "lucertola",
+      "similar_foreign_term": "lacerta/ae",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Luà",
+      "italian": "togliere",
+      "similar_foreign_term": "levare",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Mariuólo",
+      "italian": "ladro / furfante / truffatore / mariolo (variante letteraria in disuso)",
+      "similar_foreign_term": "mariol (furbacchione) / μαργιόλος (furbo, astuto) / marullero (imbroglione, monello) / marevolum (malvagio)",
+      "reference_languages": "francese / greco bizantino / spagnolo / latino tardo"
+    },
+    {
+      "neapolitan": "'Mbonnere",
+      "italian": "bagnare",
+      "similar_foreign_term": "imber o nimbus (entrambi \"pioggia, tempesta\")",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Mesàle",
+      "italian": "tovaglia da tavolo",
+      "similar_foreign_term": "μησάλιον (mesálion) / mensa (tavolo, pasto, altare)",
+      "reference_languages": "greco antico / latino"
+    },
+    {
+      "neapolitan": "Mola",
+      "italian": "dente (molare)",
+      "similar_foreign_term": "mola",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Muccaturo (moccaturo, maccaturo)",
+      "italian": "fazzoletto",
+      "similar_foreign_term": "muccare (col significato di soffiarsi il naso) / mocador / mouchoir",
+      "reference_languages": "latino / catalano / francese"
+    },
+    {
+      "neapolitan": "Mustacce",
+      "italian": "baffi",
+      "similar_foreign_term": "μουστάκιον / moustache",
+      "reference_languages": "greco bizantino / francese"
+    },
+    {
+      "neapolitan": "Naca",
+      "italian": "culla",
+      "similar_foreign_term": "νάκη",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Nenna",
+      "italian": "bambina / nina (arcaico)",
+      "similar_foreign_term": "ninnus (evolutosi al femminile in ninna, nina e nenna) / nena",
+      "reference_languages": "latino tardo / spagnolo"
+    },
+    {
+      "neapolitan": "Ninno",
+      "italian": "bambino / nino (arcaico)",
+      "similar_foreign_term": "ninnus (evolutosi al maschile in ninno, nino e nini) / niño",
+      "reference_languages": "latino tardo / spagnolo"
+    },
+    {
+      "neapolitan": "Pàccaro",
+      "italian": "schiaffo",
+      "similar_foreign_term": "πᾶς (pâs) \"tutto\" e χείρ (chéir) \"mano\"",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Papéle papéle",
+      "italian": "lentamente oppure chiaramente",
+      "similar_foreign_term": "πάπος (pápos) con raddoppiamento del sintagma (lento lento, sciolto sciolto)",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Papóscia",
+      "italian": "pantofola",
+      "similar_foreign_term": "bābūsh",
+      "reference_languages": "arabo"
+    },
+    {
+      "neapolitan": "Pastenaca",
+      "italian": "carota",
+      "similar_foreign_term": "pastinaca",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Pazzià",
+      "italian": "giocare / scherzare / pazzia (col significato di disturbo mentale)",
+      "similar_foreign_term": "pactiare / παίζω (paízō)",
+      "reference_languages": "latino / greco antico"
+    },
+    {
+      "neapolitan": "Pesóne",
+      "italian": "affitto, pigione",
+      "similar_foreign_term": "pesionem / pension",
+      "reference_languages": "latino volgare / francese"
+    },
+    {
+      "neapolitan": "Petàccia",
+      "italian": "straccio da cucina",
+      "similar_foreign_term": "pittacium",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Petrusino (petrosino)",
+      "italian": "prezzemolo",
+      "similar_foreign_term": "πετροσέλινον (petrosélinon)",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Piglià père",
+      "italian": "prendere fuoco",
+      "similar_foreign_term": "πῦρ (pyr) \"fuoco\"",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Pressa",
+      "italian": "fretta",
+      "similar_foreign_term": "pressare",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Purtuallo",
+      "italian": "arancia",
+      "similar_foreign_term": "πορτοκάλι / البرتقالي (burtuqaliu)",
+      "reference_languages": "greco bizantino / arabo"
+    },
+    {
+      "neapolitan": "Puteca (poteca)",
+      "italian": "bottega / negozio",
+      "similar_foreign_term": "apotheca / ἀποθήκη (apothéke) / boutique",
+      "reference_languages": "latino / greco antico / francese"
+    },
+    {
+      "neapolitan": "Ràggia",
+      "italian": "rabbia",
+      "similar_foreign_term": "rage",
+      "reference_languages": "francese"
+    },
+    {
+      "neapolitan": "Rammàggio",
+      "italian": "danno",
+      "similar_foreign_term": "dommage",
+      "reference_languages": "francese"
+    },
+    {
+      "neapolitan": "Rastrà",
+      "italian": "trascinare",
+      "similar_foreign_term": "arrastrar",
+      "reference_languages": "spagnolo"
+    },
+    {
+      "neapolitan": "Rilòrgio",
+      "italian": "orologio",
+      "similar_foreign_term": "horologium / ὡρολόγιον (horológion)",
+      "reference_languages": "latino / greco"
+    },
+    {
+      "neapolitan": "Sarvietta",
+      "italian": "tovagliolo",
+      "similar_foreign_term": "serviette / servilleta",
+      "reference_languages": "francese / spagnolo"
+    },
+    {
+      "neapolitan": "Sciuscià",
+      "italian": "lustrascarpe",
+      "similar_foreign_term": "shoe-shine",
+      "reference_languages": "inglese"
+    },
+    {
+      "neapolitan": "Sechenenza",
+      "italian": "cosa di basso valore/ bassa qualità",
+      "similar_foreign_term": "second hand (seconda mano)",
+      "reference_languages": "inglese"
+    },
+    {
+      "neapolitan": "Sorice",
+      "italian": "topo",
+      "similar_foreign_term": "sorex soricis / șoarece",
+      "reference_languages": "latino / rumeno"
+    },
+    {
+      "neapolitan": "Socra",
+      "italian": "suocera",
+      "similar_foreign_term": "socrus / sogra / suegra / sogra / soacră",
+      "reference_languages": "latino / catalano / spagnolo / portoghese / rumeno"
+    },
+    {
+      "neapolitan": "Sparadrappo",
+      "italian": "cerotto",
+      "similar_foreign_term": "esparadrapo / sparadrap / esparadrap",
+      "reference_languages": "spagnolo / francese / catalano"
+    },
+    {
+      "neapolitan": "Sparagno",
+      "italian": "risparmio",
+      "similar_foreign_term": "sparanjan / épargne (espargne)",
+      "reference_languages": "germanico / francese (antico francese)"
+    },
+    {
+      "neapolitan": "Tamarro",
+      "italian": "zotico",
+      "similar_foreign_term": "al-tamar (mercante di datteri)",
+      "reference_languages": "arabo"
+    },
+    {
+      "neapolitan": "Tavúto",
+      "italian": "bara",
+      "similar_foreign_term": "ataúd / taüt / تَابُوت (tābūt)",
+      "reference_languages": "spagnolo / catalano / arabo"
+    },
+    {
+      "neapolitan": "Tècchete",
+      "italian": "prendi, eccoti",
+      "similar_foreign_term": "te eccu(m) te",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Tené (Ténere)",
+      "italian": "avere",
+      "similar_foreign_term": "tenere / tener",
+      "reference_languages": "latino / spagnolo"
+    },
+    {
+      "neapolitan": "Tèsta",
+      "italian": "vaso (da fiori)",
+      "similar_foreign_term": "testa",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Tirabbusció",
+      "italian": "cavatappi",
+      "similar_foreign_term": "tire-bouchon",
+      "reference_languages": "francese"
+    },
+    {
+      "neapolitan": "Trasì",
+      "italian": "entrare",
+      "similar_foreign_term": "transire (oltrepassare, recarsi)",
+      "reference_languages": "latino"
+    },
+    {
+      "neapolitan": "Zéngaro",
+      "italian": "zingaro",
+      "similar_foreign_term": "ἀθίγγανοι (athínganoi)",
+      "reference_languages": "greco bizantino"
+    },
+    {
+      "neapolitan": "Zimmaro",
+      "italian": "caprone",
+      "similar_foreign_term": "χιμμάρος (chimmáros)",
+      "reference_languages": "greco antico"
+    },
+    {
+      "neapolitan": "Zoccola",
+      "italian": "topo / ratto di fogna",
+      "similar_foreign_term": "sorcŭla",
+      "reference_languages": "latino"
+    }
+  ],
+  "meta": {
+    "title": "Lessico del dialetto napoletano a confronto con l’italiano - Free Download",
+    "description": "Parole del dialetto napoletano con il corrispondente in italiano standard e termini simili in altre lingue. Contains 80 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lessico del dialetto napoletano a confronto con l’italiano | ListBase",
+    "seo_description": "Download Lessico del dialetto napoletano a confronto con l’italiano — 80 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 80 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Dialetto_napoletano"
+    ]
+  }
+}

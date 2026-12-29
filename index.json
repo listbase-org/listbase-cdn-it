@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-28T02:21:24.910Z",
-  "total_datasets": 657,
-  "total_records": 159191,
+  "generated": "2026-12-29T02:33:29.090Z",
+  "total_datasets": 658,
+  "total_records": 159271,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -3600,6 +3600,31 @@
         "xlsx": {
           "name": "it-aziende-remote-marketing-writing_IT.xlsx",
           "size": 10696
+        }
+      }
+    },
+    {
+      "id": "it-lessico-dialetto-napoletano",
+      "name": "Lessico del dialetto napoletano a confronto con l’italiano",
+      "category": "language",
+      "record_count": 80,
+      "columns": [
+        "neapolitan",
+        "italian",
+        "similar_foreign_term",
+        "reference_languages"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Dialetto_napoletano",
+      "updated": "2026-12",
+      "size": 16949,
+      "files": {
+        "csv": {
+          "name": "it-lessico-dialetto-napoletano_IT.csv",
+          "size": 6343
+        },
+        "xlsx": {
+          "name": "it-lessico-dialetto-napoletano_IT.xlsx",
+          "size": 11265
         }
       }
     },
