@@ -1,0 +1,506 @@
+{
+  "id": "it-festivalbar-edizioni-vincitori",
+  "name": "Festivalbar: edizioni, presentatori e vincitori",
+  "title": "Festivalbar: edizioni, presentatori e vincitori",
+  "description": "Edizioni del Festivalbar italiano con emittente, presentatori, brani vincitori e altri premi.",
+  "category": "music",
+  "source": "https://it.wikipedia.org/wiki/Festivalbar",
+  "source_url": "https://it.wikipedia.org/wiki/Festivalbar",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "broadcaster",
+      "label": "Broadcaster",
+      "type": "string"
+    },
+    {
+      "key": "presenters",
+      "label": "Presenters",
+      "type": "string"
+    },
+    {
+      "key": "winning_song",
+      "label": "Winning Song",
+      "type": "string"
+    },
+    {
+      "key": "disco_verde",
+      "label": "Disco Verde",
+      "type": "string"
+    },
+    {
+      "key": "album_award",
+      "label": "Album Award",
+      "type": "string"
+    },
+    {
+      "key": "radio_award",
+      "label": "Radio Award",
+      "type": "string"
+    },
+    {
+      "key": "italian_revelation",
+      "label": "Italian Revelation",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "year": "1964",
+      "broadcaster": "Radio Juke-Box",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Bobby Solo – Credi a me",
+      "disco_verde": "Non assegnato",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1965",
+      "broadcaster": "Radio Juke-Box",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Petula Clark – Ciao ciao",
+      "disco_verde": "Non assegnato",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1966",
+      "broadcaster": "Radio Juke-Box",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Caterina Caselli – Perdono",
+      "disco_verde": "Non assegnato",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1967",
+      "broadcaster": "Rai 2",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Rocky Roberts – Stasera mi butto",
+      "disco_verde": "Al Bano - Nel sole",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1968",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti; Rosanna Vaudetti",
+      "winning_song": "Adamo – Affida una lacrima al vento",
+      "disco_verde": "Sergio Leonardi – Non ti scordar di me",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1969",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Lucio Battisti – Acqua azzurra, acqua chiara",
+      "disco_verde": "Romina Power – Acqua di mare",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1970",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti; Rosanna Vaudetti",
+      "winning_song": "Lucio Battisti – Fiori rosa fiori di pesco",
+      "disco_verde": "Christian – Firmamento",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1971",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Demis Roussos – We Shall Dance",
+      "disco_verde": "Non assegnato",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1972",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Mia Martini – Piccolo uomo",
+      "disco_verde": "Non assegnato",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1973",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Mia Martini – Minuetto Marcella Bella – Io domani",
+      "disco_verde": "Ciro Dammicco – Un uomo nella vita La Bionda – Chi?",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1974",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Claudio Baglioni – E tu...",
+      "disco_verde": "Non assegnato",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1975",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Drupi – Due Gloria Gaynor – Reach Out (I'll Be There)",
+      "disco_verde": "Non assegnato",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1976",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Gianni Bella – Non si può morire dentro",
+      "disco_verde": "Riccardo Fogli – Mondo",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1977",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Umberto Tozzi – Ti amo",
+      "disco_verde": "Gli Opera – Stelle su di noi Tombstones – Maledentro El Pasador – Amada mia, amore mio",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1978",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Alunni del Sole – Liù Kate Bush – Wuthering Heights",
+      "disco_verde": "Pino Daniele – Ca' Calore Walter Foini – Una donna, una storia",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1979",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Alan Sorrenti – Tu sei l'unica donna per me",
+      "disco_verde": "Euro Cristiani – L'amore è quando non c'è più",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1980",
+      "broadcaster": "Rai 1",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Miguel Bosé – Olympic Games",
+      "disco_verde": "Alex Damiani – Cambierò, cambierai",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1981",
+      "broadcaster": "Rai 2",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Rettore – Donatella",
+      "disco_verde": "Accademia – Il cavaliere del vento",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1982",
+      "broadcaster": "Rai 2",
+      "presenters": "Vittorio Salvetti",
+      "winning_song": "Loredana Bertè – Non sono una signora Miguel Bosé – Bravi ragazzi Ron – Anima",
+      "disco_verde": "Giuni Russo – Un'estate al mare",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1983",
+      "broadcaster": "Canale 5",
+      "presenters": "Claudio Cecchetto; Marina Perzy; Eleonora Brigliadori",
+      "winning_song": "Vasco Rossi – Bollicine",
+      "disco_verde": "Scialpi – Rocking Rolling",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1984",
+      "broadcaster": "Canale 5",
+      "presenters": "Claudio Cecchetto; Ramona Dell'Abate",
+      "winning_song": "Gianna Nannini – Fotoromanza",
+      "disco_verde": "Champagne Molotov – C'è la neve Luca Carboni – Ci stiamo sbagliando Raf – Self Control",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1985",
+      "broadcaster": "Canale 5",
+      "presenters": "Vittorio Salvetti; Gabriella Carlucci; Licia Colò; Susanna Messaggio",
+      "winning_song": "Righeira – L'estate sta finendo",
+      "disco_verde": "Baltimora – Tarzan Boy",
+      "album_award": "Non assegnato",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1986",
+      "broadcaster": "Canale 5",
+      "presenters": "Claudio Cecchetto; Gerry Scotti; Susanna Messaggio",
+      "winning_song": "Tracy Spencer – Run to Me",
+      "disco_verde": "Spagna – Easy Lady Schirone – Onde",
+      "album_award": "Eros Ramazzotti – Nuovi eroi",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1987",
+      "broadcaster": "Canale 5",
+      "presenters": "Claudio Cecchetto; Andrea Salvetti; Susanna Messaggio",
+      "winning_song": "Spagna – Dance Dance Dance",
+      "disco_verde": "Kiki Gaida – Isole Vergini",
+      "album_award": "Zucchero – Blue's",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1988",
+      "broadcaster": "Canale 5",
+      "presenters": "Gerry Scotti; Andrea Salvetti",
+      "winning_song": "Scialpi e Scarlett – Pregherei",
+      "disco_verde": "Ciao Fellini – La mia banda suona il rock",
+      "album_award": "Tullio De Piscopo – Bello carico",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1989",
+      "broadcaster": "Italia 1",
+      "presenters": "Gerry Scotti; Susanna Messaggio",
+      "winning_song": "Raf – Ti pretendo",
+      "disco_verde": "Ladri di Biciclette – Dr. Jazz & Mr. Funk",
+      "album_award": "Edoardo Bennato – Abbi dubbi",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1990",
+      "broadcaster": "Italia 1",
+      "presenters": "Gerry Scotti; Susanna Messaggio",
+      "winning_song": "Francesco Baccini e Ladri di Biciclette – Sotto questo sole",
+      "disco_verde": "Ligabue – Balliamo sul mondo",
+      "album_award": "Eros Ramazzotti – In ogni senso",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1991",
+      "broadcaster": "Italia 1",
+      "presenters": "Gerry Scotti; Susanna Messaggio; Sergio Vastano",
+      "winning_song": "Gino Paoli – Quattro amici",
+      "disco_verde": "Rosalinda Celentano – Quanti treni",
+      "album_award": "Marco Masini – Malinconoia",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1992",
+      "broadcaster": "Italia 1",
+      "presenters": "Gerry Scotti; Linda Lorenzi",
+      "winning_song": "Luca Carboni – Mare mare",
+      "disco_verde": "Non assegnato",
+      "album_award": "Roberto Vecchioni – Camper",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1993",
+      "broadcaster": "Italia 1",
+      "presenters": "Amadeus; Federica Panicucci; Fiorello; Claudio Cecchetto",
+      "winning_song": "Raf – Il battito animale",
+      "disco_verde": "Non assegnato",
+      "album_award": "883 – Nord sud ovest est",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1994",
+      "broadcaster": "Italia 1",
+      "presenters": "Amadeus; Federica Panicucci",
+      "winning_song": "Umberto Tozzi – Io muoio di te",
+      "disco_verde": "Non assegnato",
+      "album_award": "Miguel Bosé – Sotto il segno di Caino",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1995",
+      "broadcaster": "Italia 1",
+      "presenters": "Amadeus; Federica Panicucci; Laura Freddi",
+      "winning_song": "883 – Tieni il tempo",
+      "disco_verde": "Non assegnato",
+      "album_award": "Zucchero – Spirito DiVino",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "1996",
+      "broadcaster": "Italia 1",
+      "presenters": "Amadeus; Alessia Marcuzzi; Corona",
+      "winning_song": "Eros Ramazzotti – Più bella cosa",
+      "disco_verde": "Non assegnato",
+      "album_award": "Eros Ramazzotti – Dove c'è musica",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Articolo 31 – Tranqi Funky"
+    },
+    {
+      "year": "1997",
+      "broadcaster": "Italia 1",
+      "presenters": "Amadeus; Alessia Marcuzzi; Simona Ventura; Natalia Estrada; Elenoire Casalegno",
+      "winning_song": "Pino Daniele – Che male c'è",
+      "disco_verde": "Non assegnato",
+      "album_award": "Pino Daniele – Dimmi cosa succede sulla terra",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Paola & Chiara – Bella"
+    },
+    {
+      "year": "1998",
+      "broadcaster": "Italia 1",
+      "presenters": "Fiorello; Alessia Marcuzzi",
+      "winning_song": "Vasco Rossi – Io no",
+      "disco_verde": "Non assegnato",
+      "album_award": "Vasco Rossi – Canzoni per me",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Sottotono – Dimmi di sbagliato che c'è"
+    },
+    {
+      "year": "1999",
+      "broadcaster": "Italia 1",
+      "presenters": "Fiorello; Alessia Marcuzzi",
+      "winning_song": "Jovanotti – Un raggio di sole",
+      "disco_verde": "Non assegnato",
+      "album_award": "Jovanotti – Lorenzo 1999 - Capo Horn",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Alex Britti – Mi piaci"
+    },
+    {
+      "year": "2000",
+      "broadcaster": "Italia 1",
+      "presenters": "Fiorello; Alessia Marcuzzi",
+      "winning_song": "Lùnapop – Qualcosa di grande",
+      "disco_verde": "Non assegnato",
+      "album_award": "Ligabue – Miss Mondo",
+      "radio_award": "Paola & Chiara – Vamos a bailar (Esta vida nueva)",
+      "italian_revelation": "Non assegnato"
+    },
+    {
+      "year": "2001",
+      "broadcaster": "Italia 1",
+      "presenters": "Daniele Bossari; Alessia Marcuzzi; Natasha Stefanenko",
+      "winning_song": "Vasco Rossi – Ti prendo e ti porto via",
+      "disco_verde": "Non assegnato",
+      "album_award": "Vasco Rossi – Stupido Hotel",
+      "radio_award": "Raf – Infinito",
+      "italian_revelation": "Valeria Rossi – Tre parole"
+    },
+    {
+      "year": "2002",
+      "broadcaster": "Italia 1",
+      "presenters": "Daniele Bossari; Alessia Marcuzzi; Michelle Hunziker",
+      "winning_song": "Ligabue – Tutti vogliono viaggiare in prima",
+      "disco_verde": "Non assegnato",
+      "album_award": "Zucchero – Shake",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Tiziano Ferro – Rosso relativo"
+    },
+    {
+      "year": "2003",
+      "broadcaster": "Italia 1",
+      "presenters": "Marco Maccarini; Michelle Hunziker",
+      "winning_song": "Eros Ramazzotti – Un'emozione per sempre",
+      "disco_verde": "Non assegnato",
+      "album_award": "Eros Ramazzotti – 9",
+      "radio_award": "Neffa – Prima di andare via",
+      "italian_revelation": "Le Vibrazioni – In una notte d'estate"
+    },
+    {
+      "year": "2004",
+      "broadcaster": "Italia 1",
+      "presenters": "Marco Maccarini; Irene Grandi",
+      "winning_song": "Zucchero – Il grande Baboomba",
+      "disco_verde": "Non assegnato",
+      "album_award": "Biagio Antonacci – Convivendo - Parte I",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Luca Dirisio – Calma e sangue freddo"
+    },
+    {
+      "year": "2005",
+      "broadcaster": "Italia 1",
+      "presenters": "Fabio De Luigi; Vanessa Incontrada",
+      "winning_song": "Nek – Lascia che io sia",
+      "disco_verde": "Non assegnato",
+      "album_award": "Max Pezzali – TuttoMax",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Negramaro – Estate"
+    },
+    {
+      "year": "2006",
+      "broadcaster": "Italia 1",
+      "presenters": "Mago Forest; Cristina Chiabotto; Ilary Blasi",
+      "winning_song": "Ligabue – Happy Hour",
+      "disco_verde": "Non assegnato",
+      "album_award": "Gianna Nannini – Grazie",
+      "radio_award": "Non assegnato",
+      "italian_revelation": "Zero Assoluto – Sei parte di me"
+    },
+    {
+      "year": "2007",
+      "broadcaster": "Italia 1",
+      "presenters": "Enrico Silvestrin; Giulio Golia; Elisabetta Canalis",
+      "winning_song": "Negramaro – Parlami d'amore",
+      "disco_verde": "Non assegnato",
+      "album_award": "Biagio Antonacci – Vicky Love",
+      "radio_award": "Irene Grandi – Bruci la città",
+      "italian_revelation": "Non assegnato"
+    }
+  ],
+  "meta": {
+    "title": "Festivalbar: edizioni, presentatori e vincitori - Free Download",
+    "description": "Edizioni del Festivalbar italiano con emittente, presentatori, brani vincitori e altri premi. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Festivalbar: edizioni, presentatori e vincitori | ListBase",
+    "seo_description": "Download Festivalbar: edizioni, presentatori e vincitori — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Festivalbar"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-29T02:33:43.813Z",
-  "total_datasets": 659,
-  "total_records": 159302,
+  "generated": "2026-12-29T02:33:55.525Z",
+  "total_datasets": 660,
+  "total_records": 159346,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -4303,6 +4303,35 @@
         "xlsx": {
           "name": "it-festival-musicali-per-regione_IT.xlsx",
           "size": 12117
+        }
+      }
+    },
+    {
+      "id": "it-festivalbar-edizioni-vincitori",
+      "name": "Festivalbar: edizioni, presentatori e vincitori",
+      "category": "music",
+      "record_count": 44,
+      "columns": [
+        "year",
+        "broadcaster",
+        "presenters",
+        "winning_song",
+        "disco_verde",
+        "album_award",
+        "radio_award",
+        "italian_revelation"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Festivalbar",
+      "updated": "2026-12",
+      "size": 18190,
+      "files": {
+        "csv": {
+          "name": "it-festivalbar-edizioni-vincitori_IT.csv",
+          "size": 8081
+        },
+        "xlsx": {
+          "name": "it-festivalbar-edizioni-vincitori_IT.xlsx",
+          "size": 10790
         }
       }
     },
