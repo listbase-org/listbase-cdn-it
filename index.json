@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-29T02:33:29.090Z",
-  "total_datasets": 658,
-  "total_records": 159271,
+  "generated": "2026-12-29T02:33:43.813Z",
+  "total_datasets": 659,
+  "total_records": 159302,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -2479,6 +2479,30 @@
         "xlsx": {
           "name": "it-produzione-lattiero-casearia-per-anno_IT.xlsx",
           "size": 7871
+        }
+      }
+    },
+    {
+      "id": "it-ravioli-tradizionali-per-regione",
+      "name": "Ravioli e paste ripiene tradizionali per regione italiana",
+      "category": "food",
+      "record_count": 31,
+      "columns": [
+        "region",
+        "product",
+        "recognition"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Ravioli",
+      "updated": "2026-12",
+      "size": 5216,
+      "files": {
+        "csv": {
+          "name": "it-ravioli-tradizionali-per-regione_IT.csv",
+          "size": 1542
+        },
+        "xlsx": {
+          "name": "it-ravioli-tradizionali-per-regione_IT.xlsx",
+          "size": 7716
         }
       }
     },
