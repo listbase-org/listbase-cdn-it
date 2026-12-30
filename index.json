@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-29T02:33:55.525Z",
-  "total_datasets": 660,
-  "total_records": 159346,
+  "generated": "2026-12-30T02:31:32.564Z",
+  "total_datasets": 661,
+  "total_records": 159369,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tourism",
@@ -19616,6 +19616,30 @@
         "xlsx": {
           "name": "it-calendario-scolastico-2026-2027-regioni_IT.xlsx",
           "size": 7552
+        }
+      }
+    },
+    {
+      "id": "it-corrispondenza-era-fascista",
+      "name": "Corrispondenza tra era fascista e anni del calendario civile",
+      "category": "time",
+      "record_count": 23,
+      "columns": [
+        "fascist_era_year",
+        "start_year",
+        "end_year"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Era_fascista",
+      "updated": "2026-12",
+      "size": 3855,
+      "files": {
+        "csv": {
+          "name": "it-corrispondenza-era-fascista_IT.csv",
+          "size": 500
+        },
+        "xlsx": {
+          "name": "it-corrispondenza-era-fascista_IT.xlsx",
+          "size": 7223
         }
       }
     },
