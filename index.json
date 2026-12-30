@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-30T02:31:44.691Z",
-  "total_datasets": 662,
-  "total_records": 159380,
+  "generated": "2026-12-30T02:31:57.665Z",
+  "total_datasets": 663,
+  "total_records": 159399,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -414,6 +414,29 @@
         "xlsx": {
           "name": "it-cattedrali_IT.xlsx",
           "size": 25751
+        }
+      }
+    },
+    {
+      "id": "it-danze-popolari",
+      "name": "Danze popolari italiane",
+      "category": "culture",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Categoria:Danze_popolari_italiane",
+      "updated": "2026-12",
+      "size": 5936,
+      "files": {
+        "csv": {
+          "name": "it-danze-popolari_IT.csv",
+          "size": 3781
+        },
+        "xlsx": {
+          "name": "it-danze-popolari_IT.xlsx",
+          "size": 8598
         }
       }
     },
