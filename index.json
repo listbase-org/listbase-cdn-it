@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-30T02:31:32.564Z",
-  "total_datasets": 661,
-  "total_records": 159369,
+  "generated": "2026-12-30T02:31:44.691Z",
+  "total_datasets": 662,
+  "total_records": 159380,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -19505,6 +19505,29 @@
         "xlsx": {
           "name": "it-prefissi-telefonici_IT.xlsx",
           "size": 20314
+        }
+      }
+    },
+    {
+      "id": "it-satelliti-artificiali",
+      "name": "Satelliti artificiali italiani",
+      "category": "tech",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Categoria:Satelliti_artificiali_italiani",
+      "updated": "2026-12",
+      "size": 4057,
+      "files": {
+        "csv": {
+          "name": "it-satelliti-artificiali_IT.csv",
+          "size": 2252
+        },
+        "xlsx": {
+          "name": "it-satelliti-artificiali_IT.xlsx",
+          "size": 7742
         }
       }
     },
