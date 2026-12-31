@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-31T02:25:39.885Z",
-  "total_datasets": 664,
-  "total_records": 159444,
+  "generated": "2026-12-31T02:25:51.528Z",
+  "total_datasets": 665,
+  "total_records": 159470,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "food",
@@ -2265,6 +2265,29 @@
         "xlsx": {
           "name": "it-tresviri-monetales-eta-repubblicana_IT.xlsx",
           "size": 36893
+        }
+      }
+    },
+    {
+      "id": "it-tributi-in-italia",
+      "name": "Tributi in Italia",
+      "category": "finance",
+      "record_count": 26,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Categoria:Tributi_in_Italia",
+      "updated": "2026-12",
+      "size": 9244,
+      "files": {
+        "csv": {
+          "name": "it-tributi-in-italia_IT.csv",
+          "size": 6759
+        },
+        "xlsx": {
+          "name": "it-tributi-in-italia_IT.xlsx",
+          "size": 9546
         }
       }
     },
