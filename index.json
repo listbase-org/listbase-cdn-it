@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-30T02:31:57.665Z",
-  "total_datasets": 663,
-  "total_records": 159399,
+  "generated": "2026-12-31T02:25:39.885Z",
+  "total_datasets": 664,
+  "total_records": 159444,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tourism",
@@ -19686,6 +19686,29 @@
         "xlsx": {
           "name": "it-corrispondenza-era-fascista_IT.xlsx",
           "size": 7223
+        }
+      }
+    },
+    {
+      "id": "it-festivita-cattoliche-sicilia",
+      "name": "Festività cattoliche della Sicilia",
+      "category": "time",
+      "record_count": 45,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Categoria:Festività_cattoliche_della_Sicilia",
+      "updated": "2026-12",
+      "size": 14044,
+      "files": {
+        "csv": {
+          "name": "it-festivita-cattoliche-sicilia_IT.csv",
+          "size": 10488
+        },
+        "xlsx": {
+          "name": "it-festivita-cattoliche-sicilia_IT.xlsx",
+          "size": 10982
         }
       }
     },
