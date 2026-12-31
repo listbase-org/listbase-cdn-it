@@ -1,12 +1,12 @@
 {
   "lang": "it",
-  "generated": "2026-12-31T02:25:51.528Z",
-  "total_datasets": 665,
-  "total_records": 159470,
+  "generated": "2026-12-31T02:26:03.131Z",
+  "total_datasets": 666,
+  "total_records": 159489,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "culture",
@@ -314,6 +314,29 @@
         "xlsx": {
           "name": "it-razze-bovine-italiane_IT.xlsx",
           "size": 7342
+        }
+      }
+    },
+    {
+      "id": "it-razze-di-polli-italiane",
+      "name": "Razze di polli di origine italiana",
+      "category": "agriculture",
+      "record_count": 19,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Categoria:Razze_di_polli_di_origine_italiana",
+      "updated": "2026-12",
+      "size": 5696,
+      "files": {
+        "csv": {
+          "name": "it-razze-di-polli-italiane_IT.csv",
+          "size": 3418
+        },
+        "xlsx": {
+          "name": "it-razze-di-polli-italiane_IT.xlsx",
+          "size": 8257
         }
       }
     },
