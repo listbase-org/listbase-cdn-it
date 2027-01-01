@@ -1,0 +1,160 @@
+{
+  "id": "it-liceo-classico-quadro-orario",
+  "name": "Quadro orario del liceo classico (dal 2010)",
+  "title": "Quadro orario del liceo classico (dal 2010)",
+  "description": "Ore settimanali per ciascuna disciplina nei cinque anni del liceo classico secondo l’ordinamento vigente dal 2010.",
+  "category": "education",
+  "source": "https://it.wikipedia.org/wiki/Liceo_classico",
+  "source_url": "https://it.wikipedia.org/wiki/Liceo_classico",
+  "updated": "2027-01",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "subject",
+      "label": "Subject",
+      "type": "string"
+    },
+    {
+      "key": "year_1_hours",
+      "label": "Year 1 Hours",
+      "type": "number"
+    },
+    {
+      "key": "year_2_hours",
+      "label": "Year 2 Hours",
+      "type": "number"
+    },
+    {
+      "key": "year_3_hours",
+      "label": "Year 3 Hours",
+      "type": "number"
+    },
+    {
+      "key": "year_4_hours",
+      "label": "Year 4 Hours",
+      "type": "number"
+    },
+    {
+      "key": "year_5_hours",
+      "label": "Year 5 Hours",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "subject": "Lingua e letteratura italiana",
+      "year_1_hours": "4",
+      "year_2_hours": "4",
+      "year_3_hours": "4",
+      "year_4_hours": "4",
+      "year_5_hours": "4"
+    },
+    {
+      "subject": "Lingua e cultura latina",
+      "year_1_hours": "5",
+      "year_2_hours": "5",
+      "year_3_hours": "4",
+      "year_4_hours": "4",
+      "year_5_hours": "4"
+    },
+    {
+      "subject": "Lingua e cultura greca",
+      "year_1_hours": "4",
+      "year_2_hours": "4",
+      "year_3_hours": "3",
+      "year_4_hours": "3",
+      "year_5_hours": "3"
+    },
+    {
+      "subject": "Lingua e cultura straniera",
+      "year_1_hours": "3",
+      "year_2_hours": "3",
+      "year_3_hours": "3",
+      "year_4_hours": "3",
+      "year_5_hours": "3"
+    },
+    {
+      "subject": "Storia e geografia",
+      "year_1_hours": "3",
+      "year_2_hours": "3",
+      "year_3_hours": "-",
+      "year_4_hours": "-",
+      "year_5_hours": "-"
+    },
+    {
+      "subject": "Storia",
+      "year_1_hours": "-",
+      "year_2_hours": "-",
+      "year_3_hours": "3",
+      "year_4_hours": "3",
+      "year_5_hours": "3"
+    },
+    {
+      "subject": "Filosofia",
+      "year_1_hours": "-",
+      "year_2_hours": "-",
+      "year_3_hours": "3",
+      "year_4_hours": "3",
+      "year_5_hours": "3"
+    },
+    {
+      "subject": "Matematica",
+      "year_1_hours": "3",
+      "year_2_hours": "3",
+      "year_3_hours": "2",
+      "year_4_hours": "2",
+      "year_5_hours": "2"
+    },
+    {
+      "subject": "Fisica",
+      "year_1_hours": "-",
+      "year_2_hours": "-",
+      "year_3_hours": "2",
+      "year_4_hours": "2",
+      "year_5_hours": "2"
+    },
+    {
+      "subject": "Scienze naturali",
+      "year_1_hours": "2",
+      "year_2_hours": "2",
+      "year_3_hours": "2",
+      "year_4_hours": "2",
+      "year_5_hours": "2"
+    },
+    {
+      "subject": "Storia dell'arte",
+      "year_1_hours": "-",
+      "year_2_hours": "-",
+      "year_3_hours": "2",
+      "year_4_hours": "2",
+      "year_5_hours": "2"
+    },
+    {
+      "subject": "Scienze motorie e sportive",
+      "year_1_hours": "2",
+      "year_2_hours": "2",
+      "year_3_hours": "2",
+      "year_4_hours": "2",
+      "year_5_hours": "2"
+    },
+    {
+      "subject": "Religione cattolica o attività alternative",
+      "year_1_hours": "1",
+      "year_2_hours": "1",
+      "year_3_hours": "1",
+      "year_4_hours": "1",
+      "year_5_hours": "1"
+    }
+  ],
+  "meta": {
+    "title": "Quadro orario del liceo classico (dal 2010) - Free Download",
+    "description": "Ore settimanali per ciascuna disciplina nei cinque anni del liceo classico secondo l’ordinamento vigente dal 2010. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Quadro orario del liceo classico (dal 2010) | ListBase",
+    "seo_description": "Download Quadro orario del liceo classico (dal 2010) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Liceo_classico"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2026-12-31T02:26:03.131Z",
-  "total_datasets": 666,
-  "total_records": 159489,
+  "generated": "2027-01-01T02:21:28.199Z",
+  "total_datasets": 667,
+  "total_records": 159502,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "entertainment",
@@ -1143,6 +1143,33 @@
         "xlsx": {
           "name": "it-istruzione-terziaria-per-regione_IT.xlsx",
           "size": 8905
+        }
+      }
+    },
+    {
+      "id": "it-liceo-classico-quadro-orario",
+      "name": "Quadro orario del liceo classico (dal 2010)",
+      "category": "education",
+      "record_count": 13,
+      "columns": [
+        "subject",
+        "year_1_hours",
+        "year_2_hours",
+        "year_3_hours",
+        "year_4_hours",
+        "year_5_hours"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Liceo_classico",
+      "updated": "2027-01",
+      "size": 4236,
+      "files": {
+        "csv": {
+          "name": "it-liceo-classico-quadro-orario_IT.csv",
+          "size": 636
+        },
+        "xlsx": {
+          "name": "it-liceo-classico-quadro-orario_IT.xlsx",
+          "size": 7200
         }
       }
     },
