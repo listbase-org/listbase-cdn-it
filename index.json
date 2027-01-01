@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2027-01-01T02:21:37.168Z",
-  "total_datasets": 668,
-  "total_records": 159517,
+  "generated": "2027-01-01T02:21:45.605Z",
+  "total_datasets": 669,
+  "total_records": 159574,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -3615,6 +3615,32 @@
         "xlsx": {
           "name": "it-sovrani-longobardi_IT.xlsx",
           "size": 9419
+        }
+      }
+    },
+    {
+      "id": "it-terremoti-xix-secolo",
+      "name": "Terremoti in Italia nel XIX secolo",
+      "category": "history",
+      "record_count": 57,
+      "columns": [
+        "date",
+        "location",
+        "magnitude",
+        "area_and_description",
+        "casualties"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Terremoti_in_Italia_nel_XIX_secolo",
+      "updated": "2027-01",
+      "size": 24321,
+      "files": {
+        "csv": {
+          "name": "it-terremoti-xix-secolo_IT.csv",
+          "size": 15916
+        },
+        "xlsx": {
+          "name": "it-terremoti-xix-secolo_IT.xlsx",
+          "size": 14789
         }
       }
     },
