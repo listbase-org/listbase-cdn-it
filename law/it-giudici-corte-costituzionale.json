@@ -1,0 +1,196 @@
+{
+  "id": "it-giudici-corte-costituzionale",
+  "name": "Giudici in carica della Corte costituzionale italiana",
+  "title": "Giudici in carica della Corte costituzionale italiana",
+  "description": "Composizione della Corte costituzionale italiana con ruolo, date di designazione e giuramento, scadenza del mandato e autorità designante.",
+  "category": "law",
+  "source": "https://it.wikipedia.org/wiki/Corte_costituzionale_(Italia)",
+  "source_url": "https://it.wikipedia.org/wiki/Corte_costituzionale_(Italia)",
+  "updated": "2027-01",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "type": "string"
+    },
+    {
+      "key": "nomination",
+      "label": "Nomination",
+      "type": "string"
+    },
+    {
+      "key": "oath",
+      "label": "Oath",
+      "type": "string"
+    },
+    {
+      "key": "term_end",
+      "label": "Term End",
+      "type": "string"
+    },
+    {
+      "key": "qualification",
+      "label": "Qualification",
+      "type": "string"
+    },
+    {
+      "key": "appointing_authority",
+      "label": "Appointing Authority",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Francesco Viganò",
+      "role": "Presidente",
+      "nomination": "24 febbraio 2018",
+      "oath": "8 marzo 2018",
+      "term_end": "8 marzo 2027",
+      "qualification": "Professore ordinario",
+      "appointing_authority": "Presidente della Repubblica (Mattarella)"
+    },
+    {
+      "name": "Luca Antonini",
+      "role": "Vicepresidente",
+      "nomination": "19 luglio 2018",
+      "oath": "26 luglio 2018",
+      "term_end": "26 luglio 2027",
+      "qualification": "Professore ordinario",
+      "appointing_authority": "Parlamento in seduta comune (XVIII legislatura)"
+    },
+    {
+      "name": "Stefano Petitti",
+      "role": "Vicepresidente",
+      "nomination": "28 novembre 2019",
+      "oath": "10 dicembre 2019",
+      "term_end": "10 dicembre 2028",
+      "qualification": "Magistrato ordinario giudicante",
+      "appointing_authority": "Corte di cassazione"
+    },
+    {
+      "name": "Angelo Buscema",
+      "role": "Componente",
+      "nomination": "12 luglio 2020",
+      "oath": "15 settembre 2020",
+      "term_end": "15 settembre 2029",
+      "qualification": "Magistrato contabile",
+      "appointing_authority": "Corte dei conti"
+    },
+    {
+      "name": "Emanuela Navarretta",
+      "role": "Componente",
+      "nomination": "9 settembre 2020",
+      "oath": "15 settembre 2020",
+      "term_end": "15 settembre 2029",
+      "qualification": "Professoressa ordinaria",
+      "appointing_authority": "Presidente della Repubblica (Mattarella)"
+    },
+    {
+      "name": "Maria Rosaria San Giorgio",
+      "role": "Componente",
+      "nomination": "16 dicembre 2020",
+      "oath": "17 dicembre 2020",
+      "term_end": "17 dicembre 2029",
+      "qualification": "Magistrata ordinaria giudicante",
+      "appointing_authority": "Corte di cassazione"
+    },
+    {
+      "name": "Filippo Patroni Griffi",
+      "role": "Componente",
+      "nomination": "15 dicembre 2021",
+      "oath": "29 gennaio 2022",
+      "term_end": "29 gennaio 2031",
+      "qualification": "Magistrato amministrativo",
+      "appointing_authority": "Consiglio di Stato"
+    },
+    {
+      "name": "Marco D'Alberti",
+      "role": "Componente",
+      "nomination": "15 settembre 2022",
+      "oath": "20 settembre 2022",
+      "term_end": "20 settembre 2031",
+      "qualification": "Professore ordinario",
+      "appointing_authority": "Presidente della Repubblica (Mattarella)"
+    },
+    {
+      "name": "Giovanni Pitruzzella",
+      "role": "Componente",
+      "nomination": "6 novembre 2023",
+      "oath": "14 novembre 2023",
+      "term_end": "14 novembre 2032",
+      "qualification": "Professore ordinario",
+      "appointing_authority": "Presidente della Repubblica (Mattarella)"
+    },
+    {
+      "name": "Antonella Sciarrone Alibrandi",
+      "role": "Componente",
+      "nomination": "6 novembre 2023",
+      "oath": "14 novembre 2023",
+      "term_end": "14 novembre 2032",
+      "qualification": "Professoressa ordinaria",
+      "appointing_authority": "Presidente della Repubblica (Mattarella)"
+    },
+    {
+      "name": "Massimo Luciani",
+      "role": "Componente",
+      "nomination": "13 febbraio 2025",
+      "oath": "19 febbraio 2025",
+      "term_end": "19 febbraio 2034",
+      "qualification": "Professore ordinario",
+      "appointing_authority": "Parlamento in seduta comune (XIX legislatura)"
+    },
+    {
+      "name": "Maria Alessandra Sandulli",
+      "role": "Componente",
+      "nomination": "13 febbraio 2025",
+      "oath": "19 febbraio 2025",
+      "term_end": "19 febbraio 2034",
+      "qualification": "Professoressa ordinaria",
+      "appointing_authority": "Parlamento in seduta comune (XIX legislatura)"
+    },
+    {
+      "name": "Roberto Cassinelli",
+      "role": "Componente",
+      "nomination": "13 febbraio 2025",
+      "oath": "19 febbraio 2025",
+      "term_end": "19 febbraio 2034",
+      "qualification": "Avvocato",
+      "appointing_authority": "Parlamento in seduta comune (XIX legislatura)"
+    },
+    {
+      "name": "Francesco Saverio Marini",
+      "role": "Componente",
+      "nomination": "13 febbraio 2025",
+      "oath": "19 febbraio 2025",
+      "term_end": "19 febbraio 2034",
+      "qualification": "Professore ordinario",
+      "appointing_authority": "Parlamento in seduta comune (XIX legislatura)"
+    },
+    {
+      "name": "Alberto Giusti",
+      "role": "Componente",
+      "nomination": "26 ottobre 2026",
+      "oath": "16 novembre 2026",
+      "term_end": "16 novembre 2035",
+      "qualification": "Magistrato ordinario giudicante",
+      "appointing_authority": "Corte di cassazione"
+    }
+  ],
+  "meta": {
+    "title": "Giudici in carica della Corte costituzionale italiana - Free Download",
+    "description": "Composizione della Corte costituzionale italiana con ruolo, date di designazione e giuramento, scadenza del mandato e autorità designante. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Giudici in carica della Corte costituzionale italiana | ListBase",
+    "seo_description": "Download Giudici in carica della Corte costituzionale italiana — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Corte_costituzionale_(Italia)"
+    ]
+  }
+}

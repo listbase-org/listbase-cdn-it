@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2027-01-01T02:21:28.199Z",
-  "total_datasets": 667,
-  "total_records": 159502,
+  "generated": "2027-01-01T02:21:37.168Z",
+  "total_datasets": 668,
+  "total_records": 159517,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -4008,6 +4008,34 @@
         "xlsx": {
           "name": "it-corti-d-appello_IT.xlsx",
           "size": 7403
+        }
+      }
+    },
+    {
+      "id": "it-giudici-corte-costituzionale",
+      "name": "Giudici in carica della Corte costituzionale italiana",
+      "category": "law",
+      "record_count": 15,
+      "columns": [
+        "name",
+        "role",
+        "nomination",
+        "oath",
+        "term_end",
+        "qualification",
+        "appointing_authority"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Corte_costituzionale_(Italia)",
+      "updated": "2027-01",
+      "size": 6597,
+      "files": {
+        "csv": {
+          "name": "it-giudici-corte-costituzionale_IT.csv",
+          "size": 2402
+        },
+        "xlsx": {
+          "name": "it-giudici-corte-costituzionale_IT.xlsx",
+          "size": 7834
         }
       }
     },
