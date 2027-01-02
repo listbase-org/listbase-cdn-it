@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2027-01-01T02:21:45.605Z",
-  "total_datasets": 669,
-  "total_records": 159574,
+  "generated": "2027-01-02T02:24:27.423Z",
+  "total_datasets": 670,
+  "total_records": 159630,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "environment",
@@ -1572,6 +1572,32 @@
         "xlsx": {
           "name": "it-leone-d-oro-miglior-film_IT.xlsx",
           "size": 10728
+        }
+      }
+    },
+    {
+      "id": "it-palio-di-siena-straordinari",
+      "name": "Vincitori dei Palii straordinari di Siena",
+      "category": "entertainment",
+      "record_count": 56,
+      "columns": [
+        "date",
+        "contrada",
+        "jockey",
+        "horse",
+        "dedication"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Palio_di_Siena",
+      "updated": "2027-01",
+      "size": 14594,
+      "files": {
+        "csv": {
+          "name": "it-palio-di-siena-straordinari_IT.csv",
+          "size": 7429
+        },
+        "xlsx": {
+          "name": "it-palio-di-siena-straordinari_IT.xlsx",
+          "size": 10730
         }
       }
     },

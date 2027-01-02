@@ -1,0 +1,443 @@
+{
+  "id": "it-palio-di-siena-straordinari",
+  "name": "Vincitori dei Palii straordinari di Siena",
+  "title": "Vincitori dei Palii straordinari di Siena",
+  "description": "Elenco dei Palii straordinari di Siena con data, contrada vincitrice, fantino, cavallo e dedica.",
+  "category": "entertainment",
+  "source": "https://it.wikipedia.org/wiki/Palio_di_Siena",
+  "source_url": "https://it.wikipedia.org/wiki/Palio_di_Siena",
+  "updated": "2027-01",
+  "record_count": 56,
+  "columns": [
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "contrada",
+      "label": "Contrada",
+      "type": "string"
+    },
+    {
+      "key": "jockey",
+      "label": "Jockey",
+      "type": "string"
+    },
+    {
+      "key": "horse",
+      "label": "Horse",
+      "type": "string"
+    },
+    {
+      "key": "dedication",
+      "label": "Dedication",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "date": "6 novembre 1650",
+      "contrada": "Drago",
+      "jockey": "Simone Pulcinelli detto Mone",
+      "horse": "?",
+      "dedication": "In onore del Granduca Ferdinando II de' Medici."
+    },
+    {
+      "date": "27 aprile 1655",
+      "contrada": "Giraffa",
+      "jockey": "Detto Bacchino",
+      "horse": "?",
+      "dedication": "Per l'elezione di Papa Alessandro VII, senese di nascita."
+    },
+    {
+      "date": "7 giugno 1676",
+      "contrada": "Onda",
+      "jockey": "Detto Bacchino",
+      "horse": "Barberino",
+      "dedication": "In onore della consorte del Principe Don Agostino Chigi."
+    },
+    {
+      "date": "8 giugno 1680",
+      "contrada": "Nicchio",
+      "jockey": "Simone Destrieri detto Granchio",
+      "horse": "?",
+      "dedication": "In onore del Granduca di Toscana Cosimo III dei Medici e la sua consorte."
+    },
+    {
+      "date": "28 giugno 1682",
+      "contrada": "Drago",
+      "jockey": "Pavolo Roncucci detto Pavolino",
+      "horse": "?",
+      "dedication": "In onore del governatore di Siena Francesco Maria de' Medici."
+    },
+    {
+      "date": "6 giugno 1683",
+      "contrada": "Bruco",
+      "jockey": "Detto Monco",
+      "horse": "?",
+      "dedication": "In onore del governatore di Siena Francesco Maria de' Medici e di sua madre."
+    },
+    {
+      "date": "17 settembre 1683",
+      "contrada": "Nicchio",
+      "jockey": "Simone Destrieri detto Granchio",
+      "horse": "?",
+      "dedication": "In onore della Natività della Vergine."
+    },
+    {
+      "date": "9 settembre 1685",
+      "contrada": "Selva",
+      "jockey": "Pavolo Roncucci detto Pavolino",
+      "horse": "?",
+      "dedication": "Per festeggiare la sconfitta turca a Vienna."
+    },
+    {
+      "date": "3 luglio 1712",
+      "contrada": "Chiocciola",
+      "jockey": "Giuseppe Maria Bartaletti detto Strega",
+      "horse": "Baio di Siena",
+      "dedication": "Elezione a Cardinale di Giovanni Battista Tolomei."
+    },
+    {
+      "date": "2 luglio 1717",
+      "contrada": "Torre",
+      "jockey": "Giuseppe Maria Bartaletti detto Strega",
+      "horse": "Gioia",
+      "dedication": "Venuta a Siena della nuova Governatrice Principessa Violante Beatrice di Baviera."
+    },
+    {
+      "date": "1º maggio 1722",
+      "contrada": "Tartuca",
+      "jockey": "Giuseppe Maria Bartaletti detto Strega",
+      "horse": "Belladonna",
+      "dedication": "Principi di Baviera Carlo Alberto e Ferdinando Maria, e Giovanni Teodoro vescovo di Ratisbona."
+    },
+    {
+      "date": "2 aprile 1739",
+      "contrada": "Bruco",
+      "jockey": "Antonio Crognolini detto Pettinaio",
+      "horse": "Leardo",
+      "dedication": "Visita del Granduca di Toscana Francesco di Lorena."
+    },
+    {
+      "date": "4 ottobre 1745",
+      "contrada": "Pantera",
+      "jockey": "Tommaso Masini detto Musino",
+      "horse": "Baio scuro della Scala",
+      "dedication": "Elezione al trono imperiale di Francesco di Lorena."
+    },
+    {
+      "date": "14 maggio 1767",
+      "contrada": "Torre",
+      "jockey": "Mattia Mancini detto Bastiancino",
+      "horse": "Castagno del Ricci",
+      "dedication": "Venuta di Pietro Leopoldo e di Maria Luisa, infanta di Spagna, Granduchi di Toscana."
+    },
+    {
+      "date": "17 aprile 1791",
+      "contrada": "Valdimontone",
+      "jockey": "Luigi Sucini detto Nacche",
+      "horse": "Baio bruciato del Dei",
+      "dedication": "Venuta del Granduca Ferdinando III e di Ferdinando IV Re di Napoli con le proprie consorti."
+    },
+    {
+      "date": "20 agosto 1804",
+      "contrada": "Tartuca",
+      "jockey": "Giuseppe Menghetti detto Giuseppetto",
+      "horse": "Sauro balzano del Ricci",
+      "dedication": "Per desiderio della Regina d'Etruria Maria Luisa Giuseppa."
+    },
+    {
+      "date": "14 maggio 1809",
+      "contrada": "Torre",
+      "jockey": "Tommaso Felloni detto Biggeri",
+      "horse": "Baio scuro del Manetti",
+      "dedication": "Arrivo della Granduchessa Elisa Bonaparte Baciocchi, Regina d'Etruria."
+    },
+    {
+      "date": "19 agosto 1818",
+      "contrada": "Istrice",
+      "jockey": "Francesco Morelli detto Ferrino Maggiore",
+      "horse": "Castagno balzano del Falconi",
+      "dedication": "Per volontà del Granduca Ferdinando III."
+    },
+    {
+      "date": "30 marzo 1819",
+      "contrada": "Civetta",
+      "jockey": "Niccolò Chiarini detto Caino",
+      "horse": "Morello del Chiarini",
+      "dedication": "Passaggio dell'Imperatore Francesco I d'Austria."
+    },
+    {
+      "date": "18 agosto 1839",
+      "contrada": "Pantera",
+      "jockey": "Palio con cavalli scossi",
+      "horse": "Cavallo del Bianchi (scosso)",
+      "dedication": "Primo Palio straordinario con cavalli scossi."
+    },
+    {
+      "date": "18 agosto 1841",
+      "contrada": "Nicchio",
+      "jockey": "Pietro Betti detto Betto",
+      "horse": "Morello maltinto del Barbetti",
+      "dedication": "Per rendere più numerose le feste."
+    },
+    {
+      "date": "18 agosto 1842",
+      "contrada": "Istrice",
+      "jockey": "Giuseppe Marraghini detto Saltatore",
+      "horse": "Tosato",
+      "dedication": "Per rendere più numerose le feste."
+    },
+    {
+      "date": "27 aprile 1860",
+      "contrada": "Onda",
+      "jockey": "Giuseppe Buoni detto Figlio di Bonino",
+      "horse": "Morello stellino del Bandini",
+      "dedication": "Vittorio Emanuele II Re d'Italia."
+    },
+    {
+      "date": "28 settembre 1862",
+      "contrada": "Onda",
+      "jockey": "Mario Bernini detto Bachicche",
+      "horse": "Morello del Franci",
+      "dedication": "X congresso delle scienze e per gli scienziati convenuti a Siena."
+    },
+    {
+      "date": "17 agosto 1875",
+      "contrada": "Nicchio",
+      "jockey": "Angelo Romualdi detto Girocche",
+      "horse": "Storno del Pisani",
+      "dedication": "Palio straordinario corso alla Romana."
+    },
+    {
+      "date": "17 agosto 1876",
+      "contrada": "Lupa",
+      "jockey": "Antonio Salmoria detto Leggerino",
+      "horse": "Storno del Pisani",
+      "dedication": "Palio straordinario corso alla Romana."
+    },
+    {
+      "date": "17 agosto 1884",
+      "contrada": "Valdimontone",
+      "jockey": "Palio con cavalli scossi",
+      "horse": "Farfallina (scosso)",
+      "dedication": "Palio straordinario con cavalli scossi."
+    },
+    {
+      "date": "17 agosto 1887",
+      "contrada": "Aquila",
+      "jockey": "Palio con cavalli scossi",
+      "horse": "Gigia (scosso)",
+      "dedication": "Palio straordinario con cavalli scossi."
+    },
+    {
+      "date": "18 agosto 1889",
+      "contrada": "Drago",
+      "jockey": "Palio con cavalli scossi",
+      "horse": "Baio zaino del Marchetti (scosso)",
+      "dedication": "Palio straordinario con cavalli scossi."
+    },
+    {
+      "date": "17 agosto 1890",
+      "contrada": "Oca",
+      "jockey": "Lorenzo Franci detto Pirrino",
+      "horse": "Carbonello",
+      "dedication": "Palio straordinario corso alla Romana."
+    },
+    {
+      "date": "17 agosto 1891",
+      "contrada": "Oca",
+      "jockey": "Francesco Ceppatelli detto Tabarre",
+      "horse": "Farfallina",
+      "dedication": "Palio straordinario corso alla Romana."
+    },
+    {
+      "date": "29 maggio 1893",
+      "contrada": "Onda",
+      "jockey": "Ulisse Betti detto Bozzetto",
+      "horse": "Baia marrone del Ramalli",
+      "dedication": "Inaugurazione del monumento agli universitari Senesi e Pisani morti a Curtatone e Montanara."
+    },
+    {
+      "date": "19 agosto 1894",
+      "contrada": "Bruco",
+      "jockey": "Emilio Lazzeri detto Fiammifero",
+      "horse": "Belfortina",
+      "dedication": "Per solennizzare i restauri alla basilica di San Francesco."
+    },
+    {
+      "date": "16 agosto 1896",
+      "contrada": "Bruco",
+      "jockey": "Emilio Lazzeri detto Fiammifero",
+      "horse": "Baia stella in fronte del Vallesi",
+      "dedication": "Effettuato su insistenza della cittadinanza."
+    },
+    {
+      "date": "23 settembre 1896",
+      "contrada": "Istrice",
+      "jockey": "Celso Cianchi detto Montieri",
+      "horse": "Febo",
+      "dedication": "Inaugurazione del monumento a Giuseppe Garibaldi alla Lizza."
+    },
+    {
+      "date": "28 settembre 1902",
+      "contrada": "Valdimontone",
+      "jockey": "Angelo Meloni detto Picino",
+      "horse": "Saura con fiore in fronte",
+      "dedication": "In occasione del XIII Congresso della Società Dante Alighieri."
+    },
+    {
+      "date": "17 aprile 1904",
+      "contrada": "Leocorno",
+      "jockey": "Angelo Meloni detto Picino",
+      "horse": "Primetta",
+      "dedication": "Visita del Re Vittorio Emanuele III in occasione della Mostra dell'Antica Arte Senese."
+    },
+    {
+      "date": "18 agosto 1907",
+      "contrada": "Lupa",
+      "jockey": "Palio con cavalli scossi",
+      "horse": "Gobba (scosso)",
+      "dedication": "Palio straordinario con cavalli scossi."
+    },
+    {
+      "date": "17 agosto 1909",
+      "contrada": "Oca",
+      "jockey": "Alduino Emidi detto Zaraballe",
+      "horse": "Farfalla",
+      "dedication": "In onore dei duchi di Pistoia e Bergamo."
+    },
+    {
+      "date": "13 settembre 1910",
+      "contrada": "Torre",
+      "jockey": "Domenico Leoni detto Moro",
+      "horse": "Gobba",
+      "dedication": "In onore dei giornalisti francesi convenuti a Siena."
+    },
+    {
+      "date": "25 settembre 1913",
+      "contrada": "Giraffa",
+      "jockey": "Giulio Cerpi detto Testina",
+      "horse": "Sauro Balzano del Socini",
+      "dedication": "In occasione del VII Congresso della Società Italiana per il Progresso delle Scienze."
+    },
+    {
+      "date": "17 agosto 1919",
+      "contrada": "Oca",
+      "jockey": "Giulio Cerpi detto Testina",
+      "horse": "Scodata",
+      "dedication": "In onore dei duchi di Pistoia e Bergamo."
+    },
+    {
+      "date": "14 settembre 1928",
+      "contrada": "Onda",
+      "jockey": "Romolo Maggi detto Sgonfio",
+      "horse": "Giacca",
+      "dedication": "In occasione del VI festival internazionale di musica moderna."
+    },
+    {
+      "date": "20 agosto 1945",
+      "contrada": "Drago",
+      "jockey": "Gioacchino Calabrò detto Rubacuori",
+      "horse": "Folco",
+      "dedication": "Alla pace."
+    },
+    {
+      "date": "18 maggio 1947",
+      "contrada": "Civetta",
+      "jockey": "Primo Arzilli detto Il Biondo",
+      "horse": "Brillante",
+      "dedication": "Per il VI centenario della nascita di Santa Caterina da Siena."
+    },
+    {
+      "date": "28 maggio 1950",
+      "contrada": "Valdimontone",
+      "jockey": "Fernando Leoni detto Ganascia",
+      "horse": "Gaia (scosso)",
+      "dedication": "Per il V centenario della canonizzazione di San Bernardino da Siena."
+    },
+    {
+      "date": "5 settembre 1954",
+      "contrada": "Leocorno",
+      "jockey": "Giorgio Terni detto Vittorino",
+      "horse": "Gaudenzia",
+      "dedication": "Per l'anno Mariano indetto da Papa Pio XII."
+    },
+    {
+      "date": "4 settembre 1960",
+      "contrada": "Civetta",
+      "jockey": "Giuseppe Gentili detto Ciancone",
+      "horse": "Uberta de Mores",
+      "dedication": "Per il VII centenario della battaglia di Montaperti."
+    },
+    {
+      "date": "5 giugno 1961",
+      "contrada": "Nicchio",
+      "jockey": "Giorgio Terni detto Vittorino",
+      "horse": "Uberta de Mores",
+      "dedication": "Per il centenario dell'unità d'Italia."
+    },
+    {
+      "date": "24 settembre 1967",
+      "contrada": "Giraffa",
+      "jockey": "Rosario Pecoraro detto Tristezza",
+      "horse": "Ettore",
+      "dedication": "Per il 49º congresso della società italiana per il progresso delle scienze."
+    },
+    {
+      "date": "21 settembre 1969",
+      "contrada": "Oca",
+      "jockey": "Andrea Degortes detto Aceto",
+      "horse": "Dragone",
+      "dedication": "Per la conquista della Luna."
+    },
+    {
+      "date": "17 settembre 1972",
+      "contrada": "Istrice",
+      "jockey": "Andrea Degortes detto Aceto",
+      "horse": "Mirabella",
+      "dedication": "Per il 500º anniversario della fondazione del Monte dei Paschi."
+    },
+    {
+      "date": "7 settembre 1980",
+      "contrada": "Selva",
+      "jockey": "Silvano Vigni detto Bastiano",
+      "horse": "Panezio",
+      "dedication": "Per il VI centenario della morte di Santa Caterina da Siena."
+    },
+    {
+      "date": "13 settembre 1986",
+      "contrada": "Valdimontone",
+      "jockey": "Giuseppe Michele Pes detto Il Pesse",
+      "horse": "Brandano",
+      "dedication": "Per il II centenario dell'istituzione della Comunità Civica di Siena."
+    },
+    {
+      "date": "9 settembre 2000",
+      "contrada": "Selva",
+      "jockey": "Giuseppe Michele Pes detto Il Pesse",
+      "horse": "Urban II",
+      "dedication": "Per il nuovo millennio."
+    },
+    {
+      "date": "20 ottobre 2018",
+      "contrada": "Tartuca",
+      "jockey": "Andrea Coghe detto Tempesta",
+      "horse": "Remorex (scosso)",
+      "dedication": "Per il I Centenario della prima guerra mondiale."
+    }
+  ],
+  "meta": {
+    "title": "Vincitori dei Palii straordinari di Siena - Free Download",
+    "description": "Elenco dei Palii straordinari di Siena con data, contrada vincitrice, fantino, cavallo e dedica. Contains 56 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Vincitori dei Palii straordinari di Siena | ListBase",
+    "seo_description": "Download Vincitori dei Palii straordinari di Siena — 56 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 56 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Palio_di_Siena"
+    ]
+  }
+}
