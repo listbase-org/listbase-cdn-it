@@ -1,0 +1,628 @@
+{
+  "id": "it-riserve-naturali-statali",
+  "name": "Riserve naturali statali d'Italia",
+  "title": "Riserve naturali statali d'Italia",
+  "description": "Elenco delle riserve naturali statali italiane suddivise per regione.",
+  "category": "environment",
+  "source": "https://it.wikipedia.org/wiki/Riserve_naturali_statali_d%27Italia",
+  "source_url": "https://it.wikipedia.org/wiki/Riserve_naturali_statali_d%27Italia",
+  "updated": "2027-01",
+  "record_count": 148,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Pineta di Santa Filomena"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Valle dell'Orfento"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Valle dell'Orfento II"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale del Lago di Campotosto"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Pantaniello"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Quarto Santa Chiara"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Fara San Martino-Palombaro"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Feudo Ugni"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Lama Bianca di Sant'Eufemia a Maiella"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Monte Rotondo"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Monte Velino"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Piana Grande della Maielletta"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Colle di Licco"
+    },
+    {
+      "region": "Abruzzo",
+      "name": "Riserva naturale Feudo Intramonti"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale Agromonte Spacciaboschi"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale Coste Castello"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale Grotticelle"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale I Pisconi"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale Stornara"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale Metaponto"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale Monte Croccia"
+    },
+    {
+      "region": "Basilicata",
+      "name": "Riserva naturale Rubbio"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Coturelle Piccione"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Cropani - Micone"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Gallopane"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Gariglione - Pisarello"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Gole del Raganello"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Golia Corvo"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale I Giganti della Sila"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Iona Serra della Guardia"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Macchia della Giumenta - San Salvatore"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Marchesale"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Poverella Villaggio Mancuso"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Serra Nicolino Piano d'Albero"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Tasso Camigliatello Silano"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Trenta Coste"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Valle del Fiume Argentino"
+    },
+    {
+      "region": "Calabria",
+      "name": "Riserva naturale Valle del Fiume Lao"
+    },
+    {
+      "region": "Campania",
+      "name": "Riserva naturale Castelvolturno"
+    },
+    {
+      "region": "Campania",
+      "name": "Riserva naturale Cratere degli Astroni"
+    },
+    {
+      "region": "Campania",
+      "name": "Riserva naturale Isola di Vivara"
+    },
+    {
+      "region": "Campania",
+      "name": "Riserva naturale Tirone Alto Vesuvio"
+    },
+    {
+      "region": "Campania",
+      "name": "Riserva naturale Valle delle Ferriere"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Bassa dei Frassini - Balanzetta"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Bosco della Mesola"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Campigna"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Destra foce Fiume Reno"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Duna costiera di Porto Corsini"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Duna costiera ravennate e foce torrente Bevano"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Dune e isole della Sacca di Gorino"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Foce Fiume Reno"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Guadine Pradaccio"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Pineta di Ravenna"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Po di Volano"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Sacca di Bellocchio I"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Sacca di Bellocchio II"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Sacca di Bellocchio III"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Salina di Cervia"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Sasso Fratino"
+    },
+    {
+      "region": "Emilia-Romagna",
+      "name": "Riserva naturale Badia Prataglia"
+    },
+    {
+      "region": "Friuli-Venezia Giulia",
+      "name": "Riserva naturale Cucco"
+    },
+    {
+      "region": "Friuli-Venezia Giulia",
+      "name": "Riserva naturale Rio Bianco"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Foresta demaniale del Circeo"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Lestra della Coscia"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Litorale romano"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Pantani dell'Inferno"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Piscina della Gattuccia"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Piscina delle Bagnature"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Rovine di Circe"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale Salina di Tarquinia"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale statale Isole di Ventotene e Santo Stefano"
+    },
+    {
+      "region": "Lazio",
+      "name": "Riserva naturale statale Tenuta di Castelporziano"
+    },
+    {
+      "region": "Liguria",
+      "name": "Riserva naturale Agoraie di sopra e Moggetto"
+    },
+    {
+      "region": "Lombardia",
+      "name": "Riserva naturale Bosco Fontana"
+    },
+    {
+      "region": "Lombardia",
+      "name": "Riserva naturale Bosco Siro Negri"
+    },
+    {
+      "region": "Marche",
+      "name": "Riserva naturale dell'Abbadia di Fiastra"
+    },
+    {
+      "region": "Marche",
+      "name": "Riserva naturale Montagna di Torricchio"
+    },
+    {
+      "region": "Marche",
+      "name": "Riserva naturale statale Gola del Furlo"
+    },
+    {
+      "region": "Molise",
+      "name": "Riserva naturale Collemeluccio"
+    },
+    {
+      "region": "Molise",
+      "name": "Riserva naturale Montedimezzo"
+    },
+    {
+      "region": "Molise",
+      "name": "Riserva naturale Pesche"
+    },
+    {
+      "region": "Piemonte",
+      "name": "Riserva naturale Monte Mottac"
+    },
+    {
+      "region": "Piemonte",
+      "name": "Riserva naturale Val Grande"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Falascone"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Foresta Umbra"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Il Monte"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Ischitella e Carpino"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Isola di Varano"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Lago di Lesina"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Le Cesine"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Masseria Combattenti"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Monte Barone"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Murge Orientali"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Palude di Frattarolo"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Salina di Margherita di Savoia"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale San Cataldo"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Sfilzi"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale Stornara"
+    },
+    {
+      "region": "Puglia",
+      "name": "Riserva naturale statale Torre Guaceto"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Abetone"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Acquerino"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Badia Prataglia"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Belagaio"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Bibbona"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Calafuria"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Camaldoli"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Campolino"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Caselli"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Cornocchia"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Duna Feniglia"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Formole"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Fungaia"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Isola di Montecristo"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Lago di Burano"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Laguna di Orbetello di Ponente"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Lamarossa"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Marsiliana"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Montecellesi"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Montefalcone"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Orecchiella"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Orrido di Botri"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Palazzo"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Pania di Corfino"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Piano degli Ontani"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Poggio Adorno"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Poggio Rosso"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Poggio Tre Cancelli"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Scarlino"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Scodella"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Tocchi"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Tombolo di Cecina"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Tomboli di Follonica"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Vallombrosa"
+    },
+    {
+      "region": "Toscana",
+      "name": "Riserva naturale Zuccaia"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Bus della Genziana"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Campo di Mezzo - Pian di Parrocchia"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Monte Faverghera"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Monte Pavione"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Monti del Sole"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Piani Eterni - Errera - Val Falcina"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Piazza del Diavolo"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Schiara occidentale"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Somadida"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Val Tovanella"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Valle Imperina"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Valle Scura"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Vette Feltrine"
+    },
+    {
+      "region": "Veneto",
+      "name": "Riserva naturale Vincheto di Celarda"
+    }
+  ],
+  "meta": {
+    "title": "Riserve naturali statali d'Italia - Free Download",
+    "description": "Elenco delle riserve naturali statali italiane suddivise per regione. Contains 148 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Riserve naturali statali d'Italia | ListBase",
+    "seo_description": "Download Riserve naturali statali d'Italia — 148 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 148 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Riserve_naturali_statali_d%27Italia"
+    ]
+  }
+}

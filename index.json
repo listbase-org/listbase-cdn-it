@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2027-01-02T02:24:36.174Z",
-  "total_datasets": 671,
-  "total_records": 159640,
+  "generated": "2027-01-02T02:24:44.935Z",
+  "total_datasets": 672,
+  "total_records": 159788,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -2033,6 +2033,29 @@
         "xlsx": {
           "name": "it-rifiuti-urbani-pro-capite-e-trattamento_IT.xlsx",
           "size": 7768
+        }
+      }
+    },
+    {
+      "id": "it-riserve-naturali-statali",
+      "name": "Riserve naturali statali d'Italia",
+      "category": "environment",
+      "record_count": 148,
+      "columns": [
+        "region",
+        "name"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Riserve_naturali_statali_d%27Italia",
+      "updated": "2027-01",
+      "size": 14870,
+      "files": {
+        "csv": {
+          "name": "it-riserve-naturali-statali_IT.csv",
+          "size": 7055
+        },
+        "xlsx": {
+          "name": "it-riserve-naturali-statali_IT.xlsx",
+          "size": 9863
         }
       }
     },
