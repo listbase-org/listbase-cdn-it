@@ -1,0 +1,121 @@
+{
+  "id": "it-epidemia-colera-1973",
+  "name": "Epidemia di colera in Italia del 1973 per provincia",
+  "title": "Epidemia di colera in Italia del 1973 per provincia",
+  "description": "Numero di infettati, morti e tasso di letalità per regione e provincia durante l’epidemia di colera del 1973 in Italia.",
+  "category": "health",
+  "source": "https://it.wikipedia.org/wiki/Epidemia_di_colera_in_Italia_del_1973",
+  "source_url": "https://it.wikipedia.org/wiki/Epidemia_di_colera_in_Italia_del_1973",
+  "updated": "2027-01",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "province",
+      "label": "Province",
+      "type": "string"
+    },
+    {
+      "key": "infected",
+      "label": "Infected",
+      "type": "number"
+    },
+    {
+      "key": "deaths",
+      "label": "Deaths",
+      "type": "number"
+    },
+    {
+      "key": "fatality_rate",
+      "label": "Fatality Rate",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "region": "Campania",
+      "province": "Napoli",
+      "infected": "119",
+      "deaths": "15",
+      "fatality_rate": "12,6%"
+    },
+    {
+      "region": "Campania",
+      "province": "Caserta",
+      "infected": "11",
+      "deaths": "0",
+      "fatality_rate": "-"
+    },
+    {
+      "region": "Puglia",
+      "province": "Bari",
+      "infected": "110",
+      "deaths": "6",
+      "fatality_rate": "5,5%"
+    },
+    {
+      "region": "Puglia",
+      "province": "Brindisi",
+      "infected": "2",
+      "deaths": "0",
+      "fatality_rate": "–"
+    },
+    {
+      "region": "Puglia",
+      "province": "Foggia",
+      "infected": "4",
+      "deaths": "1",
+      "fatality_rate": "25,0%"
+    },
+    {
+      "region": "Puglia",
+      "province": "Lecce",
+      "infected": "1",
+      "deaths": "0",
+      "fatality_rate": "–"
+    },
+    {
+      "region": "Puglia",
+      "province": "Taranto",
+      "infected": "8",
+      "deaths": "0",
+      "fatality_rate": "–"
+    },
+    {
+      "region": "Sardegna",
+      "province": "Cagliari",
+      "infected": "13",
+      "deaths": "1",
+      "fatality_rate": "7,7%"
+    },
+    {
+      "region": "Altre regioni",
+      "province": "",
+      "infected": "9",
+      "deaths": "1",
+      "fatality_rate": "11,1%"
+    },
+    {
+      "region": "Totale",
+      "province": "",
+      "infected": "277",
+      "deaths": "24",
+      "fatality_rate": "8,7%"
+    }
+  ],
+  "meta": {
+    "title": "Epidemia di colera in Italia del 1973 per provincia - Free Download",
+    "description": "Numero di infettati, morti e tasso di letalità per regione e provincia durante l’epidemia di colera del 1973 in Italia. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Epidemia di colera in Italia del 1973 per provincia | ListBase",
+    "seo_description": "Download Epidemia di colera in Italia del 1973 per provincia — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://it.wikipedia.org/wiki/Epidemia_di_colera_in_Italia_del_1973"
+    ]
+  }
+}

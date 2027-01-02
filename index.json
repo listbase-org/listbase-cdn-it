@@ -1,8 +1,8 @@
 {
   "lang": "it",
-  "generated": "2027-01-02T02:24:27.423Z",
-  "total_datasets": 670,
-  "total_records": 159630,
+  "generated": "2027-01-02T02:24:36.174Z",
+  "total_datasets": 671,
+  "total_records": 159640,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -3123,6 +3123,32 @@
         "xlsx": {
           "name": "it-covid-19-casi-decessi-regioni_IT.xlsx",
           "size": 7571
+        }
+      }
+    },
+    {
+      "id": "it-epidemia-colera-1973",
+      "name": "Epidemia di colera in Italia del 1973 per provincia",
+      "category": "health",
+      "record_count": 10,
+      "columns": [
+        "region",
+        "province",
+        "infected",
+        "deaths",
+        "fatality_rate"
+      ],
+      "source": "https://it.wikipedia.org/wiki/Epidemia_di_colera_in_Italia_del_1973",
+      "updated": "2027-01",
+      "size": 3209,
+      "files": {
+        "csv": {
+          "name": "it-epidemia-colera-1973_IT.csv",
+          "size": 399
+        },
+        "xlsx": {
+          "name": "it-epidemia-colera-1973_IT.xlsx",
+          "size": 7126
         }
       }
     },
